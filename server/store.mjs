@@ -15,8 +15,6 @@ function drive2UrlVariants(url) {
   const out = new Set([s]);
   out.add(s.replace(/drive2\.ru/i, 'drive2.com'));
   out.add(s.replace(/drive2\.com/i, 'drive2.ru'));
-  const m = s.match(/\/rekord\/(\d+)\/?$/i);
-  if (m) out.add(`/rekord/${m[1]}`);
   return [...out].filter(Boolean);
 }
 
@@ -237,7 +235,7 @@ function insertCar(record, extra = {}) {
       displacement, power, fuel, transmission, drivetrain, color_name, color_hex, country, city, city_source, region, price,
       currency, mileage, status, source, source_url, source_id, vin, plate, plate_source, owner, notes, features, demo,
       sources, created_at, updated_at, last_seen_at, year_confidence)
-     VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
+     VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
     [
       id, registryNo, record.series, record.year, record.build_date ?? null, record.body, record.body_source ?? 'import',
       record.doors ?? null, record.engine_label ?? null, record.engine_code ?? null,
@@ -309,14 +307,8 @@ export function applyRecord(rawRecord, opts = {}) {
     existing = rows.find((r) => variants.has(normalizeUrl(r.source_url))) || null;
   }
 
-  // Госномер, владелец, год, мотор, город и отпечаток комплектации
-  // не являются уникальными идентификаторами физического автомобиля.
-  // Поэтому они НЕ могут автоматически объединять записи при импорте.
-  // Подозрительные совпадения остаются кандидатами для отдельной проверки
-  // через findDuplicatesForRecord(), но исходные карточки сохраняются.
-  if (!existing && record.vin) {
-    existing = get('SELECT * FROM cars WHERE upper(vin) = upper(?) LIMIT 1', [record.vin]);
-  }
+  // Слабые признаки не объединяют карточки автоматически.
+  // Совпадения остаются кандидатами для findDuplicatesForRecord().
 
   if (!existing) {
     if (dryRun) return { action: 'created', id: null, registryNo: '(dry-run)', changes: ['новая запись'] };

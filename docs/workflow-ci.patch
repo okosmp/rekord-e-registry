@@ -1,0 +1,12 @@
+diff --git a/.github/workflows/test.yml b/.github/workflows/test.yml
+index 4ee4111..9601a1b 100644
+--- a/.github/workflows/test.yml
++++ b/.github/workflows/test.yml
+@@ -14,4 +14,7 @@ jobs:
+       - uses: actions/setup-node@v4
+         with:
+           node-version: 22
++          cache: npm
++      - run: npm ci
+       - run: npm test
++      - run: npm run build

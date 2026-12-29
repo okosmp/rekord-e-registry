@@ -299,42 +299,21 @@ export function applyRecord(rawRecord, opts = {}) {
   if (!existing && record.source_url) {
     existing = get('SELECT * FROM cars WHERE source_url = ? LIMIT 1', [record.source_url]);
   }
-  // Источник мог быть уже записан в массиве sources другой карточки
-  // (машина известна из нескольких мест) — ищем по вхождению URL или его id.
+  // Дополнительное сопоставление URL разрешено только по точному совпадению
+  // адреса или известного варианта Drive2. Не ищем URL как подстроку в notes:
+  // это может случайно склеить разные объявления/автомобили.
   if (!existing && record.source_url) {
-    const variants = drive2UrlVariants(record.source_url);
-    const rows = all('SELECT * FROM cars');
-    existing = rows.find((r) => {
-      let sources = [];
-      try { sources = JSON.parse(r.sources || '[]'); } catch { sources = []; }
-      const hay = [r.source_url, ...sources, r.notes].map((v) => String(v || ''));
-      return variants.some((u) => hay.some((h) => h.includes(u)));
-    }) || null;
+    const normalizeUrl = (value) => String(value || '').trim().replace(/\\/+$/, '');
+    const variants = new Set(drive2UrlVariants(record.source_url).map(normalizeUrl));
+    const rows = all("SELECT * FROM cars WHERE source_url IS NOT NULL AND source_url <> ''");
+    existing = rows.find((r) => variants.has(normalizeUrl(r.source_url))) || null;
   }
-  // Drive2: одна и та же машина часто уже есть из другого источника под именем
-  // владельца + год + мотор + город. Схлопываем, чтобы не плодить дубли.
-  if (!existing && record.source === 'drive2' && record.owner && record.year && record.engine_label && record.city) {
-    const rows = all('SELECT * FROM cars WHERE year = ?', [record.year]);
-    existing = rows.find((r) => {
-      const c = carRow(r);
-      return c.owner === record.owner
-        && String(c.engine_label || '').toLowerCase() === String(record.engine_label).toLowerCase()
-        && String(c.city || '').toLowerCase() === String(record.city).toLowerCase();
-    }) || null;
-  }
-  if (!existing && record.plate && !record.demo) {
-    existing = get('SELECT * FROM cars WHERE upper(plate) = upper(?) LIMIT 1', [record.plate]);
-  }
-  // Отпечаток «год + кузов + мотор + цвет + город» схлопывает одинаковые по
-  // описанию машины, поэтому для записей с внешним id он не применяется:
-  // иначе сотня седанов одного цвета превратилась бы в одну запись.
-  // Город сам по себе не признак дубликата (много одинаковых машин в одном
-  // городе), поэтому отпечаток применяется только когда указан цвет.
-  if (!existing && !record.source_id && record.color_name) {
-    const fp = fingerprint(record);
-    const candidates = all('SELECT * FROM cars WHERE year = ? AND body = ?', [record.year, record.body]);
-    existing = candidates.find((c) => fingerprint(carRow(c)) === fp) || null;
-  }
+
+  // Госномер, владелец, год, мотор, город и отпечаток комплектации
+  // не являются уникальными идентификаторами физического автомобиля.
+  // Поэтому они НЕ могут автоматически объединять записи при импорте.
+  // Подозрительные совпадения остаются кандидатами для отдельной проверки
+  // через findDuplicatesForRecord(), но исходные карточки сохраняются.
   if (!existing && record.vin) {
     existing = get('SELECT * FROM cars WHERE upper(vin) = upper(?) LIMIT 1', [record.vin]);
   }

@@ -8,6 +8,8 @@ import { DatabaseSync } from 'node:sqlite';
 import { readdirSync } from 'node:fs';
 
 const ROOT = process.cwd();
+function awaitImportFs() { return { writeFileSync: (p, d) => requireWrite(p, d) }; }
+import { writeFileSync as requireWrite } from 'node:fs';
 const SCRIPT = join(ROOT, 'scripts', 'repair-pair-143-323.mjs');
 
 const RED = 'c1ba98c4-1bf0-468b-8a32-93cee6da8cf2';
@@ -135,8 +137,11 @@ test('apply saves originals json', () => {
     const files = readdirSync(backups).filter(f => f.endsWith('-originals.json'));
     assert.equal(files.length, 1);
     const originals = JSON.parse(readFileSync(join(backups, files[0]), 'utf8'));
-    assert.equal(originals.length, 12);
-    for (const o of originals) {
+    assert.equal(originals.version, 1);
+    assert.equal(originals.batch, 'pair-recovery-20261229');
+    assert.equal(originals.dbPath, dbPath);
+    assert.equal(originals.originals.length, 12);
+    for (const o of originals.originals) {
       assert.equal(o.hidden, 0);
       assert.equal(o.disputed, 0);
       assert.equal(o.hidden_reason, null);
@@ -280,4 +285,65 @@ test('apply fails and rolls back when a target photo row is missing at update ti
   } finally {
     cleanup(dir);
   }
+});
+
+
+test('rollback works after photo bindings and pHashes change', () => {
+  const { dir, dbPath } = makeTmpDb();
+  try {
+    const before = readPhotos(dbPath);
+    const r1 = runScript(dbPath, '--apply');
+    assert.equal(r1.ok, true, r1.err || r1.out);
+    const db = new DatabaseSync(dbPath);
+    db.prepare('UPDATE photos SET car_id = ?, phash = ? WHERE id = ?').run(BLUE, 'ffffffffffffffff', 40615);
+    db.close();
+    const r2 = runScript(dbPath, '--rollback');
+    assert.equal(r2.ok, true, r2.err || r2.out);
+    const after = readPhotos(dbPath);
+    const expected = before.map(row => row.id === 40615 ? { ...row, car_id: BLUE } : row);
+    assert.deepEqual(after, expected);
+  } finally { cleanup(dir); }
+});
+
+test('rollback refuses when a target row is missing and changes nothing else', () => {
+  const { dir, dbPath } = makeTmpDb();
+  try {
+    const r1 = runScript(dbPath, '--apply');
+    assert.equal(r1.ok, true, r1.err || r1.out);
+    const db = new DatabaseSync(dbPath);
+    db.prepare('DELETE FROM photos WHERE id = ?').run(40615);
+    db.close();
+    const before = readPhotos(dbPath);
+    const r2 = runScript(dbPath, '--rollback');
+    assert.equal(r2.ok, false);
+    assert.match(r2.err + r2.out, /target photo rows are missing/);
+    assert.deepEqual(readPhotos(dbPath), before);
+  } finally { cleanup(dir); }
+});
+
+test('rollback refuses without a matching manifest', () => {
+  const { dir, dbPath } = makeTmpDb();
+  try {
+    const r = runScript(dbPath, '--rollback');
+    assert.equal(r.ok, false);
+    assert.match(r.err + r.out, /exactly one valid originals manifest/);
+  } finally { cleanup(dir); }
+});
+
+test('rollback refuses a manifest from another database path', () => {
+  const { dir, dbPath } = makeTmpDb();
+  try {
+    const r1 = runScript(dbPath, '--apply');
+    assert.equal(r1.ok, true, r1.err || r1.out);
+    const backups = join(dir, 'backups');
+    const manifestFile = readdirSync(backups).find(f => f.endsWith('-originals.json'));
+    const manifestPath = join(backups, manifestFile);
+    const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
+    manifest.dbPath = dbPath + '.other';
+    const { writeFileSync } = awaitImportFs();
+    writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
+    const r2 = runScript(dbPath, '--rollback');
+    assert.equal(r2.ok, false);
+    assert.match(r2.err + r2.out, /exactly one valid originals manifest/);
+  } finally { cleanup(dir); }
 });

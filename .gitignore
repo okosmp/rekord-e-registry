@@ -32,3 +32,7 @@ scripts/__pycache__/
 
 # локальные бинарные backup тестовых/рабочих операций (manifest и журналы версионируются)
 data/backups/photo-recovery-package-*.db
+
+# локальные бинарные backup исправлений атрибуции и восстановления сирот
+data/backups/photo-attribution-fixes-*.db
+data/backups/orphan-drive2-restore-*.db

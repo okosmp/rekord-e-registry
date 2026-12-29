@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T22:50:29.610Z",
+  "generatedAt": "2026-12-29T23:25:09.063Z",
   "batch": "photo-recovery-package",
   "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord.db",
   "planPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-correction-plan.json",
@@ -9,8 +9,8 @@
   "summary": {
     "movesPending": 7,
     "movesAlreadyApplied": 0,
-    "orphanInserts": 32,
-    "orphanSkipped": 106
+    "orphanInserts": 36,
+    "orphanSkipped": 102
   },
   "operations": [
     {
@@ -192,6 +192,19 @@
     {
       "type": "restore_orphan_photo",
       "status": "pending",
+      "file": "288230376151744588-blog-6.jpg",
+      "url": "/images/drive2/288230376151744588-blog-6.jpg",
+      "source_id": "288230376151744588",
+      "car_id": "3d489aba-9f05-4ff0-9f35-7d1aa5538db6",
+      "registry_no": "RE-1984-177",
+      "plate": "М 202 НК 163",
+      "md5": "a8490ca4f51ab8ccdd8caf155073bfe9",
+      "position": 234,
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151744588 matches filename prefix; content MD5 not present in car"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "status": "pending",
       "file": "288230376151747397-blog-1.jpg",
       "url": "/images/drive2/288230376151747397-blog-1.jpg",
       "source_id": "288230376151747397",
@@ -361,6 +374,19 @@
     {
       "type": "restore_orphan_photo",
       "status": "pending",
+      "file": "451471020310660579-blog-6.jpg",
+      "url": "/images/drive2/451471020310660579-blog-6.jpg",
+      "source_id": "451471020310660579",
+      "car_id": "ece2bd13-9fae-4811-9682-f293e8bd403b",
+      "registry_no": "RE-1978-117",
+      "plate": "С 247 РВ 178",
+      "md5": "8e44af842d49c6032c83b38dab088600",
+      "position": 90,
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=451471020310660579 matches filename prefix; content MD5 not present in car"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "status": "pending",
       "file": "458351214321521528-blog-1.jpg",
       "url": "/images/drive2/458351214321521528-blog-1.jpg",
       "source_id": "458351214321521528",
@@ -426,6 +452,19 @@
     {
       "type": "restore_orphan_photo",
       "status": "pending",
+      "file": "6624-blog-4.jpg",
+      "url": "/images/drive2/6624-blog-4.jpg",
+      "source_id": "6624",
+      "car_id": "06a54a6a-985b-4e2d-a993-344bdc4e9e70",
+      "registry_no": "RE-1984-409",
+      "plate": "6888 ХУ-",
+      "md5": "069a5f5e613895246361affb878ceb84",
+      "position": 8,
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=6624 matches filename prefix; content MD5 not present in car"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "status": "pending",
       "file": "686577667532664730-blog-1.jpg",
       "url": "/images/drive2/686577667532664730-blog-1.jpg",
       "source_id": "686577667532664730",
@@ -460,6 +499,19 @@
       "plate": "А 620 ВА 51",
       "md5": "0b15386e2d4374c1176a517a64ac8679",
       "position": 86,
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=732591679400258287 matches filename prefix; content MD5 not present in car"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "status": "pending",
+      "file": "732591679400258287-blog-4.jpg",
+      "url": "/images/drive2/732591679400258287-blog-4.jpg",
+      "source_id": "732591679400258287",
+      "car_id": "4aca40a1-b875-4fb3-8997-544b4d9c9366",
+      "registry_no": "RE-1985-223",
+      "plate": "А 620 ВА 51",
+      "md5": "f2f3976c46f730ac069c0a8ddbc558c7",
+      "position": 87,
       "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=732591679400258287 matches filename prefix; content MD5 not present in car"
     },
     {
@@ -863,19 +915,6 @@
     {
       "type": "restore_orphan_photo",
       "dir": "drive2",
-      "file": "288230376151744588-blog-6.jpg",
-      "url": "/images/drive2/288230376151744588-blog-6.jpg",
-      "source_id": "288230376151744588",
-      "car_id": "3d489aba-9f05-4ff0-9f35-7d1aa5538db6",
-      "registry_no": "RE-1984-177",
-      "md5": "a8490ca4f51ab8ccdd8caf155073bfe9",
-      "reason": "excluded_by_attribution_review",
-      "review_category": "probable_correct",
-      "review_basis": "бежевый салон/дверь Opel Rekord; почти идентично существующему фото карточки (ph=0); номер не виден"
-    },
-    {
-      "type": "restore_orphan_photo",
-      "dir": "drive2",
       "file": "288230376151747397-blog-0.jpg",
       "url": "/images/drive2/288230376151747397-blog-0.jpg",
       "source_id": "288230376151747397",
@@ -1104,19 +1143,6 @@
       "reason": "excluded_by_attribution_review",
       "review_category": "unresolved",
       "review_basis": "кот у двери и трубы; не автомобиль (совпадает с существующим мемом в карточке)"
-    },
-    {
-      "type": "restore_orphan_photo",
-      "dir": "drive2",
-      "file": "451471020310660579-blog-6.jpg",
-      "url": "/images/drive2/451471020310660579-blog-6.jpg",
-      "source_id": "451471020310660579",
-      "car_id": "ece2bd13-9fae-4811-9682-f293e8bd403b",
-      "registry_no": "RE-1978-117",
-      "md5": "8e44af842d49c6032c83b38dab088600",
-      "reason": "excluded_by_attribution_review",
-      "review_category": "probable_correct",
-      "review_basis": "синий Opel Rekord универсал на ночной дороге; совпадает с существующим фото карточки (ph=0); номер не читается"
     },
     {
       "type": "restore_orphan_photo",
@@ -1552,19 +1578,6 @@
     {
       "type": "restore_orphan_photo",
       "dir": "drive2",
-      "file": "6624-blog-4.jpg",
-      "url": "/images/drive2/6624-blog-4.jpg",
-      "source_id": "6624",
-      "car_id": "06a54a6a-985b-4e2d-a993-344bdc4e9e70",
-      "registry_no": "RE-1984-409",
-      "md5": "069a5f5e613895246361affb878ceb84",
-      "reason": "excluded_by_attribution_review",
-      "review_category": "probable_correct",
-      "review_basis": "бежевый салон Opel Rekord; почти идентично существующему фото салона карточки (ph=0); номер не виден"
-    },
-    {
-      "type": "restore_orphan_photo",
-      "dir": "drive2",
       "file": "665290297785202296-blog-1.jpg",
       "url": "/images/drive2/665290297785202296-blog-1.jpg",
       "source_id": "665290297785202296",
@@ -1626,19 +1639,6 @@
       "reason": "excluded_by_attribution_review",
       "review_category": "unresolved",
       "review_basis": "мем с мужчиной, не автомобиль"
-    },
-    {
-      "type": "restore_orphan_photo",
-      "dir": "drive2",
-      "file": "732591679400258287-blog-4.jpg",
-      "url": "/images/drive2/732591679400258287-blog-4.jpg",
-      "source_id": "732591679400258287",
-      "car_id": "4aca40a1-b875-4fb3-8997-544b4d9c9366",
-      "registry_no": "RE-1985-223",
-      "md5": "f2f3976c46f730ac069c0a8ddbc558c7",
-      "reason": "excluded_by_attribution_review",
-      "review_category": "probable_correct",
-      "review_basis": "панель приборов/руль Opel Rekord; совпадает с существующим фото салона карточки (ph=0); номер не виден"
     },
     {
       "type": "restore_orphan_photo",

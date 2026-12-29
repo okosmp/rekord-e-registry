@@ -1,0 +1,2388 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-29T23:03:27.077Z",
+  "mode": "apply",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "batch": "photo-recovery-package",
+  "runId": "20261229230327078-2705b676",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-recovery-package-20261229230327078-2705b676.db",
+  "manifestFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-recovery-package-20261229230327078-2705b676-manifest.json",
+  "summary": {
+    "plannedMoves": 7,
+    "alreadyAppliedMoves": 0,
+    "plannedOrphanInserts": 32,
+    "photosBefore": 14274,
+    "photosAfter": 14306,
+    "hiddenBefore": 1163,
+    "hiddenAfter": 1163,
+    "disputedBefore": 190,
+    "disputedAfter": 190,
+    "orphanSkipped": 106,
+    "appliedMoves": 7,
+    "insertedOrphans": 32
+  },
+  "operations": [
+    {
+      "type": "move_photo",
+      "photo_id": 40613,
+      "url": "/images/remote/40613.webp",
+      "basis": "Silver sedan, plate B 209 TE 32 visible. Misassigned to red sedan RE-1984-143.",
+      "evidence_urls": [
+        "local:/images/remote/40613.webp"
+      ],
+      "original": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "target": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323"
+      },
+      "result": "applied_verified",
+      "checks": [
+        "source card exists",
+        "target card exists",
+        "photo not hidden",
+        "photo not disputed",
+        "no duplicate url in target",
+        "row updated: car_id=ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "hidden=0 untouched",
+        "disputed=0 untouched"
+      ]
+    },
+    {
+      "type": "move_photo",
+      "photo_id": 40614,
+      "url": "/images/remote/40614.webp",
+      "basis": "Silver sedan, plate B 209 TE 32 visible. Misassigned to red sedan RE-1984-143.",
+      "evidence_urls": [
+        "local:/images/remote/40614.webp"
+      ],
+      "original": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "target": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323"
+      },
+      "result": "applied_verified",
+      "checks": [
+        "source card exists",
+        "target card exists",
+        "photo not hidden",
+        "photo not disputed",
+        "no duplicate url in target",
+        "row updated: car_id=ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "hidden=0 untouched",
+        "disputed=0 untouched"
+      ]
+    },
+    {
+      "type": "move_photo",
+      "photo_id": 40615,
+      "url": "/images/remote/40615.webp",
+      "basis": "Silver sedan, plate unreadable, pHash matches 41528 (RE-1984-323). Misassigned to red sedan RE-1984-143.",
+      "evidence_urls": [
+        "local:/images/remote/40615.webp"
+      ],
+      "original": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "target": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323"
+      },
+      "result": "applied_verified",
+      "checks": [
+        "source card exists",
+        "target card exists",
+        "photo not hidden",
+        "photo not disputed",
+        "no duplicate url in target",
+        "row updated: car_id=ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "hidden=0 untouched",
+        "disputed=0 untouched"
+      ]
+    },
+    {
+      "type": "move_photo",
+      "photo_id": 40616,
+      "url": "/images/remote/40616.webp",
+      "basis": "Silver sedan, plate B109TE (B 209 TE 32). Misassigned to red sedan RE-1984-143.",
+      "evidence_urls": [
+        "local:/images/remote/40616.webp"
+      ],
+      "original": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "target": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323"
+      },
+      "result": "applied_verified",
+      "checks": [
+        "source card exists",
+        "target card exists",
+        "photo not hidden",
+        "photo not disputed",
+        "no duplicate url in target",
+        "row updated: car_id=ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "hidden=0 untouched",
+        "disputed=0 untouched"
+      ]
+    },
+    {
+      "type": "move_photo",
+      "photo_id": 41526,
+      "url": "/images/remote/41526.webp",
+      "basis": "Red sedan, plate A 770 MB 32 visible. Misassigned to silver sedan RE-1984-323.",
+      "evidence_urls": [
+        "local:/images/remote/41526.webp"
+      ],
+      "original": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "target": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143"
+      },
+      "result": "applied_verified",
+      "checks": [
+        "source card exists",
+        "target card exists",
+        "photo not hidden",
+        "photo not disputed",
+        "no duplicate url in target",
+        "row updated: car_id=c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "hidden=0 untouched",
+        "disputed=0 untouched"
+      ]
+    },
+    {
+      "type": "move_photo",
+      "photo_id": 41527,
+      "url": "/images/remote/41527.webp",
+      "basis": "Red sedan, plate A 770 MB 32 visible. Misassigned to silver sedan RE-1984-323.",
+      "evidence_urls": [
+        "local:/images/remote/41527.webp"
+      ],
+      "original": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "target": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143"
+      },
+      "result": "applied_verified",
+      "checks": [
+        "source card exists",
+        "target card exists",
+        "photo not hidden",
+        "photo not disputed",
+        "no duplicate url in target",
+        "row updated: car_id=c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "hidden=0 untouched",
+        "disputed=0 untouched"
+      ]
+    },
+    {
+      "type": "move_photo",
+      "photo_id": 41529,
+      "url": "/images/remote/41529.webp",
+      "basis": "Red sedan, plate A 770 MB 32 visible. Misassigned to silver sedan RE-1984-323.",
+      "evidence_urls": [
+        "local:/images/remote/41529.webp"
+      ],
+      "original": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "target": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143"
+      },
+      "result": "applied_verified",
+      "checks": [
+        "source card exists",
+        "target card exists",
+        "photo not hidden",
+        "photo not disputed",
+        "no duplicate url in target",
+        "row updated: car_id=c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "hidden=0 untouched",
+        "disputed=0 untouched"
+      ]
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "1203324-blog-5.jpg",
+      "url": "/images/drive2/1203324-blog-5.jpg",
+      "source_id": "1203324",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=1203324 matches filename prefix; content MD5 not present in car",
+      "md5": "8b1c2fb9f60fed35174c1c084be09749",
+      "original": null,
+      "target": {
+        "car_id": "ccdd0354-3f40-4fe2-bc13-eee6fa9ba70d",
+        "registry_no": "RE-1978-108",
+        "plate": "В 941 СС 71",
+        "position": 30,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49234, car_id=ccdd0354-3f40-4fe2-bc13-eee6fa9ba70d",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49234
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "1276621-blog-4.jpg",
+      "url": "/images/drive2/1276621-blog-4.jpg",
+      "source_id": "1276621",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=1276621 matches filename prefix; content MD5 not present in car",
+      "md5": "0769414d6831c5a05561f6c476d8705f",
+      "original": null,
+      "target": {
+        "car_id": "eef1f34e-f87b-4f39-85f9-db510feeebe0",
+        "registry_no": "RE-1981-074",
+        "plate": "с062ев23",
+        "position": 12,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49235, car_id=eef1f34e-f87b-4f39-85f9-db510feeebe0",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49235
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "1315938-blog-5.jpg",
+      "url": "/images/drive2/1315938-blog-5.jpg",
+      "source_id": "1315938",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=1315938 matches filename prefix; content MD5 not present in car",
+      "md5": "227e209fa7e0a50391057822a08a90b5",
+      "original": null,
+      "target": {
+        "car_id": "275ac089-439a-4270-a2b6-355dd8b77be7",
+        "registry_no": "RE-1984-194",
+        "plate": "М 378 МУ 47",
+        "position": 61,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49236, car_id=275ac089-439a-4270-a2b6-355dd8b77be7",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49236
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "1315938-blog-6.jpg",
+      "url": "/images/drive2/1315938-blog-6.jpg",
+      "source_id": "1315938",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=1315938 matches filename prefix; content MD5 not present in car",
+      "md5": "b38924b06da7603600cdd9049b66b097",
+      "original": null,
+      "target": {
+        "car_id": "275ac089-439a-4270-a2b6-355dd8b77be7",
+        "registry_no": "RE-1984-194",
+        "plate": "М 378 МУ 47",
+        "position": 62,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49237, car_id=275ac089-439a-4270-a2b6-355dd8b77be7",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49237
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "1315938-blog-7.jpg",
+      "url": "/images/drive2/1315938-blog-7.jpg",
+      "source_id": "1315938",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=1315938 matches filename prefix; content MD5 not present in car",
+      "md5": "f04cc2d3045052fc793eebe4631ed641",
+      "original": null,
+      "target": {
+        "car_id": "275ac089-439a-4270-a2b6-355dd8b77be7",
+        "registry_no": "RE-1984-194",
+        "plate": "М 378 МУ 47",
+        "position": 63,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49238, car_id=275ac089-439a-4270-a2b6-355dd8b77be7",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49238
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "1518673-blog-4.jpg",
+      "url": "/images/drive2/1518673-blog-4.jpg",
+      "source_id": "1518673",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=1518673 matches filename prefix; content MD5 not present in car",
+      "md5": "7474cd8207f43ad8da2bfdb1465d99ec",
+      "original": null,
+      "target": {
+        "car_id": "10b649fb-1213-491a-a7ef-50558eb41c1c",
+        "registry_no": "RE-1978-181",
+        "plate": "33 009 ЛА",
+        "position": 14,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49239, car_id=10b649fb-1213-491a-a7ef-50558eb41c1c",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49239
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151747397-blog-1.jpg",
+      "url": "/images/drive2/288230376151747397-blog-1.jpg",
+      "source_id": "288230376151747397",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151747397 matches filename prefix; content MD5 not present in car",
+      "md5": "c8eb86154e7aaea06ab686bb9de6af16",
+      "original": null,
+      "target": {
+        "car_id": "924875fe-f11c-4627-b335-113147cead0d",
+        "registry_no": "RE-1985-204",
+        "plate": "Т 201 СС 199",
+        "position": 11,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49240, car_id=924875fe-f11c-4627-b335-113147cead0d",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49240
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151760754-blog-0.jpg",
+      "url": "/images/drive2/288230376151760754-blog-0.jpg",
+      "source_id": "288230376151760754",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151760754 matches filename prefix; content MD5 not present in car",
+      "md5": "211113eb4a8a31a967601c91a61f7761",
+      "original": null,
+      "target": {
+        "car_id": "229c593b-4eba-41fd-990f-e958dce221d9",
+        "registry_no": "RE-1986-203",
+        "plate": "С 361 АС 60",
+        "position": 39,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49241, car_id=229c593b-4eba-41fd-990f-e958dce221d9",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49241
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151789704-blog-0.jpg",
+      "url": "/images/drive2/288230376151789704-blog-0.jpg",
+      "source_id": "288230376151789704",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151789704 matches filename prefix; content MD5 not present in car",
+      "md5": "cc90f403e81fd03532bbfe4923457f76",
+      "original": null,
+      "target": {
+        "car_id": "1896f323-8372-4aeb-a1ac-2a1128ca19dd",
+        "registry_no": "RE-1986-206",
+        "plate": "О 533 ТО 39",
+        "position": 299,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49242, car_id=1896f323-8372-4aeb-a1ac-2a1128ca19dd",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49242
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151789704-blog-3.jpg",
+      "url": "/images/drive2/288230376151789704-blog-3.jpg",
+      "source_id": "288230376151789704",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151789704 matches filename prefix; content MD5 not present in car",
+      "md5": "fc06bed3f7931d8dd477ba90a7956b6b",
+      "original": null,
+      "target": {
+        "car_id": "1896f323-8372-4aeb-a1ac-2a1128ca19dd",
+        "registry_no": "RE-1986-206",
+        "plate": "О 533 ТО 39",
+        "position": 300,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49243, car_id=1896f323-8372-4aeb-a1ac-2a1128ca19dd",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49243
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151789704-blog-4.jpg",
+      "url": "/images/drive2/288230376151789704-blog-4.jpg",
+      "source_id": "288230376151789704",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151789704 matches filename prefix; content MD5 not present in car",
+      "md5": "e812afdd28475fa301932127acf77943",
+      "original": null,
+      "target": {
+        "car_id": "1896f323-8372-4aeb-a1ac-2a1128ca19dd",
+        "registry_no": "RE-1986-206",
+        "plate": "О 533 ТО 39",
+        "position": 301,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49244, car_id=1896f323-8372-4aeb-a1ac-2a1128ca19dd",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49244
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151789704-blog-7.jpg",
+      "url": "/images/drive2/288230376151789704-blog-7.jpg",
+      "source_id": "288230376151789704",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151789704 matches filename prefix; content MD5 not present in car",
+      "md5": "7c4e819f38bc238eb657c46bf7546eff",
+      "original": null,
+      "target": {
+        "car_id": "1896f323-8372-4aeb-a1ac-2a1128ca19dd",
+        "registry_no": "RE-1986-206",
+        "plate": "О 533 ТО 39",
+        "position": 302,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49245, car_id=1896f323-8372-4aeb-a1ac-2a1128ca19dd",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49245
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151835934-blog-1.jpg",
+      "url": "/images/drive2/288230376151835934-blog-1.jpg",
+      "source_id": "288230376151835934",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151835934 matches filename prefix; content MD5 not present in car",
+      "md5": "17e21b8d07e391594836400168059c1b",
+      "original": null,
+      "target": {
+        "car_id": "ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc",
+        "registry_no": "RE-1981-067",
+        "plate": "Е 716 КА 60",
+        "position": 211,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49246, car_id=ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49246
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151835934-blog-6.jpg",
+      "url": "/images/drive2/288230376151835934-blog-6.jpg",
+      "source_id": "288230376151835934",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151835934 matches filename prefix; content MD5 not present in car",
+      "md5": "878022cc504e44ddfae1220e2e46c1ce",
+      "original": null,
+      "target": {
+        "car_id": "ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc",
+        "registry_no": "RE-1981-067",
+        "plate": "Е 716 КА 60",
+        "position": 212,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49247, car_id=ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49247
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151951708-blog-2.jpg",
+      "url": "/images/drive2/288230376151951708-blog-2.jpg",
+      "source_id": "288230376151951708",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151951708 matches filename prefix; content MD5 not present in car",
+      "md5": "d4f212363b916a5c692d56370e4484c6",
+      "original": null,
+      "target": {
+        "car_id": "bc36b3b6-ef2f-4e0c-9463-da7d60f9f400",
+        "registry_no": "RE-1981-077",
+        "plate": "Е 529 ЕК 64",
+        "position": 100,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49248, car_id=bc36b3b6-ef2f-4e0c-9463-da7d60f9f400",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49248
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151951708-blog-5.jpg",
+      "url": "/images/drive2/288230376151951708-blog-5.jpg",
+      "source_id": "288230376151951708",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151951708 matches filename prefix; content MD5 not present in car",
+      "md5": "e32866905de0357ddda3859066123c60",
+      "original": null,
+      "target": {
+        "car_id": "bc36b3b6-ef2f-4e0c-9463-da7d60f9f400",
+        "registry_no": "RE-1981-077",
+        "plate": "Е 529 ЕК 64",
+        "position": 101,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49249, car_id=bc36b3b6-ef2f-4e0c-9463-da7d60f9f400",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49249
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151956493-blog-0.jpg",
+      "url": "/images/drive2/288230376151956493-blog-0.jpg",
+      "source_id": "288230376151956493",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151956493 matches filename prefix; content MD5 not present in car",
+      "md5": "fe6ec1dbec6f055bc08403cf5bc02690",
+      "original": null,
+      "target": {
+        "car_id": "34eb3fc3-e617-4ec0-aa7c-6ae3ea0296e4",
+        "registry_no": "RE-1980-105",
+        "plate": "Е 627 ЕУ 23",
+        "position": 38,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49250, car_id=34eb3fc3-e617-4ec0-aa7c-6ae3ea0296e4",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49250
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151956493-blog-2.jpg",
+      "url": "/images/drive2/288230376151956493-blog-2.jpg",
+      "source_id": "288230376151956493",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151956493 matches filename prefix; content MD5 not present in car",
+      "md5": "100dd30cfa5d065b5c31e9e730d2c092",
+      "original": null,
+      "target": {
+        "car_id": "34eb3fc3-e617-4ec0-aa7c-6ae3ea0296e4",
+        "registry_no": "RE-1980-105",
+        "plate": "Е 627 ЕУ 23",
+        "position": 39,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49251, car_id=34eb3fc3-e617-4ec0-aa7c-6ae3ea0296e4",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49251
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "288230376151956493-blog-4.jpg",
+      "url": "/images/drive2/288230376151956493-blog-4.jpg",
+      "source_id": "288230376151956493",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=288230376151956493 matches filename prefix; content MD5 not present in car",
+      "md5": "5710904939a5a35fb1b7531bb63af317",
+      "original": null,
+      "target": {
+        "car_id": "34eb3fc3-e617-4ec0-aa7c-6ae3ea0296e4",
+        "registry_no": "RE-1980-105",
+        "plate": "Е 627 ЕУ 23",
+        "position": 40,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49252, car_id=34eb3fc3-e617-4ec0-aa7c-6ae3ea0296e4",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49252
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "458351214321521528-blog-1.jpg",
+      "url": "/images/drive2/458351214321521528-blog-1.jpg",
+      "source_id": "458351214321521528",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=458351214321521528 matches filename prefix; content MD5 not present in car",
+      "md5": "83d6b4865dbcea0328b787e6eca252e9",
+      "original": null,
+      "target": {
+        "car_id": "643778e3-07fd-4a8e-80bb-5d5259848292",
+        "registry_no": "RE-1980-101",
+        "plate": "Т 258 НР 93",
+        "position": 18,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49253, car_id=643778e3-07fd-4a8e-80bb-5d5259848292",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49253
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "525091845005377849-blog-2.jpg",
+      "url": "/images/drive2/525091845005377849-blog-2.jpg",
+      "source_id": "525091845005377849",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=525091845005377849 matches filename prefix; content MD5 not present in car",
+      "md5": "b18cf38e82bdba32df997da61006744c",
+      "original": null,
+      "target": {
+        "car_id": "656b716b-139d-4c22-9b87-3aed0af4cbdf",
+        "registry_no": "RE-1982-1098",
+        "plate": "М 643 ХЕ 178",
+        "position": 111,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49254, car_id=656b716b-139d-4c22-9b87-3aed0af4cbdf",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49254
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "525091845005377849-blog-3.jpg",
+      "url": "/images/drive2/525091845005377849-blog-3.jpg",
+      "source_id": "525091845005377849",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=525091845005377849 matches filename prefix; content MD5 not present in car",
+      "md5": "7ba955b09a2ba91c000d8bc0bff0b527",
+      "original": null,
+      "target": {
+        "car_id": "656b716b-139d-4c22-9b87-3aed0af4cbdf",
+        "registry_no": "RE-1982-1098",
+        "plate": "М 643 ХЕ 178",
+        "position": 112,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49255, car_id=656b716b-139d-4c22-9b87-3aed0af4cbdf",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49255
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "617241-blog-2.jpg",
+      "url": "/images/drive2/617241-blog-2.jpg",
+      "source_id": "617241",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=617241 matches filename prefix; content MD5 not present in car",
+      "md5": "38576a1f6867206ec7b3e31f349cbc51",
+      "original": null,
+      "target": {
+        "car_id": "056f378e-8bf4-4d94-b623-5f1196e45160",
+        "registry_no": "RE-1980-205",
+        "plate": "СА 6680 АТ",
+        "position": 6,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49256, car_id=056f378e-8bf4-4d94-b623-5f1196e45160",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49256
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "630101252771946316-blog-4.jpg",
+      "url": "/images/drive2/630101252771946316-blog-4.jpg",
+      "source_id": "630101252771946316",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=630101252771946316 matches filename prefix; content MD5 not present in car",
+      "md5": "024f4c1e797e98d9c2acbd315bd0be21",
+      "original": null,
+      "target": {
+        "car_id": "75c04b38-cead-4aba-ad64-68d25c6e8bb6",
+        "registry_no": "RE-1980-206",
+        "plate": "0939 ВО-2",
+        "position": 14,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49257, car_id=75c04b38-cead-4aba-ad64-68d25c6e8bb6",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49257
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "686577667532664730-blog-1.jpg",
+      "url": "/images/drive2/686577667532664730-blog-1.jpg",
+      "source_id": "686577667532664730",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=686577667532664730 matches filename prefix; content MD5 not present in car",
+      "md5": "1e9bc8dd6694917ae31a37a2ec10a194",
+      "original": null,
+      "target": {
+        "car_id": "357ad67d-e87d-493b-9ca0-7d087a73fe41",
+        "registry_no": "RE-1984-171",
+        "plate": "М 086 ТЕ 73",
+        "position": 33,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49258, car_id=357ad67d-e87d-493b-9ca0-7d087a73fe41",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49258
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "697668166444127754-2.jpg._scaled.jpg",
+      "url": "/images/drive2/697668166444127754-2.jpg._scaled.jpg",
+      "source_id": "697668166444127754",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=697668166444127754 matches filename prefix; content MD5 not present in car",
+      "md5": "e4dc5f1483d076ee0177c0392f64573f",
+      "original": null,
+      "target": {
+        "car_id": "3d1655fb-af0b-4bbb-a06a-f76e80350cdd",
+        "registry_no": "RE-1984-164",
+        "plate": "59 592 ТЕ",
+        "position": 14,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49259, car_id=3d1655fb-af0b-4bbb-a06a-f76e80350cdd",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49259
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "732591679400258287-blog-0.jpg",
+      "url": "/images/drive2/732591679400258287-blog-0.jpg",
+      "source_id": "732591679400258287",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=732591679400258287 matches filename prefix; content MD5 not present in car",
+      "md5": "0b15386e2d4374c1176a517a64ac8679",
+      "original": null,
+      "target": {
+        "car_id": "4aca40a1-b875-4fb3-8997-544b4d9c9366",
+        "registry_no": "RE-1985-223",
+        "plate": "А 620 ВА 51",
+        "position": 86,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49260, car_id=4aca40a1-b875-4fb3-8997-544b4d9c9366",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49260
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "736520-5.jpg",
+      "url": "/images/drive2/736520-5.jpg",
+      "source_id": "736520",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=736520 matches filename prefix; content MD5 not present in car",
+      "md5": "aa2e7135ff7da8230059e926e9dceec3",
+      "original": null,
+      "target": {
+        "car_id": "f196af0d-ff2c-4431-a38f-2eeedbb04e76",
+        "registry_no": "RE-1980-097",
+        "plate": "Р 115 АР 93",
+        "position": 14,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49261, car_id=f196af0d-ff2c-4431-a38f-2eeedbb04e76",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49261
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "765968-blog-0.jpg",
+      "url": "/images/drive2/765968-blog-0.jpg",
+      "source_id": "765968",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=765968 matches filename prefix; content MD5 not present in car",
+      "md5": "a18bcf4b1410675744a02a39e1762e12",
+      "original": null,
+      "target": {
+        "car_id": "d4f3a3eb-c7c5-4508-bec9-cd0d94c3b5a3",
+        "registry_no": "RE-1986-214",
+        "plate": "У 049 ТХ 38",
+        "position": 126,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49262, car_id=d4f3a3eb-c7c5-4508-bec9-cd0d94c3b5a3",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49262
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "765968-blog-2.jpg",
+      "url": "/images/drive2/765968-blog-2.jpg",
+      "source_id": "765968",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=765968 matches filename prefix; content MD5 not present in car",
+      "md5": "88d064c0efd0dd6c9eaedafed9d898eb",
+      "original": null,
+      "target": {
+        "car_id": "d4f3a3eb-c7c5-4508-bec9-cd0d94c3b5a3",
+        "registry_no": "RE-1986-214",
+        "plate": "У 049 ТХ 38",
+        "position": 127,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49263, car_id=d4f3a3eb-c7c5-4508-bec9-cd0d94c3b5a3",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49263
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "942690-blog-1.jpg",
+      "url": "/images/drive2/942690-blog-1.jpg",
+      "source_id": "942690",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=942690 matches filename prefix; content MD5 not present in car",
+      "md5": "4334c384b613eeca2f4306b91956e77a",
+      "original": null,
+      "target": {
+        "car_id": "eb797ade-664d-4731-b387-b833b7d05f49",
+        "registry_no": "RE-1986-189",
+        "plate": "8329 К І - 1",
+        "position": 14,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49264, car_id=eb797ade-664d-4731-b387-b833b7d05f49",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49264
+    },
+    {
+      "type": "restore_orphan_photo",
+      "file": "979232-blog-2.jpg",
+      "url": "/images/drive2/979232-blog-2.jpg",
+      "source_id": "979232",
+      "basis": "file on disk, no photo row; cars.source=drive2 and cars.source_id=979232 matches filename prefix; content MD5 not present in car",
+      "md5": "ee1040d8f9b5d5c9f9da8ed3e7eac1c6",
+      "original": null,
+      "target": {
+        "car_id": "fab373d3-a41c-420b-8753-32babcdd672e",
+        "registry_no": "RE-1984-170",
+        "plate": "У 772 ХО 150",
+        "position": 25,
+        "kind": "listing",
+        "caption": "фото Drive2.ru"
+      },
+      "result": "inserted_verified",
+      "checks": [
+        "unique drive2 source_id match",
+        "no existing row for url",
+        "md5 not duplicated in target car",
+        "row inserted: id=49265, car_id=fab373d3-a41c-420b-8753-32babcdd672e",
+        "hidden=0",
+        "disputed=0"
+      ],
+      "photo_id": 49265
+    }
+  ],
+  "skipped": [
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1024986-blog-1.jpg",
+      "url": "/images/drive2/1024986-blog-1.jpg",
+      "source_id": "1024986",
+      "car_id": "6ad7b2d1-1ba4-4736-a82c-722904f74e03",
+      "registry_no": "RE-1986-418",
+      "md5": "2d8481e90daa2867f6ea6913fb382c62",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "Дед Мороз в красном костюме у машины; автомобиль не идентифицируется"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1178793-5.jpg",
+      "url": "/images/drive2/1178793-5.jpg",
+      "source_id": "1178793",
+      "car_id": "784fc6f6-1730-43dc-8c2b-0c1c981f6471",
+      "registry_no": "RE-1985-352",
+      "md5": "5c2cbcc7ca23c094342af5f2046d3b8a",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "современная магнитола/панель в салоне; не похоже на Opel Rekord карточки, принадлежность не доказана"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1234676-blog-0.jpg",
+      "url": "/images/drive2/1234676-blog-0.jpg",
+      "source_id": "1234676",
+      "car_id": "b96a45de-01f7-49d4-9534-3677b6e8bef4",
+      "registry_no": "RE-1985-354",
+      "md5": "03184f3c0c84f6de9e180f9cc3f1335c",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "фото литого диска (товар), не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1261065-blog-3.jpg",
+      "url": "/images/drive2/1261065-blog-3.jpg",
+      "source_id": "1261065",
+      "car_id": "9ce4bfe0-6b61-4570-911f-c11d87014cdf",
+      "registry_no": "RE-1984-370",
+      "md5": "54f675d74f7edfdf93dd3d2eafd2e7ae",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "размытое тёмное изображение, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1276621-blog-1.jpg",
+      "url": "/images/drive2/1276621-blog-1.jpg",
+      "source_id": "1276621",
+      "car_id": "eef1f34e-f87b-4f39-85f9-db510feeebe0",
+      "registry_no": "RE-1981-074",
+      "md5": "1894b3f2bd1b33cf0849ae85f05d449d",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "мем с мужчиной, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1276621-blog-5.jpg",
+      "url": "/images/drive2/1276621-blog-5.jpg",
+      "source_id": "1276621",
+      "car_id": "eef1f34e-f87b-4f39-85f9-db510feeebe0",
+      "registry_no": "RE-1981-074",
+      "md5": "508a2a974f52dd5a3eeca5bec6f7a7a4",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "бутылки антифриза «КРОТ», не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1276941-blog-4.jpg",
+      "url": "/images/drive2/1276941-blog-4.jpg",
+      "source_id": "1276941",
+      "car_id": "90a5e1e1-ea5a-4ec9-ba85-a374c4bdfeba",
+      "registry_no": "RE-1985-355",
+      "md5": "1c7d0ee03145925b63d92e38d2b32567",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "бумага с логотипом SMOTRA.RU, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1315938-blog-4.jpg",
+      "url": "/images/drive2/1315938-blog-4.jpg",
+      "source_id": "1315938",
+      "car_id": "275ac089-439a-4270-a2b6-355dd8b77be7",
+      "registry_no": "RE-1984-194",
+      "md5": "f3e7917f0b373bc9f5457c5224dab355",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "металлический фильтр/банка на столе (запчасть); не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1407452-blog-1.jpg",
+      "url": "/images/drive2/1407452-blog-1.jpg",
+      "source_id": "1407452",
+      "car_id": "37041f5c-85dd-4480-9dd0-c71fa0e79934",
+      "registry_no": "RE-1980-193",
+      "md5": "fd44206414e1f519ca5e320c45cfa1a3",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "канистры/бутылки автохимии на траве, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1415108-blog-3.jpg",
+      "url": "/images/drive2/1415108-blog-3.jpg",
+      "source_id": "1415108",
+      "car_id": "7e6c2be5-71f3-4852-92a5-a318209ea9a5",
+      "registry_no": "RE-1986-429",
+      "md5": "4ccaf76fec5a53e95c9ba49d2d183966",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "две цветные точки на чёрном фоне (индикаторы/деталь), не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1571776-blog-5.jpg",
+      "url": "/images/drive2/1571776-blog-5.jpg",
+      "source_id": "1571776",
+      "car_id": "2d25cb76-e7b0-4f96-baa0-2f0223caaa53",
+      "registry_no": "RE-1982-1100",
+      "md5": "7afaad5c3fb5e114cfcd59df43bc5593",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "салют «2017», не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1621229-0.jpg",
+      "url": "/images/drive2/1621229-0.jpg",
+      "source_id": "1621229",
+      "car_id": "83426900-aac0-49ed-bd68-f40a59cc25ed",
+      "registry_no": "RE-1986-498",
+      "md5": "84648e58fb95250ecd9f447c39f383b5",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "эмблема «Смертельные бойцы», не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1650802-blog-2.jpg",
+      "url": "/images/drive2/1650802-blog-2.jpg",
+      "source_id": "1650802",
+      "car_id": "01fb2537-ee62-4f8c-9d36-50741f2e07e0",
+      "registry_no": "RE-1984-375",
+      "md5": "f32913a2f3fe123d63c699b05dbf68df",
+      "reason": "exact_duplicate_of_existing_photo",
+      "existing_url": "/images/drive2/1650802-blog-1.jpg"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1650802-blog-3.jpg",
+      "url": "/images/drive2/1650802-blog-3.jpg",
+      "source_id": "1650802",
+      "car_id": "01fb2537-ee62-4f8c-9d36-50741f2e07e0",
+      "registry_no": "RE-1984-375",
+      "md5": "df97cb6fcfbc42dd6808cb49040ef780",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "чёрный трос/провод на белом фоне, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "1650802-blog-4.jpg",
+      "url": "/images/drive2/1650802-blog-4.jpg",
+      "source_id": "1650802",
+      "car_id": "01fb2537-ee62-4f8c-9d36-50741f2e07e0",
+      "registry_no": "RE-1984-375",
+      "md5": "1ff49becbecd941eceb8c11facd237ba",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "наклейки DRIVE2.RU, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "17063-blog-6.jpg",
+      "url": "/images/drive2/17063-blog-6.jpg",
+      "source_id": "17063",
+      "car_id": "03402c73-3a46-4588-9aad-6077b82a6db6",
+      "registry_no": "RE-1986-437",
+      "md5": "48d37d28c41991fb346b4b4b391f8b53",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "рука с баллончиком автохимии, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "182922-blog-12.jpg",
+      "url": "/images/drive2/182922-blog-12.jpg",
+      "source_id": "182922",
+      "car_id": "ce8a92bc-3f3b-49e5-9bd2-4293a1c6db2e",
+      "registry_no": "RE-1985-190",
+      "md5": "3539f300b9366b45c2f016335a1a4872",
+      "reason": "exact_duplicate_of_existing_photo",
+      "existing_url": "/images/drive2/182922-blog-7.jpg"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "182922-blog-15.jpg",
+      "url": "/images/drive2/182922-blog-15.jpg",
+      "source_id": "182922",
+      "car_id": "ce8a92bc-3f3b-49e5-9bd2-4293a1c6db2e",
+      "registry_no": "RE-1985-190",
+      "md5": "bb91bdaf5d79b4a339e1336426017374",
+      "reason": "exact_duplicate_of_existing_photo",
+      "existing_url": "/images/drive2/182922-blog-8.jpg"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "182922-blog-16.jpg",
+      "url": "/images/drive2/182922-blog-16.jpg",
+      "source_id": "182922",
+      "car_id": "ce8a92bc-3f3b-49e5-9bd2-4293a1c6db2e",
+      "registry_no": "RE-1985-190",
+      "md5": "c3832cbbb0df1fd440ebfc94620852e0",
+      "reason": "exact_duplicate_of_existing_photo",
+      "existing_url": "/images/drive2/182922-blog-9.jpg"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "186495-blog-10.jpg",
+      "url": "/images/drive2/186495-blog-10.jpg",
+      "source_id": "186495",
+      "car_id": "6b969f28-80ca-430d-aa40-5a029164ce03",
+      "registry_no": "RE-1985-364",
+      "md5": "6a771496849dd3ce108bb334023e73ee",
+      "reason": "exact_duplicate_of_existing_photo",
+      "existing_url": "/images/drive2/186495-blog-2.jpg"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "186495-blog-8.jpg",
+      "url": "/images/drive2/186495-blog-8.jpg",
+      "source_id": "186495",
+      "car_id": "6b969f28-80ca-430d-aa40-5a029164ce03",
+      "registry_no": "RE-1985-364",
+      "md5": "233992969107a8d2fd300a10bd591bf9",
+      "reason": "exact_duplicate_of_existing_photo",
+      "existing_url": "/images/drive2/186495-blog-0.jpg"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "186495-blog-9.jpg",
+      "url": "/images/drive2/186495-blog-9.jpg",
+      "source_id": "186495",
+      "car_id": "6b969f28-80ca-430d-aa40-5a029164ce03",
+      "registry_no": "RE-1985-364",
+      "md5": "027ee9819f3add6cbb063df74c17cbbf",
+      "reason": "exact_duplicate_of_existing_photo",
+      "existing_url": "/images/drive2/186495-blog-1.jpg"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "272647-blog-7.jpg",
+      "url": "/images/drive2/272647-blog-7.jpg",
+      "source_id": "272647",
+      "car_id": "beb50f77-a530-4293-952a-3d5c1dc33bca",
+      "registry_no": "RE-1986-441",
+      "md5": "88902c0b860697e1cd483b7899cdc565",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "интерьер шиномонтажа/автосервиса, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376151718330-blog-5.jpg",
+      "url": "/images/drive2/288230376151718330-blog-5.jpg",
+      "source_id": "288230376151718330",
+      "car_id": "8a7e4192-28bc-46b5-a191-770be18f1afe",
+      "registry_no": "RE-1981-080",
+      "md5": "91b110496ec5c8081289b91dd87dbc19",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "мужчина с ключом у двери/салона; ремонтный кадр, не идентифицирует автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376151726319-blog-5.jpg",
+      "url": "/images/drive2/288230376151726319-blog-5.jpg",
+      "source_id": "288230376151726319",
+      "car_id": "5f0e25da-b0d6-4afb-bf72-8669ecaa4544",
+      "registry_no": "RE-1986-204",
+      "md5": "7a2095dcbbef269afbf37664e10791c2",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "графика с разноцветными колпаками колёс, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376151744588-blog-3.jpg",
+      "url": "/images/drive2/288230376151744588-blog-3.jpg",
+      "source_id": "288230376151744588",
+      "car_id": "3d489aba-9f05-4ff0-9f35-7d1aa5538db6",
+      "registry_no": "RE-1984-177",
+      "md5": "77c3a299c3992c2773dc9ded227c9103",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "свечи зажигания на панели (запчасти); почти идентично существующему фото карточки (ph=0)"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376151744588-blog-6.jpg",
+      "url": "/images/drive2/288230376151744588-blog-6.jpg",
+      "source_id": "288230376151744588",
+      "car_id": "3d489aba-9f05-4ff0-9f35-7d1aa5538db6",
+      "registry_no": "RE-1984-177",
+      "md5": "a8490ca4f51ab8ccdd8caf155073bfe9",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "probable_correct",
+      "review_basis": "бежевый салон/дверь Opel Rekord; почти идентично существующему фото карточки (ph=0); номер не виден"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376151747397-blog-0.jpg",
+      "url": "/images/drive2/288230376151747397-blog-0.jpg",
+      "source_id": "288230376151747397",
+      "car_id": "924875fe-f11c-4627-b335-113147cead0d",
+      "registry_no": "RE-1985-204",
+      "md5": "6a7412aca49376e1b7771216fca0e47c",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "ч/б женщина за рулём в салоне; салон не идентифицирует конкретный автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376151835934-blog-7.jpg",
+      "url": "/images/drive2/288230376151835934-blog-7.jpg",
+      "source_id": "288230376151835934",
+      "car_id": "ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc",
+      "registry_no": "RE-1981-067",
+      "md5": "19cc9420ac8deec02a701b29680058b3",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "выхлопная система/колесо снизу крупно; не идентифицирует автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376151914049-2.jpg",
+      "url": "/images/drive2/288230376151914049-2.jpg",
+      "source_id": "288230376151914049",
+      "car_id": "87132f52-cd92-4866-aa15-c2777f903a2d",
+      "registry_no": "RE-1985-368",
+      "md5": "bf1e3cc4cfba041c1a0b825a385c4003",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "мужчина и женщина с игрушкой/ребёнком, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376151914049-4.jpg",
+      "url": "/images/drive2/288230376151914049-4.jpg",
+      "source_id": "288230376151914049",
+      "car_id": "87132f52-cd92-4866-aa15-c2777f903a2d",
+      "registry_no": "RE-1985-368",
+      "md5": "c3caa9c77428c2b307165c3ef719d250",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "трое мужчин в форме на улице, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376151951708-blog-6.jpg",
+      "url": "/images/drive2/288230376151951708-blog-6.jpg",
+      "source_id": "288230376151951708",
+      "car_id": "bc36b3b6-ef2f-4e0c-9463-da7d60f9f400",
+      "registry_no": "RE-1981-077",
+      "md5": "63ebb6eb098bf6452ca6707a5d827455",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "рука держит стекло/фару (запчасть), не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376151956493-blog-3.jpg",
+      "url": "/images/drive2/288230376151956493-blog-3.jpg",
+      "source_id": "288230376151956493",
+      "car_id": "34eb3fc3-e617-4ec0-aa7c-6ae3ea0296e4",
+      "registry_no": "RE-1980-105",
+      "md5": "37729831806ebcffa15d66708b340eea",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "confirmed_wrong",
+      "review_basis": "на фото чёрный минивэн Opel Zafira с другим номером, не белый Opel Rekord карточки"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376151980431-blog-6.jpg",
+      "url": "/images/drive2/288230376151980431-blog-6.jpg",
+      "source_id": "288230376151980431",
+      "car_id": "9f96cb26-1b5b-4f5c-9855-a5e325e78243",
+      "registry_no": "RE-1982-1082",
+      "md5": "eb6283de787ffea98e3317c4ae940106",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "confirmed_wrong",
+      "review_basis": "на фото красный автомобиль (зеркало/дверь), карточка — голубой Opel Rekord; другой автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376151988781-blog-0.jpg",
+      "url": "/images/drive2/288230376151988781-blog-0.jpg",
+      "source_id": "288230376151988781",
+      "car_id": "864d03e3-a85f-4be7-9078-d8f9a994d410",
+      "registry_no": "RE-1978-124",
+      "md5": "5ea9bd69c2bd73b664b3cc972dbeadb3",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "confirmed_wrong",
+      "review_basis": "на фото современный серебристый седан (не Opel Rekord E), карточка — жёлтый Opel Rekord E1 1978"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376152008772-blog-2.jpg",
+      "url": "/images/drive2/288230376152008772-blog-2.jpg",
+      "source_id": "288230376152008772",
+      "car_id": "3949e184-cddf-4606-9b98-5f2557583be0",
+      "registry_no": "RE-1982-1317",
+      "md5": "e20126a8b88431a6ac9e82b541f331e9",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "мужчина с деталями в помещении, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376152029114-blog-6.jpg",
+      "url": "/images/drive2/288230376152029114-blog-6.jpg",
+      "source_id": "288230376152029114",
+      "car_id": "156ade05-a046-4cc1-8d69-39a43d3c34bb",
+      "registry_no": "RE-1986-242",
+      "md5": "2f66cdc5de1eb9943c97fa54c6514d0c",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "банка/упаковка с банками (не автомобиль)"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376152035129-blog-2.jpg",
+      "url": "/images/drive2/288230376152035129-blog-2.jpg",
+      "source_id": "288230376152035129",
+      "car_id": "5b3cf3a1-34ed-4a20-beea-6bde45039b5d",
+      "registry_no": "RE-1980-114",
+      "md5": "671b84dafe3374995836ca47da93816a",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "фото шины/диска (товар), не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376152075089-blog-0.jpg",
+      "url": "/images/drive2/288230376152075089-blog-0.jpg",
+      "source_id": "288230376152075089",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376152075089-blog-3.jpg",
+      "url": "/images/drive2/288230376152075089-blog-3.jpg",
+      "source_id": "288230376152075089",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "288230376152095753-2.jpg",
+      "url": "/images/drive2/288230376152095753-2.jpg",
+      "source_id": "288230376152095753",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "4035225266124032413-blog-3.jpg",
+      "url": "/images/drive2/4035225266124032413-blog-3.jpg",
+      "source_id": "4035225266124032413",
+      "car_id": "c921aa75-305c-4fcb-b784-143594d518f3",
+      "registry_no": "RE-1984-382",
+      "md5": "cb80fb0ab2b86301472743b285c40f8a",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "туманный пейзаж/дорога, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "4062246863888362675-blog-0.jpg",
+      "url": "/images/drive2/4062246863888362675-blog-0.jpg",
+      "source_id": "4062246863888362675",
+      "car_id": "6057ab84-968d-4853-9115-d9853a00c974",
+      "registry_no": "RE-1985-188",
+      "md5": "59521d9ef43de1152fab82146da24bbe",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "набор чужих номерных знаков (БУРЖУИ и др.), не автомобиль карточки"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "4062246863888362675-blog-3.jpg",
+      "url": "/images/drive2/4062246863888362675-blog-3.jpg",
+      "source_id": "4062246863888362675",
+      "car_id": "6057ab84-968d-4853-9115-d9853a00c974",
+      "registry_no": "RE-1985-188",
+      "md5": "9ef7c240310dd96f24a22c19751daa5b",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "коробка автосигнализации Centurion, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "451471020310660579-blog-1.jpg",
+      "url": "/images/drive2/451471020310660579-blog-1.jpg",
+      "source_id": "451471020310660579",
+      "car_id": "ece2bd13-9fae-4811-9682-f293e8bd403b",
+      "registry_no": "RE-1978-117",
+      "md5": "84842bb8f762a2edd68a9b8a99c21750",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "confirmed_wrong",
+      "review_basis": "на фото горящий автобус/другой автомобиль, а не Opel Rekord карточки"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "451471020310660579-blog-3.jpg",
+      "url": "/images/drive2/451471020310660579-blog-3.jpg",
+      "source_id": "451471020310660579",
+      "car_id": "ece2bd13-9fae-4811-9682-f293e8bd403b",
+      "registry_no": "RE-1978-117",
+      "md5": "efc116851438191c17ecd9560314a04e",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "кот у двери и трубы; не автомобиль (совпадает с существующим мемом в карточке)"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "451471020310660579-blog-6.jpg",
+      "url": "/images/drive2/451471020310660579-blog-6.jpg",
+      "source_id": "451471020310660579",
+      "car_id": "ece2bd13-9fae-4811-9682-f293e8bd403b",
+      "registry_no": "RE-1978-117",
+      "md5": "8e44af842d49c6032c83b38dab088600",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "probable_correct",
+      "review_basis": "синий Opel Rekord универсал на ночной дороге; совпадает с существующим фото карточки (ph=0); номер не читается"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "452216214316384804-blog-3.jpg",
+      "url": "/images/drive2/452216214316384804-blog-3.jpg",
+      "source_id": "452216214316384804",
+      "car_id": "d6a84235-bf98-42fe-9dc8-2feac13e7864",
+      "registry_no": "RE-1978-129",
+      "md5": "41b1785261a7edc82f760cbf197a4fdd",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "огнетушитель «ОГНЕОПАСНО», не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "456525475263548281-blog-0.jpg",
+      "url": "/images/drive2/456525475263548281-blog-0.jpg",
+      "source_id": "456525475263548281",
+      "car_id": "d5667cff-72d0-4ec0-9520-e5d006f719fd",
+      "registry_no": "RE-1986-451",
+      "md5": "9c1d29d1e30863902d8e5a934b6740c5",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "картонная коробка, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "471317205192016639-blog-1.jpg",
+      "url": "/images/drive2/471317205192016639-blog-1.jpg",
+      "source_id": "471317205192016639",
+      "car_id": "f10d1b70-6c80-4eea-8ed6-b057d1dbb196",
+      "registry_no": "RE-1978-106",
+      "md5": "9e1182e0a4f357da59916bb255abd28a",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "кадр с тремя мужчинами (видео/мем), не фотография автомобиля"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "471317205192016639-blog-4.jpg",
+      "url": "/images/drive2/471317205192016639-blog-4.jpg",
+      "source_id": "471317205192016639",
+      "car_id": "f10d1b70-6c80-4eea-8ed6-b057d1dbb196",
+      "registry_no": "RE-1978-106",
+      "md5": "054e0b0fe6156ef6703b575dc2d95458",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "мужчина у двигателя/оборудования; не фотография автомобиля целиком"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "475292214604333493-blog-2.jpg",
+      "url": "/images/drive2/475292214604333493-blog-2.jpg",
+      "source_id": "475292214604333493",
+      "car_id": "40c4d487-24d9-46c2-b9be-9c736ff22dad",
+      "registry_no": "RE-1982-1323",
+      "md5": "8dd6023244df18048d5e336de7cd694b",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "мужчина в поле, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "475292214604333493-blog-3.jpg",
+      "url": "/images/drive2/475292214604333493-blog-3.jpg",
+      "source_id": "475292214604333493",
+      "car_id": "40c4d487-24d9-46c2-b9be-9c736ff22dad",
+      "registry_no": "RE-1982-1323",
+      "md5": "53827bd3657866fc51df7bd647f5c5d5",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "ребёнок в розовом комбинезоне у шины, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "486901408126206543-blog-5.jpg",
+      "url": "/images/drive2/486901408126206543-blog-5.jpg",
+      "source_id": "486901408126206543",
+      "car_id": "21826d68-3c2d-4537-997b-656a5f5ab097",
+      "registry_no": "RE-1985-382",
+      "md5": "33291dee96bee4b8cc0d0d1e28a2cec2",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "рука с упаковкой лампы Philips H4, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "491909958468633398-blog-6.jpg",
+      "url": "/images/drive2/491909958468633398-blog-6.jpg",
+      "source_id": "491909958468633398",
+      "car_id": "ea7e1db7-8e3e-4c85-a11b-1bb29f1a22d0",
+      "registry_no": "RE-1978-200",
+      "md5": "c2dbe8294388f627727637c92e53de7f",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "логотип Garage Minsk ОТК, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "503769840641639219-1.jpg",
+      "url": "/images/drive2/503769840641639219-1.jpg",
+      "source_id": "503769840641639219",
+      "car_id": "4ea2e3ac-8a4d-4514-afad-c7104562a0c7",
+      "registry_no": "RE-1986-209",
+      "md5": "81d18c56d7b257df52dbb7a19d3a2809",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "вид из салона через стекло на поле; не идентифицирует автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "504970232461263379-blog-2.jpg",
+      "url": "/images/drive2/504970232461263379-blog-2.jpg",
+      "source_id": "504970232461263379",
+      "car_id": "74b914b3-ebe5-42ed-a8c7-524c14681957",
+      "registry_no": "RE-1984-394",
+      "md5": "f37558914d5206ba9c2488c3c28ceaeb",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "автомобиль под чехлом зимой; модель и номер не видны, принадлежность не доказана"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "504970232461263379-blog-5.jpg",
+      "url": "/images/drive2/504970232461263379-blog-5.jpg",
+      "source_id": "504970232461263379",
+      "car_id": "74b914b3-ebe5-42ed-a8c7-524c14681957",
+      "registry_no": "RE-1984-394",
+      "md5": "74ace64280649744b58188ced4957dd6",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "коллаж с людьми и котами, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "504970232461263379-blog-7.jpg",
+      "url": "/images/drive2/504970232461263379-blog-7.jpg",
+      "source_id": "504970232461263379",
+      "car_id": "74b914b3-ebe5-42ed-a8c7-524c14681957",
+      "registry_no": "RE-1984-394",
+      "md5": "cc4a27713eb0ebf3f25100ad0385a520",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "ч/б мужчина в салоне за рулём, не идентифицирует автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "515317186634449778-blog-1.jpg",
+      "url": "/images/drive2/515317186634449778-blog-1.jpg",
+      "source_id": "515317186634449778",
+      "car_id": "ff869d72-c749-43ab-966f-e7b24d3692d0",
+      "registry_no": "RE-1979-226",
+      "md5": "e1c9d3956633b0492387289e06503e93",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "аккумулятор POWER 62Ah, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "523418388307906023-blog-2.jpg",
+      "url": "/images/drive2/523418388307906023-blog-2.jpg",
+      "source_id": "523418388307906023",
+      "car_id": "6c880e25-9a10-4a22-a80b-f6cece0eea1d",
+      "registry_no": "RE-1986-467",
+      "md5": "ed5a19e19b676a884ec1edf349df5849",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "человек/ребёнок в салоне, не идентифицирует автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "526118513987813893-blog-0.jpg",
+      "url": "/images/drive2/526118513987813893-blog-0.jpg",
+      "source_id": "526118513987813893",
+      "car_id": "c369a619-7447-4964-8676-cdf309a282c0",
+      "registry_no": "RE-1978-191",
+      "md5": "d6f382fb7f451d638f9073bb0087da1c",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "коллаж с дворцом/морем, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "526118513987813893-blog-1.jpg",
+      "url": "/images/drive2/526118513987813893-blog-1.jpg",
+      "source_id": "526118513987813893",
+      "car_id": "c369a619-7447-4964-8676-cdf309a282c0",
+      "registry_no": "RE-1978-191",
+      "md5": "17db23f1e97a1505ecbd91fe7ffc9598",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "текстовый мем «это просто пипец», не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "529128427068850305-blog-2.jpg",
+      "url": "/images/drive2/529128427068850305-blog-2.jpg",
+      "source_id": "529128427068850305",
+      "car_id": "4c9bff46-c785-4458-bde9-7d5f174d509a",
+      "registry_no": "RE-1986-469",
+      "md5": "646d247158fb5bd51085298d34f362ab",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "рука с бутылкой в салоне у руля; не идентифицирует автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "532201012312670575-2.jpg",
+      "url": "/images/drive2/532201012312670575-2.jpg",
+      "source_id": "532201012312670575",
+      "car_id": "dfd4504a-11c6-4e75-b92c-4fe1fa63d60f",
+      "registry_no": "RE-1985-388",
+      "md5": "632d2fc648198cbc7e6dcf59be7cb2bd",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "probable_correct",
+      "review_basis": "красный/бордовый Opel Rekord (женщина на капоте), окрас и кузов совпадают с карточкой; номер не виден"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "539934427346633938-blog-5.jpg",
+      "url": "/images/drive2/539934427346633938-blog-5.jpg",
+      "source_id": "539934427346633938",
+      "car_id": "bb99985e-0908-4c8e-9e5c-e82972efabc1",
+      "registry_no": "RE-1985-389",
+      "md5": "adf66613a5a87c10327c9de9144283b9",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "крупный план жабо/стекла с бутылкой; не идентифицирует автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "543253852950888589-blog-3.jpg",
+      "url": "/images/drive2/543253852950888589-blog-3.jpg",
+      "source_id": "543253852950888589",
+      "car_id": "7ba33475-01ad-4602-981a-0e166e7132d1",
+      "registry_no": "RE-1984-397",
+      "md5": "4ef6223e6ffc4cf1ba8617b5e49c508b",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "скриншот интернет-магазина масла, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "55135-blog-4.jpg",
+      "url": "/images/drive2/55135-blog-4.jpg",
+      "source_id": "55135",
+      "car_id": "70362498-e4de-4621-8c35-038733cafa8e",
+      "registry_no": "RE-1985-186",
+      "md5": "f25780f8521406151870392ef914d6be",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "confirmed_wrong",
+      "review_basis": "скриншот объявления о продаже белого Audi; другой автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "555718741397078671-blog-4.jpg",
+      "url": "/images/drive2/555718741397078671-blog-4.jpg",
+      "source_id": "555718741397078671",
+      "car_id": "a298c565-f8d1-400f-94a6-a53b25dcbecf",
+      "registry_no": "RE-1982-1335",
+      "md5": "58b931c81cdc62ea06869d128b3514e5",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "мужчина варит/режет металл в гараже, не фотография автомобиля"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "555966681269142024-blog-0.jpg",
+      "url": "/images/drive2/555966681269142024-blog-0.jpg",
+      "source_id": "555966681269142024",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "561455443314999541-blog-5.jpg",
+      "url": "/images/drive2/561455443314999541-blog-5.jpg",
+      "source_id": "561455443314999541",
+      "car_id": "8a5b76ba-81f1-4392-81a8-57bf8db30560",
+      "registry_no": "RE-1980-106",
+      "md5": "0a737287ce3426801f0b8e43442bf9b0",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "фары на столе (запчасти); не фотография автомобиля"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "564972506134348232-0.jpg",
+      "url": "/images/drive2/564972506134348232-0.jpg",
+      "source_id": "564972506134348232",
+      "car_id": "96c70493-6ce8-4be4-a71f-d52f05108273",
+      "registry_no": "RE-1982-1336",
+      "md5": "fb23e46cdf7c22f8f0661677cbcca8b4",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "чёрный кот крупным планом, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "574645459679708709-1.jpg._scaled.jpg",
+      "url": "/images/drive2/574645459679708709-1.jpg._scaled.jpg",
+      "source_id": "574645459679708709",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "586113-4.jpg",
+      "url": "/images/drive2/586113-4.jpg",
+      "source_id": "586113",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "586113-blog-0.jpg",
+      "url": "/images/drive2/586113-blog-0.jpg",
+      "source_id": "586113",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "611640-blog-1.jpg",
+      "url": "/images/drive2/611640-blog-1.jpg",
+      "source_id": "611640",
+      "car_id": "3d69ac68-9878-46f9-b150-2773bb920314",
+      "registry_no": "RE-1982-1086",
+      "md5": "9f87f1da0b7971aed4ba03cfb5ef59f5",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "коробка автомагнитолы Pioneer, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "621276297569516579-0.jpg",
+      "url": "/images/drive2/621276297569516579-0.jpg",
+      "source_id": "621276297569516579",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "621276297569516579-1.jpg",
+      "url": "/images/drive2/621276297569516579-1.jpg",
+      "source_id": "621276297569516579",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "621276297569516579-2.jpg",
+      "url": "/images/drive2/621276297569516579-2.jpg",
+      "source_id": "621276297569516579",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "621276297569516579-3.jpg",
+      "url": "/images/drive2/621276297569516579-3.jpg",
+      "source_id": "621276297569516579",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "621276297569516579-5.jpg",
+      "url": "/images/drive2/621276297569516579-5.jpg",
+      "source_id": "621276297569516579",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "649985095926549484-blog-0.jpg",
+      "url": "/images/drive2/649985095926549484-blog-0.jpg",
+      "source_id": "649985095926549484",
+      "reason": "no_drive2_card_with_source_id"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "660210-blog-1.jpg",
+      "url": "/images/drive2/660210-blog-1.jpg",
+      "source_id": "660210",
+      "car_id": "62229a75-89c9-4aac-b4c8-454f7dc34307",
+      "registry_no": "RE-1983-382",
+      "md5": "ff88975f8e06dd49fb9b4007745452ad",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "probable_correct",
+      "review_basis": "тёмно-синий Opel Rekord с открытым капотом в том же дворе, что существующее фото карточки; номер не виден"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "661220455495000588-blog-0.jpg",
+      "url": "/images/drive2/661220455495000588-blog-0.jpg",
+      "source_id": "661220455495000588",
+      "car_id": "6c40747e-224c-4783-95eb-bc079eeae6e4",
+      "registry_no": "RE-1986-482",
+      "md5": "73b66483020efd4d1b892e150adb5b96",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "confirmed_wrong",
+      "review_basis": "на фото ряд современных автомобилей (Audi/BMW и др.), не Opel Rekord карточки"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "6624-blog-4.jpg",
+      "url": "/images/drive2/6624-blog-4.jpg",
+      "source_id": "6624",
+      "car_id": "06a54a6a-985b-4e2d-a993-344bdc4e9e70",
+      "registry_no": "RE-1984-409",
+      "md5": "069a5f5e613895246361affb878ceb84",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "probable_correct",
+      "review_basis": "бежевый салон Opel Rekord; почти идентично существующему фото салона карточки (ph=0); номер не виден"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "665290297785202296-blog-1.jpg",
+      "url": "/images/drive2/665290297785202296-blog-1.jpg",
+      "source_id": "665290297785202296",
+      "car_id": "f8afe20f-8079-4eb8-bdd2-579aedd14a92",
+      "registry_no": "RE-1980-104",
+      "md5": "70d15bf48b95c634015f575250a4bef3",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "баннер «Достижение разблокировано», не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "673157303481945809-blog-0.jpg",
+      "url": "/images/drive2/673157303481945809-blog-0.jpg",
+      "source_id": "673157303481945809",
+      "car_id": "7e6805fa-2ce9-46ac-825c-87caaa3279bc",
+      "registry_no": "RE-1978-111",
+      "md5": "0cdfaff375eb5234305d126170c913a7",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "рама прицепа/металлоконструкция, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "673157303481945809-blog-7.jpg",
+      "url": "/images/drive2/673157303481945809-blog-7.jpg",
+      "source_id": "673157303481945809",
+      "car_id": "7e6805fa-2ce9-46ac-825c-87caaa3279bc",
+      "registry_no": "RE-1978-111",
+      "md5": "cb8c023f2b3ad025163a97f4028d32d3",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "пустая рама прицепа, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "681608149853013383-blog-3.jpg",
+      "url": "/images/drive2/681608149853013383-blog-3.jpg",
+      "source_id": "681608149853013383",
+      "car_id": "18df0de8-6b6f-4692-9966-fb7cd0e720db",
+      "registry_no": "RE-1979-231",
+      "md5": "a0669514550baad45f444249f0f84226",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "отражение старого белого авто в стекле; не доказано, что это автомобиль карточки (ph=0 с существующим фото)"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "696877067827940010-blog-1.jpg",
+      "url": "/images/drive2/696877067827940010-blog-1.jpg",
+      "source_id": "696877067827940010",
+      "car_id": "985efdbe-5906-4698-827f-048dd8c25e3e",
+      "registry_no": "RE-1982-1342",
+      "md5": "af3f5676a9e1397669e3149af804c0b9",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "мем с мужчиной, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "732591679400258287-blog-4.jpg",
+      "url": "/images/drive2/732591679400258287-blog-4.jpg",
+      "source_id": "732591679400258287",
+      "car_id": "4aca40a1-b875-4fb3-8997-544b4d9c9366",
+      "registry_no": "RE-1985-223",
+      "md5": "f2f3976c46f730ac069c0a8ddbc558c7",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "probable_correct",
+      "review_basis": "панель приборов/руль Opel Rekord; совпадает с существующим фото салона карточки (ph=0); номер не виден"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "774019-blog-7.jpg",
+      "url": "/images/drive2/774019-blog-7.jpg",
+      "source_id": "774019",
+      "car_id": "21d506eb-89b2-4f23-959e-6f0b9c88e1a4",
+      "registry_no": "RE-1983-378",
+      "md5": "a976b13e26055d1f61c0c9e8ab742dd8",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "чёрно-белый рисунок кровати, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "806710-blog-2.jpg",
+      "url": "/images/drive2/806710-blog-2.jpg",
+      "source_id": "806710",
+      "car_id": "c7d2c0de-64f3-48d3-9ddd-70968edbba63",
+      "registry_no": "RE-1982-1346",
+      "md5": "96f17226d849dc5b07b7b24dd1f82e91",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "две бутылки моторного масла, не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "806710-blog-5.jpg",
+      "url": "/images/drive2/806710-blog-5.jpg",
+      "source_id": "806710",
+      "car_id": "c7d2c0de-64f3-48d3-9ddd-70968edbba63",
+      "registry_no": "RE-1982-1346",
+      "md5": "288cbe178bb08a1805f1dec88734ed20",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "коробка передач/валы на столе (запчасти), не автомобиль"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "911664-blog-0.jpg",
+      "url": "/images/drive2/911664-blog-0.jpg",
+      "source_id": "911664",
+      "car_id": "28e178d3-dcc5-4fff-8eb0-9b7aabb0042f",
+      "registry_no": "RE-1986-492",
+      "md5": "3836e22e94620020516b6c79893fa53f",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "мужчина у перевёрнутого/повреждённого белого авто в кювете; номер не виден, принадлежность не доказана"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "942690-blog-2.jpg",
+      "url": "/images/drive2/942690-blog-2.jpg",
+      "source_id": "942690",
+      "car_id": "eb797ade-664d-4731-b387-b833b7d05f49",
+      "registry_no": "RE-1986-189",
+      "md5": "43b66b7db158d9e15d272daa3993626d",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "probable_correct",
+      "review_basis": "салон Opel Rekord (передние сиденья, панель); вероятно тот же серый автомобиль карточки; номер не виден"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "942690-blog-5.jpg",
+      "url": "/images/drive2/942690-blog-5.jpg",
+      "source_id": "942690",
+      "car_id": "eb797ade-664d-4731-b387-b833b7d05f49",
+      "registry_no": "RE-1986-189",
+      "md5": "5030496d33f8dc8224b5706e1008648e",
+      "reason": "excluded_by_attribution_review",
+      "review_category": "unresolved",
+      "review_basis": "тёмный Opel Rekord сзади, номер на фото 2816 AX-5 не совпадает с номером карточки 8329 К І - 1; происхождение из той же страницы Drive2, но принадлежность требует ручной проверки"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "ext-298147f5e7cafcb0.jpg",
+      "url": "/images/drive2/ext-298147f5e7cafcb0.jpg",
+      "reason": "no_source_id_in_filename"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "ext-395e9ae6f7087d42.jpg",
+      "url": "/images/drive2/ext-395e9ae6f7087d42.jpg",
+      "reason": "no_source_id_in_filename"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "ext-83b363b615d1652a.jpg",
+      "url": "/images/drive2/ext-83b363b615d1652a.jpg",
+      "reason": "no_source_id_in_filename"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "ext-97d4d7b38c0a0643.jpg",
+      "url": "/images/drive2/ext-97d4d7b38c0a0643.jpg",
+      "reason": "no_source_id_in_filename"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "ext-990ee0f85e422ed1.jpg",
+      "url": "/images/drive2/ext-990ee0f85e422ed1.jpg",
+      "reason": "no_source_id_in_filename"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "ext-9b8f26a071f471f2.jpg",
+      "url": "/images/drive2/ext-9b8f26a071f471f2.jpg",
+      "reason": "no_source_id_in_filename"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "ext-9e4c17c51e76d46c.jpg",
+      "url": "/images/drive2/ext-9e4c17c51e76d46c.jpg",
+      "reason": "no_source_id_in_filename"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "ext-a6850a563f2e0544.jpg",
+      "url": "/images/drive2/ext-a6850a563f2e0544.jpg",
+      "reason": "no_source_id_in_filename"
+    },
+    {
+      "type": "restore_orphan_photo",
+      "dir": "drive2",
+      "file": "ext-e7b960f3bc12134e.jpg",
+      "url": "/images/drive2/ext-e7b960f3bc12134e.jpg",
+      "reason": "no_source_id_in_filename"
+    }
+  ],
+  "batchId": "photo-recovery-package-20261229230327078-2705b676",
+  "verification": {
+    "ok": true,
+    "checks": [
+      "target cards exist",
+      "photo count increased by inserts only",
+      "no new duplicate rows for inserted urls",
+      "duplicate car_id+url groups unchanged (51)",
+      "hidden count unchanged",
+      "disputed count unchanged",
+      "all rows match target state"
+    ]
+  }
+}

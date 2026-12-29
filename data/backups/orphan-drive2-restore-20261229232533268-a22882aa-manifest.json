@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "batch": "orphan-drive2-restore",
+  "runId": "20261229232533268-a22882aa",
+  "batchId": "orphan-drive2-restore-20261229232533268-a22882aa",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/orphan-drive2-restore-20261229232533268-a22882aa.db",
+  "backupMd5": "b242517f5a8eeed948321b5997a910b9",
+  "stateFingerprint": "24d68859bba90a5bbbcacdfa0c8c17eefeaa2dc4bc02a77f8a657c39f7ee0302",
+  "originals": [],
+  "inserts": [
+    {
+      "photo_id": 49266,
+      "url": "/images/drive2/288230376151744588-blog-6.jpg",
+      "car_id": "3d489aba-9f05-4ff0-9f35-7d1aa5538db6",
+      "registry_no": "RE-1984-177",
+      "position": 234,
+      "md5": "a8490ca4f51ab8ccdd8caf155073bfe9"
+    },
+    {
+      "photo_id": 49267,
+      "url": "/images/drive2/451471020310660579-blog-6.jpg",
+      "car_id": "ece2bd13-9fae-4811-9682-f293e8bd403b",
+      "registry_no": "RE-1978-117",
+      "position": 90,
+      "md5": "8e44af842d49c6032c83b38dab088600"
+    },
+    {
+      "photo_id": 49268,
+      "url": "/images/drive2/6624-blog-4.jpg",
+      "car_id": "06a54a6a-985b-4e2d-a993-344bdc4e9e70",
+      "registry_no": "RE-1984-409",
+      "position": 8,
+      "md5": "069a5f5e613895246361affb878ceb84"
+    },
+    {
+      "photo_id": 49269,
+      "url": "/images/drive2/732591679400258287-blog-4.jpg",
+      "car_id": "4aca40a1-b875-4fb3-8997-544b4d9c9366",
+      "registry_no": "RE-1985-223",
+      "position": 87,
+      "md5": "f2f3976c46f730ac069c0a8ddbc558c7"
+    }
+  ],
+  "photosBefore": 14306,
+  "photosAfter": 14310
+}

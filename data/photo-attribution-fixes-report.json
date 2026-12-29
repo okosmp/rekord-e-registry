@@ -1,0 +1,479 @@
+{
+  "batch": "photo-attribution-fixes",
+  "appliedAt": "2026-12-29T23:19:21.247Z",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "fixesPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-attribution-fixes.json",
+  "manifestFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-attribution-fixes-20261229231920526-74bb7d5a-manifest.json",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-attribution-fixes-20261229231920526-74bb7d5a.db",
+  "backupMd5": "f1e6380fd269e3a71b30c94ad1cfe66d",
+  "fingerprintBefore": "49429fe9a019b141989cae01a972994b9b8ce6b969522d33c9f6e018c5077bc6",
+  "fingerprintAfter": "ac0cc4e9fbbf3f73391fc01fd071ae30839a6dc32726bece4ed3b9078f2b6d68",
+  "summary": {
+    "photosBefore": 14306,
+    "photosAfter": 14306,
+    "moved": 23,
+    "alreadyApplied": 0
+  },
+  "operations": [
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 49148,
+      "url": "/images/platesmania/pm-49148.jpg",
+      "from_car_id": "15850e42-c637-4e80-86dd-7f309923537f",
+      "from_registry_no": "RE-1982-1253",
+      "to_car_id": "e07d8b97-9814-4ef0-be3f-0c00ddcc4117",
+      "to_registry_no": "RE-1986-407",
+      "reason": "G04 swap: на фото pm-49148.jpg номер CE 8464 BI (карточка RE-1986-407), на фото pm-4055.jpg номер K 279 HE 61 (карточка RE-1982-1253)",
+      "evidence": "визуально читаемые номера на обоих фото: pm-49148.jpg = CE 8464 BI, pm-4055.jpg = K 279 HE 61; pHash-группа G04",
+      "original": {
+        "car_id": "15850e42-c637-4e80-86dd-7f309923537f",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 4055,
+      "url": "/images/platesmania/pm-4055.jpg",
+      "from_car_id": "e07d8b97-9814-4ef0-be3f-0c00ddcc4117",
+      "from_registry_no": "RE-1986-407",
+      "to_car_id": "15850e42-c637-4e80-86dd-7f309923537f",
+      "to_registry_no": "RE-1982-1253",
+      "reason": "G04 swap: на фото pm-49148.jpg номер CE 8464 BI (карточка RE-1986-407), на фото pm-4055.jpg номер K 279 HE 61 (карточка RE-1982-1253)",
+      "evidence": "визуально читаемые номера на обоих фото: pm-49148.jpg = CE 8464 BI, pm-4055.jpg = K 279 HE 61; pHash-группа G04",
+      "original": {
+        "car_id": "e07d8b97-9814-4ef0-be3f-0c00ddcc4117",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 0eef993216)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 3611,
+      "url": "/images/platesmania/pm-3611.jpg",
+      "from_car_id": "852e2879-5dd6-413e-a33e-819e84f46d6c",
+      "from_registry_no": "RE-1980-155",
+      "to_car_id": "94d03d64-7387-4205-96c0-17499d570ef6",
+      "to_registry_no": "RE-1982-1282",
+      "reason": "G23 swap: на фото pm-3611.jpg номер B 203 AA 39 (карточка RE-1982-1282), на фото pm-49138.jpg номер A 638 TA 64 (карточка RE-1980-155)",
+      "evidence": "визуально читаемые номера на фото: pm-3611.jpg = B 203 AA 39, pm-49138.jpg = A 638 TA 64; pHash-группа G23",
+      "original": {
+        "car_id": "852e2879-5dd6-413e-a33e-819e84f46d6c",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "Фото не совпадает с карточкой: на фото номер B 203 AA 39, на карточке А 638 ТА 64; карточка с номером B 203 AA 39 в базе не найдена",
+        "disputed_at": "2026-12-29T11:21:50.859Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 49138,
+      "url": "/images/platesmania/pm-49138.jpg",
+      "from_car_id": "94d03d64-7387-4205-96c0-17499d570ef6",
+      "from_registry_no": "RE-1982-1282",
+      "to_car_id": "852e2879-5dd6-413e-a33e-819e84f46d6c",
+      "to_registry_no": "RE-1980-155",
+      "reason": "G23 swap: на фото pm-3611.jpg номер B 203 AA 39 (карточка RE-1982-1282), на фото pm-49138.jpg номер A 638 TA 64 (карточка RE-1980-155)",
+      "evidence": "визуально читаемые номера на фото: pm-3611.jpg = B 203 AA 39, pm-49138.jpg = A 638 TA 64; pHash-группа G23",
+      "original": {
+        "car_id": "94d03d64-7387-4205-96c0-17499d570ef6",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 49137,
+      "url": "/images/platesmania/pm-49137.jpg",
+      "from_car_id": "d52ffd06-ec01-4ad4-a983-8514998dfb67",
+      "from_registry_no": "RE-1978-164",
+      "to_car_id": "d8dd11db-eccd-428a-ab70-e94013616efa",
+      "to_registry_no": "RE-1984-340",
+      "reason": "G28 swap: на фото pm-49137.jpg номер O 843 CB 76 (карточка RE-1984-340), на фото pm-3350.jpg номер A 151 YB 32 (карточка RE-1978-164)",
+      "evidence": "визуально читаемые номера на фото: pm-49137.jpg = O 843 CB 76, pm-3350.jpg = A 151 YB 32; pHash-группа G28",
+      "original": {
+        "car_id": "d52ffd06-ec01-4ad4-a983-8514998dfb67",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 3350,
+      "url": "/images/platesmania/pm-3350.jpg",
+      "from_car_id": "d8dd11db-eccd-428a-ab70-e94013616efa",
+      "from_registry_no": "RE-1984-340",
+      "to_car_id": "d52ffd06-ec01-4ad4-a983-8514998dfb67",
+      "to_registry_no": "RE-1978-164",
+      "reason": "G28 swap: на фото pm-49137.jpg номер O 843 CB 76 (карточка RE-1984-340), на фото pm-3350.jpg номер A 151 YB 32 (карточка RE-1978-164)",
+      "evidence": "визуально читаемые номера на фото: pm-49137.jpg = O 843 CB 76, pm-3350.jpg = A 151 YB 32; pHash-группа G28",
+      "original": {
+        "car_id": "d8dd11db-eccd-428a-ab70-e94013616efa",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1978-164",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 49152,
+      "url": "/images/platesmania/pm-49152.jpg",
+      "from_car_id": "e3a3d7dd-00af-4c0c-9cdf-5d540cf19d21",
+      "from_registry_no": "RE-1977-469",
+      "to_car_id": "e5e070af-29ae-4b18-bad3-c0b59dde61a9",
+      "to_registry_no": "RE-1982-937",
+      "reason": "G29 swap: на фото pm-49152.jpg номер 21 765 42 XK (карточка RE-1982-937), на фото pm-e5e070af.jpg номер T 338 CH 35 (карточка RE-1977-469)",
+      "evidence": "визуально читаемые номера на фото: pm-49152.jpg = 21 765 42 XK, pm-e5e070af.jpg = T 338 CH 35; pHash-группа G29",
+      "original": {
+        "car_id": "e3a3d7dd-00af-4c0c-9cdf-5d540cf19d21",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 7754,
+      "url": "/images/platesmania/pm-e5e070af.jpg",
+      "from_car_id": "e5e070af-29ae-4b18-bad3-c0b59dde61a9",
+      "from_registry_no": "RE-1982-937",
+      "to_car_id": "e3a3d7dd-00af-4c0c-9cdf-5d540cf19d21",
+      "to_registry_no": "RE-1977-469",
+      "reason": "G29 swap: на фото pm-49152.jpg номер 21 765 42 XK (карточка RE-1982-937), на фото pm-e5e070af.jpg номер T 338 CH 35 (карточка RE-1977-469)",
+      "evidence": "визуально читаемые номера на фото: pm-49152.jpg = 21 765 42 XK, pm-e5e070af.jpg = T 338 CH 35; pHash-группа G29",
+      "original": {
+        "car_id": "e5e070af-29ae-4b18-bad3-c0b59dde61a9",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "Фото не совпадает с карточкой: на фото номер T 338 CH 35, на карточке 21 765 42ХК; карточка с номером T 338 CH 35 в базе не найдена",
+        "disputed_at": "2026-12-29T11:21:50.859Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 6939,
+      "url": "/images/platesmania/pm-6939.jpg",
+      "from_car_id": "7be01026-7970-4f79-b847-de78d044b1ec",
+      "from_registry_no": "RE-1982-1158",
+      "to_car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+      "to_registry_no": "RE-1985-324",
+      "reason": "G21 swap: на фото pm-6939.jpg номер A 481 CM 35 (карточка RE-1985-324), на фото pm-49170.jpg номер B 2718 TE (карточка RE-1982-1158)",
+      "evidence": "визуально читаемые номера на фото: pm-6939.jpg = A 481 CM 35, pm-49170.jpg = B 2718 TE; pHash-группа G21",
+      "original": {
+        "car_id": "7be01026-7970-4f79-b847-de78d044b1ec",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 96bbfdca9f)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 49170,
+      "url": "/images/platesmania/pm-49170.jpg",
+      "from_car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+      "from_registry_no": "RE-1985-324",
+      "to_car_id": "7be01026-7970-4f79-b847-de78d044b1ec",
+      "to_registry_no": "RE-1982-1158",
+      "reason": "G21 swap: на фото pm-6939.jpg номер A 481 CM 35 (карточка RE-1985-324), на фото pm-49170.jpg номер B 2718 TE (карточка RE-1982-1158)",
+      "evidence": "визуально читаемые номера на фото: pm-6939.jpg = A 481 CM 35, pm-49170.jpg = B 2718 TE; pHash-группа G21",
+      "original": {
+        "car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 7766,
+      "url": "/images/platesmania/pm-c0791897.jpg",
+      "from_car_id": "c0791897-2c20-451a-b470-ee7ebb19c78a",
+      "from_registry_no": "RE-1982-949",
+      "to_car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+      "to_registry_no": "RE-1985-324",
+      "reason": "G27 swap: на фото pm-c0791897.jpg номер A 481 CM 35 (карточка RE-1985-324), на фото pm-49154.jpg номер AX 2938 BB (карточка RE-1982-949)",
+      "evidence": "визуально читаемые номера на фото: pm-c0791897.jpg = A 481 CM 35, pm-49154.jpg = AX 2938 BB; pHash-группа G27",
+      "original": {
+        "car_id": "c0791897-2c20-451a-b470-ee7ebb19c78a",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 96bbfdca9f)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 49154,
+      "url": "/images/platesmania/pm-49154.jpg",
+      "from_car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+      "from_registry_no": "RE-1985-324",
+      "to_car_id": "c0791897-2c20-451a-b470-ee7ebb19c78a",
+      "to_registry_no": "RE-1982-949",
+      "reason": "G27 swap: на фото pm-c0791897.jpg номер A 481 CM 35 (карточка RE-1985-324), на фото pm-49154.jpg номер AX 2938 BB (карточка RE-1982-949)",
+      "evidence": "визуально читаемые номера на фото: pm-c0791897.jpg = A 481 CM 35, pm-49154.jpg = AX 2938 BB; pHash-группа G27",
+      "original": {
+        "car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 31255,
+      "url": "/images/drive2/1006715-blog-2.jpg",
+      "from_car_id": "de82ec03-eed8-4ed6-9995-a3785239a482",
+      "from_registry_no": "RE-1986-493",
+      "to_car_id": "2e1a2dda-b86e-4061-92fe-e3aebc780074",
+      "to_registry_no": "RE-1982-421",
+      "reason": "G06: фото 1006715-blog-2.jpg показывает красный моторный отсек; карточка RE-1986-493 синяя, карточка RE-1982-421 красная (то же фото 9444-3.jpg)",
+      "evidence": "визуальный цвет моторного отсека и совпадение с фото 9444-3.jpg; pHash-группа G06",
+      "original": {
+        "car_id": "de82ec03-eed8-4ed6-9995-a3785239a482",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 7919,
+      "url": "/images/forum/f-ef2260fe-0.png",
+      "from_car_id": "ef2260fe-a5ab-4eb3-abab-1e76d67cfd86",
+      "from_registry_no": "RE-1985-134",
+      "to_car_id": "3516cab1-4503-4905-8a15-58faee7c9811",
+      "to_registry_no": "RE-1985-124",
+      "reason": "G07: на фото f-ef2260fe-0.png номер K 734 MM 05; карточка RE-1985-134 без номера, карточка RE-1985-124 имеет номер K 734 MM 05",
+      "evidence": "визуально читаемый номер K 734 MM 05 на фото; pHash-группа G07",
+      "original": {
+        "car_id": "ef2260fe-a5ab-4eb3-abab-1e76d67cfd86",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 0f693c0815)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 7915,
+      "url": "/images/drom/drom-7e1dac86-2.jpg",
+      "from_car_id": "7e1dac86-a53a-403b-a342-017abc587df5",
+      "from_registry_no": "RE-1986-257",
+      "to_car_id": "6617a3a8-3651-4f73-b482-06a860e37d62",
+      "to_registry_no": "RE-1984-200",
+      "reason": "G18: на фото drom-7e1dac86-2.jpg зелёный универсал; карточка RE-1986-257 — серебристый седан, карточка RE-1984-200 — зелёный универсал",
+      "evidence": "визуальный кузов и цвет (зелёный универсал) совпадают с RE-1984-200; pHash-группа G18",
+      "original": {
+        "car_id": "7e1dac86-a53a-403b-a342-017abc587df5",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 5389,
+      "url": "/images/autoria/34634469-1.jpg",
+      "from_car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+      "from_registry_no": "RE-1978-109",
+      "to_car_id": "da7a6446-434b-496c-bd84-dc1c98e1bc9a",
+      "to_registry_no": "RE-1983-190",
+      "reason": "G16: файл 34634469-1.jpg происходит из объявления source_id 34634469 (карточка RE-1983-190) и показывает красный автомобиль этой карточки",
+      "evidence": "совпадение source_id файла с source_id карточки (34634469) и визуальный красный автомобиль; pHash-группа G16",
+      "original": {
+        "car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 5393,
+      "url": "/images/autoria/34634469-5.jpg",
+      "from_car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+      "from_registry_no": "RE-1978-109",
+      "to_car_id": "e704ea90-6488-4362-a59e-6a3a38f1cf1d",
+      "to_registry_no": "RE-1982-1067",
+      "reason": "G17: на фото 34634469-5.jpg номер BA 6827 BH; карточка RE-1982-1067 имеет номер BA 6827 BH",
+      "evidence": "визуально читаемый номер BA 6827 BH на фото совпадает с карточкой; pHash-группа G17",
+      "original": {
+        "car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 43b372b266)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 5278,
+      "url": "/images/autoria/36373783-4.jpg",
+      "from_car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+      "from_registry_no": "RE-1985-177",
+      "to_car_id": "3e8604e2-6e14-4e05-b080-b5d1943408d7",
+      "to_registry_no": "RE-1984-162",
+      "reason": "G08: на фото 36373783-4.jpg номер 35 971 TI; карточка RE-1984-162 имеет номер 35 971 TI, карточка RE-1985-177 — 89 345 KB",
+      "evidence": "визуально читаемый номер 35 971 TI на фото; pHash-группа G08",
+      "original": {
+        "car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 5276,
+      "url": "/images/autoria/36373783-2.jpg",
+      "from_car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+      "from_registry_no": "RE-1985-177",
+      "to_car_id": "001be269-3904-49f5-9e7a-e78d05510b6a",
+      "to_registry_no": "RE-1986-194",
+      "reason": "G01: фото 36373783-2.jpg — тёмно-бирюзовый седан, совпадает с фото 39218941-0.jpg карточки RE-1986-194; карточка RE-1985-177 — серебристый универсал",
+      "evidence": "визуальный кузов/цвет и точный MD5-дубликат фото карточки RE-1986-194; pHash-группа G01",
+      "original": {
+        "car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 1dc7a40055)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 5279,
+      "url": "/images/autoria/36373783-5.jpg",
+      "from_car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+      "from_registry_no": "RE-1985-177",
+      "to_car_id": "bd8d23be-0ba2-43bc-b08d-4e7d246a3e09",
+      "to_registry_no": "RE-1985-171",
+      "reason": "G26: фото 36373783-5.jpg — тёмно-коричневый седан, совпадает с фото 37079059-0.jpg карточки RE-1985-171; карточка RE-1985-177 — серебристый универсал",
+      "evidence": "визуальный кузов/цвет и точный MD5-дубликат фото карточки RE-1985-171; pHash-группа G26",
+      "original": {
+        "car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 31bf1c460f)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 49076,
+      "url": "/images/remote/49076.webp",
+      "from_car_id": "0ec27f37-a3ed-4e06-b380-10a8576cdd45",
+      "from_registry_no": "RE-1982-1329",
+      "to_car_id": "73ffc4f9-8cc7-41b3-923b-8bde71775856",
+      "to_registry_no": "RE-1982-1078",
+      "reason": "G02: фото 49076.webp — дубликат фото 1043747-blog-4.jpg из объявления source_id 1043747 (карточка RE-1982-1078)",
+      "evidence": "совпадение изображения (pHash) с оригиналом source_id 1043747 и происхождение оригинала; pHash-группа G02",
+      "original": {
+        "car_id": "0ec27f37-a3ed-4e06-b380-10a8576cdd45",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 49079,
+      "url": "/images/remote/49079.webp",
+      "from_car_id": "0ec27f37-a3ed-4e06-b380-10a8576cdd45",
+      "from_registry_no": "RE-1982-1329",
+      "to_car_id": "73ffc4f9-8cc7-41b3-923b-8bde71775856",
+      "to_registry_no": "RE-1982-1078",
+      "reason": "G03: фото 49079.webp — дубликат фото 1043747-blog-7.jpg из объявления source_id 1043747 (карточка RE-1982-1078)",
+      "evidence": "совпадение изображения (pHash) с оригиналом source_id 1043747 и происхождение оригинала; pHash-группа G03",
+      "original": {
+        "car_id": "0ec27f37-a3ed-4e06-b380-10a8576cdd45",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 40617,
+      "url": "/images/remote/40617.webp",
+      "from_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "from_registry_no": "RE-1984-143",
+      "to_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "to_registry_no": "RE-1984-323",
+      "reason": "G24: фото 40617.webp — светло-голубой автомобиль, совпадает с фото 41524.webp карточки RE-1984-323; карточка RE-1984-143 — красный автомобиль",
+      "evidence": "визуальный цвет/кузов и pHash-совпадение с фото карточки RE-1984-323; pHash-группа G24",
+      "original": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    }
+  ]
+}

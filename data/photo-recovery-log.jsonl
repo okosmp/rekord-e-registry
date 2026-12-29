@@ -1,0 +1,2 @@
+{"ts":"2026-12-29T23:28:26.226Z","batch":"orphan-drive2-restore-20261229232533268-a22882aa","action":"rollback_package","restored_moves":0,"removed_inserts":4,"manifest":"data/backups/orphan-drive2-restore-20261229232533268-a22882aa-manifest.json"}
+{"ts":"2026-12-29T23:28:27.808Z","batch":"photo-recovery-package-20261229230327078-2705b676","action":"rollback_package","restored_moves":7,"removed_inserts":32,"manifest":"data/backups/photo-recovery-package-20261229230327078-2705b676-manifest.json"}

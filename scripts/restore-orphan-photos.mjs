@@ -43,6 +43,10 @@ if (ROLLBACK) {
   }
 }
 
+if (APPLY && !REVIEW_PATH) {
+  fail('--apply requires --review <review.json>: automatic restore by source_id alone is disabled. Only orphans marked confirmed_correct in the review may be restored.');
+}
+
 let allowedOrphanUrls = null;
 let reviewByUrl = null;
 if (REVIEW_PATH) {

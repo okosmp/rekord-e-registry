@@ -1,0 +1,336 @@
+{
+  "version": 2,
+  "batch": "photo-attribution-fixes",
+  "createdAt": "2026-12-29T23:19:20.828Z",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-attribution-fixes-20261229231920526-74bb7d5a.db",
+  "backupMd5": "f1e6380fd269e3a71b30c94ad1cfe66d",
+  "photosBefore": 14306,
+  "stateFingerprintBefore": "49429fe9a019b141989cae01a972994b9b8ce6b969522d33c9f6e018c5077bc6",
+  "fixesPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-attribution-fixes.json",
+  "originals": [
+    {
+      "photo_id": 49148,
+      "url": "/images/platesmania/pm-49148.jpg",
+      "old_car_id": "15850e42-c637-4e80-86dd-7f309923537f",
+      "target_car_id": "e07d8b97-9814-4ef0-be3f-0c00ddcc4117",
+      "original": {
+        "car_id": "15850e42-c637-4e80-86dd-7f309923537f",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 4055,
+      "url": "/images/platesmania/pm-4055.jpg",
+      "old_car_id": "e07d8b97-9814-4ef0-be3f-0c00ddcc4117",
+      "target_car_id": "15850e42-c637-4e80-86dd-7f309923537f",
+      "original": {
+        "car_id": "e07d8b97-9814-4ef0-be3f-0c00ddcc4117",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 0eef993216)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "photo_id": 3611,
+      "url": "/images/platesmania/pm-3611.jpg",
+      "old_car_id": "852e2879-5dd6-413e-a33e-819e84f46d6c",
+      "target_car_id": "94d03d64-7387-4205-96c0-17499d570ef6",
+      "original": {
+        "car_id": "852e2879-5dd6-413e-a33e-819e84f46d6c",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "Фото не совпадает с карточкой: на фото номер B 203 AA 39, на карточке А 638 ТА 64; карточка с номером B 203 AA 39 в базе не найдена",
+        "disputed_at": "2026-12-29T11:21:50.859Z"
+      }
+    },
+    {
+      "photo_id": 49138,
+      "url": "/images/platesmania/pm-49138.jpg",
+      "old_car_id": "94d03d64-7387-4205-96c0-17499d570ef6",
+      "target_car_id": "852e2879-5dd6-413e-a33e-819e84f46d6c",
+      "original": {
+        "car_id": "94d03d64-7387-4205-96c0-17499d570ef6",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 49137,
+      "url": "/images/platesmania/pm-49137.jpg",
+      "old_car_id": "d52ffd06-ec01-4ad4-a983-8514998dfb67",
+      "target_car_id": "d8dd11db-eccd-428a-ab70-e94013616efa",
+      "original": {
+        "car_id": "d52ffd06-ec01-4ad4-a983-8514998dfb67",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 3350,
+      "url": "/images/platesmania/pm-3350.jpg",
+      "old_car_id": "d8dd11db-eccd-428a-ab70-e94013616efa",
+      "target_car_id": "d52ffd06-ec01-4ad4-a983-8514998dfb67",
+      "original": {
+        "car_id": "d8dd11db-eccd-428a-ab70-e94013616efa",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1978-164",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "photo_id": 49152,
+      "url": "/images/platesmania/pm-49152.jpg",
+      "old_car_id": "e3a3d7dd-00af-4c0c-9cdf-5d540cf19d21",
+      "target_car_id": "e5e070af-29ae-4b18-bad3-c0b59dde61a9",
+      "original": {
+        "car_id": "e3a3d7dd-00af-4c0c-9cdf-5d540cf19d21",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 7754,
+      "url": "/images/platesmania/pm-e5e070af.jpg",
+      "old_car_id": "e5e070af-29ae-4b18-bad3-c0b59dde61a9",
+      "target_car_id": "e3a3d7dd-00af-4c0c-9cdf-5d540cf19d21",
+      "original": {
+        "car_id": "e5e070af-29ae-4b18-bad3-c0b59dde61a9",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "Фото не совпадает с карточкой: на фото номер T 338 CH 35, на карточке 21 765 42ХК; карточка с номером T 338 CH 35 в базе не найдена",
+        "disputed_at": "2026-12-29T11:21:50.859Z"
+      }
+    },
+    {
+      "photo_id": 6939,
+      "url": "/images/platesmania/pm-6939.jpg",
+      "old_car_id": "7be01026-7970-4f79-b847-de78d044b1ec",
+      "target_car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+      "original": {
+        "car_id": "7be01026-7970-4f79-b847-de78d044b1ec",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 96bbfdca9f)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "photo_id": 49170,
+      "url": "/images/platesmania/pm-49170.jpg",
+      "old_car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+      "target_car_id": "7be01026-7970-4f79-b847-de78d044b1ec",
+      "original": {
+        "car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 7766,
+      "url": "/images/platesmania/pm-c0791897.jpg",
+      "old_car_id": "c0791897-2c20-451a-b470-ee7ebb19c78a",
+      "target_car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+      "original": {
+        "car_id": "c0791897-2c20-451a-b470-ee7ebb19c78a",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 96bbfdca9f)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "photo_id": 49154,
+      "url": "/images/platesmania/pm-49154.jpg",
+      "old_car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+      "target_car_id": "c0791897-2c20-451a-b470-ee7ebb19c78a",
+      "original": {
+        "car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 31255,
+      "url": "/images/drive2/1006715-blog-2.jpg",
+      "old_car_id": "de82ec03-eed8-4ed6-9995-a3785239a482",
+      "target_car_id": "2e1a2dda-b86e-4061-92fe-e3aebc780074",
+      "original": {
+        "car_id": "de82ec03-eed8-4ed6-9995-a3785239a482",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 7919,
+      "url": "/images/forum/f-ef2260fe-0.png",
+      "old_car_id": "ef2260fe-a5ab-4eb3-abab-1e76d67cfd86",
+      "target_car_id": "3516cab1-4503-4905-8a15-58faee7c9811",
+      "original": {
+        "car_id": "ef2260fe-a5ab-4eb3-abab-1e76d67cfd86",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 0f693c0815)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "photo_id": 7915,
+      "url": "/images/drom/drom-7e1dac86-2.jpg",
+      "old_car_id": "7e1dac86-a53a-403b-a342-017abc587df5",
+      "target_car_id": "6617a3a8-3651-4f73-b482-06a860e37d62",
+      "original": {
+        "car_id": "7e1dac86-a53a-403b-a342-017abc587df5",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 5389,
+      "url": "/images/autoria/34634469-1.jpg",
+      "old_car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+      "target_car_id": "da7a6446-434b-496c-bd84-dc1c98e1bc9a",
+      "original": {
+        "car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 5393,
+      "url": "/images/autoria/34634469-5.jpg",
+      "old_car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+      "target_car_id": "e704ea90-6488-4362-a59e-6a3a38f1cf1d",
+      "original": {
+        "car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 43b372b266)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "photo_id": 5278,
+      "url": "/images/autoria/36373783-4.jpg",
+      "old_car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+      "target_car_id": "3e8604e2-6e14-4e05-b080-b5d1943408d7",
+      "original": {
+        "car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 5276,
+      "url": "/images/autoria/36373783-2.jpg",
+      "old_car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+      "target_car_id": "001be269-3904-49f5-9e7a-e78d05510b6a",
+      "original": {
+        "car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 1dc7a40055)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "photo_id": 5279,
+      "url": "/images/autoria/36373783-5.jpg",
+      "old_car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+      "target_car_id": "bd8d23be-0ba2-43bc-b08d-4e7d246a3e09",
+      "original": {
+        "car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 31bf1c460f)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "photo_id": 49076,
+      "url": "/images/remote/49076.webp",
+      "old_car_id": "0ec27f37-a3ed-4e06-b380-10a8576cdd45",
+      "target_car_id": "73ffc4f9-8cc7-41b3-923b-8bde71775856",
+      "original": {
+        "car_id": "0ec27f37-a3ed-4e06-b380-10a8576cdd45",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 49079,
+      "url": "/images/remote/49079.webp",
+      "old_car_id": "0ec27f37-a3ed-4e06-b380-10a8576cdd45",
+      "target_car_id": "73ffc4f9-8cc7-41b3-923b-8bde71775856",
+      "original": {
+        "car_id": "0ec27f37-a3ed-4e06-b380-10a8576cdd45",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 40617,
+      "url": "/images/remote/40617.webp",
+      "old_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "target_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "original": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    }
+  ],
+  "inserts": []
+}

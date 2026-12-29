@@ -96,7 +96,16 @@ test('restore-orphan-photos: dry-run, apply, repeat, rollback on isolated copy',
     assert.equal(photoState(dbPath), base);
     assert.equal(existsSync(join(dir, 'backups')), false);
 
-    const apply = run(RESTORE, '--db', dbPath, '--public', publicDir, '--apply', '--report', join(dir, 'apply.json'));
+    const noReview = run(RESTORE, '--db', dbPath, '--public', publicDir, '--apply');
+    assert.equal(noReview.ok, false);
+    assert.match(noReview.err + noReview.out, /requires --review/);
+    assert.equal(photoState(dbPath), base);
+    const reviewPath = join(dir, 'review.json');
+    writeFileSync(reviewPath, JSON.stringify({ photos: [
+      { url: '/images/drive2/111-blog-1.jpg', category: 'confirmed_correct', basis: 'test' },
+      { url: '/images/drive2/222-blog-1.jpg', category: 'confirmed_correct', basis: 'test' },
+    ] }));
+    const apply = run(RESTORE, '--db', dbPath, '--public', publicDir, '--review', reviewPath, '--apply', '--report', join(dir, 'apply.json'));
     assert.equal(apply.ok, true, apply.err + apply.out);
     assert.match(apply.out, /inserted: 2/);
     assert.match(apply.out, /skipped duplicates: 2/);
@@ -115,7 +124,7 @@ test('restore-orphan-photos: dry-run, apply, repeat, rollback on isolated copy',
     assert.equal(rows.length, 2);
     assert.ok(rows.every(r => r.source === 'drive2' && r.source_id === r.url.split('/').pop().split('-')[0]));
 
-    const repeat = run(RESTORE, '--db', dbPath, '--public', publicDir, '--apply');
+    const repeat = run(RESTORE, '--db', dbPath, '--public', publicDir, '--review', reviewPath, '--apply');
     assert.equal(repeat.ok, true, repeat.err + repeat.out);
     assert.match(repeat.out, /ALREADY APPLIED/);
     assert.equal(photoState(dbPath).includes('"url":"/images/drive2/111-blog-1.jpg"'), true);
@@ -368,6 +377,40 @@ test('apply-photo-recovery-package: --review restores only confirmed_correct orp
     assert.equal(db.prepare("SELECT COUNT(*) c FROM photos WHERE url = '/images/drive2/222-blog-1.jpg'").get().c, 0);
     assert.equal(db.prepare("SELECT COUNT(*) c FROM photos WHERE url = '/images/drive2/111-blog-1.jpg'").get().c, 1);
     db.close();
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('apply-photo-attribution-fixes: move, repeat, rollback restores exact state', () => {
+  const { dir, dbPath, publicDir } = makeEnv();
+  try {
+    const fixesPath = join(dir, 'fixes.json');
+    writeFileSync(fixesPath, JSON.stringify({ batch: 'photo-attribution-fixes', moves: [
+      { photo_id: 1, from_car: RED, to_car: BLUE, reason: 'test swap A', evidence: 'test evidence A' },
+      { photo_id: 2, from_car: BLUE, to_car: RED, reason: 'test swap B', evidence: 'test evidence B' },
+    ] }));
+    const script = join(ROOT, 'scripts', 'apply-photo-attribution-fixes.mjs');
+    const base = photoState(dbPath);
+    const dry = run(script, '--db', dbPath, '--fixes', fixesPath);
+    assert.equal(dry.ok, true, dry.err + dry.out);
+    assert.match(dry.out, /DRY RUN: no changes made/);
+    assert.equal(photoState(dbPath), base);
+    const apply = run(script, '--db', dbPath, '--fixes', fixesPath, '--apply', '--report', join(dir, 'fix.json'));
+    assert.equal(apply.ok, true, apply.err + apply.out);
+    assert.match(apply.out, /apply done. moved: 2/);
+    const db = new DatabaseSync(dbPath, { readOnly: true });
+    assert.equal(db.prepare('SELECT car_id FROM photos WHERE id = 1').get().car_id, BLUE);
+    assert.equal(db.prepare('SELECT car_id FROM photos WHERE id = 2').get().car_id, RED);
+    db.close();
+    const repeat = run(script, '--db', dbPath, '--fixes', fixesPath, '--apply');
+    assert.equal(repeat.ok, true, repeat.err + repeat.out);
+    assert.match(repeat.out, /ALREADY APPLIED/);
+    const rep = JSON.parse(readFileSync(join(dir, 'fix.json'), 'utf8'));
+    const rb = run(script, '--db', dbPath, '--rollback', rep.manifestFile, '--report', join(dir, 'fix-rb.json'));
+    assert.equal(rb.ok, true, rb.err + rb.out);
+    assert.match(rb.out, /restored photos: 2/);
+    assert.equal(photoState(dbPath), base);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

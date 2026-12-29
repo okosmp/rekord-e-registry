@@ -1,0 +1,31 @@
+node_modules/
+dist/
+*.log
+server.pid
+.DS_Store
+
+# локальная база и рабочие файлы импорта
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/inbox/*.json
+data/inbox/*.csv
+data/inbox/processed/
+data/cache/
+
+# временные файлы
+forum.pid
+screenshots/
+*.traineddata
+
+# пакет для внешнего аудита (скрипт scripts/export-for-audit.sh)
+audit-out/
+audit-out.zip
+
+# large generated data & images (not versioned)
+public/images/
+scratchpad/downloads/
+scratchpad/dup/
+tmp/
+scripts/__pycache__/
+*.pyc

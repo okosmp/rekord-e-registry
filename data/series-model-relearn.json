@@ -1,0 +1,12 @@
+{
+ "generatedAt": "2026-12-28T16:08:19Z",
+ "model": "CLIP ViT-B/32 + текстовые подсказки CLIP + год/кузов машины + softmax; ручные метки вес 6",
+ "examples": 6157,
+ "cars": 2584,
+ "eval_grouped": {
+  "n": 6157,
+  "acc": 0.8134,
+  "human_n": 984,
+  "human_acc": 0.8638
+ }
+}

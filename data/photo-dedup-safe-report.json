@@ -1,0 +1,1178 @@
+{
+  "startedAt": "2026-12-29T10:34:51.798Z",
+  "mode": "apply",
+  "batch": "safe-photo-dedup-20261229103451",
+  "withinHiddenMd5": 10,
+  "withinHiddenPhash": 40,
+  "skippedHuman": 3,
+  "skippedLastPhoto": 0,
+  "crossCardGroups": [
+    {
+      "md5": "0f693c08153989b678dc14ba546ed2c7",
+      "photos": [
+        {
+          "photoId": 532,
+          "carId": "3516cab1-4503-4905-8a15-58faee7c9811",
+          "registryNo": "RE-1985-124",
+          "url": "/images/forum/8001-3.png"
+        },
+        {
+          "photoId": 7919,
+          "carId": "ef2260fe-a5ab-4eb3-abab-1e76d67cfd86",
+          "registryNo": "RE-1985-134",
+          "url": "/images/forum/f-ef2260fe-0.png"
+        }
+      ]
+    },
+    {
+      "md5": "a88f9463a2767621117d2a81e9d61f95",
+      "photos": [
+        {
+          "photoId": 2832,
+          "carId": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+          "registryNo": "RE-1982-1217",
+          "url": "/images/platesmania/pm-2832.jpg"
+        },
+        {
+          "photoId": 4378,
+          "carId": "cf790515-7980-4cb7-aafd-71927b91dbb7",
+          "registryNo": "RE-1977-204",
+          "url": "/images/platesmania/pm-4378.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "0eef993216774c04e2a9872221bb4b10",
+      "photos": [
+        {
+          "photoId": 2930,
+          "carId": "afd0dde8-aebb-4e8b-9b0e-5ca1a7e3de99",
+          "registryNo": "RE-1983-113",
+          "url": "/images/platesmania/pm-2930.jpg"
+        },
+        {
+          "photoId": 3454,
+          "carId": "2c6d54e1-0999-4739-9006-1dc5a231e873",
+          "registryNo": "RE-1984-098",
+          "url": "/images/platesmania/pm-3454.jpg"
+        },
+        {
+          "photoId": 4055,
+          "carId": "e07d8b97-9814-4ef0-be3f-0c00ddcc4117",
+          "registryNo": "RE-1986-407",
+          "url": "/images/platesmania/pm-4055.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "6653e2d655584f4054e8a5c28fe88243",
+      "photos": [
+        {
+          "photoId": 3002,
+          "carId": "468971dd-b032-4ced-b260-b968d7cadaab",
+          "registryNo": "RE-1982-199",
+          "url": "/images/platesmania/pm-3002.jpg"
+        },
+        {
+          "photoId": 7091,
+          "carId": "1d9aaa55-e734-46ca-8dc1-b272be136a2c",
+          "registryNo": "RE-1977-549",
+          "url": "/images/platesmania/pm-7091.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "690dbf96232686481c93822433171fc0",
+      "photos": [
+        {
+          "photoId": 3016,
+          "carId": "8ae60bb7-2495-41cb-8b47-49337f311aba",
+          "registryNo": "RE-1982-206",
+          "url": "/images/platesmania/pm-3016.jpg"
+        },
+        {
+          "photoId": 7254,
+          "carId": "593e240e-c829-4dcb-807f-d216017a47fa",
+          "registryNo": "RE-1977-632",
+          "url": "/images/platesmania/pm-7254.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "a95971ea07ed2feb86b24067976fc92b",
+      "photos": [
+        {
+          "photoId": 3029,
+          "carId": "07c061f5-e80e-485d-a527-cecd5deebcf1",
+          "registryNo": "RE-1983-149",
+          "url": "/images/platesmania/pm-3029.jpg"
+        },
+        {
+          "photoId": 3228,
+          "carId": "a0a53010-cf55-49e5-acdc-0cbae0226bd8",
+          "registryNo": "RE-1985-286",
+          "url": "/images/platesmania/pm-3228.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "8d2e58c3f6bde8b992b694efc83e8ec2",
+      "photos": [
+        {
+          "photoId": 3036,
+          "carId": "78629ede-2ae5-4043-b653-bff22b2cb845",
+          "registryNo": "RE-1983-277",
+          "url": "/images/platesmania/pm-3036.jpg"
+        },
+        {
+          "photoId": 7165,
+          "carId": "52b1bd39-6472-4eea-a8ec-0ca82c250814",
+          "registryNo": "RE-1977-586",
+          "url": "/images/platesmania/pm-7165.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "c3975a40d480a075a42032824495731b",
+      "photos": [
+        {
+          "photoId": 3049,
+          "carId": "30072e8e-9b73-4a08-9bc5-faff96e02f31",
+          "registryNo": "RE-1984-273",
+          "url": "/images/platesmania/pm-3049.jpg"
+        },
+        {
+          "photoId": 6868,
+          "carId": "12d25269-8ca5-431e-8048-eae483a4df3c",
+          "registryNo": "RE-1983-112",
+          "url": "/images/platesmania/pm-6868.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "cff8ea0b90ddd02175628ed25c5b1b07",
+      "photos": [
+        {
+          "photoId": 3078,
+          "carId": "99fe1fd3-00d6-44a4-afc5-bbe765ce0679",
+          "registryNo": "RE-1985-156",
+          "url": "/images/platesmania/pm-3078.jpg"
+        },
+        {
+          "photoId": 7040,
+          "carId": "de683862-f42a-41de-be97-1df878274ec1",
+          "registryNo": "RE-1982-1224",
+          "url": "/images/platesmania/pm-7040.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "f0c44fdd24d7d8fb4e94bcc86a277f9a",
+      "photos": [
+        {
+          "photoId": 3080,
+          "carId": "6fcc08b5-5e26-489f-a2f3-9f74102c37b0",
+          "registryNo": "RE-1985-271",
+          "url": "/images/platesmania/pm-3080.jpg"
+        },
+        {
+          "photoId": 4577,
+          "carId": "c20203b0-a26d-4769-a771-f9e0e85ef501",
+          "registryNo": "RE-1979-197",
+          "url": "/images/platesmania/pm-4577.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "550e54a9a8ce178298cb98e7d20e7b7f",
+      "photos": [
+        {
+          "photoId": 3106,
+          "carId": "5637419d-418a-4ce0-a5d3-614ec3097444",
+          "registryNo": "RE-1982-264",
+          "url": "/images/platesmania/pm-3106.jpg"
+        },
+        {
+          "photoId": 7376,
+          "carId": "982c925c-e0e3-4a9a-8cd1-1e9f64d6f8ef",
+          "registryNo": "RE-1977-706",
+          "url": "/images/platesmania/pm-7376.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "387a07daa24bf5f6e3780932eddea8b0",
+      "photos": [
+        {
+          "photoId": 3120,
+          "carId": "9f52fccb-27ec-4b07-96d5-049688cf24e2",
+          "registryNo": "RE-1985-285",
+          "url": "/images/platesmania/pm-3120.jpg"
+        },
+        {
+          "photoId": 7226,
+          "carId": "d6409ea5-08ef-46e4-8330-682673aa5c5c",
+          "registryNo": "RE-1977-615",
+          "url": "/images/platesmania/pm-7226.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "ee8dc60f9de77bd44bb44aa41333a4d5",
+      "photos": [
+        {
+          "photoId": 3123,
+          "carId": "8a1f4434-54e6-4c17-a411-3e70079c00e0",
+          "registryNo": "RE-1986-329",
+          "url": "/images/platesmania/pm-3123.jpg"
+        },
+        {
+          "photoId": 7360,
+          "carId": "839f802b-9684-4432-af19-d9bcdddfaabd",
+          "registryNo": "RE-1977-697",
+          "url": "/images/platesmania/pm-7360.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "b5f1582efc153d0a3d91150bfc714366",
+      "photos": [
+        {
+          "photoId": 3133,
+          "carId": "699e2f40-fbc8-439b-a975-cfbe0273f21d",
+          "registryNo": "RE-1982-285",
+          "url": "/images/platesmania/pm-3133.jpg"
+        },
+        {
+          "photoId": 4249,
+          "carId": "48c5a1e2-2b44-480b-8242-4d045e154647",
+          "registryNo": "RE-1982-1005",
+          "url": "/images/platesmania/pm-4249.jpg"
+        },
+        {
+          "photoId": 4454,
+          "carId": "21cb0a9e-5a4a-4e80-acae-cb2fe1562341",
+          "registryNo": "RE-1977-261",
+          "url": "/images/platesmania/pm-4454.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "1c754b98f0665a6212ff3c6e81f0251f",
+      "photos": [
+        {
+          "photoId": 3138,
+          "carId": "5ac2d2d6-f2b9-4da6-9e0c-c3920da9a392",
+          "registryNo": "RE-1982-290",
+          "url": "/images/platesmania/pm-3138.jpg"
+        },
+        {
+          "photoId": 7338,
+          "carId": "1c75c1aa-733d-4063-a458-7f425d2cd8d6",
+          "registryNo": "RE-1977-685",
+          "url": "/images/platesmania/pm-7338.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "d93e54d7126d0d8967e0f1203cb86408",
+      "photos": [
+        {
+          "photoId": 3174,
+          "carId": "e22f8679-84e2-42b6-aea5-17e4e35a17bf",
+          "registryNo": "RE-1983-153",
+          "url": "/images/platesmania/pm-3174.jpg"
+        },
+        {
+          "photoId": 5030,
+          "carId": "a9e4f534-18ce-4629-8a00-0615388cc1a4",
+          "registryNo": "RE-1985-168",
+          "url": "/images/platesmania/pm-5030.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "30b8713bf4865542e1a1371753aaa050",
+      "photos": [
+        {
+          "photoId": 3210,
+          "carId": "acf38793-4ec4-44ec-9de1-9892042e0b18",
+          "registryNo": "RE-1984-322",
+          "url": "/images/platesmania/pm-3210.jpg"
+        },
+        {
+          "photoId": 3436,
+          "carId": "951c002e-4a77-4157-be86-216d648c0195",
+          "registryNo": "RE-1984-311",
+          "url": "/images/platesmania/pm-3436.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "962707c386088af579e3943d53c27c3a",
+      "photos": [
+        {
+          "photoId": 3226,
+          "carId": "eacf70ae-b44f-43a8-aa93-7074753a9bed",
+          "registryNo": "RE-1983-326",
+          "url": "/images/platesmania/pm-3226.jpg"
+        },
+        {
+          "photoId": 7284,
+          "carId": "41757882-cbff-4d95-9f5b-798dbd2c014f",
+          "registryNo": "RE-1977-651",
+          "url": "/images/platesmania/pm-7284.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "ee60821557b06a56df290405edd1962c",
+      "photos": [
+        {
+          "photoId": 3229,
+          "carId": "2ce28d3d-525d-4505-999f-458c5381b518",
+          "registryNo": "RE-1985-398",
+          "url": "/images/platesmania/pm-3229.jpg"
+        },
+        {
+          "photoId": 6901,
+          "carId": "259e0a2f-e1b8-496f-859f-949106b44873",
+          "registryNo": "RE-1982-1137",
+          "url": "/images/platesmania/pm-6901.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "9f25ea955d5a12d2ce7a47418eaffe35",
+      "photos": [
+        {
+          "photoId": 3276,
+          "carId": "c0d1eb5f-d033-4b02-90cd-1ad5a0b18b18",
+          "registryNo": "RE-1983-307",
+          "url": "/images/platesmania/pm-3276.jpg"
+        },
+        {
+          "photoId": 7354,
+          "carId": "d75e1627-0537-431c-9fdf-a71ad78539d8",
+          "registryNo": "RE-1977-694",
+          "url": "/images/platesmania/pm-7354.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "048594e4522a04110de3db40f134d8bd",
+      "photos": [
+        {
+          "photoId": 3289,
+          "carId": "6fb36644-47a2-4cdd-88f9-89a37f97c300",
+          "registryNo": "RE-1983-271",
+          "url": "/images/platesmania/pm-3289.jpg"
+        },
+        {
+          "photoId": 4322,
+          "carId": "32f99496-4c07-42b9-96e9-d838938b83ad",
+          "registryNo": "RE-1977-166",
+          "url": "/images/platesmania/pm-4322.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "15baee8d1f827b28de0c81dd3e31b7b6",
+      "photos": [
+        {
+          "photoId": 3298,
+          "carId": "a72a7534-8f64-4dc9-8c77-eaa5fa267e55",
+          "registryNo": "RE-1986-180",
+          "url": "/images/platesmania/pm-3298.jpg"
+        },
+        {
+          "photoId": 3348,
+          "carId": "5914a438-f8ca-489a-a008-68861d823ec8",
+          "registryNo": "RE-1984-285",
+          "url": "/images/platesmania/pm-3348.jpg"
+        },
+        {
+          "photoId": 6940,
+          "carId": "1d12f227-39dc-4b58-91c0-fa3677bd9f56",
+          "registryNo": "RE-1982-1159",
+          "url": "/images/platesmania/pm-6940.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "bcf7105ba7c0b8d489912f0307029b52",
+      "photos": [
+        {
+          "photoId": 3312,
+          "carId": "2fb6497e-0b1c-4fed-a135-6507e593d657",
+          "registryNo": "RE-1984-147",
+          "url": "/images/platesmania/pm-3312.jpg"
+        },
+        {
+          "photoId": 7087,
+          "carId": "b6ec8948-9159-4cbf-8c4c-358baccb26a2",
+          "registryNo": "RE-1977-547",
+          "url": "/images/platesmania/pm-7087.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "6a956c74c7c78c7820e53ab64e49d6b6",
+      "photos": [
+        {
+          "photoId": 3327,
+          "carId": "34dd4f29-e012-4bf8-b05d-14c31954bf0c",
+          "registryNo": "RE-1986-298",
+          "url": "/images/platesmania/pm-3327.jpg"
+        },
+        {
+          "photoId": 6884,
+          "carId": "10fa803c-73be-4e56-b1ca-62fe836dd339",
+          "registryNo": "RE-1982-1131",
+          "url": "/images/platesmania/pm-6884.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "00b4561973137c31f2ad0d003e48b75c",
+      "photos": [
+        {
+          "photoId": 3379,
+          "carId": "f017a5f3-a776-4570-9f58-f7204ed44d23",
+          "registryNo": "RE-1986-374",
+          "url": "/images/platesmania/pm-3379.jpg"
+        },
+        {
+          "photoId": 6952,
+          "carId": "790be1b0-5716-4b7d-a41b-c99a4f1a6be1",
+          "registryNo": "RE-1982-1167",
+          "url": "/images/platesmania/pm-6952.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "77a59226da6d0598cfe8f528aaa22cb7",
+      "photos": [
+        {
+          "photoId": 3382,
+          "carId": "4294307e-79e3-40dc-8fef-ddeb64e2246c",
+          "registryNo": "RE-1986-303",
+          "url": "/images/platesmania/pm-3382.jpg"
+        },
+        {
+          "photoId": 7492,
+          "carId": "109dc07a-31b8-41db-a4a1-84a379fba45c",
+          "registryNo": "RE-1977-768",
+          "url": "/images/platesmania/pm-7492.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "5f1a6870a689643fca01db16e2c6b730",
+      "photos": [
+        {
+          "photoId": 3505,
+          "carId": "49f28e54-d1bd-4c4b-844b-8499c5be3c50",
+          "registryNo": "RE-1985-161",
+          "url": "/images/platesmania/pm-3505.jpg"
+        },
+        {
+          "photoId": 6930,
+          "carId": "47e73781-79d9-43bd-8ffe-df9ecb6ce7c8",
+          "registryNo": "RE-1982-1153",
+          "url": "/images/platesmania/pm-6930.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "c95566d898f1dce8dcdcd943dfcdd9c9",
+      "photos": [
+        {
+          "photoId": 3519,
+          "carId": "bc15b68d-a19e-4f67-b4a1-daa8ba08b5be",
+          "registryNo": "RE-1981-149",
+          "url": "/images/platesmania/pm-3519.jpg"
+        },
+        {
+          "photoId": 7041,
+          "carId": "de683862-f42a-41de-be97-1df878274ec1",
+          "registryNo": "RE-1982-1224",
+          "url": "/images/platesmania/pm-7041.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "74e341534b6bdb4790b9d1eaab49bec0",
+      "photos": [
+        {
+          "photoId": 3520,
+          "carId": "d2250a1a-d81d-4f9b-b625-031ea491a567",
+          "registryNo": "RE-1985-305",
+          "url": "/images/platesmania/pm-3520.jpg"
+        },
+        {
+          "photoId": 7022,
+          "carId": "c074d952-47ad-4630-a4b4-c91363078870",
+          "registryNo": "RE-1982-1212",
+          "url": "/images/platesmania/pm-7022.jpg"
+        },
+        {
+          "photoId": 7796,
+          "carId": "846d77fe-0d04-423b-aeee-c219b743e7ee",
+          "registryNo": "RE-1982-975",
+          "url": "/images/platesmania/pm-846d77fe.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "d7172bca079fd771d7053936349faa21",
+      "photos": [
+        {
+          "photoId": 3538,
+          "carId": "7b6f3e2e-3cc3-45bb-a7d4-aa946203442d",
+          "registryNo": "RE-1983-279",
+          "url": "/images/platesmania/pm-3538.jpg"
+        },
+        {
+          "photoId": 4374,
+          "carId": "6d03693d-fb36-4762-bf11-5dd2964d2062",
+          "registryNo": "RE-1977-201",
+          "url": "/images/platesmania/pm-4374.jpg"
+        },
+        {
+          "photoId": 7003,
+          "carId": "b5f22657-5ff6-4175-8199-1f49612cc29d",
+          "registryNo": "RE-1982-1198",
+          "url": "/images/platesmania/pm-7003.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "6489d7dab7e19000437637dcab9bbe2e",
+      "photos": [
+        {
+          "photoId": 3908,
+          "carId": "3e63773f-3202-4e2f-ad4a-271af286e910",
+          "registryNo": "RE-1982-737",
+          "url": "/images/platesmania/pm-3908.jpg"
+        },
+        {
+          "photoId": 7232,
+          "carId": "37ab9b37-7dda-46c6-b14a-00de5a867ad4",
+          "registryNo": "RE-1977-619",
+          "url": "/images/platesmania/pm-7232.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "a57f1b71bfe21673fe68e8714d62d8e3",
+      "photos": [
+        {
+          "photoId": 4033,
+          "carId": "adff4808-678d-4914-b278-28b266d606cb",
+          "registryNo": "RE-1985-338",
+          "url": "/images/platesmania/pm-4033.jpg"
+        },
+        {
+          "photoId": 7020,
+          "carId": "3c90b797-0989-43c0-984b-081fc61f126f",
+          "registryNo": "RE-1982-1210",
+          "url": "/images/platesmania/pm-7020.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "8a12865f2395ccf46c1e076f81db6ab9",
+      "photos": [
+        {
+          "photoId": 4042,
+          "carId": "3661b259-9f47-4bf7-910a-8a32de877846",
+          "registryNo": "RE-1982-836",
+          "url": "/images/platesmania/pm-4042.jpg"
+        },
+        {
+          "photoId": 7248,
+          "carId": "1510241a-179f-418a-87b6-41d6f72eb453",
+          "registryNo": "RE-1977-628",
+          "url": "/images/platesmania/pm-7248.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "e36fc57cf927ecbd5c48c55f442cddad",
+      "photos": [
+        {
+          "photoId": 4236,
+          "carId": "f04fe38a-2b5e-40cd-b57e-f9b7dc65a5c6",
+          "registryNo": "RE-1982-998",
+          "url": "/images/platesmania/pm-4236.jpg"
+        },
+        {
+          "photoId": 7269,
+          "carId": "bff5decb-bce5-4335-a7c4-93fb8ec84a3a",
+          "registryNo": "RE-1977-642",
+          "url": "/images/platesmania/pm-7269.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "ed94ea3ddd94a9cf7d4ba7e9a7d07cfc",
+      "photos": [
+        {
+          "photoId": 4339,
+          "carId": "577ec525-dc00-4b85-b46a-ca79c9b0b2ab",
+          "registryNo": "RE-1982-1302",
+          "url": "/images/platesmania/pm-4339.jpg"
+        },
+        {
+          "photoId": 7336,
+          "carId": "86093725-74ff-4b10-a7e8-b759f3ca9ffd",
+          "registryNo": "RE-1977-683",
+          "url": "/images/platesmania/pm-7336.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "3ac88daaa6320440e17827a39bddea3d",
+      "photos": [
+        {
+          "photoId": 4342,
+          "carId": "cbcc33c1-f508-4444-8b34-d45949043b8a",
+          "registryNo": "RE-1981-083",
+          "url": "/images/platesmania/pm-4342.jpg"
+        },
+        {
+          "photoId": 7454,
+          "carId": "9bceeb62-c773-4217-a44a-005793a384ad",
+          "registryNo": "RE-1977-747",
+          "url": "/images/platesmania/pm-7454.jpg"
+        },
+        {
+          "photoId": 7752,
+          "carId": "0a0732c7-605a-4f04-b69a-0ce2c2d2d2c2",
+          "registryNo": "RE-1982-935",
+          "url": "/images/platesmania/pm-0a0732c7.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "035e70200be610a5e066a3e9cb86e0b5",
+      "photos": [
+        {
+          "photoId": 4349,
+          "carId": "cbb53907-2676-4dce-8421-4beae4421ebf",
+          "registryNo": "RE-1977-184",
+          "url": "/images/platesmania/pm-4349.jpg"
+        },
+        {
+          "photoId": 7392,
+          "carId": "0c6cee01-69bf-4c8d-a911-28342ee52bf5",
+          "registryNo": "RE-1977-715",
+          "url": "/images/platesmania/pm-7392.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "f2c0877f826c5fbcebbf1463c7ea5bda",
+      "photos": [
+        {
+          "photoId": 4351,
+          "carId": "e1bd95ac-00f7-4e4f-88eb-f24594c63ad0",
+          "registryNo": "RE-1977-185",
+          "url": "/images/platesmania/pm-4351.jpg"
+        },
+        {
+          "photoId": 6949,
+          "carId": "a1ebd5c6-5088-402b-811a-1f08cf4ada1f",
+          "registryNo": "RE-1982-1165",
+          "url": "/images/platesmania/pm-6949.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "69fd118e0385d62f43c118be2de69ce7",
+      "photos": [
+        {
+          "photoId": 4368,
+          "carId": "e89622a2-83da-4d8f-b3b5-4d030218f5ac",
+          "registryNo": "RE-1977-197",
+          "url": "/images/platesmania/pm-4368.jpg"
+        },
+        {
+          "photoId": 7032,
+          "carId": "0f99de41-a51e-40e1-9090-e19c16a10b6e",
+          "registryNo": "RE-1982-1219",
+          "url": "/images/platesmania/pm-7032.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "a9caa1553fae91115c936c098280d17d",
+      "photos": [
+        {
+          "photoId": 4568,
+          "carId": "1f7f173a-2cfd-4d43-83ac-0d55d2c060dc",
+          "registryNo": "RE-1980-084",
+          "url": "/images/platesmania/pm-4568.jpg"
+        },
+        {
+          "photoId": 6989,
+          "carId": "ca999aba-c9b8-4362-a535-bdf133f69c3b",
+          "registryNo": "RE-1982-1190",
+          "url": "/images/platesmania/pm-6989.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "746ef4dae6943b215081252845bb0470",
+      "photos": [
+        {
+          "photoId": 4583,
+          "carId": "12020fed-8840-4544-84ac-ae273a11eeeb",
+          "registryNo": "RE-1978-146",
+          "url": "/images/platesmania/pm-4583.jpg"
+        },
+        {
+          "photoId": 7353,
+          "carId": "d75e1627-0537-431c-9fdf-a71ad78539d8",
+          "registryNo": "RE-1977-694",
+          "url": "/images/platesmania/pm-7353.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "52cc937f67afff6f497d719d745163e4",
+      "photos": [
+        {
+          "photoId": 4610,
+          "carId": "86aed199-05f8-4f62-9fc0-2fc21ab23d30",
+          "registryNo": "RE-1977-335",
+          "url": "/images/platesmania/pm-4610.jpg"
+        },
+        {
+          "photoId": 7105,
+          "carId": "cbca97be-4601-4371-8b99-92bc69b6969d",
+          "registryNo": "RE-1977-555",
+          "url": "/images/platesmania/pm-7105.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "6687ca2c5ec4bb038c3046793b8bdf33",
+      "photos": [
+        {
+          "photoId": 4952,
+          "carId": "03b93574-eee7-43ac-bb8a-7c55a3902d05",
+          "registryNo": "RE-1984-252",
+          "url": "/images/platesmania/pm-4952.jpg"
+        },
+        {
+          "photoId": 7460,
+          "carId": "903bffbe-e359-4027-a85f-51cde3252038",
+          "registryNo": "RE-1977-750",
+          "url": "/images/platesmania/pm-7460.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "aa6c4c1b24d5a0336a01f34b5b2197ba",
+      "photos": [
+        {
+          "photoId": 5171,
+          "carId": "bd673f21-b0f6-4481-8e5b-66b05db8228b",
+          "registryNo": "RE-1982-1065",
+          "url": "/images/autoria/40081775-5.jpg"
+        },
+        {
+          "photoId": 5299,
+          "carId": "6a9dccc6-d18b-4224-bbb2-7339494b11bb",
+          "registryNo": "RE-1982-1066",
+          "url": "/images/autoria/39200652-1.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "5e39ec511ae03de80b9011878697973e",
+      "photos": [
+        {
+          "photoId": 5172,
+          "carId": "bbec624d-6c30-43f0-b247-0742f7d58ec6",
+          "registryNo": "RE-1979-121",
+          "url": "/images/autoria/40077709-0.jpg"
+        },
+        {
+          "photoId": 5248,
+          "carId": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+          "registryNo": "RE-1978-109",
+          "url": "/images/autoria/35256952-4.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "1dc7a40055251cabd4ef8202164909aa",
+      "photos": [
+        {
+          "photoId": 5184,
+          "carId": "001be269-3904-49f5-9e7a-e78d05510b6a",
+          "registryNo": "RE-1986-194",
+          "url": "/images/autoria/39218941-0.jpg"
+        },
+        {
+          "photoId": 5276,
+          "carId": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+          "registryNo": "RE-1985-177",
+          "url": "/images/autoria/36373783-2.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "143da788c33a15cfff29f382f58f1d14",
+      "photos": [
+        {
+          "photoId": 5247,
+          "carId": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+          "registryNo": "RE-1978-109",
+          "url": "/images/autoria/35256952-3.jpg"
+        },
+        {
+          "photoId": 5256,
+          "carId": "4a17f551-3f72-4eae-9e36-9aaaa0e26f59",
+          "registryNo": "RE-1978-110",
+          "url": "/images/autoria/37930160-0.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "cf744af952c35f1153d2c5d46d93b7e9",
+      "photos": [
+        {
+          "photoId": 5277,
+          "carId": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+          "registryNo": "RE-1985-177",
+          "url": "/images/autoria/36373783-3.jpg"
+        },
+        {
+          "photoId": 5322,
+          "carId": "984cfedd-e8e6-4c81-a385-c919c7eada6d",
+          "registryNo": "RE-1984-161",
+          "url": "/images/autoria/36462140-0.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "a1f258d9c45fedd4d0e255ab8be0086f",
+      "photos": [
+        {
+          "photoId": 5278,
+          "carId": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+          "registryNo": "RE-1985-177",
+          "url": "/images/autoria/36373783-4.jpg"
+        },
+        {
+          "photoId": 5329,
+          "carId": "3e8604e2-6e14-4e05-b080-b5d1943408d7",
+          "registryNo": "RE-1984-162",
+          "url": "/images/autoria/39000884-1.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "31bf1c460f3da65f7a313604db0b728c",
+      "photos": [
+        {
+          "photoId": 5279,
+          "carId": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+          "registryNo": "RE-1985-177",
+          "url": "/images/autoria/36373783-5.jpg"
+        },
+        {
+          "photoId": 5310,
+          "carId": "bd8d23be-0ba2-43bc-b08d-4e7d246a3e09",
+          "registryNo": "RE-1985-171",
+          "url": "/images/autoria/37079059-0.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "43b372b266a76fc095e814c92cd66a4b",
+      "photos": [
+        {
+          "photoId": 5305,
+          "carId": "e704ea90-6488-4362-a59e-6a3a38f1cf1d",
+          "registryNo": "RE-1982-1067",
+          "url": "/images/autoria/39910748-1.jpg"
+        },
+        {
+          "photoId": 5393,
+          "carId": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+          "registryNo": "RE-1978-109",
+          "url": "/images/autoria/34634469-5.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "5c364728509fb5fcc440acbf29aa1db9",
+      "photos": [
+        {
+          "photoId": 6886,
+          "carId": "f486c532-0216-48ba-ae8d-c082845fc8e8",
+          "registryNo": "RE-1982-1133",
+          "url": "/images/platesmania/pm-6886.jpg"
+        },
+        {
+          "photoId": 6946,
+          "carId": "a7ed0354-ab12-4578-9549-8b9e0e15ab09",
+          "registryNo": "RE-1982-1162",
+          "url": "/images/platesmania/pm-6946.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "bf7c9fd59ebd3c60492ca4e33fc57c6a",
+      "photos": [
+        {
+          "photoId": 6912,
+          "carId": "19d6cf18-23df-4bae-b067-b2718e8272fb",
+          "registryNo": "RE-1982-1143",
+          "url": "/images/platesmania/pm-6912.jpg"
+        },
+        {
+          "photoId": 7150,
+          "carId": "7b5a7a9b-a6b4-4b7c-a6df-1185361a4783",
+          "registryNo": "RE-1977-579",
+          "url": "/images/platesmania/pm-7150.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "fc06906e42a9f5d78c763bf947b272b0",
+      "photos": [
+        {
+          "photoId": 6924,
+          "carId": "025543b9-060c-4976-896c-c724a99fc8b8",
+          "registryNo": "RE-1982-1149",
+          "url": "/images/platesmania/pm-6924.jpg"
+        },
+        {
+          "photoId": 49098,
+          "carId": "618c8f53-a7b3-4677-a9c2-d7b915b34d9c",
+          "registryNo": "RE-1979-371",
+          "url": "/images/platesmania/pm-3847.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "e10149d0d0c286ae227061fa926aa0ef",
+      "photos": [
+        {
+          "photoId": 6926,
+          "carId": "985efdbe-5906-4698-827f-048dd8c25e3e",
+          "registryNo": "RE-1982-1342",
+          "url": "/images/platesmania/pm-6926.jpg"
+        },
+        {
+          "photoId": 7793,
+          "carId": "71a9fc0f-6820-4b60-99e4-049e8e2c8f96",
+          "registryNo": "RE-1982-974",
+          "url": "/images/platesmania/pm-71a9fc0f.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "96bbfdca9f3242d75081cde38f95fa66",
+      "photos": [
+        {
+          "photoId": 6939,
+          "carId": "7be01026-7970-4f79-b847-de78d044b1ec",
+          "registryNo": "RE-1982-1158",
+          "url": "/images/platesmania/pm-6939.jpg"
+        },
+        {
+          "photoId": 7766,
+          "carId": "c0791897-2c20-451a-b470-ee7ebb19c78a",
+          "registryNo": "RE-1982-949",
+          "url": "/images/platesmania/pm-c0791897.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "e84c724bdca2d3c05f887420080a37d7",
+      "photos": [
+        {
+          "photoId": 6976,
+          "carId": "6592bc79-dab9-430b-bc2c-b1724daf2f3b",
+          "registryNo": "RE-1982-1183",
+          "url": "/images/platesmania/pm-6976.jpg"
+        },
+        {
+          "photoId": 7322,
+          "carId": "726f4373-fc1c-4e99-85b3-99b662374988",
+          "registryNo": "RE-1977-675",
+          "url": "/images/platesmania/pm-7322.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "762de271238c1ca2d734562e18ed4a51",
+      "photos": [
+        {
+          "photoId": 7083,
+          "carId": "069d899f-1b79-44e7-9699-ea16341344f8",
+          "registryNo": "RE-1977-545",
+          "url": "/images/platesmania/pm-7083.jpg"
+        },
+        {
+          "photoId": 7564,
+          "carId": "fc317091-b157-4848-b52a-39dac2efd7b9",
+          "registryNo": "RE-1977-229",
+          "url": "/images/platesmania/pm-fc317091.jpg"
+        },
+        {
+          "photoId": 7757,
+          "carId": "67bfdade-fdbd-47dc-aafc-4fe9fc7c7323",
+          "registryNo": "RE-1982-940",
+          "url": "/images/platesmania/pm-67bfdade.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "a4c58af1354f6ec076f8bb9d5a9697eb",
+      "photos": [
+        {
+          "photoId": 7146,
+          "carId": "a91d0ed2-3765-4aa7-b807-9da7bef0b7e1",
+          "registryNo": "RE-1977-578",
+          "url": "/images/platesmania/pm-7146.jpg"
+        },
+        {
+          "photoId": 7151,
+          "carId": "c932ae7f-9d0b-4c31-a89b-ab7106b87142",
+          "registryNo": "RE-1978-139",
+          "url": "/images/platesmania/pm-7151.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "2988d0d92f22a0c58abe9951b1ab3ad6",
+      "photos": [
+        {
+          "photoId": 7244,
+          "carId": "c6a41eb7-3010-495b-8bb5-4220d272bc84",
+          "registryNo": "RE-1977-626",
+          "url": "/images/platesmania/pm-7244.jpg"
+        },
+        {
+          "photoId": 7361,
+          "carId": "e695e081-0443-484d-bd2c-a19f71989937",
+          "registryNo": "RE-1977-698",
+          "url": "/images/platesmania/pm-7361.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "173fd2297987e8bb429c288706b57fa4",
+      "photos": [
+        {
+          "photoId": 7260,
+          "carId": "65d2ed0f-79a8-4b40-aec4-aa7f1590d1aa",
+          "registryNo": "RE-1977-636",
+          "url": "/images/platesmania/pm-7260.jpg"
+        },
+        {
+          "photoId": 7749,
+          "carId": "b4919298-9524-4f9c-b2b4-b11c185ee199",
+          "registryNo": "RE-1982-931",
+          "url": "/images/platesmania/pm-b4919298.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "8d06f706c73f403056cdf8858b5d7ac6",
+      "photos": [
+        {
+          "photoId": 7845,
+          "carId": "4074bc28-c7b1-497c-a499-443ea55f0426",
+          "registryNo": "RE-1981-070",
+          "url": "/images/drive2/x-4074bc28-0.jpg"
+        },
+        {
+          "photoId": 7854,
+          "carId": "d6c81b8f-e198-41ae-b065-438169236d59",
+          "registryNo": "RE-1985-181",
+          "url": "/images/drive2/x-d6c81b8f-0.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "d41d8cd98f00b204e9800998ecf8427e",
+      "photos": [
+        {
+          "photoId": 31795,
+          "carId": "5f0e25da-b0d6-4afb-bf72-8669ecaa4544",
+          "registryNo": "RE-1986-204",
+          "url": "/images/drive2/288230376151726319-blog-4.jpg"
+        },
+        {
+          "photoId": 31946,
+          "carId": "864d03e3-a85f-4be7-9078-d8f9a994d410",
+          "registryNo": "RE-1978-124",
+          "url": "/images/drive2/288230376151988781-blog-5.jpg"
+        },
+        {
+          "photoId": 31971,
+          "carId": "156ade05-a046-4cc1-8d69-39a43d3c34bb",
+          "registryNo": "RE-1986-242",
+          "url": "/images/drive2/288230376152029114-blog-4.jpg"
+        },
+        {
+          "photoId": 32768,
+          "carId": "c921aa75-305c-4fcb-b784-143594d518f3",
+          "registryNo": "RE-1984-382",
+          "url": "/images/drive2/4035225266124032413-blog-0.jpg"
+        },
+        {
+          "photoId": 32796,
+          "carId": "931a9bca-f58b-4c09-9f2a-6b01f0378ae0",
+          "registryNo": "RE-1984-383",
+          "url": "/images/drive2/4053239664633491113-blog-2.jpg"
+        }
+      ]
+    },
+    {
+      "md5": "1b5739cb2dc6ea9604aed32914a2a4b7",
+      "photos": [
+        {
+          "photoId": 35256,
+          "carId": "f61654ef-5973-4fcd-85a5-a9e31451110b",
+          "registryNo": "RE-1979-233",
+          "url": "/images/remote/35256.webp"
+        },
+        {
+          "photoId": 41878,
+          "carId": "69456b03-1e4e-4b0d-92ce-b25275d1dfa9",
+          "registryNo": "RE-1985-393",
+          "url": "/images/remote/41878.webp"
+        }
+      ]
+    },
+    {
+      "md5": "5432de1d69ec8ff03e3317b5cee96ae9",
+      "photos": [
+        {
+          "photoId": 39276,
+          "carId": "469bc452-3a5c-424d-9f19-c3a7ef131882",
+          "registryNo": "RE-1983-348",
+          "url": "/images/remote/39276.webp"
+        },
+        {
+          "photoId": 48917,
+          "carId": "fb74149b-62ac-45d6-ae4b-b93ca8ae9a89",
+          "registryNo": "RE-1986-464",
+          "url": "/images/remote/48917.webp"
+        }
+      ]
+    }
+  ],
+  "crossDisputed": 140,
+  "finishedAt": "2026-12-29T10:35:03.197Z"
+}

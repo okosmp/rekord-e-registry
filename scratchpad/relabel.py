@@ -1,0 +1,1143 @@
+#!/usr/bin/env python3
+"""Переобучение и распознавание свойств машин по всей базе.
+
+Правила:
+  * ручные метки (color_source/body_source/series_source/plate_source =
+    manual|human, photos.attr_source='human', photo_labels keep/junk) —
+    НИКОГДА не перезаписываются;
+  * ручные метки — эталон при обучении (вес 5-10), остальные источники — с
+    меньшим весом;
+  * пишем в БД только уверенные предсказания; неуверенные попадают в отчёты
+    для страниц проверки (recolor-report.json, body-report.json,
+    series-report.json, photo-attr-report.json, junk-scores.jsonl).
+
+Команды:
+  python3 scratchpad/relabel.py photoattr [--recognize-only]
+  python3 scratchpad/relabel.py color     [--recognize-only]
+  python3 scratchpad/relabel.py body      [--recognize-only]
+  python3 scratchpad/relabel.py series    [--recognize-only]
+  python3 scratchpad/relabel.py junk      [--recognize-only]
+  python3 scratchpad/relabel.py all
+Каждая команда пишет ход работы в data/relabel-<cmd>.log.
+"""
+import os, sys, json, time, sqlite3, hashlib, urllib.request, random, math
+# Ограничиваем потоки, чтобы тяжёлые прогоны не съедали память облака.
+for _k in ('OMP_NUM_THREADS', 'MKL_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'NUMEXPR_NUM_THREADS'):
+    os.environ.setdefault(_k, '2')
+from collections import defaultdict, Counter
+import numpy as np
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'scratchpad'))
+DATA = os.path.join(ROOT, 'data')
+DB = os.path.join(DATA, 'rekord.db')
+RES = '/tmp/rekord-resnet.npz'
+IMGCACHE = '/tmp/rekord-imgs'
+COLOR_CACHE = '/tmp/color-feats.npz'
+HUMAN_SRC = ('manual', 'human')
+TRUSTED_PLATE = ('manual', 'human', 'platesmania')
+
+ANGLE_LABELS = ['front', 'front34', 'side', 'rear34', 'rear', 'top', 'detail', 'interior', 'trunk', 'multi', 'engine']
+TYPE_LABELS = ['exterior', 'interior', 'engine', 'part', 'document', 'repair', 'plate', 'wheel']
+EXTERIOR_ANGLES = ('front', 'front34', 'side', 'rear34', 'rear', 'top', 'multi', 'trunk')
+
+
+def log(cmd, msg):
+    line = f'[{time.strftime("%H:%M:%S")}] {msg}'
+    print(line, flush=True)
+    try:
+        with open(os.path.join(DATA, f'relabel-{cmd}.log'), 'a', encoding='utf-8') as f:
+            f.write(line + '\n')
+    except Exception:
+        pass
+    try:
+        with open(os.path.join(DATA, f'relabel-{cmd}.status.json'), 'w', encoding='utf-8') as f:
+            json.dump({'cmd': cmd, 'message': msg, 'at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}, f, ensure_ascii=False)
+    except Exception:
+        pass
+
+
+def ts():
+    return time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
+
+
+def norm_color(c):
+    c = (c or '').strip().lower()
+    alias = {'желтый': 'жёлтый', 'вишневый': 'красный', 'вишнёвый': 'красный', 'антрацит': 'чёрный',
+             'темно-синий': 'синий', 'тёмно-синий': 'синий', 'серебро': 'серебристый', 'золотой': 'золотой',
+             'черный': 'чёрный', 'зеленый': 'зелёный', 'тёмно-зелёный': 'зелёный', 'темно-зеленый': 'зелёный',
+             'тёмно-серый': 'серый', 'темно-серый': 'серый', 'светло-серый': 'серый', 'серо-зелёный': 'серый',
+             'стальной': 'серебристый', 'тёмно-красный': 'красный', 'темно-красный': 'красный',
+             'бежевый металлик': 'бежевый', 'серебристый металлик': 'серебристый'}
+    return alias.get(c, c)
+
+
+def cache_path(url):
+    return os.path.join(IMGCACHE, hashlib.md5(url.encode()).hexdigest() + '.jpg')
+
+
+def image_path(url, allow_download=True):
+    if url.startswith('/images/'):
+        p = os.path.join(ROOT, 'public', url.lstrip('/'))
+        if os.path.exists(p) and os.path.getsize(p) > 0:
+            return p
+        return None
+    p = cache_path(url)
+    if os.path.exists(p) and os.path.getsize(p) > 0:
+        return p
+    if not allow_download:
+        return None
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            data = r.read()
+        if data and len(data) > 500:
+            os.makedirs(IMGCACHE, exist_ok=True)
+            with open(p, 'wb') as f:
+                f.write(data)
+            return p
+    except Exception:
+        return None
+    return None
+
+
+def load_npz_dict(path, key_url='urls', key_emb='E'):
+    if not os.path.exists(path):
+        return {}
+    d = np.load(path, allow_pickle=False)
+    urls = [str(u) for u in d[key_url].tolist()]
+    E = d[key_emb]
+    return {u: E[i] for i, u in enumerate(urls)}
+
+
+def load_resnet():
+    return load_npz_dict(RES)
+
+
+def load_clip():
+    return load_npz_dict(os.path.join(DATA, 'junk-emb.npz'))
+
+
+def norm_rows(M):
+    M = np.asarray(M, dtype=np.float32)
+    return M / (np.linalg.norm(M, axis=-1, keepdims=True) + 1e-9)
+
+
+def photo_rows(con, where=''):
+    return [dict(r) for r in con.execute(
+        'SELECT p.id, p.car_id, p.url, p.angle, p.angle_conf, p.photo_type, p.photo_type_conf, '
+        'p.attr_source, p.disputed, p.disputed_reason, p.disputed_at, p.position, c.registry_no, c.body, c.body_source, c.series, '
+        'c.series_source, c.year, c.year_confidence, c.color_simple, c.color_source, c.plate, '
+        'c.plate_source, c.source, c.country, c.notes, c.doors '
+        'FROM photos p JOIN cars c ON c.id = p.car_id ' + (where or '') + ' AND COALESCE(p.hidden,0)=0 ORDER BY p.car_id, p.position, p.id')]
+
+
+def clip_unit(v):
+    """L2-нормированный CLIP-эмбеддинг (float32)."""
+    v = np.asarray(v, np.float32)
+    n = float(np.linalg.norm(v))
+    return v / n if n > 1e-9 else v
+
+
+def load_text():
+    """Текстовые подсказки CLIP из data/clip-text.npz (см. clip_text.py)."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'scratchpad'))
+        import clip_text
+        return clip_text.load()
+    except Exception:
+        return {}
+
+
+def zs_for(vn, T, tcls, order):
+    """Вектор сходства фото с текстами классов в порядке order."""
+    idx = [tcls.index(c) for c in order if c in tcls]
+    return (vn @ T[idx].T).astype(np.float32)
+
+
+def aux_body(r):
+    """Помощь серии и года для кузова: E2, год, низкая уверенность года."""
+    yr = float(r.get('year') or 1980)
+    return np.array([1.0 if r.get('series') == 'E2' else 0.0,
+                     (yr - 1980.0) / 5.0,
+                     1.0 if (r.get('year_confidence') or 'high') == 'low' else 0.0], np.float32)
+
+
+def aux_series(r):
+    """Помощь года и кузова для серии: год, уверенность, тип кузова."""
+    yr = float(r.get('year') or 1980)
+    body = str(r.get('body') or '')
+    return np.array([(yr - 1980.0) / 5.0,
+                     1.0 if (r.get('year_confidence') or 'high') == 'low' else 0.0,
+                     1.0 if body == 'sedan2' else 0.0,
+                     1.0 if body.startswith('caravan') else 0.0,
+                     1.0 if (r.get('body_source') in HUMAN_SRC) else 0.0], np.float32)
+
+
+def car_level_eval(blocks, y, g, w, classes, folds=5, balance=0.2, l2=0.05, epochs=400):
+    """Проверка по машинам: усредняем вероятности фото одной машины."""
+    ids = sorted(set(g.tolist()))
+    random.Random(42).shuffle(ids)
+    fold = {c: i % folds for i, c in enumerate(ids)}
+    fid = np.array([fold[c] for c in g])
+    agg = defaultdict(list)
+    for f in range(folds):
+        tr = fid != f; te = ~tr
+        if te.sum() == 0 or tr.sum() == 0:
+            continue
+        Z, mu, sd = prep_blocks(blocks, tr)
+        W, b = softmax_fit(Z[tr], y[tr], classes, w=w[tr], balance=balance, l2=l2, epochs=epochs)
+        p = proba(W, b, 0.0, 1.0, Z[te])
+        for gi, pr in zip(g[te], p):
+            agg[gi].append(pr)
+    car_y = {}
+    car_h = set()
+    for yy, gg, ww in zip(y, g, w):
+        car_y.setdefault(gg, yy)
+        if ww >= 3.0:
+            car_h.add(gg)
+    ok = n = hok = hn = 0
+    for gi, ps in agg.items():
+        pr = np.mean(ps, axis=0)
+        pred = classes[int(pr.argmax())]
+        ok += int(pred == car_y[gi]); n += 1
+        if gi in car_h:
+            hok += int(pred == car_y[gi]); hn += 1
+    return {'cars': n, 'acc': round(ok / max(n, 1), 4),
+            'human_cars': hn, 'human_acc': round(hok / max(hn, 1), 4)}
+
+
+def weight_sources(src, table):
+    """Вес метки: ручная — 5, доверенный источник — 0.8, остальное — 0.3."""
+    return table.get(src, 0.3)
+
+
+def softmax_fit(X, y, classes, w=None, epochs=400, lr=0.5, l2=0.05, balance=0.5, seed=0):
+    """Softmax-регрессия (numpy) с весами примеров и балансом классов."""
+    rng = np.random.default_rng(seed)
+    y = np.asarray(y)
+    n, d = X.shape
+    k = len(classes)
+    idx = {c: i for i, c in enumerate(classes)}
+    Y = np.zeros((n, k), np.float32)
+    for i, t in enumerate(y):
+        Y[i, idx[t]] = 1
+    w = np.ones(n, np.float32) if w is None else np.asarray(w, np.float32).copy()
+    w = w / w.sum() * n
+    cnt = np.array([(y == c).sum() for c in classes], np.float32)
+    cw = (1.0 / np.maximum(cnt, 1)) ** balance
+    cw /= cw.mean()
+    for i, t in enumerate(y):
+        w[i] *= cw[idx[t]]
+    W = np.zeros((d, k), np.float32)
+    b = np.zeros(k, np.float32)
+    for _ in range(epochs):
+        z = X @ W + b
+        z -= z.max(1, keepdims=True)
+        p = np.exp(z); p /= p.sum(1, keepdims=True)
+        W -= lr * (X.T @ ((p - Y) * w[:, None]) / n + l2 * W)
+        b -= lr * ((p - Y) * w[:, None]).mean(0)
+    return W, b
+
+
+def proba(W, b, mu, sd, X):
+    Z = (np.asarray(X, np.float32) - mu) / sd
+    z = Z @ W + b
+    z -= z.max(1, keepdims=True)
+    p = np.exp(z); p /= p.sum(1, keepdims=True)
+    return p
+
+
+def prep_blocks(blocks, tr=None):
+    """Стандартизует каждый блок признаков отдельно. tr — маска обучения.
+    Возвращает (Z, mu, sd); mu/sd склеены по блокам, чтобы потом применять
+    ту же стандартизацию к склеенным сырым признакам."""
+    Zs, mus, sds = [], [], []
+    for Xb in blocks:
+        part = Xb if tr is None else Xb[tr]
+        mu = part.mean(0); sd = part.std(0) + 1e-6
+        Zs.append((Xb - mu) / sd)
+        mus.append(mu); sds.append(sd)
+    return np.concatenate(Zs, 1), np.concatenate(mus), np.concatenate(sds)
+
+
+def fit_blocks(blocks, y, classes, w, balance=0.5, l2=0.05, epochs=250):
+    Z, mu, sd = prep_blocks(blocks)
+    W, b = softmax_fit(Z, y, classes, w=w, balance=balance, epochs=epochs, l2=l2)
+    return W, b, mu, sd, Z
+
+
+def eval_group(X, y, g, w, classes, folds=5, balance=0.5, l2=0.05, epochs=250):
+    """Проверка по машинам (5 фолдов). X — матрица или список блоков признаков."""
+    blocks = X if isinstance(X, (list, tuple)) else [X]
+    ids = sorted(set(g.tolist()))
+    random.Random(42).shuffle(ids)
+    fold = {c: i % folds for i, c in enumerate(ids)}
+    fid = np.array([fold[c] for c in g])
+    ok = n = 0
+    hok = hn = 0
+    for f in range(folds):
+        tr = fid != f
+        te = ~tr
+        if te.sum() == 0 or tr.sum() == 0:
+            continue
+        Z, mu, sd = prep_blocks(blocks, tr)
+        W, b = softmax_fit(Z[tr], y[tr], classes, w=w[tr], balance=balance, epochs=epochs, l2=l2)
+        p = proba(W, b, 0.0, 1.0, Z[te])
+        for t, pred, wk, row in zip(y[te], [classes[i] for i in p.argmax(1)], w[te], p):
+            ok += int(t == pred); n += 1
+            if wk >= 3.0:
+                hok += int(t == pred); hn += 1
+    return {'n': n, 'acc': round(ok / max(n, 1), 4), 'human_n': hn, 'human_acc': round(hok / max(hn, 1), 4)}
+
+
+# ============================================================================
+# 1. РАКУРС И ТИП ФОТО
+# ============================================================================
+def cmd_photoattr(recognize_only=False):
+    cmd = 'photoattr'
+    log(cmd, 'Старт: ракурс и тип фото (CLIP + текстовые подсказки, numpy)')
+    con = sqlite3.connect(DB); con.row_factory = sqlite3.Row
+    rows = photo_rows(con)
+    clip = load_clip()
+    zt = load_text()
+    ang_T = zt.get('angle_T'); ang_cls = [str(x) for x in zt.get('angle_classes', [])] if ang_T is not None else None
+    typ_T = zt.get('type_T'); typ_cls = [str(x) for x in zt.get('type_classes', [])] if typ_T is not None else None
+    log(cmd, f'фото={len(rows)}, CLIP-эмбеддингов={sum(1 for v in clip.values() if np.any(v))}, '
+             f'текстовые подсказки={"да" if zt else "нет"}')
+
+    # выборка: ручные метки — золото (вес 10), ответы zero-shot — псевдо-метки (вес 1)
+    # признаки: CLIP (512) + подсказка своей головы + подсказка соседней головы
+    data = {'angle': [], 'type': []}
+    hum_meta = []
+    for r in rows:
+        v = clip.get(r['url'])
+        if v is None or not np.any(v):
+            continue
+        vn = clip_unit(v)
+        human = r['attr_source'] == 'human'
+        if not human and (r['attr_source'] or '') != 'clip-zeroshot':
+            continue
+        if human:
+            hum_meta.append(r)
+        wt = 10.0 if human else 1.0
+        sa = (vn @ ang_T.T) if ang_T is not None else None
+        st = (vn @ typ_T.T) if typ_T is not None else None
+        if r['angle'] in ANGLE_LABELS:
+            data['angle'].append((vn, sa, st, r['angle'], r['car_id'], wt))
+        if r['photo_type'] in TYPE_LABELS:
+            data['type'].append((vn, st, sa, r['photo_type'], r['car_id'], wt))
+
+    model_path = os.path.join(DATA, 'photo-attr-model.npz')
+    eval_res = {}
+    models = {}
+    if not recognize_only:
+        for name, d, classes in (('angle', data['angle'], ANGLE_LABELS), ('type', data['type'], TYPE_LABELS)):
+            V = np.stack([x[0] for x in d])
+            blocks = [V] + [np.stack([x[1] for x in d])] + [np.stack([x[2] for x in d])]
+            y_ = np.array([x[3] for x in d], dtype=object)
+            g_ = np.array([x[4] for x in d])
+            w_ = np.array([x[5] for x in d], np.float32)
+            ev = eval_group(blocks, y_, g_, w_, classes, folds=5, balance=0.3, l2=0.02, epochs=300)
+            eval_res[name] = ev
+            log(cmd, f'{name}: {ev}')
+            W, b, mu, sd, _ = fit_blocks(blocks, y_, classes, w_, balance=0.3, l2=0.02, epochs=300)
+            models[name] = {'W': W, 'b': b, 'mu': mu, 'sd': sd, 'classes': np.array(classes, dtype=object)}
+        np.savez(model_path,
+                 angle_W=models['angle']['W'], angle_b=models['angle']['b'],
+                 angle_mu=models['angle']['mu'], angle_sd=models['angle']['sd'],
+                 angle_classes=models['angle']['classes'],
+                 type_W=models['type']['W'], type_b=models['type']['b'],
+                 type_mu=models['type']['mu'], type_sd=models['type']['sd'],
+                 type_classes=models['type']['classes'])
+    else:
+        if not os.path.exists(model_path):
+            log(cmd, 'Нет обученной модели — сначала запустите без --recognize-only')
+            return
+        d = np.load(model_path, allow_pickle=True)
+        for name in ('angle', 'type'):
+            models[name] = {'W': d[f'{name}_W'], 'b': d[f'{name}_b'], 'mu': d[f'{name}_mu'],
+                            'sd': d[f'{name}_sd'], 'classes': d[f'{name}_classes']}
+
+    # kNN по ручным меткам (косинус CLIP)
+    hum = []
+    for r in hum_meta:
+        v = clip.get(r['url'])
+        if v is not None and np.any(v):
+            hum.append((r, clip_unit(v)))
+    hum_mat = np.stack([v for _, v in hum]) if hum else np.zeros((0, 512), np.float32)
+    best_thr = 0.90
+    knn_eval = None
+    if len(hum) >= 5:
+        cands = [0.85, 0.90, 0.92, 0.94, 0.96]
+        best = (-1, best_thr, None)
+        for thr in cands:
+            oka = na = okt = nt = 0
+            for i, (r, v) in enumerate(hum):
+                sims = hum_mat @ v; sims[i] = -1
+                top = [j for j in np.argsort(-sims)[:5] if sims[j] >= thr]
+                if len(top) < 2:
+                    continue
+                if r['angle'] in ANGLE_LABELS:
+                    pred = Counter(hum[j][0]['angle'] for j in top if hum[j][0]['angle'] in ANGLE_LABELS).most_common(1)
+                    if pred:
+                        na += 1; oka += int(pred[0][0] == r['angle'])
+                if r['photo_type'] in TYPE_LABELS:
+                    pred = Counter(hum[j][0]['photo_type'] for j in top if hum[j][0]['photo_type'] in TYPE_LABELS).most_common(1)
+                    if pred:
+                        nt += 1; okt += int(pred[0][0] == r['photo_type'])
+            acc = (oka + okt) / max(na + nt, 1)
+            if acc > best[0]:
+                best = (acc, thr, {'angle': {'n': na, 'acc': round(oka / max(na, 1), 3)},
+                                   'type': {'n': nt, 'acc': round(okt / max(nt, 1), 3)}})
+        best_thr = best[1]; knn_eval = {'threshold': best_thr, **best[2]}
+
+    updated = 0
+    angle_counts = Counter(); type_counts = Counter(); weak = []
+    for r in rows:
+        if r['attr_source'] == 'human':
+            continue
+        v = clip.get(r['url'])
+        if v is None or not np.any(v):
+            continue
+        vn = clip_unit(v)
+        sa = (vn @ ang_T.T) if ang_T is not None else None
+        st = (vn @ typ_T.T) if typ_T is not None else None
+        qa = [vn[None, :]] + ([sa[None, :]] if sa is not None else []) + ([st[None, :]] if st is not None else [])
+        qt = [vn[None, :]] + ([st[None, :]] if st is not None else []) + ([sa[None, :]] if sa is not None else [])
+        ma, mt = models['angle'], models['type']
+        pa_ = proba(ma['W'], ma['b'], ma['mu'], ma['sd'], np.concatenate(qa, 1))[0]
+        pt_ = proba(mt['W'], mt['b'], mt['mu'], mt['sd'], np.concatenate(qt, 1))[0]
+        ka = int(pa_.argmax()); kt = int(pt_.argmax())
+        a = str(ma['classes'][ka]); ac = float(pa_[ka])
+        t = str(mt['classes'][kt]); tc = float(pt_[kt])
+        if len(hum_mat):
+            sims = hum_mat @ vn
+            top = [j for j in np.argsort(-sims)[:5] if sims[j] >= best_thr]
+            if len(top) >= 2:
+                ca = Counter(hum[j][0]['angle'] for j in top if hum[j][0]['angle'] in ANGLE_LABELS).most_common(1)
+                ct = Counter(hum[j][0]['photo_type'] for j in top if hum[j][0]['photo_type'] in TYPE_LABELS).most_common(1)
+                if ca and ca[0][0] != a:
+                    a = ca[0][0]; ac = max(ac, float(np.mean([sims[j] for j in top])))
+                if ct and ct[0][0] != t:
+                    t = ct[0][0]; tc = max(tc, float(np.mean([sims[j] for j in top])))
+        con.execute("UPDATE photos SET angle=?, angle_conf=?, photo_type=?, photo_type_conf=?, attr_source='clip-zeroshot' "
+                    "WHERE id=? AND COALESCE(attr_source,'') != 'human'",
+                    (a, round(ac, 4), t, round(tc, 4), r['id']))
+        updated += 1
+        angle_counts[a] += 1; type_counts[t] += 1
+        if min(ac, tc) < 0.5:
+            weak.append({'photoId': r['id'], 'registryNo': r['registry_no'], 'url': r['url'],
+                         'angle': a, 'angleConf': round(ac, 3), 'photoType': t, 'photoTypeConf': round(tc, 3)})
+    con.commit(); con.close()
+    weak.sort(key=lambda x: min(x['angleConf'], x['photoTypeConf']))
+    report = {
+        'generatedAt': ts(), 'model': 'CLIP ViT-B/32 + текстовые подсказки CLIP + softmax (numpy) на ручных метках (вес 10) и zero-shot (вес 1)',
+        'total': len(rows), 'updated': updated,
+        'humanSkipped': sum(1 for r in rows if r['attr_source'] == 'human'),
+        'evalGrouped': eval_res, 'knnEval': knn_eval,
+        'angle_counts': dict(angle_counts.most_common()), 'type_counts': dict(type_counts.most_common()),
+        'weakCount': len(weak), 'weak': weak[:1000],
+    }
+    with open(os.path.join(DATA, 'photo-attr-report.json'), 'w', encoding='utf-8') as f:
+        json.dump(report, f, ensure_ascii=False, indent=1)
+    log(cmd, f'Готово: обновлено {updated}, слабых {len(weak)}, проверка {eval_res}, kNN {knn_eval}')
+
+# ============================================================================
+# 2. ЦВЕТ
+# ============================================================================
+def _color_feat_one(path):
+    import cv2
+    sys.path.insert(0, os.path.join(ROOT, 'scratchpad'))
+    import colorlab as C
+    cv2.setNumThreads(1)
+    try:
+        return C.featurize(path)
+    except Exception:
+        return None
+
+
+def cmd_color(recognize_only=False):
+    cmd = 'color'
+    log(cmd, 'Старт: цвет')
+    import colorlab as C
+    from concurrent.futures import ProcessPoolExecutor, as_completed
+    con = sqlite3.connect(DB)
+    con.row_factory = sqlite3.Row
+    rows = photo_rows(con)
+    log(cmd, f'фото={len(rows)}')
+    # кэш признаков
+    cache = load_npz_dict(COLOR_CACHE)
+    clip_res = load_clip()
+    zt = load_text()
+    ct = zt.get('color_T')
+    ct_cls = [str(x) for x in zt.get('color_classes', [])] if ct is not None else []
+    if ct is None:
+        log(cmd, 'ВНИМАНИЕ: текстовые подсказки CLIP недоступны — работаем без них')
+    # отбираем фото: не спорные, внешние ракурсы, до 3 на машину
+    by_car = defaultdict(list)
+    for r in rows:
+        if r['disputed']:
+            continue
+        if r['angle'] in ('interior', 'detail', 'engine', 'plate'):
+            continue
+        by_car[r['car_id']].append(r)
+    picked = []
+    for cid, ps in by_car.items():
+        ps.sort(key=lambda p: (0 if p['angle'] in EXTERIOR_ANGLES else 1, p['position'] or 0, p['id']))
+        picked.extend(ps[:3])
+    todo = []
+    for r in picked:
+        if r['url'] in cache:
+            continue
+        p = image_path(r['url'], allow_download=True)
+        if p:
+            todo.append((r['url'], p))
+    log(cmd, f'нужно признаков: {len(todo)} (в кэше {len(cache)})')
+    if todo:
+        t0 = time.time()
+        done = 0
+        workers = min(2, os.cpu_count() or 1)
+        with ProcessPoolExecutor(max_workers=workers) as ex:
+            futs = {ex.submit(_color_feat_one, p): u for u, p in todo}
+            for f in as_completed(futs):
+                u = futs[f]
+                try:
+                    v = f.result()
+                except Exception:
+                    v = None
+                if v is not None:
+                    cache[u] = np.asarray(v, np.float32)
+                done += 1
+                if done % 300 == 0:
+                    urls = list(cache.keys()); E = np.stack([cache[k] for k in urls]).astype(np.float32)
+                    tmp = COLOR_CACHE + '.tmp.npz'; np.savez(tmp, urls=np.array(urls), E=E); os.replace(tmp, COLOR_CACHE)
+                    log(cmd, f'признаки {done}/{len(todo)} {time.time()-t0:.0f}s')
+        urls = list(cache.keys()); E = np.stack([cache[k] for k in urls]).astype(np.float32)
+        tmp = COLOR_CACHE + '.tmp.npz'; np.savez(tmp, urls=np.array(urls), E=E); os.replace(tmp, COLOR_CACHE)
+
+    # датасет: метка машины на каждое фото (до 3)
+    class_weight = {'manual': 6.0, 'human': 6.0, 'local': 1.0, 'platesmania': 1.0,
+                    'car-color': 0.7, 'carplates': 0.7, 'ai': 0.5, 'import': 0.5}
+    Xc, Xe, Z, y, g, w = [], [], [], [], [], []
+    for r in picked:
+        col = norm_color(r['color_simple'])
+        if not col or col in ('неизвестно', 'unknown'):
+            continue
+        v = cache.get(r['url'])
+        ve = clip_res.get(r['url'])
+        if v is None or ve is None or not np.any(ve):
+            continue
+        ve = np.asarray(ve, np.float32)
+        Xc.append(v); Xe.append(ve)
+        if ct is not None:
+            Z.append(clip_unit(ve) @ ct.T)
+        y.append(col); g.append(r['car_id'])
+        w.append(class_weight.get(r['color_source'] or '', 0.5))
+    Xc = np.stack(Xc).astype(np.float32) if Xc else np.zeros((0, 22), np.float32)
+    Xe = np.stack(Xe).astype(np.float32) if Xe else np.zeros((0, 512), np.float32)
+    Z = np.stack(Z).astype(np.float32) if Z else np.zeros((len(y), 0), np.float32)
+    y = np.array(y); g = np.array(g); w = np.array(w, np.float32)
+    cnt = Counter(y.tolist())
+    classes = sorted([c for c, k in cnt.items() if k >= 3])
+    mask = np.array([c in classes for c in y]) if len(y) else np.array([], bool)
+    Xc, Xe, Z, y, g, w = Xc[mask], Xe[mask], Z[mask], y[mask], g[mask], w[mask]
+    log(cmd, f'датасет: {len(y)} фото, {len(set(g.tolist()))} машин, классов {len(classes)}')
+
+    blocks = [Xc, Xe] + ([Z] if Z.shape[1] else [])
+    model_path = os.path.join(ROOT, 'scratchpad/color_model.npz')
+    meta_path = os.path.join(ROOT, 'scratchpad/color_model.json')
+    eval_res = None
+    eval_car = None
+    if not recognize_only:
+        eval_res = eval_group(blocks, y, g, w, classes, folds=5, balance=0.2, l2=0.05, epochs=400)
+        eval_car = car_level_eval(blocks, y, g, w, classes, folds=5, balance=0.2, l2=0.05, epochs=400)
+        log(cmd, f'проверка по машинам: {eval_res}; на уровне машины: {eval_car}')
+        W, b, mu, sd, Zcat = fit_blocks(blocks, y, classes, w, balance=0.2, l2=0.05, epochs=400)
+        np.savez(model_path, W=W, b=b, mu=mu, sd=sd, classes=np.array(classes),
+                 Xtr=Zcat.astype(np.float32), ytr=y,
+                 text_T=(ct.astype(np.float32) if ct is not None else np.zeros((0, 512), np.float32)),
+                 text_classes=np.array(ct_cls, dtype=object), has_text=np.array([1 if ct is not None else 0]))
+        json.dump({'examples': int(len(y)), 'cars': int(len(set(g.tolist()))),
+                   'human_cars': int(len(set(g[w >= 3].tolist()))),
+                   'classes': classes, 'features': int(Xc.shape[1] + Xe.shape[1] + Z.shape[1]),
+                   'eval_grouped': eval_res, 'eval_car_level': eval_car, 'trained_at': ts(),
+                   'model': 'color22 + CLIP ViT-B/32 + текстовые подсказки CLIP (zero-shot) + softmax + kNN(cosine,7); ручные метки вес 6'},
+                  open(meta_path, 'w'), ensure_ascii=False, indent=1)
+    # предсказание по всем машинам (не ручным)
+    cars = [dict(r) for r in con.execute('SELECT id, registry_no, source, color_simple, color_source FROM cars ORDER BY registry_no')]
+    photos_by_car = defaultdict(list)
+    for r in picked:
+        photos_by_car[r['car_id']].append(r)
+    m = np.load(model_path, allow_pickle=True)
+    mdl = {'W': m['W'], 'b': m['b'], 'mu': m['mu'], 'sd': m['sd'], 'classes': m['classes']}
+    if 'Xtr' in m.files:
+        mdl['Xtr'] = m['Xtr']; mdl['ytr'] = m['ytr']
+    m_text = m['text_T'] if 'text_T' in m.files else np.zeros((0, 512), np.float32)
+    use_text = int(m['has_text'][0]) if 'has_text' in m.files else 0
+    entries = []
+    written = weak_n = no_photo = 0
+    for c in cars:
+        if c['color_source'] in HUMAN_SRC:
+            continue  # ручной цвет не трогаем и не показываем как неуверенный
+        ps = photos_by_car.get(c['id'], [])
+        feats = []
+        for p in ps:
+            vc = cache.get(p['url']); ve = clip_res.get(p['url'])
+            if vc is None or ve is None:
+                continue
+            ve = np.asarray(ve, np.float32)
+            parts = [np.asarray(vc, np.float32), ve]
+            if use_text and m_text.shape[1]:
+                parts.append(clip_unit(ve) @ m_text.T)
+            feats.append(np.concatenate(parts))
+        before = c['color_simple']
+        if not feats:
+            entries.append({'registryNo': c['registry_no'], 'before': before, 'pred': None,
+                            'conf': 0, 'photos': 0, 'status': 'no-photo'})
+            no_photo += 1
+            continue
+        probs = [C.predict_proba(mdl, f[None, :])[0][0] for f in feats]
+        prob = np.mean(probs, axis=0)
+        order = np.argsort(-prob)
+        k = int(order[0])
+        pred = str(mdl['classes'][k]); conf = float(prob[k])
+        top2 = float(prob[order[1]]) if len(order) > 1 else 0.0
+        margin = conf - top2
+        entry = {'registryNo': c['registry_no'], 'before': before, 'pred': pred,
+                 'conf': round(conf, 3), 'margin': round(margin, 3), 'photos': len(feats)}
+        if conf >= 0.50 and margin >= 0.08:
+            if pred != before:
+                cur = con.execute(
+                    "UPDATE cars SET color_simple=?, color_source='local', updated_at=? WHERE id=? "
+                    "AND COALESCE(color_source,'') NOT IN ('manual','human')", (pred, ts(), c['id']))
+                written += int(cur.rowcount or 0)
+                if cur.rowcount:
+                    con.execute("INSERT INTO changes (ts, car_id, registry_no, action, field, old_value, new_value, note) "
+                                "VALUES (?,?,?,?,?,?,?,?)",
+                                (ts(), c['id'], c['registry_no'], 'update', 'color_simple', before, pred,
+                                 f'Цвет распознан моделью (уверенность {round(conf*100)}%, фото {len(feats)})'))
+            entry['status'] = 'changed' if pred != before else 'same'
+        else:
+            entry['status'] = 'weak'
+            weak_n += 1
+        entries.append(entry)
+    con.commit()
+    con.close()
+    report = {'generatedAt': ts(), 'model': json.load(open(meta_path)),
+              'source': 'all', 'confMin': 0.50, 'dryRun': False,
+              'total': len(entries), 'changed': written,
+              'same': sum(1 for e in entries if e['status'] == 'same'),
+              'weak': weak_n, 'noPhoto': no_photo, 'entries': entries}
+    with open(os.path.join(DATA, 'recolor-report.json'), 'w', encoding='utf-8') as f:
+        json.dump(report, f, ensure_ascii=False, indent=1)
+    log(cmd, f'Готово: машин={len(entries)}, изменено={written}, слабо={weak_n}, без фото={no_photo}')
+
+# ============================================================================
+# 3. КУЗОВ
+# ============================================================================
+BODY_CLASSES = ['sedan2', 'sedan4', 'caravan5', 'caravan3']
+BODY_DOORS = {'sedan2': 2, 'sedan4': 4, 'caravan3': 3, 'caravan5': 5}
+
+
+def cmd_body(recognize_only=False):
+    cmd = 'body'
+    log(cmd, 'Старт: кузов')
+    con = sqlite3.connect(DB); con.row_factory = sqlite3.Row
+    rows = photo_rows(con)
+    res = load_clip()
+    # ResNet18-эмбеддинги (embed_v5.npz) — возвращаем связку CLIP+ResNet18,
+    # которая даёт car_acc ~0.92 (CLIP-only давал ~0.74).
+    resnet = {}
+    resnet_path = os.path.join(ROOT, 'scratchpad', 'body_dataset', 'embed_v5.npz')
+    if os.path.exists(resnet_path):
+        try:
+            _v = np.load(resnet_path, allow_pickle=True)
+            for _u, _e in zip([str(x) for x in _v['U']], _v['E']):
+                resnet[_u] = np.asarray(_e, np.float32)
+        except Exception as e:
+            log(cmd, f'Не удалось загрузить ResNet18-эмбеддинги: {e}')
+    zt = load_text()
+    bt = zt.get('body_T')
+    bcls = [str(x) for x in zt.get('body_classes', [])] if bt is not None else None
+    by_car = defaultdict(list)
+    for r in rows:
+        if r['disputed']:
+            continue
+        by_car[r['car_id']].append(r)
+    picked = {}
+    for cid, ps in by_car.items():
+        ps.sort(key=lambda p: (0 if p['angle'] in EXTERIOR_ANGLES else 1, p['position'] or 0, p['id']))
+        picked[cid] = [p for p in ps[:4] if p['url'] in res and np.any(res[p['url']]) and (not resnet or (p['url'] in resnet and np.any(resnet[p['url']]))) ]
+    X, Zb, Xr, Xaux, y, g, w = [], [], [], [], [], [], []
+    for cid, ps in picked.items():
+        if not ps:
+            continue
+        p = ps[0]
+        if p['body'] not in BODY_CLASSES:
+            continue
+        src = p['body_source'] or 'import'
+        wt = 6.0 if src in HUMAN_SRC else (0.8 if p['source'] == 'platesmania' or src == 'platesmania' else 0.3)
+        for ph in ps:
+            v = np.asarray(res[ph['url']], np.float32)
+            X.append(v)
+            if bt is not None:
+                Zb.append(zs_for(clip_unit(v), bt, bcls, BODY_CLASSES))
+            if resnet:
+                Xr.append(np.asarray(resnet[ph['url']], np.float32))
+            Xaux.append(aux_body(ph))
+            y.append(p['body']); g.append(cid); w.append(wt)
+    X = np.stack(X).astype(np.float32) if X else np.zeros((0, 512), np.float32)
+    Zb = np.stack(Zb).astype(np.float32) if Zb else np.zeros((len(y), 0), np.float32)
+    Xr = np.stack(Xr).astype(np.float32) if Xr else np.zeros((len(y), 0), np.float32)
+    Xaux = np.stack(Xaux).astype(np.float32) if Xaux else np.zeros((len(y), 3), np.float32)
+    y = np.array(y, dtype=object); g = np.array(g); w = np.array(w, np.float32)
+    log(cmd, f'датасет: {len(y)} фото, {len(set(g.tolist()))} машин, подсказки={"да" if bt is not None else "нет"}')
+    blocks = [X] + ([Zb] if Zb.shape[1] else []) + ([Xr] if (resnet and Xr.shape[1]) else []) + [Xaux]
+    model_path = os.path.join(DATA, 'relearn-body-model.npz')
+    eval_res = None
+    if not recognize_only:
+        eval_res = eval_group(blocks, y, g, w, BODY_CLASSES, folds=5, balance=0.4, l2=0.02, epochs=350)
+        log(cmd, f'проверка по машинам: {eval_res}')
+        W, b, mu, sd, _ = fit_blocks(blocks, y, BODY_CLASSES, w, balance=0.4, l2=0.02, epochs=350)
+        np.savez(model_path, W=W, b=b, mu=mu, sd=sd, classes=np.array(BODY_CLASSES),
+                 text_T=(bt.astype(np.float32) if bt is not None else np.zeros((0, 512), np.float32)),
+                 text_classes=np.array(bcls if bcls else [], dtype=object),
+                 has_text=np.array([1 if bt is not None else 0]),
+                 has_resnet=np.array([1 if resnet else 0]))
+        json.dump({'generatedAt': ts(), 'model': 'CLIP ViT-B/32 + ResNet18 + текстовые подсказки CLIP + серия/год машины + softmax; ручные метки вес 6',
+                   'examples': int(len(y)), 'cars': int(len(set(g.tolist()))),
+                   'eval_grouped': eval_res},
+                  open(os.path.join(DATA, 'body-model-relearn.json'), 'w'), ensure_ascii=False, indent=1)
+    m = np.load(model_path, allow_pickle=True)
+    W, b, mu, sd = m['W'], m['b'], m['mu'], m['sd']
+    classes = [str(c) for c in m['classes']]
+    use_text = int(m['has_text'][0]) if 'has_text' in m.files else 0
+    m_text = m['text_T'] if 'text_T' in m.files else np.zeros((0, 512), np.float32)
+    m_tcls = [str(c) for c in m['text_classes']] if 'text_classes' in m.files else []
+    use_resnet = int(m['has_resnet'][0]) if 'has_resnet' in m.files else 0
+    cars = [dict(r) for r in con.execute('SELECT * FROM cars ORDER BY registry_no')]
+    entries = []
+    written = weak_n = no_photo = 0
+    for c in cars:
+        if c['body_source'] in HUMAN_SRC:
+            continue
+        ps = picked.get(c['id'], [])
+        if not ps:
+            entries.append({'registryNo': c['registry_no'], 'before': c['body'],
+                            'pred': None, 'conf': None, 'status': 'no-photo', 'source': c['source'],
+                            'bodySource': c['body_source'], 'photos': 0})
+            no_photo += 1
+            continue
+        feats = []
+        for p in ps:
+            v = np.asarray(res[p['url']], np.float32)
+            parts = [v]
+            if use_text and m_text.shape[1]:
+                parts.append(zs_for(clip_unit(v), m_text, m_tcls, BODY_CLASSES))
+            if use_resnet and resnet and p['url'] in resnet:
+                parts.append(np.asarray(resnet[p['url']], np.float32))
+            parts.append(aux_body(c))
+            feats.append(np.concatenate(parts))
+        pr = proba(W, b, mu, sd, np.stack(feats))
+        mean_pr = pr.mean(0)
+        # ограничение поколения E2: нет 2-дверного седана и 3-дверного универсала
+        is_e2 = (c['series'] == 'E2') or (c['series'] != 'E1' and c['year'] and int(c['year']) >= 1982)
+        allowed = [i for i, cl in enumerate(classes) if (cl in ('sedan4', 'caravan5') if is_e2 else True)]
+        sub = sorted([(float(mean_pr[i]), i) for i in allowed], reverse=True)
+        conf, k = sub[0]
+        pred = classes[k]
+        agree = int(sum(1 for row in pr if classes[int(row.argmax())] == pred))
+        pred_per_photo = [classes[int(row.argmax())] for row in pr]
+        e = {'registryNo': c['registry_no'], 'before': c['body'], 'pred': pred,
+             'conf': round(conf, 3), 'source': c['source'], 'bodySource': c['body_source'],
+             'photos': len(ps), 'agree': agree, 'agreeRatio': round(agree / len(ps), 2), 'written': False}
+        # правило текста источника (как в bodylab)
+        rule = None
+        try:
+            import bodylab as BL
+            nb = BL.body_from_notes(c.get('notes'))
+            if len(nb) == 1 and c['body_source'] not in HUMAN_SRC:
+                note_body = next(iter(nb))
+                if note_body != c['body']:
+                    pred, conf, rule = note_body, 0.95, 'notes'
+                    agree = max(agree, 1)
+        except Exception:
+            pass
+        can_apply = rule == 'notes' or (conf >= 0.75 and len(ps) >= 2 and agree / len(ps) >= 0.75)
+        e['canApply'] = can_apply
+        if rule:
+            e['rule'] = rule
+        if pred == c['body']:
+            e['status'] = 'same'
+        elif can_apply:
+            e['status'] = 'changed'
+            cur = con.execute("UPDATE cars SET body=?, doors=?, body_source='ai', updated_at=? WHERE id=? "
+                              "AND COALESCE(body_source,'') NOT IN ('manual','human')",
+                              (pred, BODY_DOORS[pred], ts(), c['id']))
+            if cur.rowcount:
+                written += 1; e['written'] = True
+                con.execute("INSERT INTO changes (ts, car_id, registry_no, action, field, old_value, new_value, note) "
+                            "VALUES (?,?,?,?,?,?,?,?)",
+                            (ts(), c['id'], c['registry_no'], 'update', 'body', c['body'], pred,
+                             f"Кузов распознан моделью (уверенность {round(conf*100)}%, фото {len(ps)}, согласны {agree})"))
+        else:
+            e['status'] = 'weak'
+            weak_n += 1
+        entries.append(e)
+    con.commit(); con.close()
+    report = {'generatedAt': ts(), 'model': {'model': 'CLIP ViT-B/32 + ResNet18 + текстовые подсказки CLIP + серия/год машины + softmax; ручные метки вес 6',
+                                              'eval_grouped': eval_res,
+                                              'trained_at': ts()},
+              'confMin': 0.75, 'applied': True, 'written': written,
+              'stats': {'total': len(entries), 'same': sum(1 for e in entries if e['status'] == 'same'),
+                        'changed': sum(1 for e in entries if e['status'] == 'changed'),
+                        'weak': weak_n, 'noPhoto': no_photo},
+              'entries': entries}
+    with open(os.path.join(DATA, 'body-report.json'), 'w', encoding='utf-8') as f:
+        json.dump(report, f, ensure_ascii=False, indent=1)
+    with open(os.path.join(DATA, 'body-predictions.json'), 'w', encoding='utf-8') as f:
+        json.dump({'stats': report['stats'], 'entries': entries}, f, ensure_ascii=False)
+    log(cmd, f'Готово: {report["stats"]}, записано {written}')
+
+# ============================================================================
+# 4. СЕРИЯ (E1/E2)
+# ============================================================================
+def cmd_series(recognize_only=False):
+    cmd = 'series'
+    log(cmd, 'Старт: серия')
+    con = sqlite3.connect(DB); con.row_factory = sqlite3.Row
+    rows = photo_rows(con)
+    clip_res = load_clip()
+    zt = load_text()
+    st = zt.get('series_T')
+    scls = [str(x) for x in zt.get('series_classes', [])] if st is not None else None
+    by_car = defaultdict(list)
+    for r in rows:
+        if r['disputed']:
+            continue
+        by_car[r['car_id']].append(r)
+    picked = {}
+    for cid, ps in by_car.items():
+        ps.sort(key=lambda p: (0 if p['angle'] in ('front', 'front34') else
+                               (1 if p['angle'] in ('rear34', 'rear', 'side') else 2),
+                               p['position'] or 0, p['id']))
+        picked[cid] = [p for p in ps[:4] if p['url'] in clip_res and np.any(clip_res[p['url']])]
+    Xc, Zs, Xaux, y, g, w = [], [], [], [], [], []
+    for cid, ps in picked.items():
+        if not ps:
+            continue
+        p = ps[0]
+        if p['series'] not in ('E1', 'E2'):
+            continue
+        src = p['series_source'] or 'import'
+        wt = 6.0 if src in HUMAN_SRC else (0.2 if (p['year_confidence'] or 'high') == 'low' else 0.8)
+        for ph in ps:
+            v = np.asarray(clip_res[ph['url']], np.float32)
+            Xc.append(v)
+            if st is not None:
+                Zs.append(zs_for(clip_unit(v), st, scls, ['E1', 'E2']))
+            Xaux.append(aux_series(ph))
+            y.append(p['series']); g.append(cid); w.append(wt)
+    Xc = np.stack(Xc).astype(np.float32) if Xc else np.zeros((0, 512), np.float32)
+    Zs = np.stack(Zs).astype(np.float32) if Zs else np.zeros((len(y), 0), np.float32)
+    Xaux = np.stack(Xaux).astype(np.float32) if Xaux else np.zeros((len(y), 5), np.float32)
+    y = np.array(y, dtype=object); g = np.array(g); w = np.array(w, np.float32)
+    classes = ['E1', 'E2']
+    log(cmd, f'датасет: {len(y)} фото, {len(set(g.tolist()))} машин, подсказки={"да" if st is not None else "нет"}')
+    blocks = [Xc] + ([Zs] if Zs.shape[1] else []) + [Xaux]
+    model_path = os.path.join(DATA, 'relearn-series-model.npz')
+    eval_res = None
+    if not recognize_only:
+        eval_res = eval_group(blocks, y, g, w, classes, folds=5, balance=0.3, l2=0.02, epochs=350)
+        log(cmd, f'проверка по машинам: {eval_res}')
+        W, b, mu, sd, _ = fit_blocks(blocks, y, classes, w, balance=0.3, l2=0.02, epochs=350)
+        np.savez(model_path, W=W, b=b, mu=mu, sd=sd, classes=np.array(classes),
+                 text_T=(st.astype(np.float32) if st is not None else np.zeros((0, 512), np.float32)),
+                 text_classes=np.array(scls if scls else [], dtype=object),
+                 has_text=np.array([1 if st is not None else 0]))
+        json.dump({'generatedAt': ts(), 'model': 'CLIP ViT-B/32 + текстовые подсказки CLIP + год/кузов машины + softmax; ручные метки вес 6',
+                   'examples': int(len(y)), 'cars': int(len(set(g.tolist()))),
+                   'eval_grouped': eval_res}, open(os.path.join(DATA, 'series-model-relearn.json'), 'w'),
+                  ensure_ascii=False, indent=1)
+    m = np.load(model_path, allow_pickle=True)
+    W, b, mu, sd = m['W'], m['b'], m['mu'], m['sd']
+    classes = [str(c) for c in m['classes']]
+    use_text = int(m['has_text'][0]) if 'has_text' in m.files else 0
+    m_text = m['text_T'] if 'text_T' in m.files else np.zeros((0, 512), np.float32)
+    m_tcls = [str(c) for c in m['text_classes']] if 'text_classes' in m.files else []
+    cars = [dict(r) for r in con.execute('SELECT id, registry_no, series, series_source, year, year_confidence, body, body_source FROM cars ORDER BY registry_no')]
+    entries = []
+    written = weak_n = no_photo = 0
+    for c in cars:
+        if c['series_source'] in HUMAN_SRC:
+            continue
+        ps = picked.get(c['id'], [])
+        if not ps:
+            weak_n += 1
+            entries.append({'registryNo': c['registry_no'], 'before': c['series'], 'pred': 'неизвестно',
+                            'conf': None, 'reason': 'нет фото', 'status': 'weak'})
+            no_photo += 1
+            continue
+        feat_rows = []
+        for p in ps:
+            v = np.asarray(clip_res[p['url']], np.float32)
+            parts = [v]
+            if use_text and m_text.shape[1]:
+                parts.append(zs_for(clip_unit(v), m_text, m_tcls, ['E1', 'E2']))
+            parts.append(aux_series(c))
+            feat_rows.append(np.concatenate(parts))
+        pr = proba(W, b, mu, sd, np.stack(feat_rows))
+        mean_pr = pr.mean(0)
+        order = np.argsort(-mean_pr)
+        conf = float(mean_pr[order[0]]); pred = classes[int(order[0])]
+        margin = conf - float(mean_pr[order[1]]) if len(order) > 1 else conf
+        agree = int(sum(1 for row in pr if classes[int(row.argmax())] == pred)) / len(ps)
+        before = c['series']
+        if conf >= 0.70 and margin >= 0.20 and agree >= 0.75:
+            if pred != before:
+                cur = con.execute("UPDATE cars SET series=?, series_source='ai', updated_at=? WHERE id=? "
+                                  "AND COALESCE(series_source,'') NOT IN ('manual','human')",
+                                  (pred, ts(), c['id']))
+                if cur.rowcount:
+                    written += 1
+                    con.execute("INSERT INTO changes (ts, car_id, registry_no, action, field, old_value, new_value, note) "
+                                "VALUES (?,?,?,?,?,?,?,?)",
+                                (ts(), c['id'], c['registry_no'], 'update', 'series', before, pred,
+                                 f'Серия распознана моделью (уверенность {round(conf*100)}%, фото {len(ps)})'))
+        else:
+            weak_n += 1
+            entries.append({'registryNo': c['registry_no'], 'before': before, 'pred': pred,
+                            'conf': round(conf, 3), 'margin': round(margin, 3), 'photos': len(ps),
+                            'reason': f'неуверенно: {pred} {round(conf*100)}%', 'status': 'weak'})
+    con.commit(); con.close()
+    report = {'generatedAt': ts(), 'model': {'model': 'CLIP ViT-B/32 + текстовые подсказки CLIP + год/кузов машины + softmax; ручные метки вес 6',
+                                              'eval_grouped': eval_res, 'trained_at': ts()},
+              'updated': written, 'weak': weak_n, 'noPhoto': no_photo, 'entries': entries}
+    with open(os.path.join(DATA, 'series-report.json'), 'w', encoding='utf-8') as f:
+        json.dump(report, f, ensure_ascii=False, indent=1)
+    log(cmd, f'Готово: weak={weak_n}, записано={written}, без фото={no_photo}')
+
+# ============================================================================
+# 5. МУСОРНЫЕ ФОТО
+# ============================================================================
+def _resnet_for_url(url, res):
+    v = res.get(url)
+    if v is not None and np.any(v):
+        return v
+    p = image_path(url, allow_download=True)
+    if not p:
+        return None
+    import cv2, torch, torchvision.models as tvm
+    torch.set_num_threads(4)
+    im = cv2.imread(p)
+    if im is None:
+        return None
+    im = cv2.cvtColor(im, cv2.COLOR_BGR2RGB)
+    im = cv2.resize(im, (224, 224), interpolation=cv2.INTER_AREA).astype(np.float32) / 255.0
+    im = (im - np.array([0.485, 0.456, 0.406], np.float32)) / np.array([0.229, 0.224, 0.225], np.float32)
+    m = tvm.resnet18(weights=tvm.ResNet18_Weights.IMAGENET1K_V1); m.fc = torch.nn.Identity(); m.eval()
+    with torch.no_grad():
+        e = m(torch.from_numpy(im.transpose(2, 0, 1))[None]).numpy()[0]
+    e = (e / (np.linalg.norm(e) + 1e-9)).astype(np.float32)
+    res[url] = e
+    return e
+
+
+def auc_score(y, p):
+    """AUC (площадь под ROC) без sklearn: средние ранги при равных оценках."""
+    y = np.asarray(y); p = np.asarray(p, np.float64)
+    n1 = int((y == 1).sum()); n0 = int((y == 0).sum())
+    if not n1 or not n0:
+        return 0.0
+    order = np.argsort(p, kind='mergesort')
+    ranks = np.empty(len(p), np.float64)
+    sp = p[order]
+    i = 0
+    while i < len(p):
+        j = i
+        while j + 1 < len(p) and sp[j + 1] == sp[i]:
+            j += 1
+        ranks[order[i:j + 1]] = (i + j) / 2.0 + 1.0
+        i = j + 1
+    return float((ranks[y == 1].sum() - n1 * (n1 + 1) / 2.0) / (n1 * n0))
+
+
+def fit_logistic(X, y, C=10.0, epochs=1500, lr=5.0):
+    """Логистическая регрессия (numpy), веса классов сбалансированы."""
+    y = np.asarray(y, np.float64)
+    n, d = X.shape
+    pos = max(float(y.sum()), 1.0); neg = max(float(n - y.sum()), 1.0)
+    cw = np.where(y == 1, n / (2.0 * pos), n / (2.0 * neg)).astype(np.float32)
+    w = np.zeros(d, np.float32); b = 0.0
+    # штраф согласован с C из sklearn: (1/n) * loss + (1/(2*C*n)) * ||w||^2
+    l2 = 1.0 / (C * n)
+    for _ in range(epochs):
+        z = X @ w + b
+        p = 1.0 / (1.0 + np.exp(-np.clip(z, -30, 30)))
+        g = (p - y) * cw / n
+        w -= lr * (X.T @ g + l2 * w)
+        b -= lr * float(g.sum())
+    return w, np.array([b], np.float32)
+
+
+def cmd_junk(recognize_only=False):
+    cmd = 'junk'
+    log(cmd, 'Старт: мусорные фото')
+    con = sqlite3.connect(DB); con.row_factory = sqlite3.Row
+    rows = photo_rows(con)
+    clip_res = load_clip()
+    latest = {}
+    for lr in con.execute('SELECT * FROM photo_labels ORDER BY id ASC'):
+        latest[lr['url']] = dict(lr)
+    labels = list(latest.values())
+
+    def junk_category(url):
+        v = clip_res.get(url)
+        if v is None or not np.any(v):
+            return 'не похоже на Rekord'
+        try:
+            import junklab
+            _, cat = junklab.explain_category(np.asarray(v, dtype=np.float32))
+            return cat
+        except Exception:
+            return 'не похоже на Rekord'
+    # Признаки — эмбеддинги CLIP ViT-B/32: они дают заметно лучшую
+    # AUC, чем ResNet18 (проверено групповой проверкой по машинам).
+    X, y, g = [], [], []
+    miss = 0
+    for r in labels:
+        v = clip_res.get(r['url'])
+        if v is None or not np.any(v):
+            miss += 1
+            continue
+        v = clip_unit(v)
+        X.append(v); y.append(1 if r['label'] == 'junk' else 0); g.append(r['car_id'] or ('url:' + r['url']))
+    X = np.stack(X).astype(np.float32) if X else np.zeros((0, 512), np.float32)
+    y = np.array(y, np.int64); g = np.array(g)
+    log(cmd, f'меток={len(labels)}, использовано={len(y)} (мусор={int((y==1).sum())}, нужные={int((y==0).sum())}), без эмбеддинга={miss}')
+    # групповая кросс-валидация по машинам (numpy, без sklearn)
+    eval_res = None
+    if len(y) >= 20 and 0 < y.sum() < len(y):
+        ids = sorted(set(g.tolist())); random.Random(0).shuffle(ids)
+        fold = {c: i % 5 for i, c in enumerate(ids)}
+        fid = np.array([fold[c] for c in g])
+        oof = np.zeros(len(y), np.float32)
+        for f in range(5):
+            tr = fid != f; te = ~tr
+            if te.sum() == 0 or y[tr].min() == y[tr].max():
+                continue
+            w_, b_ = fit_logistic(X[tr], y[tr], C=10.0)
+            oof[te] = 1.0 / (1.0 + np.exp(-np.clip(X[te] @ w_ + b_[0], -30, 30)))
+        valid = (oof > 0)
+        if valid.any():
+            auc = auc_score(y[valid], oof[valid])
+            pred = (oof[valid] >= 0.5).astype(int)
+            tp = int(((pred == 1) & (y[valid] == 1)).sum())
+            fp = int(((pred == 1) & (y[valid] == 0)).sum())
+            fn = int(((pred == 0) & (y[valid] == 1)).sum())
+            eval_res = {'n': int(valid.sum()), 'auc': round(auc, 4),
+                        'precisionJunk': round(tp / max(tp + fp, 1), 4),
+                        'recallJunk': round(tp / max(tp + fn, 1), 4),
+                        'accuracy': round(float((pred == y[valid]).mean()), 4)}
+            log(cmd, f'проверка по машинам: {eval_res}')
+    if not recognize_only:
+        w_, b_ = fit_logistic(X, y, C=10.0)
+        np.savez(os.path.join(DATA, 'junk-model-clip.npz'), w=w_.astype(np.float32),
+                 b=b_.astype(np.float32), thr=np.array([0.5], np.float32))
+        json.dump({'trainedAt': ts(), 'labels': len(labels), 'used': int(len(y)),
+                   'junk': int((y == 1).sum()), 'keep': int((y == 0).sum()),
+                   'features': 'CLIP ViT-B/32 (512)', 'folds': 5, 'oofAuc': eval_res['auc'] if eval_res else None,
+                   'threshold': 0.35, 'eval': eval_res, 'model': 'логистическая регрессия (numpy)'},
+                  open(os.path.join(DATA, 'junk-model.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    md = np.load(os.path.join(DATA, 'junk-model-clip.npz'))
+    w, b = md['w'], float(md['b'][0])
+    keep_urls = {u for u, r in latest.items() if r['label'] == 'keep'}
+    now = ts()
+    added = restored = skipped_keep = 0
+    scores = []
+    for r in rows:
+        v = clip_res.get(r['url'])
+        if v is None or not np.any(v):
+            continue
+        v = clip_unit(v)
+        prob = float(1.0 / (1.0 + np.exp(-(float(v @ w) + b))))
+        scores.append({'id': r['id'], 'car_id': r['car_id'], 'registry_no': r['registry_no'],
+                       'url': r['url'], 'prob': round(prob, 4), 'disputed': bool(r['disputed']),
+                       'attr_source': r['attr_source']})
+        if r['attr_source'] == 'human':
+            continue
+        if r['disputed']:
+            if (r['disputed_reason'] or '').startswith('Модель') and prob < 0.35:
+                con.execute('UPDATE photos SET disputed=0, disputed_reason=NULL, disputed_at=NULL WHERE id=?', (r['id'],))
+                restored += 1
+            elif (r['disputed_reason'] or '').startswith('Модель'):
+                cat = junk_category(r['url'])
+                new_reason = f'Модель: похоже на мусор — {cat} (уверенность {round(prob*100)}%)'
+                if new_reason != (r['disputed_reason'] or ''):
+                    con.execute('UPDATE photos SET disputed_reason=? WHERE id=?', (new_reason, r['id']))
+        elif prob >= 0.35:
+            if r['url'] in keep_urls:
+                skipped_keep += 1
+                continue
+            cat = junk_category(r['url'])
+            con.execute('UPDATE photos SET disputed=1, disputed_reason=?, disputed_at=? WHERE id=?',
+                        (f'Модель: похоже на мусор — {cat} (уверенность {round(prob*100)}%)', now, r['id']))
+            added += 1
+    con.commit()
+    with open(os.path.join(DATA, 'junk-scores.jsonl'), 'w', encoding='utf-8') as f:
+        for s in scores:
+            f.write(json.dumps(s, ensure_ascii=False) + '\n')
+    uncertain = [s for s in scores if 0.20 <= s['prob'] < 0.35 and not s['disputed']]
+    candidates = sorted([s for s in scores if s['prob'] >= 0.35], key=lambda s: -s['prob'])
+    with open(os.path.join(DATA, 'junk-candidates.json'), 'w', encoding='utf-8') as f:
+        json.dump({'generatedAt': now, 'threshold': 0.35, 'candidates': candidates[:2000],
+                   'uncertain': sorted(uncertain, key=lambda s: -s['prob'])[:2000]}, f, ensure_ascii=False, indent=1)
+    scan = {'total': len(rows), 'scored': len(scores), 'missing': len(rows) - len(scores),
+                               'threshold': 0.35, 'autoThreshold': 0.35, 'candidates': len(candidates),
+            'added': added, 'restored': restored, 'skippedKeep': skipped_keep}
+    with open(os.path.join(DATA, 'junk-job.json'), 'w', encoding='utf-8') as f:
+        json.dump({'running': False, 'phase': 'done', 'label': 'Готово: модель обучена, фото просканированы',
+                   'done': 1, 'total': 1, 'percent': 100, 'scan': scan, 'error': None,
+                   'startedAt': now, 'finishedAt': now, 'updatedAt': now}, f, ensure_ascii=False, indent=1)
+    con.close()
+    log(cmd, f'Готово: оценено {len(scores)}, кандидатов {len(candidates)}, добавлено {added}, возвращено {restored}, keep пропущено {skipped_keep}')
+
+
+COMMANDS = {'photoattr': cmd_photoattr, 'color': cmd_color, 'body': cmd_body,
+            'series': cmd_series, 'junk': cmd_junk}
+
+
+def main():
+    cmd = sys.argv[1] if len(sys.argv) > 1 else 'all'
+    ro = '--recognize-only' in sys.argv
+    # очищаем лог
+    if cmd != 'all':
+        try: open(os.path.join(DATA, f'relabel-{cmd}.log'), 'w').close()
+        except Exception: pass
+    if cmd == 'all':
+        for c in ('photoattr', 'color', 'body', 'series', 'junk'):
+            try: open(os.path.join(DATA, f'relabel-{c}.log'), 'w').close()
+            except Exception: pass
+        for c in ('photoattr', 'color', 'body', 'series', 'junk'):
+            try:
+                COMMANDS[c](False)
+            except Exception as e:
+                log(c, f'ОШИБКА: {type(e).__name__}: {e}')
+    elif cmd == 'recognize':
+        # Только распознавание по готовым моделям (без переобучения) —
+        # вызывается автоматически после импорта новых фото.
+        for c in ('photoattr', 'color', 'body', 'series', 'junk'):
+            try:
+                COMMANDS[c](True)
+            except Exception as e:
+                log(c, f'ОШИБКА: {type(e).__name__}: {e}')
+        cmd = 'all'
+    elif cmd in COMMANDS:
+        COMMANDS[cmd](ro)
+    else:
+        raise SystemExit('Команды: photoattr | color | body | series | junk | all | recognize')
+
+
+if __name__ == '__main__':
+    main()

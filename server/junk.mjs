@@ -1,0 +1,230 @@
+import { mkdirSync, openSync, readFileSync, existsSync, writeFileSync } from 'node:fs';
+import { spawn } from 'node:child_process';
+import { join } from 'node:path';
+import { ROOT, DATA_DIR, all, get, run } from './db.mjs';
+
+// Очередь «Спорные фото»: фото убирается из реестра (disputed = 1), но остаётся
+// в базе. Пользователь на странице удаляет мусор навсегда или возвращает
+// нужное фото в реестр. Каждое решение пишется в photo_labels и идёт в обучение
+// модели распознавания мусорных фото.
+
+const MODEL_SCRIPT = join(ROOT, 'scratchpad', 'relabel.py');
+const MODEL_REPORT = join(DATA_DIR, 'junk-model.json');
+const JOB_STATUS = join(DATA_DIR, 'junk-job.json');
+const RETRAIN_LOG = join(DATA_DIR, 'junk-retrain.log');
+
+let retrainJob = null;
+let retrainPending = false;
+
+function normalizeIds(ids) {
+  if (!Array.isArray(ids)) return [];
+  return [...new Set(ids.map((v) => Number(v)).filter((v) => Number.isInteger(v) && v > 0))];
+}
+
+export function listDisputed() {
+  return all(
+    `SELECT p.id, p.car_id, c.registry_no, c.year, c.series, c.plate, c.city, c.country,
+            p.url, p.caption, p.kind, p.phash, p.disputed_reason AS reason, p.disputed_at
+     FROM photos p LEFT JOIN cars c ON c.id = p.car_id
+     WHERE p.disputed = 1 AND COALESCE(p.hidden, 0) = 0
+     ORDER BY p.disputed_at DESC, p.id DESC`,
+  );
+}
+
+/** Фото, скрытые автоматически (дубликаты и т. п.) — не в очереди проверки мусора. */
+export function listHidden() {
+  return all(
+    `SELECT p.id, p.car_id, c.registry_no, c.year, c.series, c.plate, c.city, c.country,
+            p.url, p.caption, p.kind, p.phash, p.hidden_reason AS reason, p.disputed_at AS hidden_at
+     FROM photos p LEFT JOIN cars c ON c.id = p.car_id
+     WHERE COALESCE(p.hidden, 0) = 1
+     ORDER BY p.id DESC`,
+  );
+}
+
+export function restoreHidden(ids, note = 'Возвращено из скрытых') {
+  const list = normalizeIds(ids);
+  let restored = 0;
+  for (const id of list) {
+    const row = get('SELECT id FROM photos WHERE id = ? AND COALESCE(hidden, 0) = 1', [id]);
+    if (!row) continue;
+    run('UPDATE photos SET hidden = 0, hidden_reason = NULL WHERE id = ?', [id]);
+    restored += 1;
+  }
+  return { restored };
+}
+
+/** Убрать фото из реестра и поставить в очередь на проверку. */
+export function markDisputed(ids, reason = 'Спорное фото: проверяет пользователь') {
+  const list = normalizeIds(ids);
+  const ts = new Date().toISOString();
+  let updated = 0;
+  let skipped = 0;
+  for (const id of list) {
+    const row = get('SELECT id FROM photos WHERE id = ?', [id]);
+    if (!row) {
+      skipped += 1;
+      continue;
+    }
+    const info = run(
+      'UPDATE photos SET disputed = 1, disputed_reason = ?, disputed_at = ? WHERE id = ?',
+      [String(reason || 'Спорное фото'), ts, id],
+    );
+    updated += Number(info.changes || 0);
+  }
+  return { updated, skipped };
+}
+
+function addLabel(row, label, source, reason) {
+  run(
+    `INSERT INTO photo_labels (photo_id, car_id, registry_no, url, phash, label, source, reason, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    [
+      row.id ?? null,
+      row.car_id ?? null,
+      row.registry_no ?? null,
+      row.url,
+      row.phash ?? null,
+      label,
+      source,
+      reason ?? null,
+      new Date().toISOString(),
+    ],
+  );
+}
+
+function disputedRow(id) {
+  return get(
+    `SELECT p.*, c.registry_no FROM photos p LEFT JOIN cars c ON c.id = p.car_id
+     WHERE p.id = ? AND p.disputed = 1`,
+    [id],
+  );
+}
+
+/** Пользователь подтвердил: мусор. Записать метку и удалить фото навсегда. */
+export function confirmJunk(ids, note = 'Пользователь подтвердил: мусор') {
+  const list = normalizeIds(ids);
+  let deleted = 0;
+  let skipped = 0;
+  for (const id of list) {
+    const row = disputedRow(id);
+    if (!row) {
+      skipped += 1;
+      continue;
+    }
+    addLabel(row, 'junk', 'user', note);
+    run('DELETE FROM photos WHERE id = ?', [id]);
+    deleted += 1;
+  }
+  return { deleted, skipped };
+}
+
+/** Пользователь подтвердил: нужное фото. Записать метку и вернуть в реестр. */
+export function restorePhotos(ids, note = 'Пользователь подтвердил: нужное фото') {
+  const list = normalizeIds(ids);
+  let restored = 0;
+  let skipped = 0;
+  for (const id of list) {
+    const row = disputedRow(id);
+    if (!row) {
+      skipped += 1;
+      continue;
+    }
+    addLabel(row, 'keep', 'user', note);
+    run(
+      'UPDATE photos SET disputed = 0, disputed_reason = NULL, disputed_at = NULL WHERE id = ?',
+      [id],
+    );
+    restored += 1;
+  }
+  return { restored, skipped };
+}
+
+/** Счётчики последних ответов пользователя (по одному последнему на URL). */
+export function labelStats() {
+  const rows = all(
+    `SELECT l.label FROM photo_labels l
+     JOIN (SELECT url, MAX(id) AS mid FROM photo_labels GROUP BY url) m ON m.mid = l.id`,
+  );
+  let junk = 0;
+  let keep = 0;
+  for (const r of rows) {
+    if (r.label === 'junk') junk += 1;
+    else if (r.label === 'keep') keep += 1;
+  }
+  return { junk, keep, total: junk + keep };
+}
+
+export function junkModelReport() {
+  if (!existsSync(MODEL_REPORT)) return null;
+  try {
+    return JSON.parse(readFileSync(MODEL_REPORT, 'utf8'));
+  } catch {
+    return null;
+  }
+}
+
+function readLog() {
+  try {
+    return readFileSync(RETRAIN_LOG, 'utf8').split('\n').slice(-25).join('\n');
+  } catch {
+    return '';
+  }
+}
+
+export function startJunkRetrain() {
+  if (retrainJob) {
+    // Ответ пользователя пришёл во время работы: после текущего запуска
+    // переобучим и просканируем ещё раз, уже с новой меткой.
+    retrainPending = true;
+    return { started: false, running: true, queued: true, pid: retrainJob.pid };
+  }
+  mkdirSync(join(DATA_DIR, 'junk-imgs'), { recursive: true });
+  const startedAt = new Date().toISOString();
+  try {
+    writeFileSync(JOB_STATUS, JSON.stringify({
+      running: true, phase: 'starting', label: 'Запуск обучения и сканирования…',
+      done: 0, total: 1, percent: 0, startedAt, scan: null, error: null,
+    }));
+  } catch { /* статус перезапишет скрипт */ }
+  const out = openSync(RETRAIN_LOG, 'w');
+  const child = spawn('python3', [MODEL_SCRIPT, 'junk'], {
+    cwd: ROOT,
+    detached: true,
+    stdio: ['ignore', out, out],
+    env: { ...process.env, PYTHONUNBUFFERED: '1' },
+  });
+  retrainJob = { startedAt, pid: child.pid };
+  child.on('exit', () => {
+    retrainJob = null;
+    if (retrainPending) {
+      retrainPending = false;
+      startJunkRetrain();
+    }
+  });
+  child.on('error', () => { retrainJob = null; });
+  child.unref();
+  return { started: true, running: true, pid: child.pid, queued: false };
+}
+
+function readJobStatus() {
+  try {
+    return JSON.parse(readFileSync(JOB_STATUS, 'utf8'));
+  } catch {
+    return null;
+  }
+}
+
+export function junkRetrainStatus() {
+  const job = readJobStatus();
+  const running = !!retrainJob || retrainPending;
+  return {
+    running,
+    pending: retrainPending,
+    startedAt: retrainJob?.startedAt ?? job?.startedAt ?? null,
+    pid: retrainJob?.pid ?? null,
+    log: readLog(),
+    report: junkModelReport(),
+    job,
+  };
+}

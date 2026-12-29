@@ -1,0 +1,27 @@
+{
+ "holdout_cars": 300,
+ "new_car_acc": 0.853,
+ "new_photo_acc": 0.825,
+ "old_car_acc": 0.487,
+ "old_photo_acc": 0.469,
+ "base_sedan4": 0.817,
+ "per_class": {
+  "caravan5": {
+   "ok": 23,
+   "n": 35
+  },
+  "sedan4": {
+   "ok": 229,
+   "n": 245
+  },
+  "sedan2": {
+   "ok": 4,
+   "n": 20
+  }
+ },
+ "settings": {
+  "balance": 0.5,
+  "epochs": 300,
+  "weights": "platesmania и ручные 1.0, прочие сайты 0.2"
+ }
+}

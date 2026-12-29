@@ -1,0 +1,65 @@
+{
+ "holdout_cars": 300,
+ "seed": 11,
+ "new (v4)": {
+  "car_acc": 0.923,
+  "car_ok": 277,
+  "car_n": 300,
+  "photo_acc": 0.889,
+  "per_class": {
+   "sedan4": {
+    "ok": 240,
+    "n": 252
+   },
+   "caravan5": {
+    "ok": 24,
+    "n": 29
+   },
+   "sedan2": {
+    "ok": 13,
+    "n": 19
+   }
+  }
+ },
+ "prev (v3)": {
+  "car_acc": 0.93,
+  "car_ok": 279,
+  "car_n": 300,
+  "photo_acc": 0.894,
+  "per_class": {
+   "sedan4": {
+    "ok": 240,
+    "n": 252
+   },
+   "caravan5": {
+    "ok": 24,
+    "n": 29
+   },
+   "sedan2": {
+    "ok": 15,
+    "n": 19
+   }
+  }
+ },
+ "old (v1)": {
+  "car_acc": 0.463,
+  "car_ok": 139,
+  "car_n": 300,
+  "photo_acc": 0.451,
+  "per_class": {
+   "sedan4": {
+    "ok": 99,
+    "n": 252
+   },
+   "caravan5": {
+    "ok": 24,
+    "n": 29
+   },
+   "sedan2": {
+    "ok": 16,
+    "n": 19
+   }
+  }
+ },
+ "base_sedan4": 0.84
+}

@@ -1,0 +1,19 @@
+{
+ "trainedAt": "2026-12-29T10:35:42Z",
+ "labels": 3695,
+ "used": 3674,
+ "junk": 1649,
+ "keep": 2025,
+ "features": "CLIP ViT-B/32 (512)",
+ "folds": 5,
+ "oofAuc": 0.841,
+ "threshold": 0.35,
+ "eval": {
+  "n": 3674,
+  "auc": 0.841,
+  "precisionJunk": 0.7338,
+  "recallJunk": 0.7271,
+  "accuracy": 0.7591
+ },
+ "model": "логистическая регрессия (numpy)"
+}

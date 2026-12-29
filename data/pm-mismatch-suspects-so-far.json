@@ -1,0 +1,417 @@
+{
+  "checked": 120,
+  "total_local_pm": 2567,
+  "generated_at": "2026-12-27T13:30:35.421Z",
+  "suspects": [
+    {
+      "confidence": "средняя (номер похож частично)",
+      "status": "mismatch",
+      "car_id": "fea858e5-fa92-43cc-ba46-3722f101abf6",
+      "registry_no": "RE-1984-126",
+      "card_plate": "Р 261 ОН 55",
+      "ocr_plate": "Р2610НС",
+      "ocr_candidates": [
+        "Р2610НС",
+        "2610НС5"
+      ],
+      "lev": 3,
+      "photo": "/images/platesmania/pm-2744.jpg",
+      "source_url": "https://platesmania.com/ru/nomer33217593"
+    },
+    {
+      "confidence": "высокая (номер совсем другой)",
+      "status": "mismatch",
+      "car_id": "f143edd9-1fc0-4c84-b96a-8ddea4a6f336",
+      "registry_no": "RE-1986-246",
+      "card_plate": "Н 528 НМ 46",
+      "ocr_plate": "М 045 ТВ 47",
+      "ocr_candidates": [
+        "М045ТВ47"
+      ],
+      "lev": 7,
+      "photo": "/images/platesmania/pm-2745.jpg",
+      "source_url": "https://platesmania.com/ru/nomer9891519"
+    },
+    {
+      "confidence": "средняя (частичное совпадение)",
+      "status": "partial-match",
+      "car_id": "07e88208-f247-4308-b518-dd645a2509bd",
+      "registry_no": "RE-1984-249",
+      "card_plate": "К 300 КО 550",
+      "ocr_plate": "50К300КО",
+      "ocr_candidates": [
+        "50К300КО"
+      ],
+      "lev": 5,
+      "photo": "/images/platesmania/pm-2747.jpg",
+      "source_url": "https://platesmania.com/ru/nomer31733590"
+    },
+    {
+      "confidence": "высокая (номер совсем другой)",
+      "status": "mismatch",
+      "car_id": "bf71d677-618c-43ca-9055-d05254379acf",
+      "registry_no": "RE-1983-306",
+      "card_plate": "Х 916 ТО 199",
+      "ocr_plate": "Т0199РЕ",
+      "ocr_candidates": [
+        "Т0199РЕ",
+        "0199РЕК"
+      ],
+      "lev": 7,
+      "photo": "/images/platesmania/pm-2761.jpg",
+      "source_url": "https://platesmania.com/ru/nomer30764309"
+    },
+    {
+      "confidence": "низкая (похоже на ошибку OCR)",
+      "status": "likely-ocr-error",
+      "car_id": "bf71d677-618c-43ca-9055-d05254379acf",
+      "registry_no": "RE-1983-306",
+      "card_plate": "Х 916 ТО 199",
+      "ocr_plate": "Х 916 ТО 198",
+      "ocr_candidates": [
+        "Х916ТО198",
+        "16ТО198",
+        "Х916ТО19"
+      ],
+      "lev": 1,
+      "photo": "/images/platesmania/pm-2762.jpg",
+      "source_url": "https://platesmania.com/ru/nomer30764309"
+    },
+    {
+      "confidence": "высокая (номер совсем другой)",
+      "status": "mismatch",
+      "car_id": "dacd4618-c943-4992-a68e-cb540aec524f",
+      "registry_no": "RE-1985-306",
+      "card_plate": "Т 883 ЕХ 76",
+      "ocr_plate": "51 055 РУ",
+      "ocr_candidates": [
+        "51055РУ",
+        "1055РУ1",
+        "Т51055РУ"
+      ],
+      "lev": 8,
+      "photo": "/images/platesmania/pm-2773.jpg",
+      "source_url": "https://platesmania.com/ru/nomer29022270"
+    },
+    {
+      "confidence": "низкая (похоже на ошибку OCR)",
+      "status": "likely-ocr-error",
+      "car_id": "9f631bf4-27de-44ee-bc2f-7c0a7c723e49",
+      "registry_no": "RE-1984-130",
+      "card_plate": "К 512 ММ 99",
+      "ocr_plate": "К 512 ММ 22",
+      "ocr_candidates": [
+        "К512ММ22",
+        "20К512ММ"
+      ],
+      "lev": 2,
+      "photo": "/images/platesmania/pm-2792.jpg",
+      "source_url": "https://platesmania.com/ru/nomer20177429"
+    },
+    {
+      "confidence": "низкая (похоже на ошибку OCR)",
+      "status": "likely-ocr-error",
+      "car_id": "e8b78f3a-1644-4b2a-bc02-eb6eddbd90c6",
+      "registry_no": "RE-1985-309",
+      "card_plate": "О 458 ЕН 96",
+      "ocr_plate": "0458 ЕН-9",
+      "ocr_candidates": [
+        "0458ЕН9",
+        "Е6400ЫХ",
+        "6400ЫХЭ",
+        "О0458ЕН"
+      ],
+      "lev": 2,
+      "photo": "/images/platesmania/pm-2810.jpg",
+      "source_url": "https://platesmania.com/ru/nomer24857497"
+    },
+    {
+      "confidence": "высокая (номер совсем другой)",
+      "status": "mismatch",
+      "car_id": "8bd5a22c-8ef3-4501-89f0-f7a78a539554",
+      "registry_no": "RE-1983-137",
+      "card_plate": "В 018 УК 96",
+      "ocr_plate": "Р0205ОР",
+      "ocr_candidates": [
+        "Р0205ОР",
+        "0205ОРЕ",
+        "Л8018УК",
+        "8018УК9",
+        "18УК960",
+        "960ННА30"
+      ],
+      "lev": 7,
+      "photo": "/images/platesmania/pm-2815.jpg",
+      "source_url": "https://platesmania.com/ru/nomer23986400"
+    },
+    {
+      "confidence": "средняя (частичное совпадение)",
+      "status": "partial-match",
+      "car_id": "8d97a905-ebc2-4139-9a2a-33be20235f35",
+      "registry_no": "RE-1985-278",
+      "card_plate": "О 764 АН 159",
+      "ocr_plate": "0764 АН-1",
+      "ocr_candidates": [
+        "0764АН1",
+        "64АН159",
+        "Н1590РС",
+        "1590РСЕ",
+        "АН1590РС",
+        "Е0764АН",
+        "590РСЕ07",
+        "СЕ0764АН"
+      ],
+      "lev": 3,
+      "photo": "/images/platesmania/pm-2817.jpg",
+      "source_url": "https://platesmania.com/ru/nomer23587933"
+    },
+    {
+      "confidence": "средняя (частичное совпадение)",
+      "status": "partial-match",
+      "car_id": "8d97a905-ebc2-4139-9a2a-33be20235f35",
+      "registry_no": "RE-1985-278",
+      "card_plate": "О 764 АН 159",
+      "ocr_plate": "К0764АН",
+      "ocr_candidates": [
+        "К0764АН",
+        "0764АН1",
+        "64АН159",
+        "НК0764АН"
+      ],
+      "lev": 5,
+      "photo": "/images/platesmania/pm-2818.jpg",
+      "source_url": "https://platesmania.com/ru/nomer23587933"
+    },
+    {
+      "confidence": "высокая (номер совсем другой)",
+      "status": "mismatch",
+      "car_id": "4cf2c68d-35f6-46f8-87f3-06975e2e49d4",
+      "registry_no": "RE-1983-138",
+      "card_plate": "Е 645 ЕМ 99",
+      "ocr_plate": "41 101 ОР",
+      "ocr_candidates": [
+        "41101ОР",
+        "1101ОРЕ",
+        "741101ОР",
+        "41101ОРЕ",
+        "99Е645ЕМ",
+        "С741101"
+      ],
+      "lev": 8,
+      "photo": "/images/platesmania/pm-2825.jpg",
+      "source_url": "https://platesmania.com/ru/nomer5606964"
+    },
+    {
+      "confidence": "средняя (частичное совпадение)",
+      "status": "partial-match",
+      "car_id": "801c2642-fabd-4722-a850-ff1efd8b1bb4",
+      "registry_no": "RE-1986-322",
+      "card_plate": "К 485 ХК 178",
+      "ocr_plate": "78К485ХК",
+      "ocr_candidates": [
+        "78К485ХК"
+      ],
+      "lev": 5,
+      "photo": "/images/platesmania/pm-2828.jpg",
+      "source_url": "https://platesmania.com/ru/nomer22858544"
+    },
+    {
+      "confidence": "высокая (номер совсем другой)",
+      "status": "mismatch",
+      "car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+      "registry_no": "RE-1985-265",
+      "card_plate": "А 789 РТ 31",
+      "ocr_plate": "К2825ХК",
+      "ocr_candidates": [
+        "К2825ХК",
+        "2825ХКА"
+      ],
+      "lev": 7,
+      "photo": "/images/platesmania/pm-2832.jpg",
+      "source_url": "https://platesmania.com/ru/nomer12678257"
+    },
+    {
+      "confidence": "высокая (номер совсем другой)",
+      "status": "mismatch",
+      "car_id": "bf4342f9-7817-4348-bf22-7268ea663644",
+      "registry_no": "RE-1982-120",
+      "card_plate": "Е 962 РО 23",
+      "ocr_plate": "Т304049",
+      "ocr_candidates": [
+        "Т304049",
+        "04049КР",
+        "4049КРА",
+        "304049КР",
+        "04049КРА"
+      ],
+      "lev": 8,
+      "photo": "/images/platesmania/pm-2837.jpg",
+      "source_url": "https://platesmania.com/ru/nomer22218301"
+    },
+    {
+      "confidence": "средняя (частичное совпадение)",
+      "status": "partial-match",
+      "car_id": "7852eb7b-542c-4a59-9c51-842433fd9ea6",
+      "registry_no": "RE-1983-276",
+      "card_plate": "О 443 НМ 69",
+      "ocr_plate": "С0443НМ",
+      "ocr_candidates": [
+        "С0443НМ",
+        "0443НМ6"
+      ],
+      "lev": 4,
+      "photo": "/images/platesmania/pm-2847.jpg",
+      "source_url": "https://platesmania.com/ru/nomer20670673"
+    },
+    {
+      "confidence": "низкая (похоже на ошибку OCR)",
+      "status": "likely-ocr-error",
+      "car_id": "7852eb7b-542c-4a59-9c51-842433fd9ea6",
+      "registry_no": "RE-1983-276",
+      "card_plate": "О 443 НМ 69",
+      "ocr_plate": "0443 НМ-6",
+      "ocr_candidates": [
+        "0443НМ6"
+      ],
+      "lev": 2,
+      "photo": "/images/platesmania/pm-2848.jpg",
+      "source_url": "https://platesmania.com/ru/nomer20670673"
+    },
+    {
+      "confidence": "высокая (номер совсем другой)",
+      "status": "mismatch",
+      "car_id": "ca33ffea-473b-49a2-bb62-63e33c209658",
+      "registry_no": "RE-1986-354",
+      "card_plate": "О 490 МК 39",
+      "ocr_plate": "М0124ЛЕ",
+      "ocr_candidates": [
+        "М0124ЛЕ",
+        "24ЛЕ049",
+        "Е0490МК",
+        "0490МК3"
+      ],
+      "lev": 8,
+      "photo": "/images/platesmania/pm-2850.jpg",
+      "source_url": "https://platesmania.com/ru/nomer20645331"
+    },
+    {
+      "confidence": "средняя (частичное совпадение)",
+      "status": "partial-match",
+      "car_id": "eda5f178-b5c8-4525-b1ee-67ecae6d2e7c",
+      "registry_no": "RE-1982-138",
+      "card_plate": "О 410 ЕМ 42",
+      "ocr_plate": "М0410ЕМ",
+      "ocr_candidates": [
+        "М0410ЕМ",
+        "0410ЕМ4",
+        "ОМ0410ЕМ",
+        "0410ЕМ"
+      ],
+      "lev": 4,
+      "photo": "/images/platesmania/pm-2866.jpg",
+      "source_url": "https://platesmania.com/ru/nomer19739746"
+    },
+    {
+      "confidence": "средняя (номер похож частично)",
+      "status": "mismatch",
+      "car_id": "c1fabbf3-f735-4606-a516-13109871724d",
+      "registry_no": "RE-1986-347",
+      "card_plate": "А 161 УР 39",
+      "ocr_plate": "К 769 МЕ 39",
+      "ocr_candidates": [
+        "К769МЕ39",
+        "39А461УР",
+        "А461УР39",
+        "39АК769"
+      ],
+      "lev": 5,
+      "photo": "/images/platesmania/pm-2868.jpg",
+      "source_url": "https://platesmania.com/ru/nomer3712475"
+    },
+    {
+      "confidence": "высокая (номер совсем другой)",
+      "status": "mismatch",
+      "car_id": "c1fabbf3-f735-4606-a516-13109871724d",
+      "registry_no": "RE-1986-347",
+      "card_plate": "А 161 УР 39",
+      "ocr_plate": "0375 МА-1",
+      "ocr_candidates": [
+        "0375МА1",
+        "75МА161",
+        "61УР037",
+        "Р0375МА",
+        "А161УР03",
+        "УР0375МА",
+        "А161УР037"
+      ],
+      "lev": 8,
+      "photo": "/images/platesmania/pm-2869.jpg",
+      "source_url": "https://platesmania.com/ru/nomer3712475"
+    },
+    {
+      "confidence": "высокая (номер совсем другой)",
+      "status": "mismatch",
+      "car_id": "da7616ab-d0c1-4a88-9825-e8fe16c2c956",
+      "registry_no": "RE-1986-365",
+      "card_plate": "Р 269 ЕО 78",
+      "ocr_plate": "Н 772 УТ 128",
+      "ocr_candidates": [
+        "Н772УТ128",
+        "72УТ128",
+        "Н772УТ12",
+        "69Е078РЦ"
+      ],
+      "lev": 8,
+      "photo": "/images/platesmania/pm-2871.jpg",
+      "source_url": "https://platesmania.com/ru/nomer19261228"
+    },
+    {
+      "confidence": "низкая (похоже на ошибку OCR)",
+      "status": "likely-ocr-error",
+      "car_id": "65fd6ec5-ec34-40cc-be14-0e7154cbc983",
+      "registry_no": "RE-1986-317",
+      "card_plate": "А 966 ТХ 39",
+      "ocr_plate": "А 966 ТХ 32",
+      "ocr_candidates": [
+        "А966ТХ32"
+      ],
+      "lev": 1,
+      "photo": "/images/platesmania/pm-2880.jpg",
+      "source_url": "https://platesmania.com/ru/nomer18320904"
+    },
+    {
+      "confidence": "высокая (номер совсем другой)",
+      "status": "mismatch",
+      "car_id": "73418fc3-a432-4a2b-bc84-9cb5efd3e434",
+      "registry_no": "RE-1984-298",
+      "card_plate": "О 219 МО 52",
+      "ocr_plate": "34НО021",
+      "ocr_candidates": [
+        "34НО021",
+        "О0219МО",
+        "0219МО5",
+        "Е234НО02",
+        "НО0219МО",
+        "Е234НО021",
+        "52Е234НО"
+      ],
+      "lev": 7,
+      "photo": "/images/platesmania/pm-2889.jpg",
+      "source_url": "https://platesmania.com/ru/nomer17805903"
+    },
+    {
+      "confidence": "низкая (похоже на ошибку OCR)",
+      "status": "likely-ocr-error",
+      "car_id": "73418fc3-a432-4a2b-bc84-9cb5efd3e434",
+      "registry_no": "RE-1984-298",
+      "card_plate": "О 219 МО 52",
+      "ocr_plate": "0219 МО-5",
+      "ocr_candidates": [
+        "0219МО5"
+      ],
+      "lev": 2,
+      "photo": "/images/platesmania/pm-2890.jpg",
+      "source_url": "https://platesmania.com/ru/nomer17805903"
+    }
+  ]
+}

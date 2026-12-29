@@ -1,0 +1,3155 @@
+{
+ "generatedAt": "2026-12-29T14:11:32.580Z",
+ "partial": true,
+ "processed": 250,
+ "total": 452,
+ "written": 2,
+ "stages": {
+  "noPlate": 10,
+  "plateUnreadable": 5,
+  "noConfident": 3,
+  "detected": 50,
+  "countryOk": 54,
+  "typeOk": 47
+ },
+ "entries": [
+  {
+   "carId": "b12148a7-9df0-4f4d-8e91-26d1cbf95d99",
+   "registryNo": "RE-1977-540",
+   "source": "auto_ru",
+   "year": 1977,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "86d53e34-0613-4335-bdd0-a082d77a1890",
+   "registryNo": "RE-1977-541",
+   "source": "auto_ru",
+   "year": 1977,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "5056017a-9faf-4ae8-bfb8-32f0b8c242f6",
+   "registryNo": "RE-1977-542",
+   "source": "auto_ru",
+   "year": 1977,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "192dda65-bc52-4e9e-a75b-47d22966f7d5",
+   "registryNo": "RE-1977-543",
+   "source": "auto_ru",
+   "year": 1977,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "cdc6e218-d251-4350-8e36-a841f8051698",
+   "registryNo": "RE-1978-131",
+   "source": "auto_ru",
+   "year": 1978,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "11e1ebd4-1b9e-4ce3-a215-b7e484b18ff9",
+   "registryNo": "RE-1978-132",
+   "source": "auto_ru",
+   "year": 1978,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "101d5f16-d9e3-495f-9189-89e107d1823a",
+   "registryNo": "RE-1978-133",
+   "source": "auto_ru",
+   "year": 1978,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "7aa673b8-6586-47c0-b7ed-4039a0da9990",
+   "registryNo": "RE-1978-134",
+   "source": "auto_ru",
+   "year": 1978,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "1c594ef0-b9c7-465a-96c6-b2fbb7aca943",
+   "registryNo": "RE-1978-135",
+   "source": "auto_ru",
+   "year": 1978,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "d893f5bf-9b5c-4c46-9b5d-c621c2723bc2",
+   "registryNo": "RE-1978-136",
+   "source": "auto_ru",
+   "year": 1978,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "f0f0a305-131c-4b5e-a990-ef1930cb291e",
+   "registryNo": "RE-1978-137",
+   "source": "auto_ru",
+   "year": 1978,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "4d4cc9b3-af62-4c4b-94b1-b4a6410eb6ff",
+   "registryNo": "RE-1978-138",
+   "source": "auto_ru",
+   "year": 1978,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "596b8d23-3377-4bf2-a7cc-e220688b32fc",
+   "registryNo": "RE-1979-141",
+   "source": "auto_ru",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "65eb81ad-ea80-4ccf-a340-26c5cc030402",
+   "registryNo": "RE-1979-142",
+   "source": "auto_ru",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "b209ff15-6a7b-4b07-80bf-5d1bb4f60de1",
+   "registryNo": "RE-1979-143",
+   "source": "auto_ru",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "b466e1fa-4c91-453a-aed8-9a3be8476290",
+   "registryNo": "RE-1979-144",
+   "source": "auto_ru",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "8c4e20f0-2efa-41f6-8f0f-710487423ab0",
+   "registryNo": "RE-1979-145",
+   "source": "auto_ru",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "98f9ffc5-6bbc-4fb8-9469-b0e1934f2d04",
+   "registryNo": "RE-1979-146",
+   "source": "auto_ru",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "cefc79c9-9d19-4ef9-af7e-03007f282dc8",
+   "registryNo": "RE-1979-147",
+   "source": "auto_ru",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "0cecb8ac-8b63-4c38-920f-e46cbdb22cd8",
+   "registryNo": "RE-1979-148",
+   "source": "auto_ru",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a91fb37f-11c0-4a5c-a5fb-40af082ff836",
+   "registryNo": "RE-1979-149",
+   "source": "auto_ru",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a373d879-2240-45c3-bf01-34e4a87b0e4e",
+   "registryNo": "RE-1979-150",
+   "source": "auto_ru",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "9888753a-5b8d-4030-9239-6f76b6c429c4",
+   "registryNo": "RE-1979-151",
+   "source": "auto_ru",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "062efba2-6753-412b-a027-152cf0e86044",
+   "registryNo": "RE-1979-152",
+   "source": "auto_ru",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "26464154-2df3-4464-9c3e-3ebba05e36a5",
+   "registryNo": "RE-1980-115",
+   "source": "auto_ru",
+   "year": 1980,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "08c210dc-e041-4b39-89f3-db605ff9afec",
+   "registryNo": "RE-1980-119",
+   "source": "auto_ru",
+   "year": 1980,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "7219acaf-f599-4b7f-bd07-c114bba74e41",
+   "registryNo": "RE-1980-120",
+   "source": "auto_ru",
+   "year": 1980,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "cc2dd54e-3fb3-4919-9072-71a84e291ec2",
+   "registryNo": "RE-1980-121",
+   "source": "auto_ru",
+   "year": 1980,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "5670be90-8eb2-4317-90f7-fff238a98fea",
+   "registryNo": "RE-1980-122",
+   "source": "auto_ru",
+   "year": 1980,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "398e87fb-c19e-4ab1-b13d-05408b98651a",
+   "registryNo": "RE-1980-123",
+   "source": "auto_ru",
+   "year": 1980,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "abec0c2d-0941-4c93-a8e5-52ab7b647a7a",
+   "registryNo": "RE-1980-124",
+   "source": "auto_ru",
+   "year": 1980,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "9eff52c9-d328-4d21-b65a-adf1d93b61ef",
+   "registryNo": "RE-1980-125",
+   "source": "auto_ru",
+   "year": 1980,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a7ac07ed-1849-4e6d-a02c-e52ccdf119d2",
+   "registryNo": "RE-1980-126",
+   "source": "auto_ru",
+   "year": 1980,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "7bbb320b-0404-4832-802c-b2a039bf3842",
+   "registryNo": "RE-1981-089",
+   "source": "auto_ru",
+   "year": 1981,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "98faf3d3-699d-4499-be7a-9d14c9f760d0",
+   "registryNo": "RE-1981-096",
+   "source": "auto_ru",
+   "year": 1981,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "eb7abb8d-cf02-46b1-80c9-7cf34c10e8ff",
+   "registryNo": "RE-1981-097",
+   "source": "auto_ru",
+   "year": 1981,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "ec680c33-fe81-4978-9a2e-c5be33468eda",
+   "registryNo": "RE-1981-098",
+   "source": "auto_ru",
+   "year": 1981,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "dc8aff59-de3b-4d0b-91ea-d43b3ca26e60",
+   "registryNo": "RE-1981-099",
+   "source": "auto_ru",
+   "year": 1981,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "e7123d09-5ce2-43e4-862b-724002323c54",
+   "registryNo": "RE-1981-100",
+   "source": "auto_ru",
+   "year": 1981,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "8c30d878-c140-446c-81c7-51895ccf7f2d",
+   "registryNo": "RE-1981-101",
+   "source": "auto_ru",
+   "year": 1981,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "b0fb5c20-801d-4a02-816a-63a7cd35194b",
+   "registryNo": "RE-1981-102",
+   "source": "auto_ru",
+   "year": 1981,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "4309cb1e-b891-46ac-a6b8-c5ab69564da2",
+   "registryNo": "RE-1981-103",
+   "source": "auto_ru",
+   "year": 1981,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "21563809-82c0-4b2d-b500-99468cabd17d",
+   "registryNo": "RE-1981-104",
+   "source": "auto_ru",
+   "year": 1981,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "8a93f5bf-33a6-4d0b-bbd5-37b261281e52",
+   "registryNo": "RE-1982-1102",
+   "source": "auto_ru",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "983c7b4e-95e6-48f7-986c-c54409e337c4",
+   "registryNo": "RE-1982-1107",
+   "source": "auto_ru",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "28be5cea-a186-4801-a08d-6c6a564c4ef5",
+   "registryNo": "RE-1982-1108",
+   "source": "auto_ru",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "24bfff9c-cf1e-4f66-87ae-fdb6b2ff6849",
+   "registryNo": "RE-1982-1109",
+   "source": "auto_ru",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "b9312d22-d2fe-4e8e-80ec-e11680b29199",
+   "registryNo": "RE-1982-1110",
+   "source": "auto_ru",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "6be0bf39-f805-418e-b9d7-d5327ffe9bbd",
+   "registryNo": "RE-1982-1111",
+   "source": "auto_ru",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "65b898cc-e327-4a93-9912-a7e35309bea9",
+   "registryNo": "RE-1982-1112",
+   "source": "auto_ru",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "e3f49e6b-e09c-4a86-a576-ade297c6f7d5",
+   "registryNo": "RE-1982-1113",
+   "source": "auto_ru",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "62eaa129-1e5d-47d9-83de-76eda4b0da05",
+   "registryNo": "RE-1982-1114",
+   "source": "auto_ru",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "81eac9bb-edb2-49d2-92f2-ab0ef305dd29",
+   "registryNo": "RE-1982-1115",
+   "source": "auto_ru",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "6acf516a-0431-4b22-9854-0d58f5c6e507",
+   "registryNo": "RE-1982-1116",
+   "source": "auto_ru",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "40148e08-5cee-4278-a82e-4009081629a5",
+   "registryNo": "RE-1982-1117",
+   "source": "auto_ru",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "f93d7ca4-bc58-4e39-a4c4-796fb9d33a7a",
+   "registryNo": "RE-1983-207",
+   "source": "auto_ru",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "117319b1-0b63-4fbb-906c-a7016d4293e6",
+   "registryNo": "RE-1983-216",
+   "source": "auto_ru",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "b11d9c9a-4a3b-4fa2-96bf-b9d1c56b0031",
+   "registryNo": "RE-1983-217",
+   "source": "auto_ru",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "306dbcbd-31bd-4512-9b2e-82fdbefe7705",
+   "registryNo": "RE-1983-218",
+   "source": "auto_ru",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "042a9d6c-8385-4404-a64b-15e91472daf1",
+   "registryNo": "RE-1983-219",
+   "source": "auto_ru",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "34ffd1e7-aeb0-40bc-9a5b-09628d41d02d",
+   "registryNo": "RE-1983-220",
+   "source": "auto_ru",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "b79e7004-8b0e-404d-8195-2954a6c5e44e",
+   "registryNo": "RE-1983-221",
+   "source": "auto_ru",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "2fbbc4ab-66aa-4132-8b63-8fa650d4d205",
+   "registryNo": "RE-1983-222",
+   "source": "auto_ru",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "e166a97b-f3c3-4505-888e-11c71ca72f6b",
+   "registryNo": "RE-1983-223",
+   "source": "auto_ru",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "ce5fbdb9-5206-4f92-9123-147b1fee79b6",
+   "registryNo": "RE-1984-198",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "3d3c8476-1955-4a34-8095-62bdea0a0bcf",
+   "registryNo": "RE-1984-199",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "39c4a09d-762a-47db-a85d-72ef0d0832e1",
+   "registryNo": "RE-1984-211",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "af9292e4-5e5c-44a8-a6b3-f82552e4a747",
+   "registryNo": "RE-1984-212",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "700f457d-8dd4-4c3b-866b-664449e55da8",
+   "registryNo": "RE-1984-214",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "21ac56fc-ccbf-48af-977e-d269dcc5a8b2",
+   "registryNo": "RE-1984-215",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "309ede45-e881-4bf3-849b-022cbc139169",
+   "registryNo": "RE-1984-216",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "ea968535-7ae1-4a8f-9e38-c9aab2bf4104",
+   "registryNo": "RE-1984-217",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "0ed196b5-6b8f-4a26-88a7-20e8cd4beb3b",
+   "registryNo": "RE-1984-218",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "57102515-4c50-4e02-b561-27a49f93a87d",
+   "registryNo": "RE-1984-219",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "91d0f03a-83bf-4cb6-ac88-4a26513c2efd",
+   "registryNo": "RE-1984-220",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "8d9c638c-1b86-4755-b3db-6032edb6ce81",
+   "registryNo": "RE-1984-221",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "9bd5b57f-331f-44c8-9139-4cf6dfe6805b",
+   "registryNo": "RE-1984-222",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "2aeb5ace-e966-4e28-9b40-8e4ade185583",
+   "registryNo": "RE-1984-223",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "95e04b02-87ed-46d9-8ede-761c2cb673d0",
+   "registryNo": "RE-1984-224",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "4d12be11-904c-49bb-b255-26a9961440b9",
+   "registryNo": "RE-1984-225",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a18d9760-3414-4dc9-a5d1-19c29cfcc02f",
+   "registryNo": "RE-1984-226",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "928af9a4-d4db-46c0-b0e6-7850df9c4997",
+   "registryNo": "RE-1984-227",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "98861629-fd6c-419e-a61f-e28f44d867d9",
+   "registryNo": "RE-1984-228",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "3aaad887-4db5-46fc-aa27-f4389f5fa59f",
+   "registryNo": "RE-1984-229",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "9ecf6f33-3754-4433-b2df-da5544d1e8b7",
+   "registryNo": "RE-1984-230",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "fe880f70-39fa-4a09-b163-28ef4ff0b699",
+   "registryNo": "RE-1984-231",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "aa00a2a4-6d12-42a8-90e9-41d1453731be",
+   "registryNo": "RE-1984-232",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "130157be-c9e6-4e8b-ab0b-5c979bbfb632",
+   "registryNo": "RE-1984-233",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "54aaece6-5daa-484d-9bbe-d38e960a39bb",
+   "registryNo": "RE-1984-234",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "d0ef37fb-850a-4742-bdd6-d4b50776cf07",
+   "registryNo": "RE-1984-235",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "736acefe-811f-4470-ad2f-7c12dfe97c47",
+   "registryNo": "RE-1984-236",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a82c70ec-189e-4731-b6ba-dae27d066988",
+   "registryNo": "RE-1984-237",
+   "source": "auto_ru",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "eb3acf3d-77cb-4600-9bb7-00217ffa1a25",
+   "registryNo": "RE-1985-210",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "48a4e3a4-703a-4240-8956-13550b0fc665",
+   "registryNo": "RE-1985-224",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "6dd2c910-6ef4-4a67-8d28-e062679cd9f7",
+   "registryNo": "RE-1985-225",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "30eca177-d242-4e72-9e9f-8afa9b4ee104",
+   "registryNo": "RE-1985-226",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "3c6b00c1-10db-4743-9f20-f0c033ee2682",
+   "registryNo": "RE-1985-227",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "1c248e8c-4a5f-4655-aefb-4dc490662008",
+   "registryNo": "RE-1985-228",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "24ef2aa7-c9fb-484b-86ae-91cbc41fa95d",
+   "registryNo": "RE-1985-229",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "9eca6751-2cdb-45ac-b2de-6ff0fe24f4f7",
+   "registryNo": "RE-1985-230",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "2b8022da-e363-46b1-abdf-4f72db00ef20",
+   "registryNo": "RE-1985-231",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "ea710e91-ef2a-4f99-ac19-e4e4382afffb",
+   "registryNo": "RE-1985-232",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a5a1becd-8fa1-46b4-9126-72b7305d65e0",
+   "registryNo": "RE-1985-233",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "d54410ce-111b-4fa4-b048-b5120b424f36",
+   "registryNo": "RE-1985-234",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "82e0e8d0-4ffa-4ccc-971a-1e580ba5aebc",
+   "registryNo": "RE-1985-235",
+   "source": "auto_ru",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a084627b-fb92-4aa2-a3d9-b7c94f3ded99",
+   "registryNo": "RE-1986-259",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "9477898c-e0a1-414d-80f1-9d775d0a4aca",
+   "registryNo": "RE-1986-260",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "2d7692d5-23bb-4189-925a-38099e999ce2",
+   "registryNo": "RE-1986-261",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "53f9376b-36d6-4529-8b6e-04d19646f770",
+   "registryNo": "RE-1986-262",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "589a5dce-3eac-42a2-967e-9fb1e355f1b8",
+   "registryNo": "RE-1986-263",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "afddc83b-2ad7-4fa2-90ba-d70f84f59c93",
+   "registryNo": "RE-1986-264",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "86dcfb07-fc48-43fe-9152-a407aa78afe2",
+   "registryNo": "RE-1986-265",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "e79cd48f-ae1d-4ea9-8b33-f4441438af3a",
+   "registryNo": "RE-1986-266",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a3a0c214-ed09-48db-be90-9f29ef6fc88d",
+   "registryNo": "RE-1986-267",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "ddfd28d5-e50a-4935-93e7-45ec4ffccd5a",
+   "registryNo": "RE-1986-268",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "2c74b877-17a6-4d44-8ecc-6b821d9f47a2",
+   "registryNo": "RE-1986-269",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "5697a42b-3e39-46dd-842a-a0f29cb39727",
+   "registryNo": "RE-1986-270",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "d0c43fe4-b456-4879-8c07-1792dd53fc81",
+   "registryNo": "RE-1986-271",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "00a22e86-9555-4567-88cb-a58e3b593abf",
+   "registryNo": "RE-1986-272",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "aec6d350-44d7-402f-afab-6e310b9ccba5",
+   "registryNo": "RE-1986-273",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "f495c396-65a5-4d73-a344-b253815b07be",
+   "registryNo": "RE-1986-274",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "ff1a0476-af72-49b7-83ca-a73cd227e2dd",
+   "registryNo": "RE-1986-275",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "6470d852-6f21-4e1b-8e2c-b18ef59ba299",
+   "registryNo": "RE-1986-276",
+   "source": "auto_ru",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "5eab8dd1-c338-453f-a091-d5a319f529cb",
+   "registryNo": "RE-1984-240",
+   "source": "autoa",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "212b0583-e75c-453f-ad0c-5030cbe57abf",
+   "registryNo": "RE-1984-241",
+   "source": "autoa",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "d58f4d06-3b18-4c03-a804-8aa4c6f8617d",
+   "registryNo": "RE-1984-242",
+   "source": "autoa",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "39aee184-9b3a-46e3-82a9-d1fdcde72280",
+   "registryNo": "RE-1984-243",
+   "source": "autoa",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "161df4be-65c2-460d-adde-5789a34ba846",
+   "registryNo": "RE-1984-244",
+   "source": "autoa",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "9d622c1d-2a47-4668-96d8-6af6e70efe09",
+   "registryNo": "RE-1984-245",
+   "source": "autoa",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "55a9f415-1896-42e1-b203-4500da8d57cc",
+   "registryNo": "RE-1984-246",
+   "source": "autoa",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "516a15f4-001f-4724-abf3-2a7838aa2dd8",
+   "registryNo": "RE-1984-247",
+   "source": "autoa",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "c479de2c-a090-46af-9c03-983534f5f2dc",
+   "registryNo": "RE-1985-240",
+   "source": "autoa",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "36efbf51-b4d3-43fa-a1ec-7683bf918620",
+   "registryNo": "RE-1986-281",
+   "source": "autoa",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "1e913139-9ff8-4467-9d80-52e3c8dfd480",
+   "registryNo": "RE-1982-1088",
+   "source": "autoria",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "11Э944ЪЛ (1 фото, 1)",
+    "1Э944Ъ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UZ",
+    "countryConfidence": "medium",
+    "type": "UZ",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "da7a6446-434b-496c-bd84-dc1c98e1bc9a",
+   "registryNo": "RE-1983-190",
+   "source": "autoria",
+   "year": 1983,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "a62d7010-48b0-4928-8e57-cc44a4690114",
+   "registryNo": "RE-1978-120",
+   "source": "avby",
+   "year": 1978,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "f1a60114-8b76-4865-9a93-72e2478418c0",
+   "registryNo": "RE-1978-121",
+   "source": "avby",
+   "year": 1978,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "c48a9a72-b8d0-4f1f-8958-aa9ffa03d7e1",
+   "registryNo": "RE-1978-122",
+   "source": "avby",
+   "year": 1978,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "fc9c4863-eb2c-4b21-b403-2907707c766c",
+   "registryNo": "RE-1978-123",
+   "source": "avby",
+   "year": 1978,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "392dec3d-5f6a-4b03-9e4f-a60591858047",
+   "registryNo": "RE-1979-132",
+   "source": "avby",
+   "year": 1979,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "5afbbd40-a6fc-454c-8dba-8241b26265f2",
+   "registryNo": "RE-1980-109",
+   "source": "avby",
+   "year": 1980,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "7126f237-c3c2-47d0-9613-0112ec47795b",
+   "registryNo": "RE-1980-110",
+   "source": "avby",
+   "year": 1980,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "4122b9a3-c4f9-4344-ba23-215c6415737c",
+   "registryNo": "RE-1982-1089",
+   "source": "avby",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "00e5da3f-b5ac-4c43-86c2-4b9c17eb8129",
+   "registryNo": "RE-1982-1090",
+   "source": "avby",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "b13abe75-5c93-4a32-849e-f4445cb0da58",
+   "registryNo": "RE-1982-1091",
+   "source": "avby",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "780285bc-5f6b-4c2a-98cd-3bac1d913670",
+   "registryNo": "RE-1983-191",
+   "source": "avby",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "401455f5-8930-493d-aeed-91e76c32cb2a",
+   "registryNo": "RE-1983-192",
+   "source": "avby",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "ca817747-7fc2-4f6f-852d-dcce9a05f81d",
+   "registryNo": "RE-1983-193",
+   "source": "avby",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "9eb415ca-a634-4ff4-a7fc-60d9c32e6ebb",
+   "registryNo": "RE-1983-194",
+   "source": "avby",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "461ed371-7314-46d4-b8a2-117342c6efbf",
+   "registryNo": "RE-1983-195",
+   "source": "avby",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "2fb158b2-a7fa-4993-a7e6-86aabc7b47c4",
+   "registryNo": "RE-1983-196",
+   "source": "avby",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "c40d284e-d86a-43e7-8622-13e3808ba813",
+   "registryNo": "RE-1984-180",
+   "source": "avby",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "d77efe92-7b2c-4619-8d7f-f0ddb68fdeb0",
+   "registryNo": "RE-1984-181",
+   "source": "avby",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "81a72e06-5820-4cbe-b7a5-db4348900359",
+   "registryNo": "RE-1984-182",
+   "source": "avby",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "4e40ae65-7fff-4251-88de-d6c6849b4438",
+   "registryNo": "RE-1984-183",
+   "source": "avby",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a74c3d0c-fce4-4a0e-8f64-3426a04918f4",
+   "registryNo": "RE-1984-184",
+   "source": "avby",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "164e4655-5992-4071-a460-8c90357de607",
+   "registryNo": "RE-1985-195",
+   "source": "avby",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a4533f94-61f8-4536-bf92-d460bf3c7f9e",
+   "registryNo": "RE-1985-196",
+   "source": "avby",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a3f26435-e6ba-4c19-9690-2edf4a47c59b",
+   "registryNo": "RE-1985-197",
+   "source": "avby",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "9c1544f1-ea0b-48fd-9a5e-a122b7e9ffbf",
+   "registryNo": "RE-1985-198",
+   "source": "avby",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "ad14b761-2685-435f-823e-52128f057079",
+   "registryNo": "RE-1985-199",
+   "source": "avby",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "0e62032e-b14e-4d9e-a7d5-6ce59aa5866b",
+   "registryNo": "RE-1985-200",
+   "source": "avby",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "39b8a6b8-b237-4643-aa96-0718949269df",
+   "registryNo": "RE-1985-201",
+   "source": "avby",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "1aa7e083-aa6a-4bb0-8306-5428b035ca1d",
+   "registryNo": "RE-1985-202",
+   "source": "avby",
+   "year": 1985,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a0aa639d-a6a1-4f54-8597-a136b32addd7",
+   "registryNo": "RE-1986-215",
+   "source": "avby",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "69b70e23-a629-4294-af31-44428dabec6c",
+   "registryNo": "RE-1986-216",
+   "source": "avby",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "ed75990a-ee67-4343-b0b5-f5fa9fe1196e",
+   "registryNo": "RE-1986-217",
+   "source": "avby",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "98c7c08e-c4f7-4db9-a19d-0030392f50f0",
+   "registryNo": "RE-1986-218",
+   "source": "avby",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a5d925e1-ef4e-449f-a14d-23101b367e86",
+   "registryNo": "RE-1986-219",
+   "source": "avby",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "a3951155-064a-40ae-b1be-bd36e6e71266",
+   "registryNo": "RE-1986-220",
+   "source": "avby",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "54be0ae1-4083-4da0-9ab3-23902f38a678",
+   "registryNo": "RE-1986-221",
+   "source": "avby",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "b5fba8a1-4cae-4c28-b94e-d41090533de5",
+   "registryNo": "RE-1986-222",
+   "source": "avby",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "bcfd2e9d-57b2-4bae-9566-e3e89188a176",
+   "registryNo": "RE-1986-223",
+   "source": "avby",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "bd6afacc-90e5-48d1-8c1b-46ce2879101f",
+   "registryNo": "RE-1986-224",
+   "source": "avby",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "5cddb610-714a-418c-a306-758ac66e2753",
+   "registryNo": "RE-1982-1092",
+   "source": "avito",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "30ee37b4-06f1-4c04-abe7-20e9fac90e80",
+   "registryNo": "RE-1982-1093",
+   "source": "avito",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "de3e3d1d-d868-439b-ad4e-55cca8cbba8e",
+   "registryNo": "RE-1982-1094",
+   "source": "avito",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "405b7739-e81c-4486-a3f0-874e085c7aa6",
+   "registryNo": "RE-1982-1095",
+   "source": "avito",
+   "year": 1982,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "8ada4209-3955-493b-8855-09071498f38a",
+   "registryNo": "RE-1983-197",
+   "source": "avito",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "581820a2-5f72-47cc-abbf-df2a71a5a8e7",
+   "registryNo": "RE-1983-198",
+   "source": "avito",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "135c0a73-628d-4691-9b1d-bda01b126de6",
+   "registryNo": "RE-1983-199",
+   "source": "avito",
+   "year": 1983,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "147afc75-6bcc-4fb3-8f9d-1e71a3f05f64",
+   "registryNo": "RE-1984-185",
+   "source": "avito",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "91ed417f-651a-483c-bb12-531f908d2bd4",
+   "registryNo": "RE-1984-186",
+   "source": "avito",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "389c64bc-0945-4a96-aa16-81f8666e7bbb",
+   "registryNo": "RE-1984-187",
+   "source": "avito",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "ec21f0fa-6977-4282-8ad5-b7a138704dec",
+   "registryNo": "RE-1984-188",
+   "source": "avito",
+   "year": 1984,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "2a9b910a-6430-40ee-b722-bfd534f608b6",
+   "registryNo": "RE-1986-225",
+   "source": "avito",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "c6d7b077-3735-413d-8c8e-833153591891",
+   "registryNo": "RE-1986-226",
+   "source": "avito",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "bb193398-fcc5-4ea9-b6c0-cf10a24a3415",
+   "registryNo": "RE-1986-227",
+   "source": "avito",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "64079b1a-2a76-4798-8313-e2238f9ae88d",
+   "registryNo": "RE-1986-228",
+   "source": "avito",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "c23af817-3dfa-460c-8ec0-05c0c2b33bfa",
+   "registryNo": "RE-1986-229",
+   "source": "avito",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "11e2eccd-e46f-4857-8bdc-bee9fe80fa53",
+   "registryNo": "RE-1986-230",
+   "source": "avito",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "15ef60c2-fcc3-4953-9a31-e9a1fea236ac",
+   "registryNo": "RE-1986-231",
+   "source": "avito",
+   "year": 1986,
+   "status": "no-photos",
+   "candidates": []
+  },
+  {
+   "carId": "dc9ae84d-4b5f-4950-af7e-54d2f90ac219",
+   "registryNo": "RE-1978-118",
+   "source": "drive2",
+   "year": 1978,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate",
+     "no-plate",
+     "no-plate",
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "864d03e3-a85f-4be7-9078-d8f9a994d410",
+   "registryNo": "RE-1978-124",
+   "source": "drive2",
+   "year": 1978,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "37-15 ЕУО (1 фото, 1)",
+    "52 257 ЭУ (1 фото, 1)",
+    "11Ч934ЦА (1 фото, 1)",
+    "О1733НЕ (1 фото, 1)",
+    "17-33 НЕЙ (1 фото, 1)",
+    "А2470ВГ (1 фото, 1)",
+    "24-70 ВГА (1 фото, 1)",
+    "13-43 ТЪЦ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "no-plate",
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "4e0a79af-1986-4e8b-98ae-483f28cd0036",
+   "registryNo": "RE-1978-125",
+   "source": "drive2",
+   "year": 1978,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "a4db8c54-d7ad-4b0d-9b59-38c5239b1212",
+   "registryNo": "RE-1978-126",
+   "source": "drive2",
+   "year": 1978,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "53 353 СЕ (1 фото, 2)",
+    "К1334ВО (1 фото, 1)",
+    "13-34 ВОЗ (1 фото, 1)",
+    "27 747 СФ (1 фото, 1)",
+    "77-47 СФФ (1 фото, 1)",
+    "74 777 БФ (1 фото, 1)",
+    "47-77 БФФ (1 фото, 1)",
+    "88 227 ШФ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "plate",
+     "plate"
+    ],
+    "country": null,
+    "countryConfidence": "low",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "e5b1a627-91ea-4cac-ade8-84c6f3c27164",
+   "registryNo": "RE-1978-130",
+   "source": "drive2",
+   "year": 1978,
+   "status": "not-recognized",
+   "photos": 3,
+   "candidates": [
+    "Ы2345МА (1 фото, 1)",
+    "23-45 МАЯ (1 фото, 1)",
+    "12ГВ437 (1 фото, 1)",
+    "99 857 ВЧ (1 фото, 1)",
+    "11 312 ОО (1 фото, 1)",
+    "13-12 ООР (1 фото, 1)",
+    "Е2811ЮВ (1 фото, 1)",
+    "28-11 ЮВМ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "824f6810-f2d7-4dd7-b15b-781502c00f9f",
+   "registryNo": "RE-1978-187",
+   "source": "drive2",
+   "year": 1978,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "27У800НК (1 фото, 1)",
+    "2756 УР- (1 фото, 1)",
+    "41-73 РАО (1 фото, 1)",
+    "55 333 ЗО (1 фото, 1)",
+    "53-33 ЗОН (1 фото, 1)",
+    "32 756 УР (1 фото, 1)",
+    "2756 УР-1 (1 фото, 1)",
+    "56УР123 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "plate",
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "927f50cd-36ae-472d-bb3b-57c35d28a6bf",
+   "registryNo": "RE-1978-189",
+   "source": "drive2",
+   "year": 1978,
+   "status": "written",
+   "plate": "38 921 ХА",
+   "country": "KG",
+   "template": "UA_OLD",
+   "correctedFrom": null,
+   "candidates": [
+    "А38921Х (2 фото, 9)",
+    "38 921 ХА (1 фото, 7)",
+    "8921 ХА-3 (1 фото, 7)",
+    "21ХА389 (1 фото, 7)",
+    "89 241 ХА (1 фото, 1)",
+    "92-41 ХАЗ (1 фото, 1)",
+    "А 389 21 ХА (1 фото, 7)",
+    "Х138921 (1 фото, 3)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "plate",
+     "plate",
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   }
+  },
+  {
+   "carId": "df927973-2247-4534-a0a0-94a80086a08f",
+   "registryNo": "RE-1978-190",
+   "source": "drive2",
+   "year": 1978,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "14c470d0-54a3-47d6-ac31-1c197a9d346e",
+   "registryNo": "RE-1978-192",
+   "source": "drive2",
+   "year": 1978,
+   "status": "not-recognized",
+   "photos": 2,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate",
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "62ea839b-bfde-4239-b11e-98a1dd5ff097",
+   "registryNo": "RE-1978-195",
+   "source": "drive2",
+   "year": 1978,
+   "status": "not-recognized",
+   "photos": 3,
+   "candidates": [
+    "У4144АА (1 фото, 1)",
+    "4144 АА-0 (1 фото, 1)",
+    "44АА053 (1 фото, 1)",
+    "А0535УЯ (1 фото, 1)",
+    "05-35 УЯМ (1 фото, 1)",
+    "40 072 АС (1 фото, 1)",
+    "00-72 АСА (1 фото, 1)",
+    "АА0535 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "no-plate",
+     "no-plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "c7cc0232-d4a1-48f3-a9bc-41b61aaf22e7",
+   "registryNo": "RE-1978-198",
+   "source": "drive2",
+   "year": 1978,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "17 345 ВЕ (1 фото, 1)",
+    "73-45 ВЕС (1 фото, 1)",
+    "42 847 ИК (1 фото, 1)",
+    "31 734 5ВЕ (1 фото, 1)",
+    "17345ВЕС (1 фото, 1)",
+    "У867312 (1 фото, 1)",
+    "У 867 31 28 (1 фото, 1)",
+    "Е454284 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "no-plate",
+     "no-plate",
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "d6b8775a-770b-45bd-b757-ebe9d75e1a89",
+   "registryNo": "RE-1979-125",
+   "source": "drive2",
+   "year": 1979,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "plate",
+     "no-plate",
+     "no-plate"
+    ],
+    "country": "MD",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "52bf03d2-0b57-4fda-91aa-1231cf336629",
+   "registryNo": "RE-1979-138",
+   "source": "drive2",
+   "year": 1979,
+   "status": "not-recognized",
+   "photos": 3,
+   "candidates": [
+    "Е779057 (1 фото, 1)",
+    "Е 779 05 77 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "plate",
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "medium",
+    "type": "UA_TRANSIT",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "bce16ab9-7e0d-4cd6-8f86-c0348e4016e9",
+   "registryNo": "RE-1979-212",
+   "source": "drive2",
+   "year": 1979,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "87 574 ШЕ (1 фото, 1)",
+    "75-74 ШЕК (1 фото, 1)",
+    "Ж2525ТУ (1 фото, 1)",
+    "25-25 ТУА (1 фото, 1)",
+    "24 522 НС (1 фото, 1)",
+    "45-22 НСР (1 фото, 1)",
+    "Т3344РТ (1 фото, 1)",
+    "33-44 РТЕ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "no-plate",
+     "no-plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "b2cf413e-6855-415e-bef3-3da077a1d85f",
+   "registryNo": "RE-1979-218",
+   "source": "drive2",
+   "year": 1979,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "Д551СРМ (2 фото, 2)",
+    "Д551СР (2 фото, 4)",
+    "05 571 СР (1 фото, 3)",
+    "Д551СРІ (1 фото, 2)",
+    "52 543 УШ (1 фото, 1)",
+    "25-43 УШИ (1 фото, 1)",
+    "Щ6680ЧБ (1 фото, 1)",
+    "66-80 ЧБЪ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "plate",
+     "no-plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "6da48571-6f52-4dc2-9595-19d1a3be481c",
+   "registryNo": "RE-1979-219",
+   "source": "drive2",
+   "year": 1979,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "17 749 ІІ (1 фото, 1)",
+    "77-49 ІІІ (1 фото, 1)",
+    "І1111ЦШ (1 фото, 1)",
+    "11-11 ЦШШ (1 фото, 1)",
+    "11 774 9ІІ (1 фото, 1)",
+    "17749ІІІ (1 фото, 1)",
+    "11 177 49ІІ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "no-plate",
+     "plate",
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "medium",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "23c722b2-27c2-4ff0-b239-25e288b24a27",
+   "registryNo": "RE-1979-225",
+   "source": "drive2",
+   "year": 1979,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "f9a397ee-5b03-4be5-a572-4cee06b5c071",
+   "registryNo": "RE-1979-229",
+   "source": "drive2",
+   "year": 1979,
+   "status": "not-recognized",
+   "photos": 2,
+   "candidates": [
+    "Ш067ШШК (1 фото, 1)",
+    "50 002 ОР (1 фото, 1)",
+    "00-02 ОРХ (1 фото, 1)",
+    "56 009 ОЖ (1 фото, 1)",
+    "60-09 ОЖЖ (1 фото, 1)",
+    "НЕ0СУО01ЖК (1 фото, 1)",
+    "ДРЛЬНЯ1007 (1 фото, 1)",
+    "Р255600 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "plate"
+    ],
+    "country": null,
+    "countryConfidence": "low",
+    "type": "KZ_OLD",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "fbe278c2-30b0-4aa4-9972-68c1c118fc3b",
+   "registryNo": "RE-1979-230",
+   "source": "drive2",
+   "year": 1979,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "77-94 ПСЕ (1 фото, 1)",
+    "77 221 ЭТ (1 фото, 1)",
+    "46Ц622ЕЦ (1 фото, 1)",
+    "Е075337 (1 фото, 1)",
+    "Т207872 (1 фото, 1)",
+    "Е 075 33 70 (1 фото, 1)",
+    "Т 207 87 26 (1 фото, 1)",
+    "Е701709 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "no-plate",
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "medium",
+    "type": "RU_1993",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "4a957393-c2ed-4794-908d-cb02bc8fc25f",
+   "registryNo": "RE-1980-102",
+   "source": "drive2",
+   "year": 1980,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "02 701 ВЫ (1 фото, 2)",
+    "12 205 РА (1 фото, 1)",
+    "22-05 РАН (1 фото, 1)",
+    "03 443 УН (1 фото, 1)",
+    "34-43 УНЙ (1 фото, 1)",
+    "54 372 МЫ (1 фото, 1)",
+    "43-72 МЫЬ (1 фото, 1)",
+    "82 727 АЕ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "no-plate",
+     "plate",
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "f67b5042-09ed-4bb0-a07f-47d232b60204",
+   "registryNo": "RE-1980-194",
+   "source": "drive2",
+   "year": 1980,
+   "status": "not-recognized",
+   "photos": 2,
+   "candidates": [
+    "56 785 СА (1 фото, 1)",
+    "67-85 САЕ (1 фото, 1)",
+    "01 995 ІЩ (1 фото, 1)",
+    "19-95 ІЩЇ (1 фото, 1)",
+    "ПГ323В (1 фото, 1)",
+    "55 678 5СА (1 фото, 1)",
+    "56785САЕ (1 фото, 1)",
+    "45 567 85СА (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "medium",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "9847dc10-df24-4e76-9949-c32e17980860",
+   "registryNo": "RE-1980-199",
+   "source": "drive2",
+   "year": 1980,
+   "status": "not-recognized",
+   "photos": 2,
+   "candidates": [
+    "53С353СТ (1 фото, 1)",
+    "353 СТЕ 58 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "plate"
+    ],
+    "country": "UZ",
+    "countryConfidence": "medium",
+    "type": "UZ",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "482d5d0d-0383-46bf-9e99-517950a981ea",
+   "registryNo": "RE-1980-209",
+   "source": "drive2",
+   "year": 1980,
+   "status": "not-recognized",
+   "photos": 3,
+   "candidates": [
+    "15 247 ОЛ (1 фото, 1)",
+    "52-47 ОЛЬ (1 фото, 1)",
+    "83 575 ОВ (1 фото, 1)",
+    "35-75 ОВД (1 фото, 1)",
+    "73ТУ351 (1 фото, 1)",
+    "К 773 ТУ 35 (1 фото, 1)",
+    "К 773 ТУ 351 (1 фото, 1)",
+    "71 972 ШИ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "4a095baa-f75d-4673-8afe-1a324d5c82f7",
+   "registryNo": "RE-1981-072",
+   "source": "drive2",
+   "year": 1981,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "f9931384-45a7-4524-8754-c41b594cd524",
+   "registryNo": "RE-1981-156",
+   "source": "drive2",
+   "year": 1981,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "Н1304ЖА (1 фото, 1)",
+    "13-04 ЖАР (1 фото, 1)",
+    "В3202УЙ (1 фото, 1)",
+    "02УЙ338 (1 фото, 1)",
+    "Ч5374ЫО (1 фото, 1)",
+    "53-74 ЫОЧ (1 фото, 1)",
+    "93 343 ИЩ (1 фото, 1)",
+    "33-43 ИЩЯ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "no-plate",
+     "plate",
+     "no-plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "fb4f69dc-ae76-4f1b-ad6d-031b78be5fb7",
+   "registryNo": "RE-1981-165",
+   "source": "drive2",
+   "year": 1981,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "27d124fe-dabb-4e7a-8128-b7a5fdc1c3f1",
+   "registryNo": "RE-1981-170",
+   "source": "drive2",
+   "year": 1981,
+   "status": "not-recognized",
+   "photos": 2,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate",
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "854c503d-546a-4f8f-a5fd-0264ee890800",
+   "registryNo": "RE-1982-1096",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "8637ab38-20c2-4e92-8329-31c82026d51c",
+   "registryNo": "RE-1982-1099",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "11-44 ЧНО (1 фото, 1)",
+    "20 092 ЙЬ (1 фото, 1)",
+    "35 570 ВХ (1 фото, 1)",
+    "5570 ВХ-3 (1 фото, 1)",
+    "70ВХ338 (1 фото, 1)",
+    "33ТУ259 (1 фото, 1)",
+    "03-13 ЯСС (1 фото, 1)",
+    "14ЖЧ548 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "no-plate",
+     "plate",
+     "no-plate"
+    ],
+    "country": "AM",
+    "countryConfidence": "high",
+    "type": "AM",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "98c2c549-fbd4-46f8-a9e7-85dd1436a89b",
+   "registryNo": "RE-1982-1101",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 2,
+   "candidates": [
+    "К8731СТ (1 фото, 1)",
+    "87-31 СТЫ (1 фото, 1)",
+    "ЕК 8731 СТ (1 фото, 1)",
+    "43УГ153 (1 фото, 1)",
+    "24ИУ784 (1 фото, 1)",
+    "44 347 ЭИ (1 фото, 1)",
+    "43-47 ЭИЧ (1 фото, 1)",
+    "Е7727МШ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "e60dbe89-1845-4f24-857d-3ce57384dd01",
+   "registryNo": "RE-1982-1313",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "Ч3НЯ33 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "no-plate",
+     "no-plate",
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_TRANSIT",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "206a29b1-20b3-44f9-a0e1-01183249c7f5",
+   "registryNo": "RE-1982-1315",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 3,
+   "candidates": [
+    "41 454 РЕ (1 фото, 1)",
+    "14-54 РЕП (1 фото, 1)",
+    "12-19 РАК (1 фото, 1)",
+    "32КД270 (1 фото, 1)",
+    "12 219 АД (1 фото, 1)",
+    "22-19 АДО (1 фото, 1)",
+    "35 014 СО (1 фото, 1)",
+    "50-14 СОЗ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "no-plate",
+     "no-plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "7c037702-16e9-434e-8922-2d7a749e5d7a",
+   "registryNo": "RE-1982-1322",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "58 274 ЗЫ (1 фото, 1)",
+    "25 827 4ЗЫ (1 фото, 1)",
+    "22 582 74ЗЫ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "no-plate",
+     "plate",
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "medium",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "68b3c506-a428-4d36-a2b5-a5976db5ebb5",
+   "registryNo": "RE-1982-1324",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "24 233 ВЕ (1 фото, 1)",
+    "4233 ВЕ-5 (1 фото, 1)",
+    "33ВЕ553 (1 фото, 1)",
+    "83И213ЪН (1 фото, 1)",
+    "К3422МЫ (1 фото, 1)",
+    "Ы5222ЙА (1 фото, 1)",
+    "22ЙА772 (1 фото, 1)",
+    "33-39 РРВ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "plate",
+     "plate",
+     "plate"
+    ],
+    "country": null,
+    "countryConfidence": "low",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "80c7f807-36f4-4ab9-ac70-8391c80dc961",
+   "registryNo": "RE-1982-1326",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "52-30 ФЬ (1 фото, 1)",
+    "75 230 ФЬ (1 фото, 1)",
+    "52-30 ФЬ (1 фото, 1)",
+    "32 242 ЧЕ (1 фото, 1)",
+    "22-42 ЧЕЧ (1 фото, 1)",
+    "78 430 АЪ (1 фото, 1)",
+    "84-30 АЪЪ (1 фото, 1)",
+    "22КЗ531 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "plate",
+     "plate",
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_TRANSIT",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "436b18cb-7191-4936-97a3-6edf82c21a0d",
+   "registryNo": "RE-1982-1327",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "f270daca-f2bb-4a4c-afc3-4f4e2efa8d2d",
+   "registryNo": "RE-1982-1333",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 2,
+   "candidates": [
+    "39 968 СМ (1 фото, 1)",
+    "9968 СМ-3 (1 фото, 1)",
+    "04 971 ЗЦ (1 фото, 1)",
+    "49-71 ЗЦЦ (1 фото, 1)",
+    "26ЕЕ772 (1 фото, 1)",
+    "ШУТИ914 (1 фото, 1)",
+    "Р596716 (1 фото, 1)",
+    "Т 399 68 СМ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "21575b13-a7c9-4de5-9635-344d3102b524",
+   "registryNo": "RE-1982-1334",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "18 457 УВ (1 фото, 1)",
+    "8457 УВ-7 (1 фото, 1)",
+    "А3072ВМ (1 фото, 1)",
+    "30-72 ВМЕ (1 фото, 1)",
+    "НА 3072 ВМ (1 фото, 1)",
+    "НА3072 (1 фото, 1)",
+    "И3329ЕА (1 фото, 1)",
+    "33-29 ЕАА (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "no-plate",
+     "plate",
+     "plate"
+    ],
+    "country": null,
+    "countryConfidence": "low",
+    "type": "SU_1980_2",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "b1e1c690-b4eb-4ebd-850a-4df476b89f9f",
+   "registryNo": "RE-1982-1337",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 4,
+   "candidates": [
+    "РЕКОРД209 (1 фото, 1)",
+    "НРЕКОРД209 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "no-plate",
+     "no-plate",
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": "RU_TAXI",
+    "typeConfidence": "medium"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "90738103-9dd4-4aec-a312-d7f3da5107e5",
+   "registryNo": "RE-1982-1340",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "72 515 ЙЦ (1 фото, 1)",
+    "25-15 ЙЦЦ (1 фото, 1)",
+    "Т 725 15 ЙЦ (1 фото, 1)",
+    "72515ЙЦЦ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "no-plate",
+     "plate",
+     "no-plate"
+    ],
+    "country": null,
+    "countryConfidence": "low",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "d675052f-faed-4a23-8d13-5249a9916c17",
+   "registryNo": "RE-1982-1347",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "91ЧВ337 (1 фото, 1)",
+    "51Ь191ЧВ (1 фото, 1)",
+    "01 830 АР (1 фото, 1)",
+    "18-30 АРК (1 фото, 1)",
+    "53ВА943 (1 фото, 1)",
+    "40 191 ТЫ (1 фото, 1)",
+    "54Й247ЧП (1 фото, 1)",
+    "41 133 РВ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "plate",
+     "no-plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "medium",
+    "type": "SU_1959",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "5e6e7ce7-5e71-4bad-847b-91ec55c13092",
+   "registryNo": "RE-1983-174",
+   "source": "drive2",
+   "year": 1983,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "24УЕ253 (1 фото, 1)",
+    "58 537 СФ (1 фото, 1)",
+    "37СФ255 (1 фото, 1)",
+    "Е253333 (1 фото, 1)",
+    "Е 253 33 37 (1 фото, 1)",
+    "С220001 (1 фото, 1)",
+    "С 220 00 13 (1 фото, 1)",
+    "В783435 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "plate",
+     "plate",
+     "no-plate"
+    ],
+    "country": "AM",
+    "countryConfidence": "high",
+    "type": "AM",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "acc5970d-d07d-4d70-9635-c25218c01824",
+   "registryNo": "RE-1983-183",
+   "source": "drive2",
+   "year": 1983,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "40 492 ЗК (1 фото, 1)",
+    "04-92 ЗКМ (1 фото, 1)",
+    "12Е397ЯО (1 фото, 1)",
+    "52 499 КЯ (1 фото, 1)",
+    "24-99 КЯС (1 фото, 1)",
+    "Ы5250ГЫ (1 фото, 1)",
+    "52 424 СЖ (1 фото, 1)",
+    "24-24 СЖЕ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "dfa15419-ddb0-43b9-95b4-9e86504b1496",
+   "registryNo": "RE-1983-189",
+   "source": "drive2",
+   "year": 1983,
+   "status": "no-plate",
+   "photos": 3,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "no-plate",
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "70eb6471-38e4-4059-bf03-6499d9a0c816",
+   "registryNo": "RE-1983-203",
+   "source": "drive2",
+   "year": 1983,
+   "status": "not-recognized",
+   "photos": 3,
+   "candidates": [
+    "22-57 ЕПН (1 фото, 1)",
+    "22 255 ЗВ (1 фото, 1)",
+    "27 155 ОЛ (1 фото, 1)",
+    "71-55 ОЛС (1 фото, 1)",
+    "15УИ445 (1 фото, 1)",
+    "44 531 СЧ (1 фото, 1)",
+    "45-31 СЧС (1 фото, 1)",
+    "49 854 РВ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "d9638cec-c533-47f2-a552-7cfd07531873",
+   "registryNo": "RE-1983-205",
+   "source": "drive2",
+   "year": 1983,
+   "status": "not-recognized",
+   "photos": 3,
+   "candidates": [
+    "042 ХВУ 28 (1 фото, 1)",
+    "Н3283ВВ (1 фото, 1)",
+    "3283 ВВ-4 (1 фото, 1)",
+    "КН 3283 ВВ (1 фото, 1)",
+    "С2440РТ (1 фото, 1)",
+    "24-40 РТВ (1 фото, 1)",
+    "Ъ4474АЙ (1 фото, 1)",
+    "74АЙ323 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "plate"
+    ],
+    "country": null,
+    "countryConfidence": "low",
+    "type": "KG_NEW",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "37ffed2b-192f-4633-8d75-ee4e83148113",
+   "registryNo": "RE-1983-353",
+   "source": "drive2",
+   "year": 1983,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "ГСР221ЕН (1 фото, 1)",
+    "Р194019 (1 фото, 1)",
+    "Р 194 01 94 (1 фото, 1)",
+    "ИСАА4734 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "medium",
+    "type": "UA_NEW",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "75f6783c-8418-461d-89e2-b990b59f7f4f",
+   "registryNo": "RE-1983-367",
+   "source": "drive2",
+   "year": 1983,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "2532 ОР- (1 фото, 1)",
+    "М7233ЕГ (1 фото, 1)",
+    "33ЕГ242 (1 фото, 1)",
+    "Г2427ВУ (1 фото, 1)",
+    "2427 ВУ-2 (1 фото, 1)",
+    "К2532ОР (1 фото, 1)",
+    "25-32 ОРР (1 фото, 1)",
+    "2532 ОР- (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "plate",
+     "no-plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "ad545149-54bb-42ba-9e5e-dff315834e01",
+   "registryNo": "RE-1983-368",
+   "source": "drive2",
+   "year": 1983,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "93 334 ЗЧ (1 фото, 1)",
+    "З2503ОС (1 фото, 1)",
+    "25-03 ОСЫ (1 фото, 1)",
+    "В2207МУ (1 фото, 1)",
+    "22-07 МУЗ (1 фото, 1)",
+    "24ЩЯ425 (1 фото, 1)",
+    "05АЙ213 (1 фото, 1)",
+    "21 382 ЛА (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "plate",
+     "no-plate",
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "52215b9c-4b20-4aeb-a24f-6e0f31361d99",
+   "registryNo": "RE-1983-369",
+   "source": "drive2",
+   "year": 1983,
+   "status": "not-recognized",
+   "photos": 2,
+   "candidates": [
+    "41 577 ГД (1 фото, 1)",
+    "15-77 ГДО (1 фото, 1)",
+    "11 373 УН (1 фото, 1)",
+    "13-73 УНЙ (1 фото, 1)",
+    "23ЖИ814 (1 фото, 1)",
+    "81 444 МО (1 фото, 1)",
+    "1444 МО-2 (1 фото, 1)",
+    "44МО280 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "d0b0c6ba-c4e9-479d-a382-6e706cc6c7cf",
+   "registryNo": "RE-1983-376",
+   "source": "drive2",
+   "year": 1983,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "57ОЯ411 (1 фото, 1)",
+    "33КФ992 (1 фото, 1)",
+    "Ф9929РЫ (1 фото, 1)",
+    "99-29 РЫВ (1 фото, 1)",
+    "22-28 ВЙ (1 фото, 1)",
+    "22 228 ВЙ (1 фото, 1)",
+    "28ВЙ934 (1 фото, 1)",
+    "Й9343ПВ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "plate",
+     "no-plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1959",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "6153871d-dfc7-43c5-9635-1e4d88d27b7f",
+   "registryNo": "RE-1984-167",
+   "source": "drive2",
+   "year": 1984,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [
+    "А588РТАР (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": "RU_1996",
+    "typeConfidence": "medium"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "110af96a-c304-44d6-a34e-8df4b2337358",
+   "registryNo": "RE-1984-189",
+   "source": "drive2",
+   "year": 1984,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "О2751УЮ (1 фото, 1)",
+    "27-51 УЮО (1 фото, 1)",
+    "70 338 КУ (1 фото, 1)",
+    "03-38 КУР (1 фото, 1)",
+    "33 233 ВИ (1 фото, 1)",
+    "32-33 ВИР (1 фото, 1)",
+    "37 334 ЧВ (1 фото, 1)",
+    "34ЧВ753 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "887b7387-0317-4334-9646-0e5714730206",
+   "registryNo": "RE-1984-190",
+   "source": "drive2",
+   "year": 1984,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "55 297 ЦУ (1 фото, 1)",
+    "62 524 МЦ (1 фото, 1)",
+    "25-24 МЦЦ (1 фото, 1)",
+    "72 225 ИШ (1 фото, 1)",
+    "75 585 СС (1 фото, 1)",
+    "55-85 ССС (1 фото, 1)",
+    "26ЕЕ625 (1 фото, 1)",
+    "К272014 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate",
+     "no-plate",
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "8626448f-7780-485a-bcdb-02b34e7342af",
+   "registryNo": "RE-1984-192",
+   "source": "drive2",
+   "year": 1984,
+   "status": "written",
+   "plate": "60-54 НОА",
+   "country": "SU",
+   "template": "SU_1980",
+   "correctedFrom": null,
+   "candidates": [
+    "Ф6054НО (1 фото, 2)",
+    "60-54 НОА (1 фото, 2)",
+    "23-45 ЕЕЕ (1 фото, 1)",
+    "Е1771РО (1 фото, 1)",
+    "17-71 РОШ (1 фото, 1)",
+    "ЕЕ 1771 РО (1 фото, 1)",
+    "75ВЕ202 (1 фото, 1)",
+    "11 133 ИВ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   }
+  },
+  {
+   "carId": "0e9d49c3-51e4-4bfb-850e-1d99a2919c68",
+   "registryNo": "RE-1984-381",
+   "source": "drive2",
+   "year": 1984,
+   "status": "not-recognized",
+   "photos": 2,
+   "candidates": [
+    "14 312 ИД (1 фото, 1)",
+    "43-12 ИДЙ (1 фото, 1)",
+    "05 747 ТЕ (1 фото, 1)",
+    "57-47 ТЕС (1 фото, 1)",
+    "24 531 ТШ (1 фото, 1)",
+    "45-31 ТШЕ (1 фото, 1)",
+    "10 111 ВИ (1 фото, 1)",
+    "01-11 ВИТ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate",
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "7d98577b-2f6a-496d-96ae-fdf249712c91",
+   "registryNo": "RE-1984-393",
+   "source": "drive2",
+   "year": 1984,
+   "status": "not-recognized",
+   "photos": 4,
+   "candidates": [
+    "Й3521КЧ (1 фото, 1)",
+    "21 147 НА (1 фото, 1)",
+    "11-47 НАК (1 фото, 1)",
+    "147 НАК 44 (1 фото, 1)",
+    "13ДА403 (1 фото, 1)",
+    "40 352 ЗХ (1 фото, 1)",
+    "03-52 ЗХМ (1 фото, 1)",
+    "37ЛЧ220 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "plate",
+     "no-plate",
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "medium",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "3c80403c-b171-4e0f-b61b-de99ba939514",
+   "registryNo": "RE-1984-395",
+   "source": "drive2",
+   "year": 1984,
+   "status": "not-recognized",
+   "photos": 2,
+   "candidates": [
+    "14-34 УОЙ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "no-plate",
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "medium",
+    "type": "SU_1980",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  }
+ ]
+}

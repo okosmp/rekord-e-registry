@@ -1,0 +1,4226 @@
+{
+ "generatedAt": "2026-12-17T21:51:58Z",
+ "entries": [
+  {
+   "registryNo": "RE-1977-527",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-932",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-284",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-286",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-128",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-392",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-243",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-464",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1983-226",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-826",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-103",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1046",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1977-256",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-132",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-247",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-705",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-081",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-133",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-730",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1982-994",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-638",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-659",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-112",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-228",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-627",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-446",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-193",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-398",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-657",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-226",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-253",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-199",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-867",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-122",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-076",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-768",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-979",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-135",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-408",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1247",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-765",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-096",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-137",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-377",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1241",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-183",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-583",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-109",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-893",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-825",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-914",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-857",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1982-678",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-301",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-238",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-223",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1255",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1227",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1235",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-882",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-180",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1015",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-739",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-642",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-645",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1024",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1982-1088",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-565",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-149",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1254",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-263",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-240",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-109",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-717",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-267",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-992",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-823",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-139",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-101",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-551",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-093",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-109",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1019",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-689",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-135",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-353",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1977-206",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-625",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1982-477",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-759",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-239",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-450",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-709",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-092",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-286",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1977-427",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1100",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1207",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-163",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-272",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-209",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-250",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-441",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1982-879",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-984",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-602",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-693",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-955",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1093",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-492",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-198",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1258",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1201",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-559",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-676",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-338",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1077",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1983-144",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-299",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-095",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-724",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1983-246",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-544",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-744",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1982-617",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1037",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1977-417",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-275",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-963",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-636",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-200",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-714",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-113",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1048",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-393",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-821",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-179",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-216",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-606",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-493",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-215",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1982-1044",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-141",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-142",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-176",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-733",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-909",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-123",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-815",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1012",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-145",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-566",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1095",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-191",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-079",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-383",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-098",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-662",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-880",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-252",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-303",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1155",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-151",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-563",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-688",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1025",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-834",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1980-144",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-943",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-147",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-876",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-666",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-110",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-233",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-864",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-466",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-616",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-116",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-953",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-508",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1980-131",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1979-126",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-371",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-270",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-567",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-749",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-233",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-925",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1180",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-244",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-162",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-654",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-888",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1126",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-130",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-407",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1982-855",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-818",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1982-734",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-138",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-234",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1164",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-146",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-259",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-261",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-585",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-670",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-178",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1184",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-198",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-066",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-261",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1265",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-257",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-290",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-852",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-114",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-263",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-656",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-287",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-231",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-109",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1092",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-210",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-999",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-263",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-767",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-348",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-704",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-883",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-264",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-059",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1977-271",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-235",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-638",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-605",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-101",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1982-762",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-250",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-335",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-944",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-497",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1267",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-805",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-704",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-180",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1097",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-071",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-219",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-958",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-392",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-111",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-764",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-731",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1161",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-901",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-803",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-201",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1982-874",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-149",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-295",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-040",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-665",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-217",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-146",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1050",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-130",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-271",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-272",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-143",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-974",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-892",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1977-675",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-297",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-954",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-298",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-158",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-554",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-648",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-666",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-983",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-248",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-863",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-813",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-274",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-275",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1982-952",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1124",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-277",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1002",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-560",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-755",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-175",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-808",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1234",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-260",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-152",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-279",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-623",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1986-239",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-182",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-580",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-321",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-300",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-715",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-584",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-102",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-162",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-111",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-302",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1018",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-859",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-303",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-273",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-538",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-695",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-671",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-084",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-123",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-418",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-103",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-153",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1027",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-222",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1217",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1000",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-154",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1096",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-562",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-192",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-415",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-771",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-779",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1982-1059",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-957",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-080",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1986-166",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-432",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1982-766",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1276",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1278",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1279",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-450",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-464",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1982-748",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-369",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-969",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-176",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-659",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-237",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-691",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-154",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1281",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-205",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-289",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1009",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-150",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-062",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-734",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-155",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-555",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-124",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-251",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-571",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-156",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-360",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-125",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-922",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1008",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-930",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-564",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-084",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-186",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-156",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-337",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1977-511",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-160",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-282",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-131",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-747",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-218",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-104",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-285",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-106",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-211",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-404",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-283",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-126",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-127",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-906",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-795",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-912",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-174",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-087",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-521",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1176",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-956",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-060",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1285",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-126",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1980-089",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-130",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-085",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-131",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-968",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-132",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-165",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-544",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1162",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-578",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-297",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-098",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-269",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1982-639",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-646",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-321",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-189",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-183",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-440",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-651",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-895",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1042",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-828",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-198",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-191",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-248",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1072",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-058",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-644",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1055",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-665",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-155",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1288",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1056",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-993",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-293",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-702",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-595",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-739",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-774",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-613",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-268",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-860",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-294",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-945",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-160",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1248",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-111",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-132",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-707",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-754",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-775",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-708",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-570",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-167",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-692",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1140",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-305",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-627",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-120",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-156",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-770",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-949",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-265",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-980",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-345",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-136",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-878",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-348",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-769",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-139",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-331",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-081",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1979-198",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-332",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-352",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-721",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-708",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1250",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-989",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-762",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-354",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1190",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-676",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-355",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-791",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-924",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1985-302",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-911",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-997",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1977-272",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-055",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-728",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-765",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-996",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-167",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1292",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-907",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-196",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-200",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-652",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1010",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-192",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-305",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-634",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-701",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-137",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1982-1293",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-804",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1205",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-941",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-315",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-129",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-181",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-635",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-317",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-227",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-395",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-563",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-086",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-845",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-904",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-341",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-593",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-478",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1295",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1296",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-367",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-320",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1006",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-516",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-343",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1094",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-640",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1224",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-819",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-369",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-190",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1982-986",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-212",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-232",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-262",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-347",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-908",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1016",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-101",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-633",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-756",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-624",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-172",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-713",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-072",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-100",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-143",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1984-158",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-077",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-669",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-656",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-208",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-720",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1021",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-174",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-074",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-275",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-835",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-074",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-887",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-134",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-711",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1985-316",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-376",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1983-182",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-317",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1011",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-176",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1979-204",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-079",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-166",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1985-111",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-982",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1977-752",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1986-171",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1980-104",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-093",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-684",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-768",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-671",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-530",
+   "before": "E1",
+   "pred": "E2",
+   "conf": null,
+   "reason": "модель предлагает E2"
+  },
+  {
+   "registryNo": "RE-1986-382",
+   "before": "E2",
+   "pred": "E1",
+   "conf": null,
+   "reason": "модель предлагает E1"
+  },
+  {
+   "registryNo": "RE-1977-569",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-794",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1978-094",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-387",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-817",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-787",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1243",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1977-763",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-1029",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-696",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-784",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1982-899",
+   "before": "E2",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-091",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  },
+  {
+   "registryNo": "RE-1981-073",
+   "before": "E1",
+   "pred": "неизвестно",
+   "conf": null,
+   "reason": "модель не уверена"
+  }
+ ]
+}

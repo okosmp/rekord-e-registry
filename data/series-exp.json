@@ -1,0 +1,90 @@
+{
+ "knn_k25": {
+  "acc": 0.7742,
+  "n": 2493,
+  "cov": 1.0,
+  "acc_cov": 0.7742,
+  "human_acc": 0.62,
+  "human_n": 200,
+  "human_cov": 1.0,
+  "human_acc_cov": 0.62,
+  "sec": 3.3
+ },
+ "knn_k15": {
+  "acc": 0.7629,
+  "n": 2493,
+  "cov": 1.0,
+  "acc_cov": 0.7629,
+  "human_acc": 0.605,
+  "human_n": 200,
+  "human_cov": 1.0,
+  "human_acc_cov": 0.605,
+  "sec": 3.5
+ },
+ "knn_k41": {
+  "acc": 0.7798,
+  "n": 2493,
+  "cov": 1.0,
+  "acc_cov": 0.7798,
+  "human_acc": 0.615,
+  "human_n": 200,
+  "human_cov": 1.0,
+  "human_acc_cov": 0.615,
+  "sec": 3.6
+ },
+ "knn_k25_wh5": {
+  "acc": 0.7581,
+  "n": 2493,
+  "cov": 1.0,
+  "acc_cov": 0.7581,
+  "human_acc": 0.665,
+  "human_n": 200,
+  "human_cov": 1.0,
+  "human_acc_cov": 0.665,
+  "sec": 3.5
+ },
+ "softmax_l2_50": {
+  "acc": 0.645,
+  "n": 2493,
+  "cov": 1.0,
+  "acc_cov": 0.645,
+  "human_acc": 0.38,
+  "human_n": 200,
+  "human_cov": 1.0,
+  "human_acc_cov": 0.38,
+  "sec": 8.2
+ },
+ "softmax_l2_200": {
+  "acc": 0.6374,
+  "n": 2493,
+  "cov": 1.0,
+  "acc_cov": 0.6374,
+  "human_acc": 0.355,
+  "human_n": 200,
+  "human_cov": 1.0,
+  "human_acc_cov": 0.355,
+  "sec": 8.9
+ },
+ "softmax_l2_500": {
+  "acc": 0.6306,
+  "n": 2493,
+  "cov": 1.0,
+  "acc_cov": 0.6306,
+  "human_acc": 0.38,
+  "human_n": 200,
+  "human_cov": 1.0,
+  "human_acc_cov": 0.38,
+  "sec": 8.9
+ },
+ "mix_0.5_l2_100": {
+  "acc": 0.6903,
+  "n": 2493,
+  "cov": 1.0,
+  "acc_cov": 0.6903,
+  "human_acc": 0.42,
+  "human_n": 200,
+  "human_cov": 1.0,
+  "human_acc_cov": 0.42,
+  "sec": 14.5
+ }
+}

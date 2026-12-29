@@ -1,0 +1,3 @@
+year;series;body;engine;engine_code;color;city;country;price;currency;mileage;status;source;source_url;vin;notes;features;photos
+1980;E1;sedan2;2.0 E;20E;Silbermetallic;Цюрих;Швейцария;;;96000;collection;drive2;https://example.com/listing/111;W0L00000000000001;Пробег подтверждён сервисной книжкой;"впрыск;оригинальная краска";
+1985;E2;caravan5;2.0 S;20S;Hellblau;Таллин;Эстония;4200;EUR;240000;for_sale;auto_ru;https://example.com/listing/222;;Кузов перекрашен в 2019;"перекрас;рейлинги";

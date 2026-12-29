@@ -1,0 +1,2409 @@
+{
+ "generatedAt": "2026-12-22T00:23:11.118Z",
+ "partial": false,
+ "total": 115,
+ "written": 10,
+ "statuses": {
+  "written": 10,
+  "notRecognized": 39,
+  "noPlate": 65,
+  "noPhotos": 0,
+  "conflict": 1,
+  "pipelineError": 0
+ },
+ "stages": {
+  "noPlate": 65,
+  "plateUnreadable": 18,
+  "noConfident": 4,
+  "detected": 50,
+  "countryOk": 112,
+  "typeOk": 31
+ },
+ "entries": [
+  {
+   "carId": "69af510d-ced5-4ab3-b658-80d08899ebfa",
+   "registryNo": "RE-1978-177",
+   "source": "drive2",
+   "year": 1978,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "РЕЕР050 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": "RU_1993",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "e44c714b-f72d-4c95-9502-40ae5d56b3bc",
+   "registryNo": "RE-1978-179",
+   "source": "drive2",
+   "year": 1978,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "А513441 (1 фото, 1)",
+    "А 513 44 13 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "medium",
+    "type": "UA_TRANSIT",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "394dc704-907d-4360-af25-249dd6c1ec60",
+   "registryNo": "RE-1978-186",
+   "source": "drive2",
+   "year": 1978,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "А3115СА (1 фото, 1)",
+    "3115 СА-3 (1 фото, 1)",
+    "Т702045 (1 фото, 1)",
+    "Т 702 04 57 (1 фото, 1)",
+    "СЕО15818 (1 фото, 1)",
+    "А228230 (1 фото, 1)",
+    "А 228 23 04 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": null,
+    "countryConfidence": "low",
+    "type": "RU_1993",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "824f6810-f2d7-4dd7-b15b-781502c00f9f",
+   "registryNo": "RE-1978-187",
+   "source": "drive2",
+   "year": 1978,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "0a94af1f-d37e-4dd8-9443-ac0eaaf7ecf2",
+   "registryNo": "RE-1978-188",
+   "source": "drive2",
+   "year": 1978,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "927f50cd-36ae-472d-bb3b-57c35d28a6bf",
+   "registryNo": "RE-1978-189",
+   "source": "drive2",
+   "year": 1978,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "c369a619-7447-4964-8676-cdf309a282c0",
+   "registryNo": "RE-1978-191",
+   "source": "drive2",
+   "year": 1978,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "98 352 ХА (1 фото, 1)",
+    "83-52 ХАА (1 фото, 1)",
+    "65СЕ732 (1 фото, 1)",
+    "Е 983 52 ХА (1 фото, 1)",
+    "98352ХАА (1 фото, 1)",
+    "СЕ7322А2 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "AM",
+    "countryConfidence": "medium",
+    "type": "AM",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "62ea839b-bfde-4239-b11e-98a1dd5ff097",
+   "registryNo": "RE-1978-195",
+   "source": "drive2",
+   "year": 1978,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "c7cc0232-d4a1-48f3-a9bc-41b61aaf22e7",
+   "registryNo": "RE-1978-198",
+   "source": "drive2",
+   "year": 1978,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "bce16ab9-7e0d-4cd6-8f86-c0348e4016e9",
+   "registryNo": "RE-1979-212",
+   "source": "drive2",
+   "year": 1979,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "ef4866c0-3926-4ba8-a87d-d56482fd76a3",
+   "registryNo": "RE-1979-220",
+   "source": "drive2",
+   "year": 1979,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "a3559be9-2b0e-41b5-bcd7-e745668469c3",
+   "registryNo": "RE-1979-222",
+   "source": "drive2",
+   "year": 1979,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "0551 СР- (1 фото, 1)",
+    "0551 СР- (1 фото, 1)",
+    "32АЕ187 (1 фото, 1)",
+    "52ТТ245 (1 фото, 1)",
+    "41 443 АА (1 фото, 1)",
+    "15Р861ЕК (1 фото, 1)",
+    "01 313 ЕУ (1 фото, 1)",
+    "13-13 ЕУА (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "medium",
+    "type": "UA_TRANSIT",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "e837aa6b-2e4f-45ce-8e59-fa25c96a4582",
+   "registryNo": "RE-1979-223",
+   "source": "drive2",
+   "year": 1979,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "23c722b2-27c2-4ff0-b239-25e288b24a27",
+   "registryNo": "RE-1979-225",
+   "source": "drive2",
+   "year": 1979,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "bad-frame"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "4f252e23-50c3-44b9-bcf5-66f2c134f208",
+   "registryNo": "RE-1979-227",
+   "source": "drive2",
+   "year": 1979,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "f61654ef-5973-4fcd-85a5-a9e31451110b",
+   "registryNo": "RE-1979-233",
+   "source": "drive2",
+   "year": 1979,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "993bd3c2-abe3-4952-9d0f-ff49eb8f745c",
+   "registryNo": "RE-1980-201",
+   "source": "drive2",
+   "year": 1980,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "134b106f-86ea-43ab-9592-c2be86448df7",
+   "registryNo": "RE-1980-202",
+   "source": "drive2",
+   "year": 1980,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "249c790b-0bca-48ab-9381-0bdacaad10a5",
+   "registryNo": "RE-1980-203",
+   "source": "drive2",
+   "year": 1980,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "00852a38-86eb-479b-b7b6-9f4954d7fab5",
+   "registryNo": "RE-1980-204",
+   "source": "drive2",
+   "year": 1980,
+   "status": "written",
+   "plate": "Р 358 АА 21",
+   "country": "RU",
+   "template": "RU_1996",
+   "correctedFrom": null,
+   "candidates": [
+    "Р 358 АА 21 (1 фото, 2)",
+    "Р 358 АА 21 (1 фото, 1)",
+    "М237338 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": "RU_1996",
+    "typeConfidence": "high"
+   }
+  },
+  {
+   "carId": "482d5d0d-0383-46bf-9e99-517950a981ea",
+   "registryNo": "RE-1980-209",
+   "source": "drive2",
+   "year": 1980,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "BY",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "f9931384-45a7-4524-8754-c41b594cd524",
+   "registryNo": "RE-1981-156",
+   "source": "drive2",
+   "year": 1981,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "cf910f9f-97eb-43dc-8c25-0267b916c407",
+   "registryNo": "RE-1981-157",
+   "source": "drive2",
+   "year": 1981,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "865b907c-f8d2-4874-a9c1-c759ad123eaf",
+   "registryNo": "RE-1981-167",
+   "source": "drive2",
+   "year": 1981,
+   "status": "written",
+   "plate": "А 014 ВУ 24",
+   "country": "RU",
+   "template": "RU_1996",
+   "correctedFrom": "А0148У24",
+   "candidates": [
+    "А0148У24 (1 фото, 2)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": "RU_1996",
+    "typeConfidence": "high"
+   }
+  },
+  {
+   "carId": "0a7b78bc-afbe-4459-a9f1-f08331681e51",
+   "registryNo": "RE-1981-169",
+   "source": "drive2",
+   "year": 1981,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "13ВЕ213 (1 фото, 1)",
+    "Е 513 ВЕ 21 (1 фото, 1)",
+    "Е 513 ВЕ 213 (1 фото, 1)",
+    "53 532 ТН (1 фото, 1)",
+    "35-32 ТНУ (1 фото, 1)",
+    "К937МЕ (1 фото, 2)",
+    "Е637783 (1 фото, 1)",
+    "Е 637 78 31 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": "RU_1993",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "d06c4eb2-82d1-4acd-b91b-d4f634b5df26",
+   "registryNo": "RE-1982-1308",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "f3c42a9a-1220-42d2-a099-6ab02c6a361d",
+   "registryNo": "RE-1982-1309",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "9c2bf694-1c2e-4980-a0d4-0ba2ebb2cc23",
+   "registryNo": "RE-1982-1310",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "85eaaa15-ae42-4cce-8b7a-c6be80a68ae9",
+   "registryNo": "RE-1982-1312",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "А5128РА (1 фото, 1)",
+    "51-28 РАО (1 фото, 1)",
+    "АА 5128 РА (1 фото, 1)",
+    "128РАОН (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "medium",
+    "type": "UA_TRANSIT",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "f8cd7534-8f34-4a69-a643-2fd4b30aa4be",
+   "registryNo": "RE-1982-1314",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "eb9e4b0d-bed4-4f58-a0f3-6ef089ba62e4",
+   "registryNo": "RE-1982-1316",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "723105ee-4c66-4483-91f3-863141356d43",
+   "registryNo": "RE-1982-1319",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UZ",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "68b3c506-a428-4d36-a2b5-a5976db5ebb5",
+   "registryNo": "RE-1982-1324",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "92cbba77-3350-4e06-838a-f535bc145d5f",
+   "registryNo": "RE-1982-1325",
+   "source": "drive2",
+   "year": 1982,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "80c7f807-36f4-4ab9-ac70-8391c80dc961",
+   "registryNo": "RE-1982-1326",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "9aa91187-1191-416e-a118-804a94bcbb2d",
+   "registryNo": "RE-1982-1328",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "BY",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "0ec27f37-a3ed-4e06-b380-10a8576cdd45",
+   "registryNo": "RE-1982-1329",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "f270daca-f2bb-4a4c-afc3-4f4e2efa8d2d",
+   "registryNo": "RE-1982-1333",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "96c70493-6ce8-4be4-a71f-d52f05108273",
+   "registryNo": "RE-1982-1336",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "b5e41cc4-4846-44d5-a93b-2140593f76c9",
+   "registryNo": "RE-1982-1338",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "f662a05f-9fff-4e88-b84c-e2fb546ad96d",
+   "registryNo": "RE-1982-1339",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "90738103-9dd4-4aec-a312-d7f3da5107e5",
+   "registryNo": "RE-1982-1340",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "05a1b788-04b4-4ca9-bb3c-ef5283a5424a",
+   "registryNo": "RE-1982-1341",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "985efdbe-5906-4698-827f-048dd8c25e3e",
+   "registryNo": "RE-1982-1342",
+   "source": "drive2",
+   "year": 1982,
+   "status": "written",
+   "plate": "35-51 АОТ",
+   "country": "SU",
+   "template": "SU_1980",
+   "correctedFrom": null,
+   "candidates": [
+    "35-51 АОТ (1 фото, 2)",
+    "53 551 АО (1 фото, 1)",
+    "32ТЕ026 (1 фото, 1)",
+    "35-51 АОТ (1 фото, 1)",
+    "ФАА257 (1 фото, 1)",
+    "С327472 (1 фото, 1)",
+    "С 535 51 АО (1 фото, 1)",
+    "53551АОТ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "high",
+    "type": "SU_1980_2",
+    "typeConfidence": "medium"
+   }
+  },
+  {
+   "carId": "d675052f-faed-4a23-8d13-5249a9916c17",
+   "registryNo": "RE-1982-1347",
+   "source": "drive2",
+   "year": 1982,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "KG",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "d2c58372-fae6-4398-8040-cecae2556f88",
+   "registryNo": "RE-1983-354",
+   "source": "drive2",
+   "year": 1983,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "79a6d26e-409b-4ad1-92f0-b8a8a480e555",
+   "registryNo": "RE-1983-357",
+   "source": "drive2",
+   "year": 1983,
+   "status": "written",
+   "plate": "Е 587 ТТ 74",
+   "country": "RU",
+   "template": "RU_1996",
+   "correctedFrom": null,
+   "candidates": [
+    "Е 587 ТТ 74 (1 фото, 2)",
+    "Е 587 ТТ 74 (1 фото, 1)",
+    "Е5В7ТТ74 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": "RU_1996",
+    "typeConfidence": "high"
+   }
+  },
+  {
+   "carId": "13dfdb72-6859-48fc-91d6-ac0d3de08580",
+   "registryNo": "RE-1983-359",
+   "source": "drive2",
+   "year": 1983,
+   "status": "written",
+   "plate": "09 650 ТВ",
+   "country": "KG",
+   "template": "UA_OLD",
+   "correctedFrom": null,
+   "candidates": [
+    "09 650 ТВ (1 фото, 2)",
+    "394 ВХА 18 (1 фото, 2)",
+    "09 650 ТВ (1 фото, 1)",
+    "А5372ОВ (1 фото, 1)",
+    "53-72 ОВЕ (1 фото, 1)",
+    "52 131 АО (1 фото, 1)",
+    "21-31 АОО (1 фото, 1)",
+    "АА 5372 ОВ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   }
+  },
+  {
+   "carId": "3f3dda99-ab57-47a4-8ed4-3766b94bc5e3",
+   "registryNo": "RE-1983-362",
+   "source": "drive2",
+   "year": 1983,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "BY",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "4df94792-4b77-4a75-996a-8ab6125a59ca",
+   "registryNo": "RE-1983-363",
+   "source": "drive2",
+   "year": 1983,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "de2872c3-b4ab-45c3-8474-964a7f88b867",
+   "registryNo": "RE-1983-364",
+   "source": "drive2",
+   "year": 1983,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "АРЕ050 (1 фото, 1)",
+    "А134012 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "BY",
+    "countryConfidence": "high",
+    "type": "BY_OLD",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "a8b8f7da-cce7-48a9-9435-32fdd91900b7",
+   "registryNo": "RE-1983-371",
+   "source": "drive2",
+   "year": 1983,
+   "status": "conflict",
+   "plate": "0463 ВО-2",
+   "candidates": [
+    "0463 ВО-2 (1 фото, 2)",
+    "0463 ВО-2 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "BY",
+    "countryConfidence": "high",
+    "type": "BY_NEW",
+    "typeConfidence": "high"
+   },
+   "note": "номер уже у RE-1982-625"
+  },
+  {
+   "carId": "7b226d7d-f32e-4127-a495-5b2de643a7c3",
+   "registryNo": "RE-1983-372",
+   "source": "drive2",
+   "year": 1983,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "BY",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "064fd856-1306-4a2c-8abe-265d8430037c",
+   "registryNo": "RE-1983-373",
+   "source": "drive2",
+   "year": 1983,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "BY",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "3d1aad6c-8792-459b-ba99-69eec2dc302f",
+   "registryNo": "RE-1983-374",
+   "source": "drive2",
+   "year": 1983,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "21d506eb-89b2-4f23-959e-6f0b9c88e1a4",
+   "registryNo": "RE-1983-378",
+   "source": "drive2",
+   "year": 1983,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "378cf7a7-a815-48ac-8f95-171c05471a4c",
+   "registryNo": "RE-1984-369",
+   "source": "drive2",
+   "year": 1984,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "14ОО438 (1 фото, 1)",
+    "О4382ВЕ (1 фото, 1)",
+    "4382 ВЕ-1 (1 фото, 1)",
+    "82ВЕ135 (1 фото, 1)",
+    "Е1353ЕЕ (1 фото, 1)",
+    "1353 ЕЕ-2 (1 фото, 1)",
+    "53ЕЕ254 (1 фото, 1)",
+    "А3385ТЕ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_TRANSIT",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "f8368e2a-d026-441c-8688-0b2bcb7e0109",
+   "registryNo": "RE-1984-373",
+   "source": "drive2",
+   "year": 1984,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "MD",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "14eed75a-398d-4d51-bf19-e95a6dd041c2",
+   "registryNo": "RE-1984-376",
+   "source": "drive2",
+   "year": 1984,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "54 431 ЕТ (1 фото, 1)",
+    "44-31 ЕТМ (1 фото, 1)",
+    "53В932СТ (1 фото, 1)",
+    "Т 544 31 ЕТ (1 фото, 1)",
+    "54431ЕТМ (1 фото, 1)",
+    "932СТТЕАВ (1 фото, 1)",
+    "11УА2Н (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "medium",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "6d0f8b8b-cc41-4fb9-bd4a-f9d15e115355",
+   "registryNo": "RE-1984-387",
+   "source": "drive2",
+   "year": 1984,
+   "status": "written",
+   "plate": "ВВ 4714 АС",
+   "country": "UA",
+   "template": "UA_NEW",
+   "correctedFrom": null,
+   "candidates": [
+    "ВВ 4714 АС (1 фото, 2)",
+    "В4714АС (1 фото, 1)",
+    "ВВ 4714 АС (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_NEW",
+    "typeConfidence": "high"
+   }
+  },
+  {
+   "carId": "3c80403c-b171-4e0f-b61b-de99ba939514",
+   "registryNo": "RE-1984-395",
+   "source": "drive2",
+   "year": 1984,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "b80f88e2-4de8-48ca-b63a-6741d42deb72",
+   "registryNo": "RE-1984-398",
+   "source": "drive2",
+   "year": 1984,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "М628ТР (1 фото, 2)",
+    "МВ287Р (1 фото, 1)",
+    "Е343123 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "3425fa83-967f-444a-abf8-b99e7ceffc1f",
+   "registryNo": "RE-1984-402",
+   "source": "drive2",
+   "year": 1984,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "148c6b96-e769-4cb9-8b4e-7c5bbfdc927a",
+   "registryNo": "RE-1984-403",
+   "source": "drive2",
+   "year": 1984,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "ecf52300-18b4-42a7-9c1d-19dee85a3348",
+   "registryNo": "RE-1984-405",
+   "source": "drive2",
+   "year": 1984,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "57cd71e1-6a3b-45f2-a4be-a9eb07cfa4cf",
+   "registryNo": "RE-1984-406",
+   "source": "drive2",
+   "year": 1984,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "KZ",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "1fc9cfcf-c950-4ebb-9b08-2730abfa8033",
+   "registryNo": "RE-1984-408",
+   "source": "drive2",
+   "year": 1984,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "0593 РУ- (1 фото, 1)",
+    "0593 РУ- (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "SU",
+    "countryConfidence": "medium",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "b96a45de-01f7-49d4-9534-3677b6e8bef4",
+   "registryNo": "RE-1985-354",
+   "source": "drive2",
+   "year": 1985,
+   "status": "written",
+   "plate": "Е 624 СК 114",
+   "country": "RU",
+   "template": "RU_1996_3",
+   "correctedFrom": null,
+   "candidates": [
+    "Е 624 СК 114 (1 фото, 2)",
+    "24СК114 (1 фото, 1)",
+    "Е 624 СК 11 (1 фото, 1)",
+    "Е 624 СК 114 (1 фото, 1)",
+    "33 373 ЕУ (1 фото, 1)",
+    "33-73 ЕУТ (1 фото, 1)",
+    "Е624СК1Т4 (1 фото, 1)",
+    "Р233373 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": "RU_TAXI",
+    "typeConfidence": "high"
+   }
+  },
+  {
+   "carId": "5e23084d-1cba-4e38-969d-daa2e9965d2a",
+   "registryNo": "RE-1985-356",
+   "source": "drive2",
+   "year": 1985,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "BY",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "28836e33-5136-411b-990b-5644078e78aa",
+   "registryNo": "RE-1985-360",
+   "source": "drive2",
+   "year": 1985,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "9112a094-7d05-4d0f-82f7-45001b50b5ae",
+   "registryNo": "RE-1985-361",
+   "source": "drive2",
+   "year": 1985,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "55 333 ЕО (1 фото, 1)",
+    "53-33 ЕОЕ (1 фото, 1)",
+    "25 533 3ЕО (1 фото, 1)",
+    "55333ЕОЕ (1 фото, 1)",
+    "22 553 33ЕО (1 фото, 1)",
+    "33ЕОЕАСЕ5 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "6b969f28-80ca-430d-aa40-5a029164ce03",
+   "registryNo": "RE-1985-364",
+   "source": "drive2",
+   "year": 1985,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "А0777ЕА (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "medium",
+    "type": "RU_1993",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "f4570b84-c9c7-4db0-84ba-d09196f58cc6",
+   "registryNo": "RE-1985-365",
+   "source": "drive2",
+   "year": 1985,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "d83e34f5-74dc-477e-8bfc-21ee67da95cd",
+   "registryNo": "RE-1985-367",
+   "source": "drive2",
+   "year": 1985,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "c48fca9a-9cdb-4225-b1b1-9c4a047387f1",
+   "registryNo": "RE-1985-370",
+   "source": "drive2",
+   "year": 1985,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "3257d3e3-eb5f-4dba-a15e-ad286a542662",
+   "registryNo": "RE-1985-375",
+   "source": "drive2",
+   "year": 1985,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "2f5bf258-eaf3-4756-8b01-3fddd90a99e5",
+   "registryNo": "RE-1985-377",
+   "source": "drive2",
+   "year": 1985,
+   "status": "written",
+   "plate": "45 539 ТТ",
+   "country": "KG",
+   "template": "UA_OLD",
+   "correctedFrom": null,
+   "candidates": [
+    "45 539 ТТ (1 фото, 2)",
+    "77 442 ЕТ (1 фото, 1)",
+    "7442 ЕТ-4 (1 фото, 1)",
+    "42ЕТ448 (1 фото, 1)",
+    "57 330 ВЕ (1 фото, 1)",
+    "73-30 ВЕЕ (1 фото, 1)",
+    "55-39 ТТЕ (1 фото, 1)",
+    "12 443 КЕ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   }
+  },
+  {
+   "carId": "5d89f320-74fe-4e78-be78-841c696a2e02",
+   "registryNo": "RE-1985-379",
+   "source": "drive2",
+   "year": 1985,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "dfd4504a-11c6-4e75-b92c-4fe1fa63d60f",
+   "registryNo": "RE-1985-388",
+   "source": "drive2",
+   "year": 1985,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "04 528 ВН (1 фото, 1)",
+    "В 045 28 ВН (1 фото, 1)",
+    "1В04528ВН (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "bb99985e-0908-4c8e-9e5c-e82972efabc1",
+   "registryNo": "RE-1985-389",
+   "source": "drive2",
+   "year": 1985,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "BY",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "00b1a2f7-ba98-4b9f-b214-7deb6e358713",
+   "registryNo": "RE-1985-391",
+   "source": "drive2",
+   "year": 1985,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "0f7be4cd-d4b8-4ef2-a2d3-b7413a1f3cf8",
+   "registryNo": "RE-1985-394",
+   "source": "drive2",
+   "year": 1985,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "Т2085ЕО (1 фото, 1)",
+    "20-85 ЕОС (1 фото, 1)",
+    "45 522 УН (1 фото, 1)",
+    "55-22 УНЕ (1 фото, 1)",
+    "ТТ 2085 ЕО (1 фото, 1)",
+    "522 УНЕ 27 (1 фото, 1)",
+    "О145522 (1 фото, 1)",
+    "14 552 2УН (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": null,
+    "countryConfidence": "low",
+    "type": "SU_1980_2",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "9586c2de-5f98-4d66-bf47-132ebd61e0cc",
+   "registryNo": "RE-1985-401",
+   "source": "drive2",
+   "year": 1985,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "4103f5f1-94dd-47ea-991a-f88619c38d1b",
+   "registryNo": "RE-1986-416",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "bc4ff828-40a0-4bc3-af94-0a0b0350c7c4",
+   "registryNo": "RE-1986-419",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "96e0fbe8-575c-4f63-87a6-04d1ecd2152d",
+   "registryNo": "RE-1986-421",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "20 764 АМ (1 фото, 1)",
+    "14 207 64АМ (1 фото, 2)",
+    "42 076 4АМ (1 фото, 1)",
+    "14 207 64АМ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "medium",
+    "type": "UA_OLD",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "2b4c55f9-ef2b-45f1-9be6-1a114ee58172",
+   "registryNo": "RE-1986-428",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "14 302 ЕК (1 фото, 1)",
+    "43-02 ЕКУ (1 фото, 1)",
+    "43ЕУ202 (1 фото, 1)",
+    "А 143 ЕУ 20 (1 фото, 1)",
+    "А 143 ЕУ 202 (1 фото, 1)",
+    "14302ЕКУ (1 фото, 2)",
+    "14302ЕКУ (1 фото, 1)",
+    "У202225 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": "RU_1993",
+    "typeConfidence": "medium"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "a0dc56b2-e57b-4888-a77a-eb5de656528d",
+   "registryNo": "RE-1986-430",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "f104d92c-715d-4c73-b7a5-fc36aff21f9a",
+   "registryNo": "RE-1986-431",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "ac874af0-ce45-4417-93f4-052447ab590f",
+   "registryNo": "RE-1986-432",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "b639d49e-d03d-49db-90f6-a8e455bf7cd0",
+   "registryNo": "RE-1986-434",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "b72ecfe5-ef7f-4fef-902a-499cdd17208d",
+   "registryNo": "RE-1986-436",
+   "source": "drive2",
+   "year": 1986,
+   "status": "written",
+   "plate": "7447 УХ-",
+   "country": "BY",
+   "template": "BY_OLD",
+   "correctedFrom": "С447УХ",
+   "candidates": [
+    "С447УХ (1 фото, 2)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "BY",
+    "countryConfidence": "high",
+    "type": "BY_OLD",
+    "typeConfidence": "medium"
+   }
+  },
+  {
+   "carId": "c2545adf-e914-434c-9211-c3ef84085312",
+   "registryNo": "RE-1986-439",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "9faaccca-8a0a-48e5-8d4f-61ebea7ff12e",
+   "registryNo": "RE-1986-444",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "baf9cddc-84f8-4b01-8ccb-c739033d5682",
+   "registryNo": "RE-1986-445",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "KZ",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "5dae50ae-58e4-4cba-81bb-ec239d6dd783",
+   "registryNo": "RE-1986-447",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "171f5ae2-ee3f-4fd3-83b8-54f05d9f1a99",
+   "registryNo": "RE-1986-448",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "ce314cfa-4a07-4209-aa62-5bf86f1b555e",
+   "registryNo": "RE-1986-449",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "698f4684-ec2b-43e9-bcfc-1ee0bb230cd7",
+   "registryNo": "RE-1986-453",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "3bb884fe-f74b-4db2-bd72-08c2d15ae5bd",
+   "registryNo": "RE-1986-455",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "d773d33d-aa21-470a-8ed7-d2cf139fdb76",
+   "registryNo": "RE-1986-458",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "9fcc7687-bb6e-460c-898a-908dd1be7cac",
+   "registryNo": "RE-1986-461",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "49 223 ЕА (1 фото, 1)",
+    "92-23 ЕАЕ (1 фото, 1)",
+    "49223ЕАЕ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": null,
+    "countryConfidence": "low",
+    "type": "SU_1980_2",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "a23c3c34-08d1-4287-b76d-371b441b4f01",
+   "registryNo": "RE-1986-465",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "6c880e25-9a10-4a22-a80b-f6cece0eea1d",
+   "registryNo": "RE-1986-467",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "4e217afc-45ed-41fc-9a5a-5201e000bb23",
+   "registryNo": "RE-1986-472",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "3334f4ad-18df-406d-a814-dda8a597b7ae",
+   "registryNo": "RE-1986-484",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "Р7342ВЕ (1 фото, 1)",
+    "7342 ВЕ-2 (1 фото, 1)",
+    "70АУ550 (1 фото, 1)",
+    "ЕР 7342 ВЕ (1 фото, 1)",
+    "У550728 (1 фото, 1)",
+    "70ЕТ2РСЕР7 (1 фото, 1)",
+    "ТТУ70АУ5 (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "medium",
+    "type": "RU_1993",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "c183f5b2-4a7b-41e3-980e-5aed419cd997",
+   "registryNo": "RE-1986-487",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "BY",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "d98b3a4c-9e84-4a7c-b18f-69a5742773b3",
+   "registryNo": "RE-1986-488",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "28e178d3-dcc5-4fff-8eb0-9b7aabb0042f",
+   "registryNo": "RE-1986-492",
+   "source": "drive2",
+   "year": 1986,
+   "status": "written",
+   "plate": "АА 3899 НТ",
+   "country": "UA",
+   "template": "UA_NEW",
+   "correctedFrom": "АА38991Т",
+   "candidates": [
+    "АА38991Т (1 фото, 2)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "UA",
+    "countryConfidence": "high",
+    "type": "UA_NEW",
+    "typeConfidence": "medium"
+   }
+  },
+  {
+   "carId": "5fb36c8c-d6ca-4524-a32c-e1749d93c3f5",
+   "registryNo": "RE-1986-494",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  },
+  {
+   "carId": "16c4130b-3005-4cdb-a0a0-57c59c178634",
+   "registryNo": "RE-1986-495",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [
+    "К5875АК (1 фото, 1)",
+    "58-75 АКУ (1 фото, 1)",
+    "АК 5875 АК (1 фото, 1)",
+    "ВАК5875АКУ (1 фото, 1)"
+   ],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "medium",
+    "type": "RU_1993",
+    "typeConfidence": "high"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "95cbea3a-c1b9-462e-8b00-766db387121e",
+   "registryNo": "RE-1986-497",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "KG",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "09518d11-26ad-40fd-a1ac-5a3d70f12fdc",
+   "registryNo": "RE-1986-501",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "AM",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "89ab1f40-0a20-4610-8f5b-1de2c1377025",
+   "registryNo": "RE-1986-505",
+   "source": "drive2",
+   "year": 1986,
+   "status": "not-recognized",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "plate"
+    ],
+    "country": "RU",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Табличка есть, но номер не подтверждён"
+  },
+  {
+   "carId": "0f279134-0204-4aad-8acf-2f34248f97df",
+   "registryNo": "RE-1986-506",
+   "source": "drive2",
+   "year": 1986,
+   "status": "no-plate",
+   "photos": 1,
+   "candidates": [],
+   "stages": {
+    "detection": [
+     "no-plate"
+    ],
+    "country": "KZ",
+    "countryConfidence": "high",
+    "type": null,
+    "typeConfidence": "low"
+   },
+   "note": "Номерной таблички на фотографиях нет"
+  }
+ ]
+}

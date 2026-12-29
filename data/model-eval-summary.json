@@ -1,0 +1,122 @@
+{
+ "generatedAt": "2026-12-23T23:09:40Z",
+ "protocol": "Групповая проверка по машинам (5 фолдов, одна машина не попадает в обучение и проверку одновременно). acc — доля верных ответов по всем фото выборки, humanAcc — только по ручным меткам. Для мусора — AUC и метрики при пороге 0.5. Для номеров — высокая уверенность модели на 167 проверочных машинах.",
+ "color": {
+  "n": 5792,
+  "before": {
+   "acc": 0.4152,
+   "humanAcc": 0.3282
+  },
+  "after": {
+   "acc": 0.4385,
+   "humanAcc": 0.4949
+  },
+  "modelBefore": "22 признака цвета + softmax + kNN",
+  "modelAfter": "22 признака цвета + CLIP ViT-B/32 + softmax + kNN"
+ },
+ "body": {
+  "n": 7362,
+  "before": {
+   "acc": 0.5034,
+   "humanAcc": 0.4069
+  },
+  "after": {
+   "acc": 0.641,
+   "humanAcc": 0.5465
+  },
+  "modelBefore": "ResNet18 + softmax",
+  "modelAfter": "CLIP ViT-B/32 + softmax"
+ },
+ "series": {
+  "n": 7362,
+  "before": {
+   "acc": 0.5945,
+   "humanAcc": 0.603
+  },
+  "after": {
+   "acc": 0.6218,
+   "humanAcc": 0.6859
+  },
+  "modelBefore": "ResNet18 + softmax",
+  "modelAfter": "CLIP ViT-B/32 + ResNet18 + softmax"
+ },
+ "photoAngle": {
+  "n": 15911,
+  "before": {
+   "acc": 0.8705,
+   "humanAcc": 0.8156
+  },
+  "after": {
+   "acc": 0.8798,
+   "humanAcc": 0.8298
+  },
+  "modelBefore": "CLIP, логистическая регрессия C=0.3",
+  "modelAfter": "CLIP + ResNet18, логистическая регрессия C=1.0"
+ },
+ "photoType": {
+  "n": 15901,
+  "before": {
+   "acc": 0.944,
+   "humanAcc": 0.8931
+  },
+  "after": {
+   "acc": 0.9462,
+   "humanAcc": 0.9084
+  },
+  "modelBefore": "CLIP, логистическая регрессия C=0.3",
+  "modelAfter": "CLIP + ResNet18, логистическая регрессия C=1.0"
+ },
+ "junk": {
+  "n": 2099,
+  "before": {
+   "auc": 0.667,
+   "precision": 0.535,
+   "recall": 0.57,
+   "accuracy": 0.618
+  },
+  "after": {
+   "auc": 0.8867,
+   "precision": 0.7489,
+   "recall": 0.7852,
+   "accuracy": 0.8028
+  },
+  "modelBefore": "ResNet18 + логистическая регрессия C=0.3",
+  "modelAfter": "CLIP ViT-B/32 + логистическая регрессия C=3.0"
+ },
+ "plate": {
+  "n": 167,
+  "ocrBefore": {
+   "answered": 10,
+   "exact": 7,
+   "exactPct": 4.2,
+   "precision": 70,
+   "within1": 7,
+   "within1Pct": 4.2,
+   "farWrong": 160
+  },
+  "before": {
+   "answered": 20,
+   "exact": 14,
+   "exactPct": 8.4,
+   "precision": 70,
+   "within1": 17,
+   "within1Pct": 10.2,
+   "farWrong": 150
+  },
+  "after": {
+   "answered": 20,
+   "exact": 14,
+   "exactPct": 8.4,
+   "precision": 70,
+   "within1": 17,
+   "within1Pct": 10.2,
+   "farWrong": 150
+  },
+  "candidateRecall": {
+   "before": 11,
+   "beforePct": 6.6,
+   "after": 12,
+   "afterPct": 7.2
+  }
+ }
+}

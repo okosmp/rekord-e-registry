@@ -1,0 +1,31 @@
+{
+  "startedAt": "2026-12-29T06:26:11.018Z",
+  "batch": "manual-marks-restore-20261229062611",
+  "apply": true,
+  "junkHidden": 414,
+  "keepRestored": 222,
+  "keepMoved": 23,
+  "manualMoved": 0,
+  "humanUnhidden": 3,
+  "skipped": [],
+  "oldCardEmpty": [
+    {
+      "photo_id": 5394,
+      "from": "1fab70e6-28b3-4c2b-8ea4-e0fc18a126af",
+      "to": "4a17f551-3f72-4eae-9e36-9aaaa0e26f59"
+    },
+    {
+      "photo_id": 3851,
+      "from": "8d07aa81-c53d-41bc-ac49-39ddfe602833",
+      "to": "b85362fc-0fd2-4010-a61b-686418a5a87a"
+    }
+  ],
+  "finishedAt": "2026-12-29T06:26:11.595Z",
+  "stats": {
+    "cars": 3052,
+    "photos": 14274,
+    "visible": 13187,
+    "disputed": 478,
+    "cars_no_photo": 295
+  }
+}

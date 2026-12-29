@@ -1,0 +1,63 @@
+{
+ "generatedAt": "2026-12-15T08:21:36.852Z",
+ "modelTrainedAt": "2026-12-15T08:21:33.619Z",
+ "examples": 78,
+ "before": {
+  "answered": 8,
+  "exact": 6,
+  "exactPct": 7.7,
+  "precision": 75,
+  "within1": 6,
+  "within1Pct": 7.7,
+  "farWrong": 72
+ },
+ "after": {
+  "answered": 10,
+  "exact": 7,
+  "exactPct": 9,
+  "precision": 70,
+  "within1": 8,
+  "within1Pct": 10.3,
+  "farWrong": 70
+ },
+ "candidateRecall": {
+  "before": 7,
+  "beforePct": 9,
+  "after": 7,
+  "afterPct": 9
+ },
+ "byCountry": {
+  "Россия": {
+   "n": 77,
+   "before": 7.8,
+   "after": 9.1,
+   "beforeAnswered": 75,
+   "afterAnswered": 70
+  },
+  "Узбекистан": {
+   "n": 1,
+   "before": 0,
+   "after": 0,
+   "beforeAnswered": 0,
+   "afterAnswered": 0
+  }
+ },
+ "cases": [
+  {
+   "gold": "У 484 КТ 178",
+   "country": "Россия",
+   "before": "—",
+   "after": "У 484 КТ 178",
+   "beforeDist": 99,
+   "afterDist": 0
+  },
+  {
+   "gold": "А 620 ВА 51",
+   "country": "Россия",
+   "before": "—",
+   "after": "А 620 ВА 54",
+   "beforeDist": 99,
+   "afterDist": 1
+  }
+ ]
+}

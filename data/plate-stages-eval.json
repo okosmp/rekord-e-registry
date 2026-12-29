@@ -1,0 +1,1111 @@
+{
+ "generatedAt": "2026-12-15T12:28:27.167Z",
+ "examples": 40,
+ "stages": {
+  "plateDetected": 37,
+  "plateDetectedPct": 92.5,
+  "noPlateOnly": 3,
+  "countryOk": 27,
+  "countryOkPct": 67.5,
+  "templateOk": 4,
+  "templateOkPct": 10
+ },
+ "before": {
+  "answered": 3,
+  "exact": 0,
+  "within1": 1,
+  "exactPct": 0,
+  "precisionPct": 0
+ },
+ "after": {
+  "answered": 18,
+  "exact": 4,
+  "within1": 4,
+  "exactPct": 10,
+  "precisionPct": 22.2,
+  "highConfidence": 4,
+  "highExact": 4
+ },
+ "rows": [
+  {
+   "registryNo": "RE-1977-031",
+   "gold": "Н 122 АМ 03",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "А8541ТЕ",
+    "dist": 8,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": "RU_1993",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-035",
+   "gold": "Р 927 УТ 71",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 2,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 1,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-036",
+   "gold": "К 856 ТУ 56",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "no-confident-plate",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-037",
+   "gold": "С 820 ЕТ 60",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 2,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 1,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-038",
+   "gold": "Е 643 РВ 134",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996_3",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "43 723 АВ",
+    "dist": 7,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": null,
+    "countryOk": false,
+    "template": "SU_1980_2",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-039",
+   "gold": "Е 873 НВ 78",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "no-confident-plate",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-040",
+   "gold": "А 068 ЕУ 11",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 2,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "40-68 ЕЛ",
+    "dist": 4,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "SU",
+    "countryOk": false,
+    "template": "SU_1980_2",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 2
+   }
+  },
+  {
+   "registryNo": "RE-1977-041",
+   "gold": "Е 974 ВК 38",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": "Е9740НЕ",
+    "dist": 4
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "01УА323",
+    "dist": 7,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": null,
+    "countryOk": false,
+    "template": "AM",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-042",
+   "gold": "М 601 АВ 761",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996_3",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "11 601 АВ",
+    "dist": 5,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "BY",
+    "countryOk": false,
+    "template": "BY_OLD",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-043",
+   "gold": "Е 579 АМ 78",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 2,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "33 534 ТЕ",
+    "dist": 8,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": null,
+    "countryOk": false,
+    "template": "SU_1980_2",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 2
+   }
+  },
+  {
+   "registryNo": "RE-1977-044",
+   "gold": "М 123 ОВ 61",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "no-plate",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 1,
+    "plateFrames": 0
+   }
+  },
+  {
+   "registryNo": "RE-1977-045",
+   "gold": "М 100 НА 78",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-046",
+   "gold": "А 488 НС 46",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 2,
+   "legacy": {
+    "plate": "А488НЕ46",
+    "dist": 1
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "А3007ВА",
+    "dist": 7,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "UA",
+    "countryOk": false,
+    "template": "UA_OLD",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 2
+   }
+  },
+  {
+   "registryNo": "RE-1977-047",
+   "gold": "А 600 КУ 92",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "8600 КУ-",
+    "dist": 3,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": null,
+    "countryOk": false,
+    "template": "SU_1980_2",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-048",
+   "gold": "М 276 ВА 51",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 2,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 1,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-049",
+   "gold": "М 665 ОТ 64",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-050",
+   "gold": "С 176 АМ 36",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "no-plate",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 1,
+    "plateFrames": 0
+   }
+  },
+  {
+   "registryNo": "RE-1977-051",
+   "gold": "А 638 ТА 64",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "no-plate",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 1,
+    "plateFrames": 0
+   }
+  },
+  {
+   "registryNo": "RE-1977-052",
+   "gold": "Е 290 ЕК 39",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "Е 290 ЕК 39",
+    "dist": 0,
+    "high": true,
+    "highDist": 0,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": "RU_1996",
+    "templateOk": true,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-053",
+   "gold": "Т 926 ВС 51",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "71 926 ВС",
+    "dist": 4,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "BY",
+    "countryOk": false,
+    "template": "BY_OLD",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-054",
+   "gold": "В 095 ВМ 36",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "8095 ТЕ-",
+    "dist": 5,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "SU",
+    "countryOk": false,
+    "template": "SU_1980_2",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-055",
+   "gold": "В 591 ЕР 99",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 2,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "8591 ЕР-9",
+    "dist": 2,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": null,
+    "countryOk": false,
+    "template": "SU_1980_2",
+    "templateOk": false,
+    "typeConfidence": "medium",
+    "noPlateFrames": 0,
+    "plateFrames": 2
+   }
+  },
+  {
+   "registryNo": "RE-1977-056",
+   "gold": "М 482 ЕМ 73",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "Р3515ТР",
+    "dist": 8,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "SU",
+    "countryOk": false,
+    "template": "SU_1980_2",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-058",
+   "gold": "М 984 ВР 46",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-059",
+   "gold": "М 761 ОН 73",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 2,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "no-confident-plate",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 1,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-060",
+   "gold": "Р 597 СС 35",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 2,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "no-confident-plate",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 1,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-061",
+   "gold": "Р 041 ТУ 64",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-062",
+   "gold": "О 023 УР 61",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 2,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 2
+   }
+  },
+  {
+   "registryNo": "RE-1977-063",
+   "gold": "М 073 УХ 73",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-064",
+   "gold": "Н 335 ВО 78",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 2,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "Н 335 ВО 78",
+    "dist": 0,
+    "high": true,
+    "highDist": 0,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": "RU_1996",
+    "templateOk": true,
+    "typeConfidence": "medium",
+    "noPlateFrames": 0,
+    "plateFrames": 2
+   }
+  },
+  {
+   "registryNo": "RE-1977-065",
+   "gold": "С 245 ОУ 29",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-066",
+   "gold": "Т 813 РО 54",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-067",
+   "gold": "С 428 ЕХ 61",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "20 632 МА",
+    "dist": 8,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "UA",
+    "countryOk": false,
+    "template": "UA_OLD",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-068",
+   "gold": "К 100 РО 46",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-069",
+   "gold": "А 073 НХ 163",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996_3",
+   "photos": 2,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "7208 УР-",
+    "dist": 8,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "SU",
+    "countryOk": false,
+    "template": "SU_1980_2",
+    "templateOk": false,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 2
+   }
+  },
+  {
+   "registryNo": "RE-1977-070",
+   "gold": "В 733 АВ 74",
+   "country": "Россия",
+   "year": 1977,
+   "goldCountry": "RU",
+   "goldTemplate": "RU_1996",
+   "photos": 1,
+   "legacy": {
+    "plate": "1250АВА",
+    "dist": 6
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "RU",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-072",
+   "gold": "1058 НА-7",
+   "country": "Беларусь",
+   "year": 1977,
+   "goldCountry": "BY",
+   "goldTemplate": "BY_NEW",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "1058 НА-7",
+    "dist": 0,
+    "high": true,
+    "highDist": 0,
+    "detectedCountry": "BY",
+    "countryOk": true,
+    "template": "BY_NEW",
+    "templateOk": true,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-073",
+   "gold": "5555 ОА-5",
+   "country": "Беларусь",
+   "year": 1977,
+   "goldCountry": "BY",
+   "goldTemplate": "BY_NEW",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "ok",
+    "plate": "5555 ОА-5",
+    "dist": 0,
+    "high": true,
+    "highDist": 0,
+    "detectedCountry": "BY",
+    "countryOk": true,
+    "template": "BY_NEW",
+    "templateOk": true,
+    "typeConfidence": "high",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  },
+  {
+   "registryNo": "RE-1977-074",
+   "gold": "2011 ЕС-5",
+   "country": "Беларусь",
+   "year": 1977,
+   "goldCountry": "BY",
+   "goldTemplate": "BY_NEW",
+   "photos": 2,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "BY",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 2
+   }
+  },
+  {
+   "registryNo": "RE-1977-075",
+   "gold": "13-11 МВІ",
+   "country": "Беларусь",
+   "year": 1977,
+   "goldCountry": "BY",
+   "goldTemplate": "SU_1980",
+   "photos": 1,
+   "legacy": {
+    "plate": null,
+    "dist": 99
+   },
+   "pipeline": {
+    "status": "plate-unreadable",
+    "plate": null,
+    "dist": 99,
+    "high": false,
+    "highDist": 99,
+    "detectedCountry": "BY",
+    "countryOk": true,
+    "template": null,
+    "templateOk": false,
+    "typeConfidence": "low",
+    "noPlateFrames": 0,
+    "plateFrames": 1
+   }
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-29T10:41:24.091Z",
+  "sharedPlateGroups": [
+    {
+      "plate": "E 0125 MB",
+      "n": 3,
+      "ids": "8f4bad67-933d-4e3c-869f-3a09ba59a430,d420badc-f3a9-4c63-a54c-2a712cde9060,2d365ef4-25f8-4525-aa82-661f5764b4f1",
+      "registry_nos": "RE-1983-224,RE-1983-384,RE-1983-385"
+    },
+    {
+      "plate": "Е 624 СК 114",
+      "n": 3,
+      "ids": "b96a45de-01f7-49d4-9534-3677b6e8bef4,1ede06c4-8c9e-410e-b729-1a446e3629bf,714c1fa6-2f12-4fdf-88cd-ac6fc53a6b20",
+      "registry_nos": "RE-1985-354,RE-1984-385,RE-1985-396"
+    },
+    {
+      "plate": "Е6906ХК",
+      "n": 3,
+      "ids": "e95b7496-96fa-463f-b73b-ad7b71610b6e,5c9cbe73-4b44-4c49-b209-e0377e498c01,68d1c8ea-e72e-45d3-a31f-acebb1717f4f",
+      "registry_nos": "RE-1983-171,RE-1978-109,RE-1982-1097"
+    },
+    {
+      "plate": "09 650 ТВ",
+      "n": 2,
+      "ids": "c3135f20-fb7a-4a92-93b8-4acc1728b03e,13dfdb72-6859-48fc-91d6-ac0d3de08580",
+      "registry_nos": "RE-1984-379,RE-1983-359"
+    },
+    {
+      "plate": "0939 ВО-2",
+      "n": 2,
+      "ids": "46e395ac-a833-4c19-8983-c4cf4bc2355a,75c04b38-cead-4aba-ad64-68d25c6e8bb6",
+      "registry_nos": "RE-1980-058,RE-1980-206"
+    },
+    {
+      "plate": "А7100КІ",
+      "n": 2,
+      "ids": "dd526dfa-58a8-4491-8348-6bde7794d2f2,2b4c55f9-ef2b-45f1-9be6-1a114ee58172",
+      "registry_nos": "RE-1977-598,RE-1986-428"
+    },
+    {
+      "plate": "АА 4862 ЕМ",
+      "n": 2,
+      "ids": "8c719f34-289c-4ac9-9276-db2b7ca1d71f,547ad93f-18c8-48ff-8e2a-3a9641253ba5",
+      "registry_nos": "RE-1978-171,RE-1978-193"
+    },
+    {
+      "plate": "АЕ 8022 ЕА",
+      "n": 2,
+      "ids": "051c9530-a43f-4818-a1f7-95cb15f8361a,af0666f8-7b4c-49e9-acfb-e5b5d397cffb",
+      "registry_nos": "RE-1977-247,RE-1982-1072"
+    },
+    {
+      "plate": "Е3790ТЕ",
+      "n": 2,
+      "ids": "9a5a1442-70ce-4666-a027-d4503ee90ef5,8714c67b-7216-43b9-9471-ae6772be7967",
+      "registry_nos": "RE-1980-195,RE-1978-199"
+    },
+    {
+      "plate": "К8219АХ",
+      "n": 2,
+      "ids": "64d1342b-7b6b-49d7-b6bb-5d96192fba3c,eb9e4b0d-bed4-4f58-a0f3-6ef089ba62e4",
+      "registry_nos": "RE-1982-072,RE-1982-1316"
+    },
+    {
+      "plate": "О000000",
+      "n": 2,
+      "ids": "41acda13-060f-415d-a592-2b2e140e7060,0a1c8596-e57f-4a22-91a0-49a8bba74810",
+      "registry_nos": "RE-1985-392,RE-1982-1344"
+    },
+    {
+      "plate": "С 195 КУ 51",
+      "n": 2,
+      "ids": "a9352dd0-727a-41ff-bc6e-bbb950404407,3184efb1-13fe-454c-8b46-f2900bd05dbc",
+      "registry_nos": "RE-1980-162,RE-1980-207"
+    },
+    {
+      "plate": "Х8664КР",
+      "n": 2,
+      "ids": "3394723a-e7d2-4d84-93d5-5fa2882dc5dc,d83e34f5-74dc-477e-8bfc-21ee67da95cd",
+      "registry_nos": "RE-1985-237,RE-1985-367"
+    }
+  ],
+  "sharedPhotoPairs": []
+}

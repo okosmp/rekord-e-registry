@@ -1,0 +1,28 @@
+{
+  "photos": 10,
+  "cars": 5,
+  "skipped": 0,
+  "created": 0,
+  "updated": 5,
+  "unchanged": 0,
+  "errors": 0,
+  "photos_added": 10,
+  "year_known": 1,
+  "year_from_generation": 4,
+  "by_country": {
+    "Россия": 5
+  },
+  "by_series": {
+    "E2": 2,
+    "E1": 3
+  },
+  "log": [
+    "PlatesMania: 10 фото → 5 машин (0 новых, 5 обновлено, 0 без изменений, 0 пропущено, ошибок 0)"
+  ],
+  "generated_at": "2026-12-27T11:04:22.576Z",
+  "files": [
+    "/workspace/chats/1c58288e6b6a5237754e0972/data/inbox/platesmania-cards-missing.json"
+  ],
+  "dry_run": true,
+  "photos_with_known_url": 0
+}

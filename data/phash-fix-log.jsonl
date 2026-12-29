@@ -1,0 +1,47 @@
+{"action":"delete","photo_id":7919,"car_id":"ef2260fe-a5ab-4eb3-abab-1e76d67cfd86","target_car":"3516cab1-4503-4905-8a15-58faee7c9811","ts":"2026-12-27T15:14:10.318Z"}
+{"action":"delete","photo_id":5277,"car_id":"dbcb960b-6750-41bc-abf8-73eb7c0baa74","target_car":"984cfedd-e8e6-4c81-a385-c919c7eada6d","ts":"2026-12-27T15:14:10.332Z"}
+{"action":"delete","photo_id":5393,"car_id":"5c9cbe73-4b44-4c49-b209-e0377e498c01","target_car":"e704ea90-6488-4362-a59e-6a3a38f1cf1d","ts":"2026-12-27T15:14:10.338Z"}
+{"action":"delete","photo_id":30007,"car_id":"82a3ef78-661b-4390-bfff-47ea30c93a4f","target_car":"6770123e-8f90-4884-8448-950f9bc3092b","ts":"2026-12-27T15:14:10.348Z"}
+{"action":"delete","photo_id":30008,"car_id":"82a3ef78-661b-4390-bfff-47ea30c93a4f","target_car":"6770123e-8f90-4884-8448-950f9bc3092b","ts":"2026-12-27T15:14:10.355Z"}
+{"action":"delete","photo_id":30010,"car_id":"82a3ef78-661b-4390-bfff-47ea30c93a4f","target_car":"6770123e-8f90-4884-8448-950f9bc3092b","ts":"2026-12-27T15:14:10.362Z"}
+{"action":"delete","photo_id":30548,"car_id":"2ce28d3d-525d-4505-999f-458c5381b518","target_car":"22903e23-dfd2-45bc-a79b-e948a0d9f358","ts":"2026-12-27T15:14:10.366Z"}
+{"action":"delete","photo_id":39276,"car_id":"469bc452-3a5c-424d-9f19-c3a7ef131882","target_car":"fb74149b-62ac-45d6-ae4b-b93ca8ae9a89","ts":"2026-12-27T15:14:10.372Z"}
+{"action":"delete","photo_id":41526,"car_id":"ad38b3aa-5b01-4952-8d7c-b93431a00626","target_car":"c1ba98c4-1bf0-468b-8a32-93cee6da8cf2","ts":"2026-12-27T15:14:10.379Z"}
+{"action":"delete","photo_id":41527,"car_id":"ad38b3aa-5b01-4952-8d7c-b93431a00626","target_car":"c1ba98c4-1bf0-468b-8a32-93cee6da8cf2","ts":"2026-12-27T15:14:10.385Z"}
+{"action":"delete","photo_id":40613,"car_id":"c1ba98c4-1bf0-468b-8a32-93cee6da8cf2","target_car":"ad38b3aa-5b01-4952-8d7c-b93431a00626","ts":"2026-12-27T15:14:10.388Z"}
+{"action":"delete","photo_id":40614,"car_id":"c1ba98c4-1bf0-468b-8a32-93cee6da8cf2","target_car":"ad38b3aa-5b01-4952-8d7c-b93431a00626","ts":"2026-12-27T15:14:10.393Z"}
+{"action":"move","photo_id":42216,"from_car":"6770123e-8f90-4884-8448-950f9bc3092b","to_car":"ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc","method":"phash-majority","ts":"2026-12-27T15:36:12.596Z"}
+{"action":"move","photo_id":5299,"from_car":"6a9dccc6-d18b-4224-bbb2-7339494b11bb","to_car":"bd673f21-b0f6-4481-8e5b-66b05db8228b","method":"phash-majority","ts":"2026-12-27T15:36:12.601Z"}
+{"action":"move","photo_id":5248,"from_car":"5c9cbe73-4b44-4c49-b209-e0377e498c01","to_car":"bbec624d-6c30-43f0-b247-0742f7d58ec6","method":"phash-majority","ts":"2026-12-27T15:36:12.603Z"}
+{"action":"move","photo_id":5276,"from_car":"dbcb960b-6750-41bc-abf8-73eb7c0baa74","to_car":"001be269-3904-49f5-9e7a-e78d05510b6a","method":"phash-majority","ts":"2026-12-27T15:36:12.607Z"}
+{"action":"move","photo_id":5256,"from_car":"4a17f551-3f72-4eae-9e36-9aaaa0e26f59","to_car":"5c9cbe73-4b44-4c49-b209-e0377e498c01","method":"phash-majority","ts":"2026-12-27T15:36:12.611Z"}
+{"action":"move","photo_id":7847,"from_car":"1e913139-9ff8-4467-9d80-52e3c8dfd480","to_car":"5c9cbe73-4b44-4c49-b209-e0377e498c01","method":"phash-majority","ts":"2026-12-27T15:36:12.614Z"}
+{"action":"move","photo_id":5329,"from_car":"3e8604e2-6e14-4e05-b080-b5d1943408d7","to_car":"dbcb960b-6750-41bc-abf8-73eb7c0baa74","method":"phash-majority","ts":"2026-12-27T15:36:12.617Z"}
+{"action":"move","photo_id":5310,"from_car":"bd8d23be-0ba2-43bc-b08d-4e7d246a3e09","to_car":"dbcb960b-6750-41bc-abf8-73eb7c0baa74","method":"phash-majority","ts":"2026-12-27T15:36:12.619Z"}
+{"action":"move","photo_id":7851,"from_car":"da7a6446-434b-496c-bd84-dc1c98e1bc9a","to_car":"5c9cbe73-4b44-4c49-b209-e0377e498c01","method":"phash-majority","ts":"2026-12-27T15:36:12.625Z"}
+{"action":"move","photo_id":31255,"from_car":"de82ec03-eed8-4ed6-9995-a3785239a482","to_car":"2e1a2dda-b86e-4061-92fe-e3aebc780074","method":"phash-majority","ts":"2026-12-27T15:36:12.627Z"}
+{"action":"move","photo_id":7915,"from_car":"7e1dac86-a53a-403b-a342-017abc587df5","to_car":"6617a3a8-3651-4f73-b482-06a860e37d62","method":"phash-majority","ts":"2026-12-27T15:36:12.630Z"}
+{"action":"move","photo_id":7854,"from_car":"d6c81b8f-e198-41ae-b065-438169236d59","to_car":"4074bc28-c7b1-497c-a499-443ea55f0426","method":"phash-majority","ts":"2026-12-27T15:36:12.632Z"}
+{"action":"move","photo_id":42633,"from_car":"f8711d7f-52b1-421d-8081-300b101154d4","to_car":"aec1a688-7fc3-4047-b8a6-e29564bfac28","method":"phash-majority","ts":"2026-12-27T15:36:12.648Z"}
+{"action":"move","photo_id":42254,"from_car":"6770123e-8f90-4884-8448-950f9bc3092b","to_car":"82a3ef78-661b-4390-bfff-47ea30c93a4f","method":"phash-majority","ts":"2026-12-27T15:36:12.650Z"}
+{"action":"move","photo_id":36420,"from_car":"7b05b221-af16-422d-82d7-342f9a7946a5","to_car":"57d351f8-1d7e-4d88-93cc-5a27b059d2c4","method":"phash-majority","ts":"2026-12-27T15:36:12.652Z"}
+{"action":"move","photo_id":36423,"from_car":"7b05b221-af16-422d-82d7-342f9a7946a5","to_car":"57d351f8-1d7e-4d88-93cc-5a27b059d2c4","method":"phash-majority","ts":"2026-12-27T15:36:12.655Z"}
+{"action":"move","photo_id":48915,"from_car":"fb74149b-62ac-45d6-ae4b-b93ca8ae9a89","to_car":"469bc452-3a5c-424d-9f19-c3a7ef131882","method":"phash-majority","ts":"2026-12-27T15:36:12.657Z"}
+{"action":"move","photo_id":49076,"from_car":"0ec27f37-a3ed-4e06-b380-10a8576cdd45","to_car":"73ffc4f9-8cc7-41b3-923b-8bde71775856","method":"phash-majority","ts":"2026-12-27T15:36:12.659Z"}
+{"action":"move","photo_id":49079,"from_car":"0ec27f37-a3ed-4e06-b380-10a8576cdd45","to_car":"73ffc4f9-8cc7-41b3-923b-8bde71775856","method":"phash-majority","ts":"2026-12-27T15:36:12.661Z"}
+{"action":"move","photo_id":35238,"from_car":"f61654ef-5973-4fcd-85a5-a9e31451110b","to_car":"985efdbe-5906-4698-827f-048dd8c25e3e","method":"phash-majority","ts":"2026-12-27T15:36:12.664Z"}
+{"action":"move","photo_id":41878,"from_car":"69456b03-1e4e-4b0d-92ce-b25275d1dfa9","to_car":"f61654ef-5973-4fcd-85a5-a9e31451110b","method":"phash-majority","ts":"2026-12-27T15:36:12.666Z"}
+{"action":"move","photo_id":41528,"from_car":"ad38b3aa-5b01-4952-8d7c-b93431a00626","to_car":"c1ba98c4-1bf0-468b-8a32-93cee6da8cf2","method":"phash-majority","ts":"2026-12-27T15:36:12.668Z"}
+{"action":"move","photo_id":41525,"from_car":"ad38b3aa-5b01-4952-8d7c-b93431a00626","to_car":"c1ba98c4-1bf0-468b-8a32-93cee6da8cf2","method":"phash-majority","ts":"2026-12-27T15:36:12.671Z"}
+{"action":"move","photo_id":41524,"from_car":"ad38b3aa-5b01-4952-8d7c-b93431a00626","to_car":"c1ba98c4-1bf0-468b-8a32-93cee6da8cf2","method":"phash-majority","ts":"2026-12-27T15:36:12.673Z"}
+{"action":"move","photo_id":41529,"from_car":"ad38b3aa-5b01-4952-8d7c-b93431a00626","to_car":"c1ba98c4-1bf0-468b-8a32-93cee6da8cf2","method":"phash-majority","ts":"2026-12-27T15:36:12.675Z"}
+{"action":"move","photo_id":41878,"from_car":"d7a3cb49-832d-4c7b-8e22-95e950490d6d","to_car":"f61654ef-5973-4fcd-85a5-a9e31451110b","method":"phash-majority","ts":"2026-12-27T21:11:56.700Z"}
+{"action":"move","photo_id":41524,"from_car":"ad38b3aa-5b01-4952-8d7c-b93431a00626","to_car":"c1ba98c4-1bf0-468b-8a32-93cee6da8cf2","method":"phash-majority","ts":"2026-12-27T21:11:56.706Z"}
+{"action":"move","photo_id":41524,"from_car":"ad38b3aa-5b01-4952-8d7c-b93431a00626","to_car":"c1ba98c4-1bf0-468b-8a32-93cee6da8cf2","method":"phash-majority","ts":"2026-12-27T21:31:41.520Z"}
+{"ts":"2026-12-28T19:13:25.994Z","action":"hide","photo_id":7543,"car_id":"f711a25a-ff59-474e-b29c-b0738982ab00","method":"phash-crosscar-dup","reason":"identical to kept photo"}
+{"ts":"2026-12-28T19:13:25.998Z","action":"hide","photo_id":3104,"car_id":"26d2b3da-59a4-403a-8c3e-2f437c28b48d","method":"phash-crosscar-dup","reason":"identical to kept photo"}
+{"ts":"2026-12-28T19:13:26.001Z","action":"hide","photo_id":7786,"car_id":"377924d1-a28e-4eb2-b67d-d3cbe286fabf","method":"phash-crosscar-dup","reason":"identical to kept photo"}
+{"ts":"2026-12-28T19:13:26.004Z","action":"hide","photo_id":4033,"car_id":"adff4808-678d-4914-b278-28b266d606cb","method":"phash-crosscar-dup","reason":"identical to kept photo"}
+{"ts":"2026-12-28T19:13:26.010Z","action":"hide","photo_id":4368,"car_id":"e89622a2-83da-4d8f-b3b5-4d030218f5ac","method":"phash-crosscar-dup","reason":"identical to kept photo"}
+{"ts":"2026-12-28T19:13:26.015Z","action":"hide","photo_id":3036,"car_id":"78629ede-2ae5-4043-b653-bff22b2cb845","method":"phash-crosscar-dup","reason":"identical to kept photo"}
+{"ts":"2026-12-28T19:13:26.019Z","action":"hide","photo_id":4342,"car_id":"cbcc33c1-f508-4444-8b34-d45949043b8a","method":"phash-crosscar-dup","reason":"identical to kept photo"}

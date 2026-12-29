@@ -1,0 +1,87 @@
+{
+ "total": 11,
+ "carsWithPhotos": 1,
+ "photos": 1,
+ "fail": 10,
+ "results": [
+  {
+   "registryNo": "RE-1978-080",
+   "topic": "21607",
+   "candidates": 58,
+   "photos": [],
+   "error": "no-downloaded"
+  },
+  {
+   "registryNo": "RE-1979-098",
+   "topic": "3144",
+   "candidates": 6,
+   "photos": [],
+   "error": "no-downloaded"
+  },
+  {
+   "registryNo": "RE-1980-076",
+   "topic": "3056",
+   "candidates": 3,
+   "photos": [],
+   "error": "no-downloaded"
+  },
+  {
+   "registryNo": "RE-1982-082",
+   "topic": "1851",
+   "candidates": 0,
+   "photos": []
+  },
+  {
+   "registryNo": "RE-1983-125",
+   "topic": "12207",
+   "candidates": 122,
+   "photos": [],
+   "error": "no-downloaded"
+  },
+  {
+   "registryNo": "RE-1984-105",
+   "topic": "16624",
+   "candidates": 0,
+   "photos": []
+  },
+  {
+   "registryNo": "RE-1985-094",
+   "topic": "22161",
+   "candidates": 7,
+   "photos": [],
+   "error": "no-downloaded"
+  },
+  {
+   "registryNo": "RE-1985-121",
+   "topic": "11332",
+   "candidates": 11,
+   "photos": [],
+   "error": "no-downloaded"
+  },
+  {
+   "registryNo": "RE-1985-134",
+   "topic": "12856",
+   "candidates": 1,
+   "photos": [
+    {
+     "rel": "/images/forum/f-ef2260fe-0.jpg",
+     "src": "https://nomer.avtobeginner.ru/rus/K734MM05.png"
+    }
+   ]
+  },
+  {
+   "registryNo": "RE-1986-108",
+   "topic": "22869",
+   "candidates": 3,
+   "photos": [],
+   "error": "no-downloaded"
+  },
+  {
+   "registryNo": "RE-1986-144",
+   "topic": "12506",
+   "candidates": 2,
+   "photos": [],
+   "error": "no-downloaded"
+  }
+ ]
+}

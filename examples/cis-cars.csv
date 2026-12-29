@@ -1,0 +1,4 @@
+year,series,body,engine,displacement,power,color,city,country,price,currency,mileage,status,source,source_url,notes,photos
+1983,E2,sedan4,1.8 S,1796,90,Saphirblau,Москва,Россия,185000,RUB,240000,for_sale,drom,"https://www.drom.ru/example/1","Пример строки: замените на свои данные из объявления.","https://example.com/photo1.jpg"
+1985,E2,caravan5,2.0 N,1979,90,Weiß,Санкт-Петербург,Россия,240000,RUB,310000,for_sale,avito,"https://www.avito.ru/example/2","Пример строки: фото можно перечислить через ;","https://example.com/photo2.jpg;https://example.com/photo3.jpg"
+1981,E1,sedan2,2.0 S,1979,100,Kardinalrot,Минск,Беларусь,4200,BYN,180000,collection,drive2,"https://www.drive2.ru/example/3","Пример строки для Беларуси.",

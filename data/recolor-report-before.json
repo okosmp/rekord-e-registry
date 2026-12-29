@@ -1,0 +1,8401 @@
+{
+ "generatedAt": "2026-12-12T21:02:38Z",
+ "model": {
+  "examples": 1791,
+  "cars": 448,
+  "classes": [
+   "бежевый",
+   "белый",
+   "голубой",
+   "жёлтый",
+   "зелёный",
+   "коричневый",
+   "красный",
+   "оранжевый",
+   "серебристый",
+   "серый",
+   "синий",
+   "чёрный"
+  ],
+  "train_acc_in_sample": 0.372,
+  "features": 36,
+  "model": "softmax + kNN(cosine,7)",
+  "trained_at": "2026-12-12T20:45:02Z"
+ },
+ "source": "ai",
+ "confMin": 0.55,
+ "dryRun": false,
+ "total": 1077,
+ "changed": 6,
+ "same": 284,
+ "weak": 537,
+ "noPhoto": 250,
+ "entries": [
+  {
+   "registryNo": "RE-1977-071",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-075",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.536,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-091",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.794,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-097",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.573,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-098",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-099",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-100",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-101",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-102",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-103",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-104",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-105",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-106",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-107",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-108",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-109",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-110",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-111",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-112",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-113",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-114",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-115",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-116",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-117",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-118",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-126",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-127",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-128",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-129",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-130",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-131",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-132",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-133",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-134",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.801,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-135",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.593,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-146",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-151",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.227,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-153",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.757,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-154",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-158",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-162",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.425,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-166",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.937,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-169",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.91,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-175",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.507,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-177",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-181",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.551,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-183",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.592,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-184",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.407,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-185",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.527,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-187",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.662,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-194",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.569,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-195",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.582,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-196",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-198",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.511,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-200",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-203",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.43,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-210",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.502,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-211",
+   "before": "белый",
+   "pred": "голубой",
+   "conf": 0.183,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-213",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.583,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-215",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-217",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.183,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-218",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-219",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-220",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-221",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-222",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-223",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-224",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-225",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-226",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-227",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-228",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-229",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-230",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-231",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-232",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-233",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-234",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-235",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-236",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-237",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-238",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-239",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-240",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-241",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-242",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-243",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-244",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-245",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-246",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-247",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-248",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-249",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-253",
+   "before": "серый",
+   "pred": "серебристый",
+   "conf": 0.288,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-256",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.329,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-258",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.512,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-259",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.335,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-260",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.305,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-261",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.643,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-262",
+   "before": "белый",
+   "pred": "зелёный",
+   "conf": 0.341,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-263",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-264",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-265",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-266",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-267",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-268",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-269",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-270",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-271",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-272",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-273",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-274",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-275",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-281",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-283",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.652,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-284",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.726,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-292",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.806,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-293",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.849,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-294",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.914,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-295",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.614,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-296",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-297",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.39,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-300",
+   "before": "зелёный",
+   "pred": "синий",
+   "conf": 0.475,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-304",
+   "before": "коричневый",
+   "pred": "серый",
+   "conf": 0.248,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-308",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.446,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-310",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.171,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-317",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.585,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-320",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.226,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-321",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.191,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-322",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.545,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-323",
+   "before": "чёрный",
+   "pred": "бежевый",
+   "conf": 0.268,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-325",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.452,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-326",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.259,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-327",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.541,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-328",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.234,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-330",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.487,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-333",
+   "before": "белый",
+   "pred": "серебристый",
+   "conf": 0.16,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-334",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.448,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-335",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.791,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-340",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.734,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-341",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.278,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-342",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.46,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-346",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-347",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-348",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-349",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-350",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-351",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-352",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-353",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-355",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-357",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-438",
+   "before": "красный",
+   "pred": "жёлтый",
+   "conf": 0.261,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-439",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.452,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-440",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.277,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-454",
+   "before": "чёрный",
+   "pred": "красный",
+   "conf": 0.457,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-481",
+   "before": "красный",
+   "pred": "жёлтый",
+   "conf": 0.312,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-482",
+   "before": "коричневый",
+   "pred": "жёлтый",
+   "conf": 0.225,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-483",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.196,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-484",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.306,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-485",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.553,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-486",
+   "before": "коричневый",
+   "pred": "красный",
+   "conf": 0.297,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-487",
+   "before": "серый",
+   "pred": "серебристый",
+   "conf": 0.194,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-488",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.303,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-489",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.321,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-490",
+   "before": "зелёный",
+   "pred": "белый",
+   "conf": 0.352,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-491",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.576,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-493",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.369,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-494",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.185,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-495",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.203,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-496",
+   "before": "зелёный",
+   "pred": "синий",
+   "conf": 0.249,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-497",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.217,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-498",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.992,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-499",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.244,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-500",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.173,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-501",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.315,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-504",
+   "before": "коричневый",
+   "pred": "красный",
+   "conf": 0.438,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-505",
+   "before": "коричневый",
+   "pred": "коричневый",
+   "conf": 0.222,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-506",
+   "before": "коричневый",
+   "pred": "зелёный",
+   "conf": 0.345,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-507",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.195,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-508",
+   "before": "коричневый",
+   "pred": "зелёный",
+   "conf": 0.267,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-511",
+   "before": "коричневый",
+   "pred": "белый",
+   "conf": 0.206,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-512",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.963,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-513",
+   "before": "серый",
+   "pred": "коричневый",
+   "conf": 0.283,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-514",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.254,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-517",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.745,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-518",
+   "before": "оранжевый",
+   "pred": "жёлтый",
+   "conf": 0.414,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-520",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.244,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-521",
+   "before": "коричневый",
+   "pred": "жёлтый",
+   "conf": 0.199,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-524",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.256,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-528",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.541,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-529",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.53,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-087",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.566,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-091",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.244,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1978-099",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.461,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-102",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-105",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.463,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-117",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.518,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-122",
+   "before": "белый",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-085",
+   "before": "синий",
+   "pred": "голубой",
+   "conf": 0.209,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1979-091",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.712,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-106",
+   "before": "чёрный",
+   "pred": "коричневый",
+   "conf": 0.202,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1979-111",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.785,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-112",
+   "before": "синий",
+   "pred": "голубой",
+   "conf": 0.205,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-080",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-081",
+   "before": "коричневый",
+   "pred": "жёлтый",
+   "conf": 0.261,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-082",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.623,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-084",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.714,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-086",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-088",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.619,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-090",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.507,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-097",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.357,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-104",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.348,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-041",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.247,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-043",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.354,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-052",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.298,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-053",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.162,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-054",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.318,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-055",
+   "before": "зелёный",
+   "pred": "красный",
+   "conf": 0.172,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-056",
+   "before": "коричневый",
+   "pred": "красный",
+   "conf": 0.188,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-058",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.534,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-060",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.547,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-061",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-064",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.227,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-073",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.303,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-074",
+   "before": "синий",
+   "pred": "голубой",
+   "conf": 0.17,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-078",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.186,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-081",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.508,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-083",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.322,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-088",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.766,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-061",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.213,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-063",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.19,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-066",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.313,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-070",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.58,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-073",
+   "before": "бежевый",
+   "pred": "красный",
+   "conf": 0.137,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-074",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.17,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-088",
+   "before": "серебристый",
+   "pred": "жёлтый",
+   "conf": 0.216,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-089",
+   "before": "серый",
+   "pred": "серый",
+   "conf": 0.175,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-090",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.243,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-091",
+   "before": "бежевый",
+   "pred": "жёлтый",
+   "conf": 0.242,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-092",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.203,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-093",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.16,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-094",
+   "before": "коричневый",
+   "pred": "белый",
+   "conf": 0.25,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-095",
+   "before": "зелёный",
+   "pred": "бежевый",
+   "conf": 0.208,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-096",
+   "before": "серый",
+   "pred": "серебристый",
+   "conf": 0.203,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-098",
+   "before": "серый",
+   "pred": "бежевый",
+   "conf": 0.306,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-099",
+   "before": "коричневый",
+   "pred": "белый",
+   "conf": 0.311,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-100",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.22,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1000",
+   "before": "синий",
+   "pred": "серый",
+   "conf": 0.22,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1004",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.239,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1005",
+   "before": "белый",
+   "pred": "серебристый",
+   "conf": 0.216,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1008",
+   "before": "белый",
+   "pred": "зелёный",
+   "conf": 0.334,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-101",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.456,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1010",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.741,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-102",
+   "before": "синий",
+   "pred": "бежевый",
+   "conf": 0.242,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1029",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.527,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-103",
+   "before": "коричневый",
+   "pred": "жёлтый",
+   "conf": 0.154,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1030",
+   "before": "чёрный",
+   "pred": "серебристый",
+   "conf": 0.234,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1031",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.328,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1036",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.185,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-104",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.175,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-105",
+   "before": "серебристый",
+   "pred": "красный",
+   "conf": 0.3,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1052",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.301,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1053",
+   "before": "коричневый",
+   "pred": "красный",
+   "conf": 0.192,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1054",
+   "before": "белый",
+   "pred": "зелёный",
+   "conf": 0.316,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1055",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.158,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1056",
+   "before": "бежевый",
+   "pred": "красный",
+   "conf": 0.259,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1059",
+   "before": "белый",
+   "pred": "жёлтый",
+   "conf": 0.273,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-106",
+   "before": "коричневый",
+   "pred": "зелёный",
+   "conf": 0.416,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1060",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.442,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-107",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.294,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1072",
+   "before": "синий",
+   "pred": "чёрный",
+   "conf": 0.234,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1073",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.42,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1074",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.221,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1075",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.313,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1076",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.277,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1094",
+   "before": "синий",
+   "pred": "коричневый",
+   "conf": 0.239,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-111",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.285,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-112",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.804,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-113",
+   "before": "коричневый",
+   "pred": "зелёный",
+   "conf": 0.161,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-114",
+   "before": "белый",
+   "pred": "голубой",
+   "conf": 0.163,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-115",
+   "before": "серый",
+   "pred": "синий",
+   "conf": 0.177,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-119",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.492,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-122",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.457,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-125",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.439,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-132",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.965,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-136",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.254,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-137",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.322,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-138",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.188,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-139",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.809,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-143",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.947,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-145",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.696,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-146",
+   "before": "чёрный",
+   "pred": "голубой",
+   "conf": 0.192,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-147",
+   "before": "чёрный",
+   "pred": "зелёный",
+   "conf": 0.435,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-148",
+   "before": "бежевый",
+   "pred": "голубой",
+   "conf": 0.178,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-157",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.755,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-160",
+   "before": "коричневый",
+   "pred": "белый",
+   "conf": 0.315,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-165",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.942,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-168",
+   "before": "коричневый",
+   "pred": "бежевый",
+   "conf": 0.314,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-169",
+   "before": "зелёный",
+   "pred": "серебристый",
+   "conf": 0.216,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-172",
+   "before": "коричневый",
+   "pred": "коричневый",
+   "conf": 0.156,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-174",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.245,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-175",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.463,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-177",
+   "before": "бежевый",
+   "pred": "коричневый",
+   "conf": 0.261,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-178",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.54,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-181",
+   "before": "бежевый",
+   "pred": "серебристый",
+   "conf": 0.21,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-183",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.386,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-184",
+   "before": "белый",
+   "pred": "серебристый",
+   "conf": 0.223,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-187",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.873,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-188",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.369,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-189",
+   "before": "белый",
+   "pred": "синий",
+   "conf": 0.187,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-191",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.405,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-192",
+   "before": "зелёный",
+   "pred": "бежевый",
+   "conf": 0.191,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-193",
+   "before": "коричневый",
+   "pred": "бежевый",
+   "conf": 0.218,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-195",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.955,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-196",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.4,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-197",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.869,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-199",
+   "before": "серый",
+   "pred": "синий",
+   "conf": 0.411,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-200",
+   "before": "серебристый",
+   "pred": "серый",
+   "conf": 0.338,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-201",
+   "before": "серебристый",
+   "pred": "синий",
+   "conf": 0.406,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-202",
+   "before": "зелёный",
+   "pred": "белый",
+   "conf": 0.409,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-203",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.349,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-204",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.478,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-205",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.178,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-208",
+   "before": "серебристый",
+   "pred": "синий",
+   "conf": 0.215,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-209",
+   "before": "чёрный",
+   "pred": "синий",
+   "conf": 0.206,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-211",
+   "before": "бежевый",
+   "pred": "жёлтый",
+   "conf": 0.245,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-212",
+   "before": "коричневый",
+   "pred": "красный",
+   "conf": 0.217,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-213",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.17,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-215",
+   "before": "синий",
+   "pred": "голубой",
+   "conf": 0.159,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-216",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.187,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-218",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.223,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-220",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.234,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-221",
+   "before": "бежевый",
+   "pred": "серебристый",
+   "conf": 0.178,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-222",
+   "before": "синий",
+   "pred": "коричневый",
+   "conf": 0.231,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-223",
+   "before": "серебристый",
+   "pred": "синий",
+   "conf": 0.359,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-224",
+   "before": "коричневый",
+   "pred": "белый",
+   "conf": 0.215,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-225",
+   "before": "коричневый",
+   "pred": "жёлтый",
+   "conf": 0.253,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-226",
+   "before": "белый",
+   "pred": "красный",
+   "conf": 0.206,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-227",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.22,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-228",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.271,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-230",
+   "before": "чёрный",
+   "pred": "синий",
+   "conf": 0.199,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-231",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.214,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-232",
+   "before": "серый",
+   "pred": "серебристый",
+   "conf": 0.179,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-233",
+   "before": "зелёный",
+   "pred": "серебристый",
+   "conf": 0.182,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-234",
+   "before": "серебристый",
+   "pred": "зелёный",
+   "conf": 0.546,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-235",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.295,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-237",
+   "before": "коричневый",
+   "pred": "зелёный",
+   "conf": 0.354,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-238",
+   "before": "чёрный",
+   "pred": "красный",
+   "conf": 0.263,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-239",
+   "before": "бежевый",
+   "pred": "бежевый",
+   "conf": 0.228,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-240",
+   "before": "серый",
+   "pred": "белый",
+   "conf": 0.196,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-241",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.711,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-242",
+   "before": "белый",
+   "pred": "зелёный",
+   "conf": 0.289,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-243",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.276,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-244",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.221,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-245",
+   "before": "коричневый",
+   "pred": "бежевый",
+   "conf": 0.368,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-247",
+   "before": "синий",
+   "pred": "коричневый",
+   "conf": 0.203,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-248",
+   "before": "зелёный",
+   "pred": "жёлтый",
+   "conf": 0.196,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-249",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.169,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-252",
+   "before": "серый",
+   "pred": "жёлтый",
+   "conf": 0.204,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-253",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.236,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-255",
+   "before": "белый",
+   "pred": "жёлтый",
+   "conf": 0.406,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-256",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.307,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-257",
+   "before": "коричневый",
+   "pred": "белый",
+   "conf": 0.226,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-258",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.434,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-259",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.243,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-261",
+   "before": "бежевый",
+   "pred": "жёлтый",
+   "conf": 0.39,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-266",
+   "before": "бежевый",
+   "pred": "жёлтый",
+   "conf": 0.216,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-271",
+   "before": "белый",
+   "pred": "голубой",
+   "conf": 0.205,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-272",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.281,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-277",
+   "before": "бежевый",
+   "pred": "белый",
+   "conf": 0.338,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-279",
+   "before": "чёрный",
+   "pred": "зелёный",
+   "conf": 0.347,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-280",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.17,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-281",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.385,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-287",
+   "before": "чёрный",
+   "pred": "синий",
+   "conf": 0.37,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-289",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.33,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-298",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.247,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-306",
+   "before": "серебристый",
+   "pred": "белый",
+   "conf": 0.223,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-307",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.348,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-308",
+   "before": "чёрный",
+   "pred": "синий",
+   "conf": 0.209,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-316",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.518,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-318",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.239,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-319",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.134,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-320",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.252,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-321",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.433,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-322",
+   "before": "синий",
+   "pred": "коричневый",
+   "conf": 0.194,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-326",
+   "before": "бежевый",
+   "pred": "жёлтый",
+   "conf": 0.17,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-332",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.744,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-333",
+   "before": "коричневый",
+   "pred": "красный",
+   "conf": 0.186,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-336",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.186,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-337",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.901,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-338",
+   "before": "синий",
+   "pred": "коричневый",
+   "conf": 0.261,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-340",
+   "before": "красный",
+   "pred": "бежевый",
+   "conf": 0.253,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-342",
+   "before": "серебристый",
+   "pred": "голубой",
+   "conf": 0.195,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-343",
+   "before": "зелёный",
+   "pred": "синий",
+   "conf": 0.193,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-346",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.277,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-347",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.314,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-348",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.226,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-349",
+   "before": "синий",
+   "pred": "голубой",
+   "conf": 0.16,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-350",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.168,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-351",
+   "before": "синий",
+   "pred": "чёрный",
+   "conf": 0.218,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-352",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.254,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-354",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.214,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-355",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.154,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-356",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.196,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-357",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.195,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-359",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.167,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-360",
+   "before": "синий",
+   "pred": "коричневый",
+   "conf": 0.166,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-361",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.356,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-362",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.189,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-363",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.331,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-364",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.279,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-365",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.288,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-367",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.343,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-368",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.168,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-369",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.243,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-370",
+   "before": "серебристый",
+   "pred": "серый",
+   "conf": 0.226,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-371",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.287,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-372",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.168,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-373",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.227,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-374",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.262,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-375",
+   "before": "синий",
+   "pred": "бежевый",
+   "conf": 0.359,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-377",
+   "before": "чёрный",
+   "pred": "красный",
+   "conf": 0.258,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-378",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.268,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-379",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.261,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-380",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.342,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-381",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.302,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-382",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.365,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-384",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.196,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-385",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.314,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-386",
+   "before": "розовый",
+   "pred": "зелёный",
+   "conf": 0.371,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-387",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.217,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-388",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.538,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-389",
+   "before": "серый",
+   "pred": "зелёный",
+   "conf": 0.563,
+   "photos": 1,
+   "status": "changed"
+  },
+  {
+   "registryNo": "RE-1982-390",
+   "before": "синий",
+   "pred": "коричневый",
+   "conf": 0.178,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-392",
+   "before": "чёрный",
+   "pred": "красный",
+   "conf": 0.385,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-393",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.226,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-394",
+   "before": "красный",
+   "pred": "серебристый",
+   "conf": 0.19,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-395",
+   "before": "бежевый",
+   "pred": "жёлтый",
+   "conf": 0.227,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-396",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.433,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-397",
+   "before": "синий",
+   "pred": "голубой",
+   "conf": 0.218,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-398",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.322,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-399",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.334,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-400",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.404,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-401",
+   "before": "розовый",
+   "pred": "зелёный",
+   "conf": 0.27,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-402",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-403",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.157,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-404",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.24,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-405",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.256,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-406",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.288,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-407",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.347,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-408",
+   "before": "белый",
+   "pred": "серебристый",
+   "conf": 0.229,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-409",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.169,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-410",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.208,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-411",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.334,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-412",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.175,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-413",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.3,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-414",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.146,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-415",
+   "before": "зелёный",
+   "pred": "красный",
+   "conf": 0.183,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-416",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.836,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-417",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.729,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-419",
+   "before": "бежевый",
+   "pred": "серебристый",
+   "conf": 0.265,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-420",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.235,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-422",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.231,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-424",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.238,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-425",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.144,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-426",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.663,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-427",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.193,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-428",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.289,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-430",
+   "before": "синий",
+   "pred": "голубой",
+   "conf": 0.215,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-431",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.199,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-432",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.516,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-433",
+   "before": "бежевый",
+   "pred": "белый",
+   "conf": 0.276,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-434",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.336,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-435",
+   "before": "бежевый",
+   "pred": "бежевый",
+   "conf": 0.212,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-436",
+   "before": "серый",
+   "pred": "зелёный",
+   "conf": 0.229,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-437",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.216,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-439",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.207,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-440",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.221,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-441",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.209,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-442",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.308,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-443",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.19,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-445",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.174,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-446",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.63,
+   "photos": 1,
+   "status": "changed"
+  },
+  {
+   "registryNo": "RE-1982-447",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.392,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-448",
+   "before": "синий",
+   "pred": "бежевый",
+   "conf": 0.445,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-449",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.323,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-451",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.339,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-452",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.265,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-453",
+   "before": "чёрный",
+   "pred": "зелёный",
+   "conf": 0.259,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-454",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.684,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-455",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.317,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-456",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.453,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-457",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.258,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-458",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.27,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-460",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.199,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-461",
+   "before": "розовый",
+   "pred": "бежевый",
+   "conf": 0.255,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-462",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.219,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-463",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.317,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-465",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.223,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-466",
+   "before": "синий",
+   "pred": "оранжевый",
+   "conf": 0.297,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-467",
+   "before": "белый",
+   "pred": "серый",
+   "conf": 0.261,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-468",
+   "before": "белый",
+   "pred": "зелёный",
+   "conf": 0.257,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-469",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.413,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-470",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.211,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-471",
+   "before": "бежевый",
+   "pred": "зелёный",
+   "conf": 0.358,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-472",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.174,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-473",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.266,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-474",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.3,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-475",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.29,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-476",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.174,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-478",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.608,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-479",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.334,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-480",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.317,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-481",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.226,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-483",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.229,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-484",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.302,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-486",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.392,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-488",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.202,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-490",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.308,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-491",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.28,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-492",
+   "before": "бежевый",
+   "pred": "зелёный",
+   "conf": 0.318,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-493",
+   "before": "бежевый",
+   "pred": "бежевый",
+   "conf": 0.215,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-494",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.397,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-496",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.315,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-497",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.407,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-498",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.238,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-499",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.72,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-500",
+   "before": "коричневый",
+   "pred": "красный",
+   "conf": 0.192,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-502",
+   "before": "серебристый",
+   "pred": "белый",
+   "conf": 0.361,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-503",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.264,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-504",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.241,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-505",
+   "before": "серебристый",
+   "pred": "белый",
+   "conf": 0.204,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-506",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.349,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-507",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.177,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-508",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.29,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-510",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.344,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-511",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.706,
+   "photos": 1,
+   "status": "changed"
+  },
+  {
+   "registryNo": "RE-1982-513",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.221,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-514",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.267,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-515",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.321,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-516",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.772,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-517",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.241,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-518",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.237,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-519",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.385,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-520",
+   "before": "зелёный",
+   "pred": "красный",
+   "conf": 0.202,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-521",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.357,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-522",
+   "before": "серебристый",
+   "pred": "голубой",
+   "conf": 0.26,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-523",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.417,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-524",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.215,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-525",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.294,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-526",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.518,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-527",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.225,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-528",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.507,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-529",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.403,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-536",
+   "before": "белый",
+   "pred": "голубой",
+   "conf": 0.193,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-538",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.26,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-539",
+   "before": "бежевый",
+   "pred": "серебристый",
+   "conf": 0.196,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-540",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.568,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-541",
+   "before": "голубой",
+   "pred": "синий",
+   "conf": 0.274,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-542",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.933,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-545",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.147,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-546",
+   "before": "зелёный",
+   "pred": "серебристый",
+   "conf": 0.251,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-550",
+   "before": "зелёный",
+   "pred": "синий",
+   "conf": 0.23,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-551",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.191,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-554",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.252,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-555",
+   "before": "серебристый",
+   "pred": "синий",
+   "conf": 0.496,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-556",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.37,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-557",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.182,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-558",
+   "before": "серый",
+   "pred": "зелёный",
+   "conf": 0.254,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-559",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.415,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-560",
+   "before": "серебристый",
+   "pred": "красный",
+   "conf": 0.187,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-561",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.18,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-562",
+   "before": "белый",
+   "pred": "серебристый",
+   "conf": 0.194,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-563",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.845,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-564",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.454,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-565",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.22,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-566",
+   "before": "серебристый",
+   "pred": "белый",
+   "conf": 0.185,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-567",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.195,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-569",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.637,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-570",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.149,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-572",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.247,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-573",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.214,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-575",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.283,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-576",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.138,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-577",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.163,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-579",
+   "before": "синий",
+   "pred": "бежевый",
+   "conf": 0.459,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-580",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.244,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-581",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.318,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-582",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.755,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-583",
+   "before": "красный",
+   "pred": "зелёный",
+   "conf": 0.343,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-584",
+   "before": "синий",
+   "pred": "серый",
+   "conf": 0.202,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-586",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.204,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-587",
+   "before": "белый",
+   "pred": "серебристый",
+   "conf": 0.264,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-588",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.314,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-589",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.194,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-590",
+   "before": "синий",
+   "pred": "бежевый",
+   "conf": 0.243,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-591",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.191,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-592",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.243,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-593",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-594",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.248,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-596",
+   "before": "розовый",
+   "pred": "белый",
+   "conf": 0.215,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-597",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.301,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-599",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.225,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-601",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.236,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-602",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.419,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-603",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.221,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-606",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.413,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-607",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.223,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-608",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.343,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-609",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.34,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-610",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.298,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-612",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.275,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-614",
+   "before": "синий",
+   "pred": "оранжевый",
+   "conf": 0.203,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-615",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.29,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-616",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.165,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-617",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.221,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-618",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.33,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-620",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.24,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-621",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.729,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-622",
+   "before": "серебристый",
+   "pred": "зелёный",
+   "conf": 0.247,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-623",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-624",
+   "before": "зелёный",
+   "pred": "бежевый",
+   "conf": 0.312,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-625",
+   "before": "зелёный",
+   "pred": "голубой",
+   "conf": 0.193,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-628",
+   "before": "белый",
+   "pred": "серебристый",
+   "conf": 0.165,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-632",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.39,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-634",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.322,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-636",
+   "before": "серебристый",
+   "pred": "красный",
+   "conf": 0.194,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-637",
+   "before": "бежевый",
+   "pred": "белый",
+   "conf": 0.155,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-638",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.226,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-639",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.64,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-640",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-641",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.254,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-642",
+   "before": "чёрный",
+   "pred": "красный",
+   "conf": 0.406,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-643",
+   "before": "серебристый",
+   "pred": "белый",
+   "conf": 0.196,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-644",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-647",
+   "before": "зелёный",
+   "pred": "бежевый",
+   "conf": 0.148,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-649",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-650",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.448,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-651",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.308,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-652",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.16,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-653",
+   "before": "бежевый",
+   "pred": "бежевый",
+   "conf": 0.166,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-654",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.188,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-655",
+   "before": "бежевый",
+   "pred": "белый",
+   "conf": 0.256,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-656",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.532,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-657",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.62,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-658",
+   "before": "серебристый",
+   "pred": "бежевый",
+   "conf": 0.21,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-659",
+   "before": "синий",
+   "pred": "голубой",
+   "conf": 0.152,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-660",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.2,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-661",
+   "before": "розовый",
+   "pred": "зелёный",
+   "conf": 0.338,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-662",
+   "before": "розовый",
+   "pred": "зелёный",
+   "conf": 0.251,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-663",
+   "before": "коричневый",
+   "pred": "жёлтый",
+   "conf": 0.183,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-664",
+   "before": "зелёный",
+   "pred": "синий",
+   "conf": 0.18,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-665",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.279,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-666",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.857,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-667",
+   "before": "чёрный",
+   "pred": "коричневый",
+   "conf": 0.175,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-668",
+   "before": "бежевый",
+   "pred": "бежевый",
+   "conf": 0.314,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-669",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.972,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-670",
+   "before": "бежевый",
+   "pred": "жёлтый",
+   "conf": 0.236,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-671",
+   "before": "бежевый",
+   "pred": "серебристый",
+   "conf": 0.175,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-672",
+   "before": "белый",
+   "pred": "зелёный",
+   "conf": 0.257,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-673",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.643,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-674",
+   "before": "белый",
+   "pred": "зелёный",
+   "conf": 0.346,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-675",
+   "before": "серый",
+   "pred": "серебристый",
+   "conf": 0.208,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-676",
+   "before": "чёрный",
+   "pred": "синий",
+   "conf": 0.2,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-677",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.19,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-678",
+   "before": "серебристый",
+   "pred": "зелёный",
+   "conf": 0.21,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-679",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.217,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-680",
+   "before": "розовый",
+   "pred": "белый",
+   "conf": 0.293,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-681",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-682",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-683",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-684",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-685",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-686",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-687",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-688",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-689",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-690",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-691",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-692",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-693",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-694",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-695",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-696",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-698",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-699",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-700",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-701",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-702",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-703",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-704",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-705",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-706",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-707",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-708",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-709",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-710",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-711",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-714",
+   "before": "бежевый",
+   "pred": "бежевый",
+   "conf": 0.272,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-716",
+   "before": "коричневый",
+   "pred": "белый",
+   "conf": 0.22,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-717",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.674,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-718",
+   "before": "синий",
+   "pred": "голубой",
+   "conf": 0.194,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-719",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.241,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-720",
+   "before": "синий",
+   "pred": "бежевый",
+   "conf": 0.29,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-721",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.202,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-722",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.26,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-723",
+   "before": "серый",
+   "pred": "зелёный",
+   "conf": 0.293,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-724",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.566,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-725",
+   "before": "розовый",
+   "pred": "серый",
+   "conf": 0.255,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-726",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-727",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-728",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-729",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-730",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-731",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-732",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-734",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-735",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-736",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-740",
+   "before": "серебристый",
+   "pred": "белый",
+   "conf": 0.193,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-742",
+   "before": "белый",
+   "pred": "красный",
+   "conf": 0.427,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-744",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.889,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-745",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.48,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-746",
+   "before": "серый",
+   "pred": "серебристый",
+   "conf": 0.421,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-748",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.494,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-749",
+   "before": "серый",
+   "pred": "синий",
+   "conf": 0.311,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-750",
+   "before": "жёлтый",
+   "pred": "голубой",
+   "conf": 0.174,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-751",
+   "before": "серебристый",
+   "pred": "голубой",
+   "conf": 0.199,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-752",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.915,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-753",
+   "before": "белый",
+   "pred": "синий",
+   "conf": 0.26,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-755",
+   "before": "серый",
+   "pred": "синий",
+   "conf": 0.248,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-756",
+   "before": "чёрный",
+   "pred": "голубой",
+   "conf": 0.163,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-757",
+   "before": "бежевый",
+   "pred": "коричневый",
+   "conf": 0.171,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-758",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.236,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-759",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.196,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-762",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-765",
+   "before": "чёрный",
+   "pred": "синий",
+   "conf": 0.361,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-767",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-768",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.603,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-770",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.764,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-772",
+   "before": "белый",
+   "pred": "голубой",
+   "conf": 0.24,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-775",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.141,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-776",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.464,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-777",
+   "before": "белый",
+   "pred": "голубой",
+   "conf": 0.23,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-778",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.213,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-779",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-780",
+   "before": "зелёный",
+   "pred": "бежевый",
+   "conf": 0.243,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-781",
+   "before": "зелёный",
+   "pred": "синий",
+   "conf": 0.24,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-784",
+   "before": "бежевый",
+   "pred": "белый",
+   "conf": 0.241,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-785",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.229,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-787",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.876,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-788",
+   "before": "серебристый",
+   "pred": "синий",
+   "conf": 0.324,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-789",
+   "before": "серый",
+   "pred": "зелёный",
+   "conf": 0.344,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-791",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.409,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-792",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.681,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-793",
+   "before": "серый",
+   "pred": "зелёный",
+   "conf": 0.51,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-795",
+   "before": "серебристый",
+   "pred": "голубой",
+   "conf": 0.23,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-796",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.379,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-797",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.139,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-801",
+   "before": "бежевый",
+   "pred": "жёлтый",
+   "conf": 0.278,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-803",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.666,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-806",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-807",
+   "before": "серебристый",
+   "pred": "зелёный",
+   "conf": 0.295,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-808",
+   "before": "бежевый",
+   "pred": "белый",
+   "conf": 0.386,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-810",
+   "before": "чёрный",
+   "pred": "жёлтый",
+   "conf": 0.174,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-812",
+   "before": "зелёный",
+   "pred": "голубой",
+   "conf": 0.196,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-815",
+   "before": "серебристый",
+   "pred": "зелёный",
+   "conf": 0.264,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-816",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-817",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-818",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.198,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-819",
+   "before": "белый",
+   "pred": "голубой",
+   "conf": 0.3,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-820",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.268,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-821",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.205,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-823",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-825",
+   "before": "белый",
+   "pred": "красный",
+   "conf": 0.284,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-826",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.311,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-828",
+   "before": "бежевый",
+   "pred": "серебристый",
+   "conf": 0.219,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-831",
+   "before": "серебристый",
+   "pred": "белый",
+   "conf": 0.277,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-832",
+   "before": "бежевый",
+   "pred": "белый",
+   "conf": 0.358,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-835",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.248,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-836",
+   "before": "голубой",
+   "pred": "синий",
+   "conf": 0.363,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-837",
+   "before": "серебристый",
+   "pred": "синий",
+   "conf": 0.272,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-838",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.181,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-840",
+   "before": "бежевый",
+   "pred": "серебристый",
+   "conf": 0.176,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-841",
+   "before": "зелёный",
+   "pred": "белый",
+   "conf": 0.252,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-845",
+   "before": "чёрный",
+   "pred": "красный",
+   "conf": 0.239,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-846",
+   "before": "чёрный",
+   "pred": "зелёный",
+   "conf": 0.44,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-848",
+   "before": "бежевый",
+   "pred": "жёлтый",
+   "conf": 0.159,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-849",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.387,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-852",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.262,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-855",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.234,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-857",
+   "before": "зелёный",
+   "pred": "жёлтый",
+   "conf": 0.296,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-858",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.25,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-859",
+   "before": "чёрный",
+   "pred": "зелёный",
+   "conf": 0.161,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-860",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.295,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-861",
+   "before": "зелёный",
+   "pred": "белый",
+   "conf": 0.261,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-862",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.274,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-863",
+   "before": "белый",
+   "pred": "красный",
+   "conf": 0.16,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-864",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.562,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-865",
+   "before": "белый",
+   "pred": "жёлтый",
+   "conf": 0.257,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-866",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.438,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-867",
+   "before": "синий",
+   "pred": "бежевый",
+   "conf": 0.171,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-868",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.595,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-869",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.285,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-870",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.251,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-871",
+   "before": "белый",
+   "pred": "серебристый",
+   "conf": 0.187,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-872",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.327,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-873",
+   "before": "серебристый",
+   "pred": "белый",
+   "conf": 0.252,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-874",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.217,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-876",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.25,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-877",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.19,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-878",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.196,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-879",
+   "before": "серебристый",
+   "pred": "красный",
+   "conf": 0.232,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-880",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.189,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-881",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.576,
+   "photos": 1,
+   "status": "changed"
+  },
+  {
+   "registryNo": "RE-1982-882",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.398,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-883",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.218,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-884",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.331,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-885",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-886",
+   "before": "бежевый",
+   "pred": "красный",
+   "conf": 0.223,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-887",
+   "before": "серебристый",
+   "pred": "синий",
+   "conf": 0.275,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-888",
+   "before": "серебристый",
+   "pred": "жёлтый",
+   "conf": 0.161,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-889",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-890",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-891",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-892",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-893",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-894",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-895",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-896",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-897",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-898",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-899",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-900",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-901",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-902",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-903",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-904",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-905",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-906",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-907",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-908",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-909",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-910",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-911",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-912",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-913",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-914",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-915",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-916",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-917",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-918",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-919",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-920",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-921",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-922",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-923",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-924",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-925",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-926",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-927",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-928",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-929",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-930",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-931",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-932",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-933",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-934",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-935",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-936",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-937",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-938",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-939",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-940",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-941",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-942",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-943",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-944",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-945",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-946",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-947",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-948",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-949",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-950",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-951",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-952",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-953",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-954",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-955",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-956",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-957",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-958",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-959",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-960",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-961",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-962",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-963",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-964",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-965",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-966",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-967",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-968",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-969",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-970",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-971",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-972",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-973",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-974",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-975",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-976",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-977",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-978",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-979",
+   "before": "бежевый",
+   "pred": "жёлтый",
+   "conf": 0.337,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-980",
+   "before": "белый",
+   "pred": "серебристый",
+   "conf": 0.388,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-981",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.239,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-982",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.739,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-983",
+   "before": "красный",
+   "pred": "серый",
+   "conf": 0.172,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-984",
+   "before": "серый",
+   "pred": "зелёный",
+   "conf": 0.258,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-985",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.67,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-986",
+   "before": "коричневый",
+   "pred": "жёлтый",
+   "conf": 0.269,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-987",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.37,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-989",
+   "before": "белый",
+   "pred": "жёлтый",
+   "conf": 0.175,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-991",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.229,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-994",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.264,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-996",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.707,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-997",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-998",
+   "before": "голубой",
+   "pred": "белый",
+   "conf": 0.297,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-107",
+   "before": "бежевый",
+   "pred": "зелёный",
+   "conf": 0.244,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-109",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.344,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-110",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.74,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-113",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.482,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-114",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.214,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-117",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.29,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-118",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.799,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-136",
+   "before": "коричневый",
+   "pred": "красный",
+   "conf": 0.211,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-137",
+   "before": "коричневый",
+   "pred": "белый",
+   "conf": 0.216,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-138",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.205,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-139",
+   "before": "бежевый",
+   "pred": "жёлтый",
+   "conf": 0.236,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-140",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.179,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-141",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.386,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-142",
+   "before": "серебристый",
+   "pred": "зелёный",
+   "conf": 0.246,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-143",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.612,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-144",
+   "before": "красный",
+   "pred": "коричневый",
+   "conf": 0.161,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-145",
+   "before": "коричневый",
+   "pred": "белый",
+   "conf": 0.282,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-146",
+   "before": "серый",
+   "pred": "бежевый",
+   "conf": 0.233,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-147",
+   "before": "серебристый",
+   "pred": "белый",
+   "conf": 0.411,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-148",
+   "before": "бежевый",
+   "pred": "белый",
+   "conf": 0.223,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-149",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.206,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-150",
+   "before": "серебристый",
+   "pred": "зелёный",
+   "conf": 0.302,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-151",
+   "before": "серебристый",
+   "pred": "зелёный",
+   "conf": 0.347,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-152",
+   "before": "чёрный",
+   "pred": "серебристый",
+   "conf": 0.171,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-154",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.875,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-155",
+   "before": "бежевый",
+   "pred": "серебристый",
+   "conf": 0.284,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-156",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.186,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-157",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.543,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-158",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.284,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-159",
+   "before": "синий",
+   "pred": "бежевый",
+   "conf": 0.448,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-162",
+   "before": "бежевый",
+   "pred": "жёлтый",
+   "conf": 0.242,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-163",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-164",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.388,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-166",
+   "before": "белый",
+   "pred": "синий",
+   "conf": 0.152,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-175",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.576,
+   "photos": 2,
+   "status": "changed"
+  },
+  {
+   "registryNo": "RE-1983-178",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.209,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-182",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.285,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-183",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.337,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-189",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.208,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-092",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-100",
+   "before": "серебристый",
+   "pred": "белый",
+   "conf": 0.163,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-102",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.122,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-107",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-123",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.151,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-126",
+   "before": "серебристый",
+   "pred": "жёлтый",
+   "conf": 0.391,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-127",
+   "before": "коричневый",
+   "pred": "белый",
+   "conf": 0.228,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-128",
+   "before": "серый",
+   "pred": "жёлтый",
+   "conf": 0.165,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-129",
+   "before": "зелёный",
+   "pred": "красный",
+   "conf": 0.169,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-130",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.209,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-131",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.383,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-132",
+   "before": "серебристый",
+   "pred": "голубой",
+   "conf": 0.171,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-133",
+   "before": "белый",
+   "pred": "синий",
+   "conf": 0.449,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-134",
+   "before": "белый",
+   "pred": "зелёный",
+   "conf": 0.358,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-135",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.316,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-136",
+   "before": "зелёный",
+   "pred": "жёлтый",
+   "conf": 0.255,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-137",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.374,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-138",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.174,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-139",
+   "before": "серебристый",
+   "pred": "белый",
+   "conf": 0.264,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-140",
+   "before": "зелёный",
+   "pred": "белый",
+   "conf": 0.328,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-141",
+   "before": "белый",
+   "pred": "синий",
+   "conf": 0.183,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-143",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.604,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-144",
+   "before": "серый",
+   "pred": "зелёный",
+   "conf": 0.434,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-145",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.314,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-146",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.414,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-147",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.284,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-148",
+   "before": "белый",
+   "pred": "зелёный",
+   "conf": 0.341,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-149",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.285,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-150",
+   "before": "чёрный",
+   "pred": "серебристый",
+   "conf": 0.145,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-151",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.741,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-152",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.35,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-153",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.181,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-154",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.219,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-156",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.359,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-168",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.234,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-169",
+   "before": "синий",
+   "pred": "красный",
+   "conf": 0.145,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-170",
+   "before": "синий",
+   "pred": "коричневый",
+   "conf": 0.185,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-175",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.156,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-176",
+   "before": "розовый",
+   "pred": "бежевый",
+   "conf": 0.228,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-180",
+   "before": "зелёный",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-186",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.151,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-100",
+   "before": "серебристый",
+   "pred": "красный",
+   "conf": 0.134,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-102",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.522,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-105",
+   "before": "синий",
+   "pred": "коричневый",
+   "conf": 0.198,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-114",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-126",
+   "before": "синий",
+   "pred": "коричневый",
+   "conf": 0.161,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-143",
+   "before": "белый",
+   "pred": "белый",
+   "conf": 0.383,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-144",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.194,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-145",
+   "before": "голубой",
+   "pred": "серебристый",
+   "conf": 0.205,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-146",
+   "before": "оранжевый",
+   "pred": "жёлтый",
+   "conf": 0.342,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-147",
+   "before": "чёрный",
+   "pred": "синий",
+   "conf": 0.207,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-148",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.209,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-149",
+   "before": "серебристый",
+   "pred": "синий",
+   "conf": 0.295,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-150",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.362,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-151",
+   "before": "бежевый",
+   "pred": "серебристый",
+   "conf": 0.232,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-152",
+   "before": "синий",
+   "pred": "жёлтый",
+   "conf": 0.293,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-153",
+   "before": "коричневый",
+   "pred": "белый",
+   "conf": 0.253,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-154",
+   "before": "белый",
+   "pred": "зелёный",
+   "conf": 0.39,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-155",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.864,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-156",
+   "before": "коричневый",
+   "pred": "красный",
+   "conf": 0.264,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-159",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.248,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-160",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.223,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-161",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.42,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-162",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.234,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-166",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.186,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-167",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.568,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-168",
+   "before": "серый",
+   "pred": "бежевый",
+   "conf": 0.228,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-178",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.155,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-182",
+   "before": "синий",
+   "pred": "бежевый",
+   "conf": 0.15,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-189",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.313,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-190",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.256,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-192",
+   "before": "синий",
+   "pred": "серебристый",
+   "conf": 0.234,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-119",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.169,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-121",
+   "before": "синий",
+   "pred": "бежевый",
+   "conf": 0.479,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-123",
+   "before": "чёрный",
+   "pred": "синий",
+   "conf": 0.297,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-124",
+   "before": "серебристый",
+   "pred": "серебристый",
+   "conf": 0.206,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-129",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.164,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-131",
+   "before": "синий",
+   "pred": "голубой",
+   "conf": 0.145,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-132",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.154,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-133",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.153,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-137",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.422,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-161",
+   "before": "серый",
+   "pred": "белый",
+   "conf": 0.157,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-162",
+   "before": "зелёный",
+   "pred": "зелёный",
+   "conf": 0.35,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-163",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.59,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-164",
+   "before": "зелёный",
+   "pred": "голубой",
+   "conf": 0.255,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-165",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.804,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-166",
+   "before": "коричневый",
+   "pred": "серебристый",
+   "conf": 0.217,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-167",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.651,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-168",
+   "before": "коричневый",
+   "pred": "зелёный",
+   "conf": 0.393,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-169",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.351,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-170",
+   "before": "голубой",
+   "pred": "зелёный",
+   "conf": 0.407,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-171",
+   "before": "синий",
+   "pred": "зелёный",
+   "conf": 0.206,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-172",
+   "before": "коричневый",
+   "pred": "белый",
+   "conf": 0.369,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-173",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.612,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-174",
+   "before": "чёрный",
+   "pred": "серебристый",
+   "conf": 0.169,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-175",
+   "before": "коричневый",
+   "pred": "зелёный",
+   "conf": 0.152,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-177",
+   "before": "коричневый",
+   "pred": "красный",
+   "conf": 0.612,
+   "photos": 1,
+   "status": "changed"
+  },
+  {
+   "registryNo": "RE-1986-178",
+   "before": "чёрный",
+   "pred": "зелёный",
+   "conf": 0.305,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-180",
+   "before": "серый",
+   "pred": "серебристый",
+   "conf": 0.268,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-181",
+   "before": "серебристый",
+   "pred": "жёлтый",
+   "conf": 0.195,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-182",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.434,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-184",
+   "before": "бежевый",
+   "pred": "зелёный",
+   "conf": 0.162,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-186",
+   "before": "белый",
+   "pred": "коричневый",
+   "conf": 0.18,
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-187",
+   "before": "красный",
+   "pred": "красный",
+   "conf": 0.654,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-188",
+   "before": "жёлтый",
+   "pred": "жёлтый",
+   "conf": 0.515,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-198",
+   "before": "синий",
+   "pred": "бежевый",
+   "conf": 0.306,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-205",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.185,
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-214",
+   "before": "синий",
+   "pred": "белый",
+   "conf": 0.174,
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-226",
+   "before": "синий",
+   "pred": "синий",
+   "conf": 0.58,
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-227",
+   "before": "синий",
+   "pred": null,
+   "conf": 0,
+   "status": "no-photo"
+  }
+ ]
+}

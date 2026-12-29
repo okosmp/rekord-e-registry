@@ -1,0 +1,5905 @@
+{
+ "generatedAt": "2026-12-17T20:55:23Z",
+ "model": {
+  "examples": 3788,
+  "cars": 2494,
+  "human_cars": 142,
+  "trusted_cars": 2089,
+  "assumption": "кузов всех машин с platesmania верен; остальным сайтам вес 0.2",
+  "classes": [
+   "sedan2",
+   "sedan4",
+   "caravan5",
+   "caravan3"
+  ],
+  "features": 512,
+  "model": "ResNet18 embeddings + softmax",
+  "trained_at": "2026-12-17T20:52:09Z"
+ },
+ "confMin": 0.6,
+ "applied": true,
+ "written": 0,
+ "total": 676,
+ "changed": 0,
+ "same": 386,
+ "weak": 14,
+ "noPhoto": 276,
+ "bySource": {
+  "drom": {
+   "n": 58,
+   "changed": 0,
+   "same": 28,
+   "weak": 4,
+   "no-photo": 26
+  },
+  "auto_ru": {
+   "n": 123,
+   "changed": 0,
+   "same": 0,
+   "weak": 0,
+   "no-photo": 123
+  },
+  "opelrekord": {
+   "n": 181,
+   "changed": 0,
+   "same": 92,
+   "weak": 4,
+   "no-photo": 85
+  },
+  "oldcarfoto": {
+   "n": 58,
+   "changed": 0,
+   "same": 56,
+   "weak": 2
+  },
+  "drive2": {
+   "n": 155,
+   "changed": 0,
+   "same": 152,
+   "weak": 3
+  },
+  "autoria": {
+   "n": 32,
+   "changed": 0,
+   "same": 32,
+   "weak": 0
+  },
+  "avby": {
+   "n": 39,
+   "changed": 0,
+   "same": 0,
+   "weak": 0,
+   "no-photo": 39
+  },
+  "kufar": {
+   "n": 4,
+   "changed": 0,
+   "same": 3,
+   "weak": 0,
+   "no-photo": 1
+  },
+  "autoa": {
+   "n": 12,
+   "changed": 0,
+   "same": 12,
+   "weak": 0
+  },
+  "avito": {
+   "n": 14,
+   "changed": 0,
+   "same": 11,
+   "weak": 1,
+   "no-photo": 2
+  }
+ },
+ "entries": [
+  {
+   "registryNo": "RE-1977-539",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.672,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1977-540",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-541",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-542",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1977-543",
+   "before": "sedan2",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-076",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.443,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-078",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-079",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.873,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-080",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-081",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.522,
+   "source": "opelrekord",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-083",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.424,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-084",
+   "before": "sedan4",
+   "pred": "sedan2",
+   "conf": 0.507,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1978-088",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.83,
+   "source": "opelrekord",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-089",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-090",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-091",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-092",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.624,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-093",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.798,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-094",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.89,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-095",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-106",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.608,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-108",
+   "before": "sedan2",
+   "pred": "sedan2",
+   "conf": 0.854,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-109",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.742,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-110",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.57,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-113",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.66,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-118",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.617,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-119",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.676,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-120",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-121",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-122",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-123",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-124",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.497,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-125",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.535,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-126",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.596,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-129",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.707,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1978-131",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-132",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-133",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-134",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-135",
+   "before": "sedan2",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-136",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-137",
+   "before": "sedan2",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1978-138",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-079",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.55,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-080",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-081",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.513,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-083",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-084",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.529,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-085",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.812,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-088",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.645,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-092",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-093",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.755,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-094",
+   "before": "sedan4",
+   "pred": "caravan3",
+   "conf": 0.492,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1979-096",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.927,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-097",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.443,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-098",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-100",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.732,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-101",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.732,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-102",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-103",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.683,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-104",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.813,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-119",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.634,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-121",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.678,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-122",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.638,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-123",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.521,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-124",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.768,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-125",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.434,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-126",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.483,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-127",
+   "before": "sedan4",
+   "pred": "caravan3",
+   "conf": 0.373,
+   "source": "drive2",
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1979-128",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.531,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-129",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.613,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-132",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-135",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.504,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-136",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.488,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-137",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.519,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1979-139",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-140",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-141",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-142",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-143",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-144",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-145",
+   "before": "sedan2",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-146",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-147",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-148",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-149",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-150",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-151",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1979-152",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-053",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.576,
+   "source": "kufar",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-054",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-056",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-057",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.557,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-058",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.803,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-059",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.775,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-062",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.693,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-064",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.547,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-066",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.58,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-068",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.909,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-069",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.599,
+   "source": "opelrekord",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-070",
+   "before": "caravan5",
+   "pred": "sedan4",
+   "conf": 0.531,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-071",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.566,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-072",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-073",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-074",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-075",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-076",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-093",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.557,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-094",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.473,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-095",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.636,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-097",
+   "before": "sedan4",
+   "pred": "caravan3",
+   "conf": 0.329,
+   "source": "drive2",
+   "photos": 3,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-098",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.704,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-099",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.591,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-101",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.787,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-102",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.688,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-103",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.651,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-104",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.643,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-106",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.402,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-109",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-110",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-112",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.634,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-114",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.495,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1980-115",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-116",
+   "before": "caravan5",
+   "pred": "sedan4",
+   "conf": 0.587,
+   "source": "drom",
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-117",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-118",
+   "before": "sedan2",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-119",
+   "before": "sedan2",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-120",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-121",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-122",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-123",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-124",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-125",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-126",
+   "before": "sedan2",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1980-131",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.631,
+   "source": "autoa",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-039",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-040",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.384,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-041",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.748,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-044",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.608,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-045",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.674,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-046",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.651,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-047",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-048",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.573,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-050",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.685,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-051",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.576,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-067",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.44,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-068",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.704,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-070",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.453,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-072",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.806,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-074",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.679,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-075",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.557,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-077",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.48,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-078",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.715,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-080",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.568,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-081",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.468,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-082",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.564,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-083",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.441,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-085",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.675,
+   "source": "avito",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-086",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.716,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-087",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.769,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-089",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-090",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.395,
+   "source": "drom",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-091",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.341,
+   "source": "drom",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-092",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.395,
+   "source": "drom",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-093",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-094",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.395,
+   "source": "drom",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-095",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.566,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1981-096",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-097",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-098",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-099",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-100",
+   "before": "sedan2",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-101",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-102",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-103",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1981-104",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-056",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.726,
+   "source": "kufar",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-058",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.425,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-059",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.822,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-060",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.776,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-061",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-062",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.895,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-065",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.632,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-068",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.694,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-072",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.88,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-073",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.589,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-075",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.647,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-076",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.712,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-077",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.558,
+   "source": "opelrekord",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-078",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-079",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.518,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-080",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-081",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.696,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-082",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-083",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-084",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-085",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-086",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.626,
+   "source": "opelrekord",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1063",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.645,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1066",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.612,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1067",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.504,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1068",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.692,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1069",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.499,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1072",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.909,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1073",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.735,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1074",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.561,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1075",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.593,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1076",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.395,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1077",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.758,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1078",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.898,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1079",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.913,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1080",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.478,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1082",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.637,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1083",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.609,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1084",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.713,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1085",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.549,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1088",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.858,
+   "source": "autoria",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1089",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1090",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1091",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1092",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.854,
+   "source": "avito",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1094",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.663,
+   "source": "avito",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1096",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.817,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1097",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.684,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1098",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.361,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1100",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.636,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1101",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.894,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1102",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1103",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1104",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.745,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1105",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.848,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1106",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.698,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1982-1107",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1108",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1109",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1110",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1111",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1112",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1113",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1114",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1115",
+   "before": "sedan2",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1116",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1982-1117",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-096",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.683,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-097",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-098",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-100",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-101",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.402,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-102",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.83,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-103",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.362,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-105",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.89,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-106",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.886,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-107",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.632,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-109",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.8,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-110",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.827,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-111",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.672,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-112",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.833,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-113",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.667,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-114",
+   "before": "sedan4",
+   "pred": "sedan2",
+   "conf": 0.525,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-115",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.743,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-116",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.616,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-117",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.925,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-118",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.654,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-119",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.832,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-120",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.446,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-121",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.686,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-122",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.78,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-123",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.663,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-125",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-126",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.6,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-128",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.639,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-129",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-130",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.514,
+   "source": "opelrekord",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-131",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-132",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-133",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.726,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-134",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.703,
+   "source": "opelrekord",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-135",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-169",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.521,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-170",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.644,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-171",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.669,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-173",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.636,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-174",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.669,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-175",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.65,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-177",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.654,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-178",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.574,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-180",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.695,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-181",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.832,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-182",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.437,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-183",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.737,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-185",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.662,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-186",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.636,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-187",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.755,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-188",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.78,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-189",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.385,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-190",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.76,
+   "source": "autoria",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-191",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-192",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-193",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-194",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-195",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-196",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-197",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.861,
+   "source": "avito",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-198",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.857,
+   "source": "avito",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-199",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avito",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-200",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.828,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-201",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.748,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-202",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.937,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-203",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.553,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-205",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.499,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-206",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.653,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-207",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-208",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-209",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-210",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-211",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-212",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.651,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-214",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.451,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-215",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.671,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1983-216",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-217",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-218",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-219",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-220",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-221",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-222",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1983-223",
+   "before": "sedan2",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-090",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.544,
+   "source": "kufar",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-091",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.568,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-092",
+   "before": "sedan4",
+   "pred": "sedan2",
+   "conf": 0.43,
+   "source": "opelrekord",
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-093",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-094",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-095",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.656,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-096",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-097",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.762,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-099",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.748,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-100",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.783,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-101",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.886,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-102",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.79,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-103",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-104",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.87,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-105",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-106",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.551,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-107",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-112",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-113",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-114",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.6,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-115",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-116",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-117",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.713,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-118",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.688,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-119",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.639,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-120",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.72,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-121",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.721,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-122",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-123",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.72,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-124",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-125",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.697,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-160",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.684,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-161",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.517,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-162",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.792,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-163",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.616,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-164",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.558,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-165",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.652,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-166",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.692,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-167",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.575,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-168",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.732,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-169",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.939,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-170",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.803,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-171",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.553,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-172",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.809,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-173",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.616,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-175",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.693,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-176",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.512,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-177",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.733,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-178",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.559,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-180",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-181",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-182",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-183",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-184",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-185",
+   "before": "sedan4",
+   "pred": "caravan5",
+   "conf": 0.448,
+   "source": "avito",
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-186",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.506,
+   "source": "avito",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-187",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.488,
+   "source": "avito",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-188",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.971,
+   "source": "avito",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-189",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.834,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-190",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.621,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-191",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.739,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-192",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.83,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-193",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.389,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-194",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.589,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-195",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.587,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-196",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.744,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-197",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.519,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-198",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-199",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-200",
+   "before": "caravan5",
+   "pred": "sedan4",
+   "conf": 0.465,
+   "source": "drom",
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-201",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-202",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-203",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-204",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-205",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-206",
+   "before": "sedan4",
+   "pred": "caravan5",
+   "conf": 0.534,
+   "source": "drom",
+   "photos": 3,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-207",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.769,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-208",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.62,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-209",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.812,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-210",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.644,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-211",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-212",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-214",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-215",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-216",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-217",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-218",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-219",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-220",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-221",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-222",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-223",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-224",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-225",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-226",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-227",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-228",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-229",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-230",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-231",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-232",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-233",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-234",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-235",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-236",
+   "before": "sedan2",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-237",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1984-240",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.707,
+   "source": "autoa",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-241",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.718,
+   "source": "autoa",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-242",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.707,
+   "source": "autoa",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-243",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.707,
+   "source": "autoa",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-244",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.707,
+   "source": "autoa",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-245",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.707,
+   "source": "autoa",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-246",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.707,
+   "source": "autoa",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1984-247",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.707,
+   "source": "autoa",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-091",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "kufar",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-092",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.883,
+   "source": "opelrekord",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-093",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.958,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-094",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-095",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.765,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-096",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.547,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-097",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.744,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-099",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.61,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-100",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.745,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-101",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.52,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-102",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.67,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-103",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.849,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-104",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.662,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-106",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-107",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.561,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-108",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.74,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-109",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-111",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.495,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-114",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-115",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.785,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-117",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-118",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-120",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-121",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-122",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.727,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-123",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-124",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.78,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-125",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.692,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-126",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.613,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-127",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-128",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-129",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-130",
+   "before": "caravan5",
+   "pred": "sedan4",
+   "conf": 0.499,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-131",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-132",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-133",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.534,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-134",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.893,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-136",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.798,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-137",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-139",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-140",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-141",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-169",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.674,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-170",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.863,
+   "source": "drive2",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-172",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.485,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-174",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.399,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-175",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.808,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-176",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.574,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-177",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.525,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-180",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.716,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-181",
+   "before": "sedan4",
+   "pred": "caravan3",
+   "conf": 0.383,
+   "source": "drive2",
+   "photos": 2,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-182",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.789,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-183",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.621,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-184",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.77,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-185",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.664,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-186",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.69,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-187",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.651,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-188",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.413,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-189",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.602,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-190",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.553,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-191",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.424,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-192",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.745,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-193",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.94,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-194",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.709,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-195",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-196",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-197",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-198",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-199",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-200",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-201",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-202",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-203",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.713,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-204",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.809,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-205",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.721,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-208",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.629,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-209",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.527,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-210",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-211",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-212",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-213",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-214",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-215",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-216",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-217",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.743,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-218",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.828,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-219",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.569,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-220",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.419,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-221",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.506,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-222",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.652,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-223",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.641,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-224",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-225",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-226",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-227",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-228",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-229",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-230",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-231",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-232",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-233",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-234",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-235",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1985-240",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.616,
+   "source": "autoa",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1985-241",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.616,
+   "source": "autoa",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-102",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.493,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-103",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.579,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-104",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-105",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-107",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-108",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-111",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-112",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-114",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-115",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.72,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-116",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.712,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-117",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.848,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-118",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-119",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.621,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-120",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.658,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-121",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.641,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-122",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.647,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-124",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.484,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-125",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.847,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-126",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.879,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-127",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.505,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-128",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.923,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-129",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.9,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-130",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.931,
+   "source": "oldcarfoto",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-131",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.682,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-132",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.725,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-133",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.77,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-134",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.811,
+   "source": "oldcarfoto",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-135",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.756,
+   "source": "oldcarfoto",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-136",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.684,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-137",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.829,
+   "source": "opelrekord",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-138",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.734,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-139",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-140",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.54,
+   "source": "opelrekord",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-141",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-142",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-143",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.56,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-144",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-145",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.665,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-146",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.694,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-148",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-150",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.505,
+   "source": "opelrekord",
+   "photos": 2,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-151",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.846,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-152",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-153",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-154",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-155",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-156",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-157",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.819,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-159",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-160",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "opelrekord",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-189",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.825,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-191",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.758,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-192",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.755,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-193",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.637,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-194",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.742,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-195",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.758,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-196",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.477,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-198",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.616,
+   "source": "autoria",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-199",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.727,
+   "source": "opelrekord",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-200",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.941,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-202",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.516,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-203",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.777,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-204",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.774,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-205",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.688,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-206",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.576,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-207",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.722,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-209",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.547,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-211",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.458,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-212",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.835,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-213",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.605,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-214",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.804,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-215",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-216",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-217",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-218",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-219",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-220",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-221",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-222",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-223",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-224",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avby",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-225",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.747,
+   "source": "avito",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-227",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "avito",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-228",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.868,
+   "source": "avito",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-229",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.716,
+   "source": "avito",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-232",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.556,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-233",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.804,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-234",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.775,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-236",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.859,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-237",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.674,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-238",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.588,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-239",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.753,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-240",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.438,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-241",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.506,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-242",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.668,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-243",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.457,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-244",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.764,
+   "source": "drive2",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-245",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.901,
+   "source": "drive2",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-247",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.894,
+   "source": "drom",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-248",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.625,
+   "source": "drom",
+   "photos": 1,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-249",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-250",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-251",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-252",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-253",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "drom",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-254",
+   "before": "caravan5",
+   "pred": "caravan5",
+   "conf": 0.53,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-255",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.873,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-256",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.751,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-257",
+   "before": "sedan4",
+   "pred": "caravan5",
+   "conf": 0.397,
+   "source": "drom",
+   "photos": 3,
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-258",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.683,
+   "source": "drom",
+   "photos": 3,
+   "status": "same"
+  },
+  {
+   "registryNo": "RE-1986-259",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-260",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-261",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-262",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-263",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-264",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-265",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-266",
+   "before": "sedan2",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-267",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-268",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-269",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-270",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-271",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-272",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-273",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-274",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-275",
+   "before": "sedan4",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-276",
+   "before": "caravan5",
+   "pred": null,
+   "conf": 0,
+   "source": "auto_ru",
+   "status": "no-photo"
+  },
+  {
+   "registryNo": "RE-1986-281",
+   "before": "sedan4",
+   "pred": "sedan4",
+   "conf": 0.687,
+   "source": "autoa",
+   "photos": 3,
+   "status": "same"
+  }
+ ]
+}

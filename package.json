@@ -1,0 +1,35 @@
+{
+  "name": "rekord-e-registry",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Открытый реестр автомобилей Opel Rekord E (1977–1986)",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "api": "node server/index.mjs",
+    "build": "tsc --noEmit && vite build",
+    "start": "node server/index.mjs",
+    "start:watch": "sh scripts/watchdog-server.sh",
+    "seed": "node server/seed.mjs --force",
+    "collect": "node server/collect-cli.mjs",
+    "nomerogram": "node server/nomerogram-batch.mjs",
+    "avby": "node server/avby-batch.mjs",
+    "phash": "node server/phash-batch.mjs",
+    "platesmania": "node server/platesmania-batch.mjs",
+    "backup": "node scripts/backup.mjs",
+    "restore": "node scripts/restore.mjs"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

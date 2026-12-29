@@ -1,0 +1,245 @@
+{
+  "checkedAt": "2026-12-29T10:41:38.706Z",
+  "candidatePairs": 14,
+  "totalNearMatches": 14,
+  "pairs": [
+    {
+      "carA": "90010448-e3c0-4e08-a707-6673afb81ba5",
+      "carB": "9b4f1e5b-9d54-4f52-a01a-c7ee845bd4d7",
+      "count": 1,
+      "minDist": 2,
+      "examples": [
+        {
+          "pa": 3004,
+          "pb": 39017,
+          "dist": 2
+        }
+      ],
+      "a_no": "RE-1977-703",
+      "a_plate": "Е7997КР",
+      "b_no": "RE-1983-114",
+      "b_plate": "Х 355 ЕН 60"
+    },
+    {
+      "carA": "e812a9a4-6ddb-4330-887f-ce03e33ed35a",
+      "carB": "d8c5b5cd-0fc3-48b6-86a4-becff3a195bb",
+      "count": 1,
+      "minDist": 2,
+      "examples": [
+        {
+          "pa": 3481,
+          "pb": 44280,
+          "dist": 2
+        }
+      ],
+      "a_no": "RE-1977-610",
+      "a_plate": "В4621РМ",
+      "b_no": "RE-1986-364",
+      "b_plate": "М 659 ТВ 68"
+    },
+    {
+      "carA": "bc1b617c-2222-4f5f-b0b3-80c1ff093f5c",
+      "carB": "1a5623ec-12fe-49f3-b015-546c56c17aef",
+      "count": 1,
+      "minDist": 2,
+      "examples": [
+        {
+          "pa": 3057,
+          "pb": 43776,
+          "dist": 2
+        }
+      ],
+      "a_no": "RE-1980-167",
+      "a_plate": "Н 965 ХС 64",
+      "b_no": "RE-1986-293",
+      "b_plate": "Н 486 ВУ 39"
+    },
+    {
+      "carA": "7127af2e-e6bd-4932-93fd-78da3d3e22ac",
+      "carB": "72d419cb-4e00-4db5-812e-f5f6140debd8",
+      "count": 1,
+      "minDist": 2,
+      "examples": [
+        {
+          "pa": 40509,
+          "pb": 49018,
+          "dist": 2
+        }
+      ],
+      "a_no": "RE-1984-135",
+      "a_plate": "О 258 ВО 60",
+      "b_no": "RE-1984-396",
+      "b_plate": "В 697 КУ 60"
+    },
+    {
+      "carA": "d773d33d-aa21-470a-8ed7-d2cf139fdb76",
+      "carB": "6d421f0f-7162-436c-ad92-edf0f5a02596",
+      "count": 1,
+      "minDist": 2,
+      "examples": [
+        {
+          "pa": 30099,
+          "pb": 38488,
+          "dist": 2
+        }
+      ],
+      "a_no": "RE-1986-458",
+      "a_plate": "В3300АР",
+      "b_no": "RE-1986-388",
+      "b_plate": "Р 036 ОЕ 86"
+    },
+    {
+      "carA": "7ee0606a-0e59-4ed9-8783-4f1a15eab798",
+      "carB": "f78e0d5c-324f-4173-a8c3-267b77e8f619",
+      "count": 1,
+      "minDist": 2,
+      "examples": [
+        {
+          "pa": 3172,
+          "pb": 41687,
+          "dist": 2
+        }
+      ],
+      "a_no": "RE-1977-413",
+      "a_plate": "А 165 КА 32",
+      "b_no": "RE-1984-358",
+      "b_plate": "К 128 УМ 63"
+    },
+    {
+      "carA": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+      "carB": "ac512856-a981-403e-9150-76b90e9ab9cc",
+      "count": 1,
+      "minDist": 2,
+      "examples": [
+        {
+          "pa": 3020,
+          "pb": 38441,
+          "dist": 2
+        }
+      ],
+      "a_no": "RE-1977-394",
+      "a_plate": "Е 671 ВР 66",
+      "b_no": "RE-1982-208",
+      "b_plate": "В 321 ЕТ 52"
+    },
+    {
+      "carA": "7acdcaf2-9bbc-4aff-a859-3c18666b78c1",
+      "carB": "9b4dda87-4fd1-4560-8974-4e0a5fb1c8b0",
+      "count": 1,
+      "minDist": 2,
+      "examples": [
+        {
+          "pa": 3147,
+          "pb": 42392,
+          "dist": 2
+        }
+      ],
+      "a_no": "RE-1982-1197",
+      "a_plate": "Н3514ОТ",
+      "b_no": "RE-1985-282",
+      "b_plate": "Е 078 ЕЕ 60"
+    },
+    {
+      "carA": "ff869d72-c749-43ab-966f-e7b24d3692d0",
+      "carB": "4fed0683-3e19-487d-b07c-648bf5bc9fa3",
+      "count": 1,
+      "minDist": 2,
+      "examples": [
+        {
+          "pa": 3056,
+          "pb": 43871,
+          "dist": 2
+        }
+      ],
+      "a_no": "RE-1979-226",
+      "a_plate": "У 501 ЕУ 799",
+      "b_no": "RE-1986-307",
+      "b_plate": "Т 023 ОА 30"
+    },
+    {
+      "carA": "e7cbf94a-30af-41b9-bdf6-c46ebff72985",
+      "carB": "40a52829-2d80-4b70-9274-f6d976995840",
+      "count": 1,
+      "minDist": 2,
+      "examples": [
+        {
+          "pa": 2970,
+          "pb": 38343,
+          "dist": 2
+        }
+      ],
+      "a_no": "RE-1977-589",
+      "a_plate": "Х4250КХ",
+      "b_no": "RE-1982-191",
+      "b_plate": "А 019 ЕМ 178"
+    },
+    {
+      "carA": "1b316b9c-2cc8-4484-ac42-380b769b4974",
+      "carB": "1ad96f3c-76d7-4b9e-9747-417b46a8d8e2",
+      "count": 1,
+      "minDist": 4,
+      "examples": [
+        {
+          "pa": 3010,
+          "pb": 38389,
+          "dist": 4
+        }
+      ],
+      "a_no": "RE-1977-574",
+      "a_plate": "Т2725КУ",
+      "b_no": "RE-1982-201",
+      "b_plate": "Е 555 ВХ 39"
+    },
+    {
+      "carA": "a3e17b74-983e-41a2-bc77-e1bd0ca45299",
+      "carB": "f147724c-4a49-4ae8-ab47-b7d704c313ea",
+      "count": 1,
+      "minDist": 4,
+      "examples": [
+        {
+          "pa": 3037,
+          "pb": 44472,
+          "dist": 4
+        }
+      ],
+      "a_no": "RE-1980-087",
+      "a_plate": "У 457 ТТ 178",
+      "b_no": "RE-1986-375",
+      "b_plate": "С 831 ЕХ 51"
+    },
+    {
+      "carA": "78ff14db-83de-41b2-940b-272657a9e958",
+      "carB": "f27e100b-68ca-4afa-9ae2-7bc67299a78a",
+      "count": 1,
+      "minDist": 6,
+      "examples": [
+        {
+          "pa": 2915,
+          "pb": 41670,
+          "dist": 6
+        }
+      ],
+      "a_no": "RE-1977-558",
+      "a_plate": "Р0667ХО",
+      "b_no": "RE-1984-355",
+      "b_plate": "А 788 РМ 39"
+    },
+    {
+      "carA": "967527f2-8661-4dd9-ac53-3568c4857c52",
+      "carB": "f5edeb7c-3695-49b5-ab26-a858a12868fb",
+      "count": 1,
+      "minDist": 6,
+      "examples": [
+        {
+          "pa": 2781,
+          "pb": 39088,
+          "dist": 6
+        }
+      ],
+      "a_no": "RE-1981-124",
+      "a_plate": "А 257 УК 76",
+      "b_no": "RE-1983-115",
+      "b_plate": "М 480 РТ 61"
+    }
+  ]
+}

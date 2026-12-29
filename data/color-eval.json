@@ -1,0 +1,13 @@
+{
+ "new": {
+  "ok": 124,
+  "total": 246,
+  "acc": 0.5041
+ },
+ "old": {
+  "ok": 41,
+  "total": 445,
+  "acc": 0.0921
+ },
+ "ground_truth_cars": 446
+}

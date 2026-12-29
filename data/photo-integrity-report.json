@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-12-29T10:39:13.259Z",
+  "total": 14274,
+  "localOk": 14266,
+  "missing": 0,
+  "zeroByte": 8,
+  "missingRows": [],
+  "zeroRows": [
+    {
+      "id": 623,
+      "car_id": "69aae131-d58f-46b9-a01f-8b3202c103b1",
+      "url": "/images/forum/21033-2.png",
+      "size": 90
+    },
+    {
+      "id": 31795,
+      "car_id": "5f0e25da-b0d6-4afb-bf72-8669ecaa4544",
+      "url": "/images/drive2/288230376151726319-blog-4.jpg",
+      "size": 0
+    },
+    {
+      "id": 31946,
+      "car_id": "864d03e3-a85f-4be7-9078-d8f9a994d410",
+      "url": "/images/drive2/288230376151988781-blog-5.jpg",
+      "size": 0
+    },
+    {
+      "id": 31971,
+      "car_id": "156ade05-a046-4cc1-8d69-39a43d3c34bb",
+      "url": "/images/drive2/288230376152029114-blog-4.jpg",
+      "size": 0
+    },
+    {
+      "id": 32768,
+      "car_id": "c921aa75-305c-4fcb-b784-143594d518f3",
+      "url": "/images/drive2/4035225266124032413-blog-0.jpg",
+      "size": 0
+    },
+    {
+      "id": 32796,
+      "car_id": "931a9bca-f58b-4c09-9f2a-6b01f0378ae0",
+      "url": "/images/drive2/4053239664633491113-blog-2.jpg",
+      "size": 0
+    },
+    {
+      "id": 32797,
+      "car_id": "931a9bca-f58b-4c09-9f2a-6b01f0378ae0",
+      "url": "/images/drive2/4053239664633491113-blog-3.jpg",
+      "size": 0
+    },
+    {
+      "id": 32798,
+      "car_id": "931a9bca-f58b-4c09-9f2a-6b01f0378ae0",
+      "url": "/images/drive2/4053239664633491113-blog-4.jpg",
+      "size": 0
+    }
+  ]
+}

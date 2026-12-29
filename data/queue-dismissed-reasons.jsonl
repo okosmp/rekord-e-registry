@@ -1,0 +1,117 @@
+{"ts":"2026-12-27T21:44:28.305Z","photo_id":178,"status":"match-permutation","reason":"same_chars_permutation","ocr":"22Р906АВ","card_plate":"Р 906 АВ 22"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":662,"status":"match-permutation","reason":"same_chars_permutation","ocr":"12 711 АМ","card_plate":"27 111 АМ"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":665,"status":"match-permutation","reason":"same_chars_permutation","ocr":"12 711 АМ","card_plate":"27 111 АМ"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":2744,"status":"mismatch","reason":"pm_caption_confirms_card","ocr":"Р2610НС","card_plate":"Р 261 ОН 55"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":2746,"status":"match-permutation","reason":"same_chars_permutation","ocr":"46Н528НМ","card_plate":"Н 528 НМ 46"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":2747,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"50К300КО","card_plate":"К 300 КО 550"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":2765,"status":"match-permutation","reason":"same_chars_permutation","ocr":"08А319ЕТ","card_plate":"А 319 ЕТ 08"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":2770,"status":"match-permutation","reason":"same_chars_permutation","ocr":"63А694КР","card_plate":"А 694 КР 63"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":2817,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"0764 АН-1","card_plate":"О 764 АН 159"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":2818,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"К0764АН","card_plate":"О 764 АН 159"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":2896,"status":"match-permutation","reason":"same_chars_permutation","ocr":"82А336ВА","card_plate":"А 336 ВА 82"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":2985,"status":"match-permutation","reason":"same_chars_permutation","ocr":"60А127НН","card_plate":"А 127 НН 60"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":2994,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"0176 ЕТ-1","card_plate":"О 176 ЕТ 190"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":2996,"status":"match-permutation","reason":"same_chars_permutation","ocr":"36Н138НК","card_plate":"Н 138 НК 36"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3005,"status":"match-permutation","reason":"same_chars_permutation","ocr":"60Х355ЕН","card_plate":"Х 355 ЕН 60"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3025,"status":"match-permutation","reason":"same_chars_permutation","ocr":"71Е033АВ","card_plate":"Е 033 АВ 71"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3046,"status":"match-permutation","reason":"same_chars_permutation","ocr":"82К698МУ","card_plate":"К 698 МУ 82"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3066,"status":"partial-match","reason":"phash_same_card_2","ocr":"С0024АР","card_plate":"О 024 АР 51"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3070,"status":"match-permutation","reason":"same_chars_permutation","ocr":"33М893АМ","card_plate":"М 893 АМ 33"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3071,"status":"match-permutation","reason":"same_chars_permutation","ocr":"33М893АМ","card_plate":"М 893 АМ 33"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3115,"status":"match-permutation","reason":"same_chars_permutation","ocr":"51У655УУ","card_plate":"У 655 УУ 51"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3125,"status":"match-permutation","reason":"same_chars_permutation","ocr":"69М677РС","card_plate":"М 677 РС 69"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3164,"status":"match-permutation","reason":"same_chars_permutation","ocr":"66В545ХН","card_plate":"В 545 ХН 66"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3166,"status":"partial-match","reason":"phash_same_card_8","ocr":"90У415ВУ","card_plate":"У 415 ВУ 190"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3184,"status":"match-permutation","reason":"same_chars_permutation","ocr":"68А597НА","card_plate":"А 597 НА 68"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3261,"status":"match-permutation","reason":"same_chars_permutation","ocr":"32А856МУ","card_plate":"А 856 МУ 32"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3265,"status":"match-permutation","reason":"same_chars_permutation","ocr":"46В513РН","card_plate":"В 513 РН 46"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3386,"status":"match-permutation","reason":"same_chars_permutation","ocr":"93С592ТН","card_plate":"С 592 ТН 93"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3411,"status":"match-permutation","reason":"same_chars_permutation","ocr":"10А333ОК","card_plate":"А 333 ОК 10"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3415,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"Е0150РХ","card_plate":"О 150 РХ 77"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3416,"status":"match-permutation","reason":"same_chars_permutation","ocr":"51С747АВ","card_plate":"С 747 АВ 51"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3425,"status":"mismatch","reason":"phash_same_card_4","ocr":"33АЕ287","card_plate":"О 256 АВ 51"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3467,"status":"match-permutation","reason":"same_chars_permutation","ocr":"15В726ХС","card_plate":"В 726 ХС 15"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3468,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"Р0689АС","card_plate":"О 689 АС 51"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3528,"status":"match-permutation","reason":"same_chars_permutation","ocr":"39В523РТ","card_plate":"В 523 РТ 39"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3541,"status":"match-permutation","reason":"same_chars_permutation","ocr":"66Т524ТХ","card_plate":"Т 524 ТХ 66"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3548,"status":"match-permutation","reason":"same_chars_permutation","ocr":"23М337КР","card_plate":"М 337 КР 23"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3780,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"Т4583ВУ","card_plate":"2ЕІ Т 4583"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3781,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"Т4583ДР","card_plate":"2ЕІ Т 4583"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3913,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"09 980 МВ","card_plate":"21 099 80ХВ"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3917,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"А004574","card_plate":"20 457 41ТІ"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":3980,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"01АС224","card_plate":"АС 2245 АІ"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4020,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"А160901","card_plate":"16 090 10ОК"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4352,"status":"mismatch","reason":"pm_caption_confirms_card","ocr":"05 391 НР","card_plate":"АЕ 0539 ІН"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4354,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"М102908","card_plate":"03 102 90ВО"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4371,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"Х112044","card_plate":"01 120 44КО"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4491,"status":"match-permutation","reason":"same_chars_permutation","ocr":"51В199ОК","card_plate":"В 199 ОК 51"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4493,"status":"match-permutation","reason":"same_chars_permutation","ocr":"76Р583ЕА","card_plate":"Р 583 ЕА 76"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4497,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"98А928ЕМ","card_plate":"А 928 ЕМ 78"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4553,"status":"match-permutation","reason":"same_chars_permutation","ocr":"23Н913ВА","card_plate":"Н 913 ВА 23"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4574,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"Н0278УЕ","card_plate":"О 278 УЕ 64"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4658,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"Е0970УХ","card_plate":"О 970 УХ 23"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4707,"status":"match-permutation","reason":"same_chars_permutation","ocr":"78Н448АМ","card_plate":"Н 448 АМ 78"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4799,"status":"match-permutation","reason":"same_chars_permutation","ocr":"50М970ВТ","card_plate":"М 970 ВТ 50"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4828,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"00В990ДС","card_plate":"В 990 DSН"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4851,"status":"match-permutation","reason":"same_chars_permutation","ocr":"29А993СН","card_plate":"А 993 СН 29"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":4944,"status":"match-permutation","reason":"same_chars_permutation","ocr":"42С514УХ","card_plate":"С 514 УХ 42"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":5374,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"20В422МХ","card_plate":"В 422 МХ 82"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":5680,"status":"match-permutation","reason":"same_chars_permutation","ocr":"23А358АН","card_plate":"А 358 АН 23"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":5686,"status":"match-permutation","reason":"same_chars_permutation","ocr":"73М086ТЕ","card_plate":"М 086 ТЕ 73"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":6073,"status":"match-permutation","reason":"same_chars_permutation","ocr":"38У049ТХ","card_plate":"У 049 ТХ 38"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":6205,"status":"match-permutation","reason":"same_chars_permutation","ocr":"56У800АУ","card_plate":"У 800 АУ 56"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":6839,"status":"match-permutation","reason":"same_chars_permutation","ocr":"98Р110АВ","card_plate":"Р 110 АВ 98"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":40113,"status":"partial-match","reason":"phash_same_card_8","ocr":"90У415ВУ","card_plate":"У 415 ВУ 190"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":40129,"status":"match-permutation","reason":"same_chars_permutation","ocr":"63А694КР","card_plate":"А 694 КР 63"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":40172,"status":"match-permutation","reason":"same_chars_permutation","ocr":"63А694КР","card_plate":"А 694 КР 63"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":40178,"status":"match-permutation","reason":"same_chars_permutation","ocr":"39М301АС","card_plate":"М 301 АС 39"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":40261,"status":"match-permutation","reason":"same_chars_permutation","ocr":"46В513РН","card_plate":"В 513 РН 46"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":40392,"status":"partial-match","reason":"phash_same_card_2","ocr":"О0024АР","card_plate":"О 024 АР 51"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":33217,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"М0656АХ","card_plate":"О 656 АХ 26"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":33249,"status":"match-permutation","reason":"same_chars_permutation","ocr":"46Н170АК","card_plate":"Н 170 АК 46"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":33272,"status":"partial-match","reason":"pm_caption_confirms_card","ocr":"0484 ВА-","card_plate":"О 484 ВА 66"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":33290,"status":"mismatch","reason":"pm_caption_confirms_card","ocr":"45А067РЦ","card_plate":"Е 045 АО 67"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":33454,"status":"match-permutation","reason":"same_chars_permutation","ocr":"39К169ХН","card_plate":"К 169 ХН 39"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":40499,"status":"match-permutation","reason":"same_chars_permutation","ocr":"40Н318СО","card_plate":"Н 318 СО 40"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":40511,"status":"match-permutation","reason":"same_chars_permutation","ocr":"60А127НН","card_plate":"А 127 НН 60"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":40570,"status":"match-permutation","reason":"same_chars_permutation","ocr":"61Х357НМ","card_plate":"Х 357 НМ 61"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":40690,"status":"match-permutation","reason":"same_chars_permutation","ocr":"42Р069ЕР","card_plate":"Р 069 ЕР 42"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":40901,"status":"partial-match","reason":"phash_same_card_8","ocr":"04 202 НК","card_plate":"М 202 НК 163"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":40971,"status":"mismatch","reason":"phash_same_card_2","ocr":"20С550ГЕ","card_plate":"К 300 КО 550"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41019,"status":"match-permutation","reason":"same_chars_permutation","ocr":"50А302КР","card_plate":"А 302 КР 50"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41022,"status":"match-permutation","reason":"same_chars_permutation","ocr":"50А302КР","card_plate":"А 302 КР 50"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41096,"status":"partial-match","reason":"phash_same_card_4","ocr":"Е0256АВ","card_plate":"О 256 АВ 51"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":7606,"status":"partial-match","reason":"phash_same_card_2","ocr":"50 835 СС","card_plate":"О 835 СС 98"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":27958,"status":"mismatch","reason":"phash_same_card_2","ocr":"Х 194 88 22","card_plate":"К 194 ВВ 22"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":29548,"status":"match-permutation","reason":"same_chars_permutation","ocr":"7188 АР-7","card_plate":"77 188 АР"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":33554,"status":"mismatch","reason":"phash_same_card_2","ocr":"31Н345МУ","card_plate":"В 941 СС 71"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":33627,"status":"mismatch","reason":"phash_same_card_2","ocr":"50Т640РЛ","card_plate":"М 665 ОТ 64"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":33902,"status":"mismatch","reason":"phash_same_card_2","ocr":"Н633006","card_plate":"Н 633 ОО 64"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":34091,"status":"mismatch","reason":"phash_same_card_2","ocr":"Е 082 РА 172","card_plate":"К 848 ВЕ 76"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":34100,"status":"match-permutation","reason":"same_chars_permutation","ocr":"61Р310КН","card_plate":"Р 310 КН 61"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":34183,"status":"mismatch","reason":"phash_same_card_2","ocr":"Е8490КР","card_plate":"Е 849 ОК 02"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":35179,"status":"mismatch","reason":"phash_same_card_2","ocr":"08А069ЦС","card_plate":"М 208 АО 69"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":35246,"status":"partial-match","reason":"phash_same_card_2","ocr":"М0489ВН","card_plate":"О 489 ВН 790"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":35308,"status":"partial-match","reason":"phash_same_card_2","ocr":"10 184 УВ","card_plate":"О 184 УВ 50"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":35331,"status":"match-permutation","reason":"same_chars_permutation","ocr":"51А303УХ","card_plate":"А 303 УХ 51"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41187,"status":"match-permutation","reason":"same_chars_permutation","ocr":"10К634ХС","card_plate":"К 634 ХС 10"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41195,"status":"match-permutation","reason":"same_chars_permutation","ocr":"10К634ХС","card_plate":"К 634 ХС 10"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41215,"status":"match-permutation","reason":"same_chars_permutation","ocr":"10К634ХС","card_plate":"К 634 ХС 10"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41278,"status":"match-permutation","reason":"same_chars_permutation","ocr":"10К634ХС","card_plate":"К 634 ХС 10"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41354,"status":"match-permutation","reason":"same_chars_permutation","ocr":"82А018КА","card_plate":"А 018 КА 82"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41389,"status":"partial-match","reason":"phash_same_card_4","ocr":"0516 КС-","card_plate":"О 516 КС 67"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41518,"status":"match-permutation","reason":"same_chars_permutation","ocr":"66Т524ТХ","card_plate":"Т 524 ТХ 66"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41524,"status":"mismatch","reason":"phash_same_card_0","ocr":"99В209ТЕ","card_plate":"А 770 МВ 32"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41539,"status":"match-permutation","reason":"same_chars_permutation","ocr":"47Р068МН","card_plate":"Р 068 МН 47"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41541,"status":"mismatch","reason":"phash_same_card_2","ocr":"64Х096РЦ","card_plate":"Р 664 ХО 96"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41545,"status":"mismatch","reason":"phash_same_card_6","ocr":"08 230 СР","card_plate":"О 823 ОС 39"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41642,"status":"partial-match","reason":"phash_same_card_2","ocr":"93Р531АС","card_plate":"Р 531 АС 193"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41800,"status":"partial-match","reason":"phash_same_card_2","ocr":"52Т568РМ","card_plate":"Т 568 РМ 152"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41869,"status":"partial-match","reason":"phash_same_card_2","ocr":"90Р453АК","card_plate":"Р 453 АК 190"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":41970,"status":"match-permutation","reason":"same_chars_permutation","ocr":"39А024ТР","card_plate":"А 024 ТР 39"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":42049,"status":"match-permutation","reason":"same_chars_permutation","ocr":"56М856ВЕ","card_plate":"М 856 ВЕ 56"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":42165,"status":"match-permutation","reason":"same_chars_permutation","ocr":"40А600ММ","card_plate":"А 600 ММ 40"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":42233,"status":"match-permutation","reason":"same_chars_permutation","ocr":"31А789РТ","card_plate":"А 789 РТ 31"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":42241,"status":"match-permutation","reason":"same_chars_permutation","ocr":"31А789РТ","card_plate":"А 789 РТ 31"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":42368,"status":"match-permutation","reason":"same_chars_permutation","ocr":"42М823МР","card_plate":"М 823 МР 42"}
+{"ts":"2026-12-27T21:44:28.306Z","photo_id":42417,"status":"match-permutation","reason":"same_chars_permutation","ocr":"36О390НЕ","card_plate":"О 390 НЕ 36"}

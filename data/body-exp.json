@@ -1,0 +1,170 @@
+[
+ {
+  "balance": 1.0,
+  "epochs": 200,
+  "acc": 0.403,
+  "base_sedan4": 0.806,
+  "holdout": 300,
+  "per_class": {
+   "sedan2": {
+    "ok": 18,
+    "n": 29
+   },
+   "sedan4": {
+    "ok": 100,
+    "n": 304
+   },
+   "caravan5": {
+    "ok": 34,
+    "n": 44
+   }
+  }
+ },
+ {
+  "balance": 1.0,
+  "epochs": 500,
+  "acc": 0.432,
+  "base_sedan4": 0.806,
+  "holdout": 300,
+  "per_class": {
+   "sedan2": {
+    "ok": 18,
+    "n": 29
+   },
+   "sedan4": {
+    "ok": 111,
+    "n": 304
+   },
+   "caravan5": {
+    "ok": 34,
+    "n": 44
+   }
+  }
+ },
+ {
+  "balance": 0.6,
+  "epochs": 200,
+  "acc": 0.78,
+  "base_sedan4": 0.806,
+  "holdout": 300,
+  "per_class": {
+   "sedan2": {
+    "ok": 7,
+    "n": 29
+   },
+   "sedan4": {
+    "ok": 260,
+    "n": 304
+   },
+   "caravan5": {
+    "ok": 27,
+    "n": 44
+   }
+  }
+ },
+ {
+  "balance": 0.6,
+  "epochs": 500,
+  "acc": 0.793,
+  "base_sedan4": 0.806,
+  "holdout": 300,
+  "per_class": {
+   "sedan2": {
+    "ok": 6,
+    "n": 29
+   },
+   "sedan4": {
+    "ok": 266,
+    "n": 304
+   },
+   "caravan5": {
+    "ok": 27,
+    "n": 44
+   }
+  }
+ },
+ {
+  "balance": 0.3,
+  "epochs": 200,
+  "acc": 0.838,
+  "base_sedan4": 0.806,
+  "holdout": 300,
+  "per_class": {
+   "sedan2": {
+    "ok": 3,
+    "n": 29
+   },
+   "sedan4": {
+    "ok": 291,
+    "n": 304
+   },
+   "caravan5": {
+    "ok": 22,
+    "n": 44
+   }
+  }
+ },
+ {
+  "balance": 0.3,
+  "epochs": 500,
+  "acc": 0.841,
+  "base_sedan4": 0.806,
+  "holdout": 300,
+  "per_class": {
+   "sedan2": {
+    "ok": 3,
+    "n": 29
+   },
+   "sedan4": {
+    "ok": 291,
+    "n": 304
+   },
+   "caravan5": {
+    "ok": 23,
+    "n": 44
+   }
+  }
+ },
+ {
+  "balance": 0.0,
+  "epochs": 200,
+  "acc": 0.841,
+  "base_sedan4": 0.806,
+  "holdout": 300,
+  "per_class": {
+   "sedan2": {
+    "ok": 3,
+    "n": 29
+   },
+   "sedan4": {
+    "ok": 290,
+    "n": 304
+   },
+   "caravan5": {
+    "ok": 24,
+    "n": 44
+   }
+  }
+ },
+ {
+  "balance": 0.0,
+  "epochs": 500,
+  "acc": 0.838,
+  "base_sedan4": 0.806,
+  "holdout": 300,
+  "per_class": {
+   "sedan2": {
+    "ok": 3,
+    "n": 29
+   },
+   "sedan4": {
+    "ok": 289,
+    "n": 304
+   },
+   "caravan5": {
+    "ok": 24,
+    "n": 44
+   }
+  }
+ }
+]

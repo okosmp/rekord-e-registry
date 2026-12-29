@@ -18,7 +18,7 @@
     "platesmania": "node server/platesmania-batch.mjs",
     "backup": "node scripts/backup.mjs",
     "restore": "node scripts/restore.mjs",
-    "test": "node --test tests/store.test.mjs"
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "express": "^4.19.2",

@@ -3,7 +3,7 @@
 // По умолчанию dry-run. Применение только с --apply.
 // Откат: --rollback
 import { DatabaseSync } from 'node:sqlite';
-import { existsSync, mkdirSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync, unlinkSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -21,6 +21,14 @@ const BATCH = 'pair-recovery-20261229';
 
 const RED = 'c1ba98c4-1bf0-468b-8a32-93cee6da8cf2';
 const BLUE = 'ad38b3aa-5b01-4952-8d7c-b93431a00626';
+const CAR_REG = { [RED]: 'RE-1984-143', [BLUE]: 'RE-1984-323' };
+
+// Ожидаемая привязка фото -> карточка. Не выводим карточку из номера photo_id.
+const PHOTO_EXPECTED_CAR = new Map([
+  [40613, RED], [40614, RED], [41526, BLUE], [41527, BLUE],
+  [40615, RED], [40616, RED], [40617, RED], [40618, RED],
+  [41524, BLUE], [41525, BLUE], [41528, BLUE], [41529, BLUE],
+]);
 
 // Надёжные дубликаты: скрыть. Формат: [photoId, twinId, carId, registryNo]
 const HIDE = [
@@ -37,6 +45,11 @@ const PAIRS = [
   [40611, 41526], [40612, 41527], [40613, 41522], [40614, 41523],
   [40615, 41528], [40616, 41525], [40617, 41524], [40618, 41529],
 ];
+
+// Ожидаемая привязка и для «оставляемых» фото (для проверки близнецов).
+const TWIN_EXPECTED_CAR = new Map([
+  [40611, RED], [40612, RED], [41522, BLUE], [41523, BLUE],
+]);
 
 function hammingHex(a, b) {
   let x = BigInt('0x' + a) ^ BigInt('0x' + b);
@@ -68,7 +81,8 @@ for (const id of [RED, BLUE]) {
 
 // Проверки фотографий и pHash
 const photoById = new Map(db.prepare('SELECT * FROM photos').all().map(r => [r.id, r]));
-for (const pid of [...HIDE.map(x => x[0]), ...DISPUTE]) {
+const allChanged = [...HIDE.map(x => x[0]), ...DISPUTE];
+for (const pid of allChanged) {
   if (!photoById.has(pid)) fail('photo not found: ' + pid);
 }
 for (const [a, b] of PAIRS) {
@@ -80,6 +94,22 @@ for (const [a, b] of PAIRS) {
   if (hammingHex(pa.phash, pb.phash) !== 0) fail('phash not exact for pair ' + a + ' / ' + b);
 }
 
+// Проверка привязки фото к карточкам (не по номеру photo_id, а по фактическому car_id)
+function checkBinding() {
+  for (const [pid, expectedCar] of PHOTO_EXPECTED_CAR) {
+    const p = photoById.get(pid);
+    if (!p) fail('photo not found: ' + pid);
+    if (p.car_id !== expectedCar) fail('wrong binding: photo ' + pid + ' is in ' + p.car_id + ', expected ' + expectedCar);
+  }
+  for (const [pid, twin] of HIDE.map(x => [x[0], x[1]])) {
+    const tw = photoById.get(twin);
+    if (!tw) fail('twin photo not found: ' + twin);
+    const expectedTwinCar = TWIN_EXPECTED_CAR.get(twin);
+    if (expectedTwinCar && tw.car_id !== expectedTwinCar) fail('wrong binding: twin photo ' + twin + ' is in ' + tw.car_id + ', expected ' + expectedTwinCar);
+  }
+}
+checkBinding();
+
 if (!ROLLBACK) {
   // Проверка, что операция ещё не применена
   for (const [pid] of HIDE) {
@@ -87,11 +117,17 @@ if (!ROLLBACK) {
     if (p.hidden === 1 && String(p.hidden_reason || '').startsWith(BATCH)) {
       fail('already applied (hidden): ' + pid);
     }
+    if (p.hidden === 1) {
+      fail('photo already hidden: ' + pid);
+    }
   }
   for (const pid of DISPUTE) {
     const p = photoById.get(pid);
     if (p.disputed === 1 && String(p.disputed_reason || '').startsWith(BATCH)) {
       fail('already applied (disputed): ' + pid);
+    }
+    if (p.disputed === 1) {
+      fail('photo already disputed: ' + pid);
     }
   }
 }
@@ -108,15 +144,53 @@ if (DRY) {
   process.exit(0);
 }
 
+const backupDir = dirname(DB_PATH) + '/backups';
+mkdirSync(backupDir, { recursive: true });
+
 if (ROLLBACK) {
+  // Найти последний файл с исходными значениями
+  let originals = null;
+  let originalsFile = null;
+  try {
+    const files = readdirSync(backupDir)
+      .filter(f => f.startsWith('pair-recovery-') && f.endsWith('-originals.json'))
+      .sort();
+    if (files.length) {
+      originalsFile = join(backupDir, files[files.length - 1]);
+      originals = JSON.parse(readFileSync(originalsFile, 'utf8'));
+    }
+  } catch (e) {
+    originals = null;
+  }
+
   db.exec('BEGIN IMMEDIATE');
   try {
-    const updHidden = db.prepare("UPDATE photos SET hidden = 0, hidden_reason = NULL WHERE hidden_reason LIKE ? || ':%'");
-    const updDisputed = db.prepare("UPDATE photos SET disputed = 0, disputed_reason = NULL, disputed_at = NULL WHERE disputed_reason LIKE ? || ':%'");
-    const h = updHidden.run(BATCH);
-    const d = updDisputed.run(BATCH);
+    let restored = 0;
+    if (originals && Array.isArray(originals)) {
+      const stmt = db.prepare(`UPDATE photos SET hidden = ?, hidden_reason = ?, disputed = ?, disputed_reason = ?, disputed_at = ? WHERE id = ?`);
+      for (const o of originals) {
+        const res = stmt.run(
+          o.hidden ?? 0, o.hidden_reason ?? null,
+          o.disputed ?? 0, o.disputed_reason ?? null, o.disputed_at ?? null,
+          o.id,
+        );
+        restored += res.changes;
+      }
+    } else {
+      // Запасной вариант: очищаем только записи этого пакета.
+      const updHidden = db.prepare("UPDATE photos SET hidden = 0, hidden_reason = NULL WHERE hidden_reason LIKE ? || ':%'");
+      const updDisputed = db.prepare("UPDATE photos SET disputed = 0, disputed_reason = NULL, disputed_at = NULL WHERE disputed_reason LIKE ? || ':%'");
+      const h = updHidden.run(BATCH);
+      const d = updDisputed.run(BATCH);
+      restored = h.changes + d.changes;
+    }
+    // Отметить записи журнала как отменённые.
+    try {
+      db.prepare("UPDATE changes SET reverted = 1 WHERE batch_id = ?").run(BATCH);
+    } catch (e) { /* колонка может отсутствовать */ }
     db.exec('COMMIT');
-    console.log('rollback done. hidden restored:', h.changes, 'disputed restored:', d.changes);
+    console.log('rollback done. restored:', restored, 'rows.');
+    if (originalsFile) console.log('restored from:', originalsFile);
   } catch (e) {
     db.exec('ROLLBACK');
     console.error('rollback failed:', e.message);
@@ -126,9 +200,24 @@ if (ROLLBACK) {
 }
 
 // APPLY
-mkdirSync(dirname(DB_PATH) + '/backups', { recursive: true });
+// Сохранить исходные значения всех изменяемых полей каждого фото.
+const originals = allChanged.map(pid => {
+  const p = photoById.get(pid);
+  return {
+    id: pid,
+    hidden: p.hidden ?? 0,
+    hidden_reason: p.hidden_reason ?? null,
+    disputed: p.disputed ?? 0,
+    disputed_reason: p.disputed_reason ?? null,
+    disputed_at: p.disputed_at ?? null,
+  };
+});
 const stamp = new Date().toISOString().replace(/[-:.TZ]/g, '').slice(0, 14);
-const backup = dirname(DB_PATH) + '/backups/pair-recovery-' + stamp + '.db';
+const originalsFile = backupDir + '/pair-recovery-' + stamp + '-originals.json';
+writeFileSync(originalsFile, JSON.stringify(originals, null, 2));
+console.log('originals saved:', originalsFile);
+
+const backup = backupDir + '/pair-recovery-' + stamp + '.db';
 db.exec("VACUUM INTO '" + backup.replace(/'/g, "''") + "'");
 console.log('backup:', backup);
 
@@ -140,23 +229,37 @@ try {
   const logStmt = db.prepare(`INSERT INTO changes (ts, car_id, registry_no, action, field, old_value, new_value, note, batch_id)
                               VALUES (?,?,?,?,?,?,?,?,?)`);
 
+  let hiddenChanged = 0;
+  let disputedChanged = 0;
+
   for (const [pid, twin, carId, reg] of HIDE) {
-    hideStmt.run(BATCH + ': pHash-дубликат, подтверждённый OCR, оставлен #' + twin, pid);
-    logStmt.run(ts, carId, reg, 'update', 'photo.hidden', '0', '1',
+    const orig = originals.find(o => o.id === pid);
+    const reason = BATCH + ': pHash-дубликат, подтверждённый OCR, оставлен #' + twin;
+    const res = hideStmt.run(reason, pid);
+    if (res.changes !== 1) throw new Error('expected 1 changed row for hide ' + pid + ', got ' + res.changes);
+    hiddenChanged += res.changes;
+    logStmt.run(ts, carId, reg, 'update', 'photo.hidden', String(orig.hidden ?? 0), '1',
       'фото #' + pid + ' скрыто: pHash-дубликат #' + twin + ', OCR подтверждает карточку ' + reg, BATCH);
   }
   for (const pid of DISPUTE) {
-    dispStmt.run(BATCH + ': pHash-дубликат, принадлежность не подтверждена OCR', ts, pid);
-    const carId = pid < 41000 ? RED : BLUE;
-    const reg = pid < 41000 ? 'RE-1984-143' : 'RE-1984-323';
-    logStmt.run(ts, carId, reg, 'update', 'photo.disputed', '0', '1',
+    const orig = originals.find(o => o.id === pid);
+    const carId = PHOTO_EXPECTED_CAR.get(pid);
+    const reg = CAR_REG[carId];
+    const reason = BATCH + ': pHash-дубликат, принадлежность не подтверждена OCR';
+    const res = dispStmt.run(reason, ts, pid);
+    if (res.changes !== 1) throw new Error('expected 1 changed row for dispute ' + pid + ', got ' + res.changes);
+    disputedChanged += res.changes;
+    logStmt.run(ts, carId, reg, 'update', 'photo.disputed', String(orig.disputed ?? 0), '1',
       'фото #' + pid + ' помечено спорным: pHash-дубликат, OCR не подтверждает принадлежность', BATCH);
   }
 
+  if (hiddenChanged !== HIDE.length) throw new Error('hidden count mismatch: ' + hiddenChanged + ' != ' + HIDE.length);
+  if (disputedChanged !== DISPUTE.length) throw new Error('disputed count mismatch: ' + disputedChanged + ' != ' + DISPUTE.length);
+
   db.exec('COMMIT');
   console.log('apply done.');
-  console.log('hidden:', HIDE.length);
-  console.log('disputed:', DISPUTE.length);
+  console.log('hidden:', hiddenChanged);
+  console.log('disputed:', disputedChanged);
 } catch (e) {
   db.exec('ROLLBACK');
   console.error('apply failed:', e.message);

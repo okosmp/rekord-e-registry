@@ -8,15 +8,16 @@ import { normalizePlate } from './plate.mjs';
 import { findDuplicateCandidates as findCarDuplicates } from './dupcars.mjs';
 import { scheduleAutoRecognize } from './auto-recognize.mjs';
 
-function drive2UrlVariants(url) {
+export function drive2UrlVariants(url) {
   const s = String(url || '');
   if (!s) return [];
   if (!/drive2\.(ru|com)/i.test(s)) return [s];
   const out = new Set([s]);
   out.add(s.replace(/drive2\.ru/i, 'drive2.com'));
   out.add(s.replace(/drive2\.com/i, 'drive2.ru'));
-  const m = s.match(/\/rekord\/(\d+)\/?$/i);
-  if (m) out.add(`/rekord/${m[1]}`);
+  // В базе URL Drive2 имеет вид https://www.drive2.ru/r/opel/rekord/<id>/.
+  // Вариант без префикса /r/opel/ в реальных данных не встречается,
+  // поэтому не добавляем его: он мог бы ложно склеить разные страницы.
   return [...out].filter(Boolean);
 }
 
@@ -237,7 +238,7 @@ function insertCar(record, extra = {}) {
       displacement, power, fuel, transmission, drivetrain, color_name, color_hex, country, city, city_source, region, price,
       currency, mileage, status, source, source_url, source_id, vin, plate, plate_source, owner, notes, features, demo,
       sources, created_at, updated_at, last_seen_at, year_confidence)
-     VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
+     VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
     [
       id, registryNo, record.series, record.year, record.build_date ?? null, record.body, record.body_source ?? 'import',
       record.doors ?? null, record.engine_label ?? null, record.engine_code ?? null,
@@ -309,14 +310,8 @@ export function applyRecord(rawRecord, opts = {}) {
     existing = rows.find((r) => variants.has(normalizeUrl(r.source_url))) || null;
   }
 
-  // Госномер, владелец, год, мотор, город и отпечаток комплектации
-  // не являются уникальными идентификаторами физического автомобиля.
-  // Поэтому они НЕ могут автоматически объединять записи при импорте.
-  // Подозрительные совпадения остаются кандидатами для отдельной проверки
-  // через findDuplicatesForRecord(), но исходные карточки сохраняются.
-  if (!existing && record.vin) {
-    existing = get('SELECT * FROM cars WHERE upper(vin) = upper(?) LIMIT 1', [record.vin]);
-  }
+  // Демо-записи не должны автоматически сливаться с реальными карточками.
+  // VIN-сопоставление уже выполнено выше с условием !record.demo.
 
   if (!existing) {
     if (dryRun) return { action: 'created', id: null, registryNo: '(dry-run)', changes: ['новая запись'] };

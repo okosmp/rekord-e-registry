@@ -87,14 +87,14 @@ function resolveLocalUrl(id, oldUrl, oldUrlToCurrent) {
 
 function main() {
   ensureSnapshot();
-  const db = new DatabaseSync(DB_PATH);
+  const db = DRY ? new DatabaseSync(DB_PATH, { readOnly: true }) : new DatabaseSync(DB_PATH);
   db.exec('PRAGMA busy_timeout = 30000;');
   const snap = new DatabaseSync(SNAP_DB, { readOnly: true });
 
   // --- бэкап ---
-  mkdirSync(join(ROOT, 'data', 'backups'), { recursive: true });
   const bak = join(ROOT, 'data', 'backups', `auto-photo-restore-${TS.replace(/[-:.TZ]/g, '').slice(0, 14)}.db`);
   if (!DRY) {
+    mkdirSync(join(ROOT, 'data', 'backups'), { recursive: true });
     if (existsSync(bak)) throw new Error('backup exists: ' + bak);
     db.exec(`VACUUM INTO '${bak.replace(/'/g, "''")}'`);
     console.log('backup:', bak);

@@ -200,6 +200,24 @@ if (!photoColumns.includes('disputed_at')) {
 }
 db.exec('CREATE INDEX IF NOT EXISTS idx_photos_disputed ON photos(disputed);');
 
+// Скрытые фото (дубликаты/мусор) и их причина. Колонки могли отсутствовать
+// в старых базах, поэтому добавляем их идемпотентно.
+const photoCols2 = db.prepare('PRAGMA table_info(photos)').all().map((c) => c.name);
+if (!photoCols2.includes('hidden')) {
+  db.exec('ALTER TABLE photos ADD COLUMN hidden INTEGER NOT NULL DEFAULT 0;');
+}
+if (!photoCols2.includes('hidden_reason')) {
+  db.exec('ALTER TABLE photos ADD COLUMN hidden_reason TEXT;');
+}
+db.exec('CREATE INDEX IF NOT EXISTS idx_photos_hidden ON photos(hidden);');
+
+// CV-метаданные фото (угол, тип снимка, источник атрибутов).
+if (!photoCols2.includes('angle')) db.exec('ALTER TABLE photos ADD COLUMN angle TEXT;');
+if (!photoCols2.includes('angle_conf')) db.exec('ALTER TABLE photos ADD COLUMN angle_conf REAL;');
+if (!photoCols2.includes('photo_type')) db.exec('ALTER TABLE photos ADD COLUMN photo_type TEXT;');
+if (!photoCols2.includes('photo_type_conf')) db.exec('ALTER TABLE photos ADD COLUMN photo_type_conf REAL;');
+if (!photoCols2.includes('attr_source')) db.exec('ALTER TABLE photos ADD COLUMN attr_source TEXT;');
+
 // Ответы пользователя по фото — основа обучения модели «мусорных» снимков.
 // URL и phash хранятся в метке, поэтому она остаётся и после удаления фото.
 db.exec(`

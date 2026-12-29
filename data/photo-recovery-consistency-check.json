@@ -1,0 +1,52 @@
+{
+ "checkedAt": "2026-12-29T22:52:39.221617+00:00",
+ "allOk": true,
+ "checks": {
+  "package_116_ops": true,
+  "report_ops_116": true,
+  "report_counts": true,
+  "rollback_counts": true,
+  "manifest_sizes": true,
+  "manifest_backup_md5": true,
+  "manifest_fingerprint": true,
+  "moves_match_manifest": true,
+  "orphans_match_manifest": true,
+  "insert_ids_match_manifest": true,
+  "log_116_apply_entries": true,
+  "log_moves": true,
+  "log_orphans": true,
+  "log_urls_match_report": true,
+  "rollback_log_counts": true,
+  "rollback_report_removed_all": true,
+  "rollback_report_restored_moves": true,
+  "confirmed_pkg_39_ops": true,
+  "confirmed_report_counts": true,
+  "confirmed_rollback_counts": true,
+  "confirmed_manifest": true,
+  "review_109_all": true,
+  "review_safe32": true,
+  "safe_urls_match_confirmed_pkg": true
+ },
+ "old_package": {
+  "ops": 116,
+  "moves": 7,
+  "inserts": 109,
+  "photos": [
+   14274,
+   14383
+  ],
+  "after_rollback": 14274,
+  "backupMd5": "dc066d617fcd35b9795d702ff465fdeb"
+ },
+ "confirmed_package": {
+  "ops": 39,
+  "moves": 7,
+  "inserts": 32,
+  "photos": [
+   14274,
+   14306
+  ],
+  "after_rollback": 14274,
+  "backupMd5": "dc066d617fcd35b9795d702ff465fdeb"
+ }
+}

@@ -5,7 +5,7 @@
 // Dry-run by default. --apply writes changes, backup and manifest. --rollback <manifest> reverts.
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import {
   buildPackage, applyPackage, rollbackPackage, packageFingerprint,
 } from './lib/photo-recovery-core.mjs';
@@ -23,6 +23,7 @@ const ORPHAN_DIR = getArg('--dir') || 'drive2';
 const APPLY = hasFlag('--apply');
 const ROLLBACK = hasFlag('--rollback');
 const REPORT = getArg('--report');
+const REVIEW_PATH = getArg('--review');
 const BATCH = 'orphan-drive2-restore';
 
 function fail(msg) { console.error('ERROR:', msg); process.exit(1); }
@@ -42,9 +43,20 @@ if (ROLLBACK) {
   }
 }
 
+let allowedOrphanUrls = null;
+let reviewByUrl = null;
+if (REVIEW_PATH) {
+  const reviewFile = resolve(REVIEW_PATH);
+  if (!existsSync(reviewFile)) fail('review file not found: ' + reviewFile);
+  const review = JSON.parse(readFileSync(reviewFile, 'utf8'));
+  const photos = Array.isArray(review.photos) ? review.photos : [];
+  reviewByUrl = new Map(photos.map(p => [p.url, p]));
+  allowedOrphanUrls = new Set(photos.filter(p => p.category === 'confirmed_correct').map(p => p.url));
+}
+
 let pkg;
 try {
-  pkg = buildPackage(DB_PATH, { planPath: null, publicDir: PUBLIC_DIR, orphanDir: ORPHAN_DIR });
+  pkg = buildPackage(DB_PATH, { planPath: null, publicDir: PUBLIC_DIR, orphanDir: ORPHAN_DIR, allowedOrphanUrls, reviewByUrl });
 } catch (e) {
   fail(e.message);
 }

@@ -29,3 +29,6 @@ scratchpad/dup/
 tmp/
 scripts/__pycache__/
 *.pyc
+
+# локальные бинарные backup тестовых/рабочих операций (manifest и журналы версионируются)
+data/backups/photo-recovery-package-*.db

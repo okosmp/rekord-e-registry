@@ -105,7 +105,9 @@ export function buildMoveOps(db, planPath) {
 }
 
 // ---------- orphan Drive2 restore ----------
-export function buildOrphanOps(db, publicDir, dir = 'drive2') {
+export function buildOrphanOps(db, publicDir, dir = 'drive2', opts = {}) {
+  const allowedUrls = opts.allowedUrls || null;
+  const reviewByUrl = opts.reviewByUrl || null;
   const ops = [];
   const skipped = [];
   const dirPath = join(publicDir, 'images', dir);
@@ -174,6 +176,19 @@ export function buildOrphanOps(db, publicDir, dir = 'drive2') {
       });
       continue;
     }
+    // Optional attribution review allowlist: only photos explicitly marked
+    // confirmed_correct may be restored automatically.
+    if (allowedUrls && !allowedUrls.has(url)) {
+      const rev = reviewByUrl ? reviewByUrl.get(url) : null;
+      skipped.push({
+        type: 'restore_orphan_photo', dir, file, url, source_id: sourceId,
+        car_id: car.id, registry_no: car.registry_no, md5: fileHash,
+        reason: 'excluded_by_attribution_review',
+        review_category: rev ? rev.category : null,
+        review_basis: rev ? rev.basis : null,
+      });
+      continue;
+    }
     const nextPos = maxPosByCar.get(car.id) + 1;
     maxPosByCar.set(car.id, nextPos);
     batchHashes.set(fileHash, url);
@@ -217,11 +232,11 @@ export function computeStateFingerprint(db, pkg) {
   return h.digest('hex');
 }
 
-export function buildPackage(dbPath, { planPath = null, publicDir, orphanDir = 'drive2' } = {}) {
+export function buildPackage(dbPath, { planPath = null, publicDir, orphanDir = 'drive2', allowedOrphanUrls = null, reviewByUrl = null } = {}) {
   const db = getDb(dbPath, true);
   try {
     const m = buildMoveOps(db, planPath);
-    const o = buildOrphanOps(db, publicDir, orphanDir);
+    const o = buildOrphanOps(db, publicDir, orphanDir, { allowedUrls: allowedOrphanUrls, reviewByUrl });
     const photosBefore = db.prepare('SELECT COUNT(*) c FROM photos').get().c;
     const pkg = {
       moves: m.ops,

@@ -26,6 +26,7 @@ const PLAN_PATH = resolve(getArg('--plan') || join(ROOT, 'data', 'photo-correcti
 const PACKAGE_PATH = getArg('--package');
 const WRITE_PACKAGE = getArg('--write-package');
 const REPORT = getArg('--report');
+const REVIEW_PATH = getArg('--review');
 const APPLY = hasFlag('--apply');
 const ROLLBACK = hasFlag('--rollback');
 const BATCH = 'photo-recovery-package';
@@ -46,9 +47,22 @@ if (ROLLBACK) {
   }
 }
 
+let allowedOrphanUrls = null;
+let reviewByUrl = null;
+let reviewUsed = null;
+if (REVIEW_PATH) {
+  const reviewFile = resolve(REVIEW_PATH);
+  if (!existsSync(reviewFile)) fail('review file not found: ' + reviewFile);
+  const review = JSON.parse(readFileSync(reviewFile, 'utf8'));
+  const photos = Array.isArray(review.photos) ? review.photos : [];
+  reviewByUrl = new Map(photos.map(p => [p.url, p]));
+  allowedOrphanUrls = new Set(photos.filter(p => p.category === 'confirmed_correct').map(p => p.url));
+  reviewUsed = reviewFile;
+}
+
 let pkg;
 try {
-  pkg = buildPackage(DB_PATH, { planPath: PLAN_PATH, publicDir: PUBLIC_DIR, orphanDir: 'drive2' });
+  pkg = buildPackage(DB_PATH, { planPath: PLAN_PATH, publicDir: PUBLIC_DIR, orphanDir: 'drive2', allowedOrphanUrls, reviewByUrl });
 } catch (e) {
   fail(e.message);
 }
@@ -60,6 +74,7 @@ const savedPackage = {
   dbPath: DB_PATH,
   planPath: PLAN_PATH,
   stateFingerprint: pkg.stateFingerprint,
+  reviewPath: reviewUsed,
   summary: {
     movesPending: pkg.moves.filter(m => m.status === 'pending').length,
     movesAlreadyApplied: pkg.moves.filter(m => m.status === 'already_applied').length,

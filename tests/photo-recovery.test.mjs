@@ -250,3 +250,125 @@ test('apply-photo-recovery-package: refuses move when photo is hidden', () => {
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('apply-photo-recovery-package: stale package rejected for photo/car changes, inserts, deletes and file md5 change', () => {
+  const mutations = [
+    ['photo field', (db) => db.prepare("UPDATE photos SET caption='changed' WHERE id = 3").run()],
+    ['photo hidden', (db) => db.prepare('UPDATE photos SET hidden = 1, hidden_reason = ? WHERE id = 3').run('stale')],
+    ['photo disputed', (db) => db.prepare('UPDATE photos SET disputed = 1 WHERE id = 3').run()],
+    ['photo car_id', (db) => db.prepare("UPDATE photos SET car_id = 'car-d2-2' WHERE id = 3").run()],
+    ['photo url', (db) => db.prepare("UPDATE photos SET url = '/images/changed.webp' WHERE id = 3").run()],
+    ['car plate', (db) => db.prepare("UPDATE cars SET plate = 'ZZZ' WHERE id = ?").run(RED)],
+    ['car registry_no', (db) => db.prepare("UPDATE cars SET registry_no = 'RE-0000-000' WHERE id = ?").run(RED)],
+    ['car source_id', (db) => db.prepare("UPDATE cars SET source_id = 'other' WHERE id = 'car-d2-1'").run()],
+    ['new photo', (db) => db.prepare("INSERT INTO photos (id, car_id, url) VALUES (77, ?, '/images/new.webp')").run(RED)],
+    ['delete move photo', (db) => db.prepare('DELETE FROM photos WHERE id = 1').run()],
+  ];
+  for (const [name, mutate] of mutations) {
+    const { dir, dbPath, publicDir, planPath } = makeEnv();
+    try {
+      const pkgPath = join(dir, 'pkg.json');
+      const w = run(PACKAGE, '--db', dbPath, '--public', publicDir, '--plan', planPath, '--write-package', pkgPath);
+      assert.equal(w.ok, true, name + ': ' + w.err + w.out);
+      const db = new DatabaseSync(dbPath);
+      mutate(db);
+      db.close();
+      const before = photoState(dbPath);
+      const r = run(PACKAGE, '--db', dbPath, '--public', publicDir, '--plan', planPath, '--package', pkgPath, '--apply');
+      assert.equal(r.ok, false, name + ' should be rejected');
+      assert.match(r.err + r.out, /stale package|not found|mismatch|hidden or disputed|package mismatch/, name + ': ' + r.err + r.out);
+      assert.equal(photoState(dbPath), before, name + ' must not change DB');
+      assert.equal(existsSync(join(dir, 'backups')), false, name + ' must not create backup');
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  }
+});
+
+test('apply-photo-recovery-package: manual package edit and changed orphan file content are rejected', () => {
+  {
+    const { dir, dbPath, publicDir, planPath } = makeEnv();
+    try {
+      const pkgPath = join(dir, 'pkg.json');
+      run(PACKAGE, '--db', dbPath, '--public', publicDir, '--plan', planPath, '--write-package', pkgPath);
+      const saved = JSON.parse(readFileSync(pkgPath, 'utf8'));
+      const op = saved.operations.find(o => o.type === 'restore_orphan_photo' && o.file === '111-blog-1.jpg');
+      op.car_id = 'car-d2-2'; // wrong card in manually edited package
+      writeFileSync(pkgPath, JSON.stringify(saved, null, 2));
+      const before = photoState(dbPath);
+      const r = run(PACKAGE, '--db', dbPath, '--public', publicDir, '--plan', planPath, '--package', pkgPath, '--apply');
+      assert.equal(r.ok, false);
+      assert.match(r.err + r.out, /package mismatch/);
+      assert.equal(photoState(dbPath), before);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  }
+  {
+    const { dir, dbPath, publicDir, planPath } = makeEnv();
+    try {
+      const pkgPath = join(dir, 'pkg.json');
+      run(PACKAGE, '--db', dbPath, '--public', publicDir, '--plan', planPath, '--write-package', pkgPath);
+      writeFileSync(join(publicDir, 'images', 'drive2', '111-blog-1.jpg'), 'changed-file-content');
+      const before = photoState(dbPath);
+      const r = run(PACKAGE, '--db', dbPath, '--public', publicDir, '--plan', planPath, '--package', pkgPath, '--apply');
+      assert.equal(r.ok, false);
+      assert.match(r.err + r.out, /package mismatch/);
+      assert.equal(photoState(dbPath), before);
+      assert.equal(existsSync(join(dir, 'backups')), false);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  }
+});
+
+test('apply-photo-recovery-package: tampered backup is rejected by rollback', () => {
+  const { dir, dbPath, publicDir, planPath } = makeEnv();
+  try {
+    const args = ['--db', dbPath, '--public', publicDir, '--plan', planPath];
+    const apply = run(PACKAGE, ...args, '--apply', '--report', join(dir, 'pkg.json'));
+    assert.equal(apply.ok, true, apply.err + apply.out);
+    const rep = JSON.parse(readFileSync(join(dir, 'pkg.json'), 'utf8'));
+    const mf = JSON.parse(readFileSync(rep.manifestFile, 'utf8'));
+    writeFileSync(mf.backupFile, Buffer.concat([readFileSync(mf.backupFile), Buffer.from('x')]));
+    const applied = photoState(dbPath);
+    const rb = run(PACKAGE, ...args, '--rollback', rep.manifestFile);
+    assert.equal(rb.ok, false);
+    assert.match(rb.err + rb.out, /backup checksum mismatch/);
+    assert.equal(photoState(dbPath), applied);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('apply-photo-recovery-package: --review restores only confirmed_correct orphans', () => {
+  const { dir, dbPath, publicDir, planPath } = makeEnv();
+  try {
+    const review = {
+      photos: [
+        { url: '/images/drive2/111-blog-1.jpg', category: 'confirmed_correct', basis: 'test' },
+        { url: '/images/drive2/222-blog-1.jpg', category: 'unresolved', basis: 'not a car photo' },
+      ],
+    };
+    const reviewPath = join(dir, 'review.json');
+    writeFileSync(reviewPath, JSON.stringify(review));
+    const pkgPath = join(dir, 'confirmed-pkg.json');
+    const args = ['--db', dbPath, '--public', publicDir, '--plan', planPath];
+    const w = run(PACKAGE, ...args, '--review', reviewPath, '--write-package', pkgPath);
+    assert.equal(w.ok, true, w.err + w.out);
+    const saved = JSON.parse(readFileSync(pkgPath, 'utf8'));
+    assert.equal(saved.summary.orphanInserts, 1);
+    assert.equal(saved.summary.movesPending, 2);
+    assert.ok(saved.skipped.some(s => s.reason === 'excluded_by_attribution_review'));
+    const apply = run(PACKAGE, ...args, '--review', reviewPath, '--package', pkgPath, '--apply', '--report', join(dir, 'apply.json'));
+    assert.equal(apply.ok, true, apply.err + apply.out);
+    assert.match(apply.out, /apply done. moves: 2 , inserted: 1/);
+    const db = new DatabaseSync(dbPath, { readOnly: true });
+    assert.equal(db.prepare('SELECT COUNT(*) c FROM photos').get().c, 4);
+    assert.equal(db.prepare("SELECT COUNT(*) c FROM photos WHERE url = '/images/drive2/222-blog-1.jpg'").get().c, 0);
+    assert.equal(db.prepare("SELECT COUNT(*) c FROM photos WHERE url = '/images/drive2/111-blog-1.jpg'").get().c, 1);
+    db.close();
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});

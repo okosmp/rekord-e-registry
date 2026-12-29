@@ -141,7 +141,7 @@ function main() {
                 VALUES (?,?,?,?,?,?,?,?,?)`).run(TS, carId, reg, action, field,
       oldValue == null ? null : String(oldValue), newValue == null ? null : String(newValue), note, BATCH);
   };
-  const jsonl = (obj) => appendFileSync(join(ROOT, 'data', 'photo-registry-repair-log.jsonl'), JSON.stringify({ ts: TS, ...obj }) + '\n');
+  const jsonl = (obj) => { if (!DRY) appendFileSync(join(ROOT, 'data', 'photo-registry-repair-log.jsonl'), JSON.stringify({ ts: TS, ...obj }) + '\n'); };
 
   const curCars = new Map(db.prepare('SELECT id, registry_no, plate FROM cars').all().map(r => [r.id, r]));
   const curByReg = new Map([...curCars.values()].map(r => [r.registry_no, r.id]));

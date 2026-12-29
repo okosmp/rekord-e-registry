@@ -1,0 +1,143 @@
+{
+  "generatedAt": "2026-12-29T21:17:34.890292Z",
+  "stage": "hidden-new-6",
+  "note": "Local image visual check only. 6 hidden \"new\" photos from repair (hide_new_photo).",
+  "entries": [
+    {
+      "photo_id": 49149,
+      "current_car_id": "0f9ee0a8-0297-46e9-a8fd-a85382b6e593",
+      "current_car_key": "RE-1982-867",
+      "source_image_url": "/images/platesmania/pm-49149.jpg",
+      "source_page_url": "https://platesmania.com/ua/nomer9672591",
+      "source_vehicle_identifier": "CB 1348 AI (visible on local image)",
+      "source_gallery_identifier": "PlatesMania (pm-49149.jpg, local file)",
+      "identified_vehicle": "RE-1982-867",
+      "recommended_car_id": "0f9ee0a8-0297-46e9-a8fd-a85382b6e593",
+      "evidence": "Local image shows dark blue Opel sedan with plate \"CB 1348 AI\" (СВ 1348 АІ). Matches current card plate СВ 1348 АІ. Hidden as \"added during failure\" but plate matches.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-49149.jpg",
+        "https://platesmania.com/ua/nomer9672591"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 49164,
+      "current_car_id": "9d96b47a-a6d8-4cf2-b5e4-161f4603431b",
+      "current_car_key": "RE-1977-211",
+      "source_image_url": "/images/platesmania/pm-49164.jpg",
+      "source_page_url": "https://platesmania.com/ua/nomer8720709",
+      "source_vehicle_identifier": "344-30 XA (partial, visible on local image)",
+      "source_gallery_identifier": "PlatesMania (pm-49164.jpg, local file)",
+      "identified_vehicle": null,
+      "recommended_car_id": null,
+      "evidence": "Local image shows light blue sedan with plate \"344-30 XA\". Current card plate is 21 344 30ХА. Partial match (344 30 ХА) but region prefix \"21\" not visible. Cannot confirm or deny ownership from image alone.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-49164.jpg",
+        "https://platesmania.com/ua/nomer8720709"
+      ],
+      "confidence": "low",
+      "decision": "unresolved",
+      "review_reason": "Partial plate match; region prefix not visible. Need live source or additional evidence.",
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 49165,
+      "current_car_id": "d90d4cb6-6444-4cad-8778-0b0ef8d529e1",
+      "current_car_key": "RE-1977-228",
+      "source_image_url": "/images/platesmania/pm-49165.jpg",
+      "source_page_url": "https://platesmania.com/ua/nomer6633287",
+      "source_vehicle_identifier": "491-26EK (partial, visible on local image)",
+      "source_gallery_identifier": "PlatesMania (pm-49165.jpg, local file)",
+      "identified_vehicle": null,
+      "recommended_car_id": null,
+      "evidence": "Local image shows light green Opel Rekord with plate \"491-26EK\". Current card plate is 05 491 26ЕК. Partial match (491 26 ЕК) but region prefix \"05\" not visible. Cannot confirm or deny ownership from image alone.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-49165.jpg",
+        "https://platesmania.com/ua/nomer6633287"
+      ],
+      "confidence": "low",
+      "decision": "unresolved",
+      "review_reason": "Partial plate match; region prefix not visible. Need live source or additional evidence.",
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 49181,
+      "current_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+      "current_car_key": "RE-1985-376",
+      "source_image_url": "/images/disputed/42218.webp",
+      "source_page_url": "https://www.drive2.ru/r/opel/rekord/463817986134770286/",
+      "source_vehicle_identifier": "Interior shot; background car plate A 789 PT 11 (visible)",
+      "source_gallery_identifier": "Drive2 (disputed/42218.webp, local file)",
+      "identified_vehicle": null,
+      "recommended_car_id": null,
+      "evidence": "Local image is an interior shot of a right-hand-drive car (not Opel Rekord). Red Opel Rekord visible in background with plate \"A 789 PT 11\" (region 11), which differs from current card RE-1985-376 (А 789 РТ 31, region 31). No car with plate А 789 РТ 11 found in DB. The interior shot itself is of a different vehicle. Rekord is present in frame but not the main subject. Cannot determine ownership of interior shot.",
+      "evidence_urls": [
+        "local:/images/disputed/42218.webp",
+        "https://www.drive2.ru/r/opel/rekord/463817986134770286/"
+      ],
+      "confidence": "low",
+      "decision": "unresolved",
+      "review_reason": "Background Rekord has different plate region (11 vs 31). Interior is of a different car. Target car for region-11 plate not found in DB.",
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 49183,
+      "current_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+      "current_car_key": "RE-1985-376",
+      "source_image_url": "/images/disputed/42220.webp",
+      "source_page_url": "https://www.drive2.ru/r/opel/rekord/463817986134770286/",
+      "source_vehicle_identifier": "Interior shot; background car plate A789PT 31 (visible, matches)",
+      "source_gallery_identifier": "Drive2 (disputed/42220.webp, local file)",
+      "identified_vehicle": null,
+      "recommended_car_id": null,
+      "evidence": "Local image is an interior shot of a minivan (not Opel Rekord). Maroon Opel Rekord visible in background with plate \"A789PT 31\" which matches current card RE-1985-376 (А 789 РТ 31). But the photo is primarily an interior of a different vehicle. The Rekord is present in the frame but not the main subject. Source URL matches RE-1985-376. Cannot confirm the interior shot belongs to this Rekord.",
+      "evidence_urls": [
+        "local:/images/disputed/42220.webp",
+        "https://www.drive2.ru/r/opel/rekord/463817986134770286/"
+      ],
+      "confidence": "low",
+      "decision": "unresolved",
+      "review_reason": "Interior of minivan, not Rekord. Background Rekord plate matches RE-1985-376. Need source/gallery to confirm ownership of interior shot.",
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 49192,
+      "current_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+      "current_car_key": "RE-1985-376",
+      "source_image_url": "/images/remote/42238.webp",
+      "source_page_url": "https://www.drive2.ru/r/opel/rekord/463817986134770286/",
+      "source_vehicle_identifier": "A 789 PT 31 (visible on local image)",
+      "source_gallery_identifier": "Drive2 (remote/42238.webp, local file)",
+      "identified_vehicle": "RE-1985-376",
+      "recommended_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+      "evidence": "Local image shows maroon Opel Rekord with plate \"A 789 PT 31\" under concrete overpass. Matches current card plate А 789 РТ 31. Hidden as \"added during failure\" but plate matches.",
+      "evidence_urls": [
+        "local:/images/remote/42238.webp",
+        "https://www.drive2.ru/r/opel/rekord/463817986134770286/"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    }
+  ],
+  "summary": {
+    "total_verified": 6,
+    "decisions": {
+      "confirmed_correct": 2,
+      "unresolved": 4
+    },
+    "confirmed_correct": 2,
+    "confirmed_wrong": 0,
+    "unresolved": 4
+  }
+}

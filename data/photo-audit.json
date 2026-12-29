@@ -6555,6 +6555,146 @@
       "disputed": true,
       "belongsTo": "—",
       "reason": "чужие фото: серый седан Е 156 ВН 74 и битый серебристый хэтчбек; в галерее из 85 фото есть и другие машины"
+    },
+    {
+      "car": {
+        "id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "registryNo": "RE-1984-143",
+        "plate": "А 770 МВ 32",
+        "source": "platesmania",
+        "city": "Брянская область",
+        "year": 1984,
+        "photosTotal": 9
+      },
+      "photo": {
+        "photoId": 40613,
+        "url": "/images/remote/40613.webp",
+        "position": 6,
+        "disputed": false
+      },
+      "disputed": false,
+      "belongsTo": "RE-1984-323",
+      "reason": "Фото чужого автомобиля: серебристый седан с номером В 209 ТЕ 32, не принадлежит красному седану RE-1984-143"
+    },
+    {
+      "car": {
+        "id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "registryNo": "RE-1984-143",
+        "plate": "А 770 МВ 32",
+        "source": "platesmania",
+        "city": "Брянская область",
+        "year": 1984,
+        "photosTotal": 9
+      },
+      "photo": {
+        "photoId": 40614,
+        "url": "/images/remote/40614.webp",
+        "position": 7,
+        "disputed": false
+      },
+      "disputed": false,
+      "belongsTo": "RE-1984-323",
+      "reason": "Фото чужого автомобиля: серебристый седан с номером В 209 ТЕ 32"
+    },
+    {
+      "car": {
+        "id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "registryNo": "RE-1984-143",
+        "plate": "А 770 МВ 32",
+        "source": "platesmania",
+        "city": "Брянская область",
+        "year": 1984,
+        "photosTotal": 9
+      },
+      "photo": {
+        "photoId": 40615,
+        "url": "/images/remote/40615.webp",
+        "position": 8,
+        "disputed": false
+      },
+      "disputed": false,
+      "belongsTo": "RE-1984-323",
+      "reason": "Фото чужого автомобиля: серебристый седан, pHash совпадает с 41528 (RE-1984-323)"
+    },
+    {
+      "car": {
+        "id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "registryNo": "RE-1984-143",
+        "plate": "А 770 МВ 32",
+        "source": "platesmania",
+        "city": "Брянская область",
+        "year": 1984,
+        "photosTotal": 9
+      },
+      "photo": {
+        "photoId": 40616,
+        "url": "/images/remote/40616.webp",
+        "position": 9,
+        "disputed": false
+      },
+      "disputed": false,
+      "belongsTo": "RE-1984-323",
+      "reason": "Фото чужого автомобиля: серебристый седан с номером В 209 ТЕ 32"
+    },
+    {
+      "car": {
+        "id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "registryNo": "RE-1984-323",
+        "plate": "В 209 ТЕ 32",
+        "source": "platesmania",
+        "city": "Брянская область",
+        "year": 1984,
+        "photosTotal": 10
+      },
+      "photo": {
+        "photoId": 41526,
+        "url": "/images/remote/41526.webp",
+        "position": 11,
+        "disputed": false
+      },
+      "disputed": false,
+      "belongsTo": "RE-1984-143",
+      "reason": "Фото чужого автомобиля: красный седан с номером А 770 МВ 32"
+    },
+    {
+      "car": {
+        "id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "registryNo": "RE-1984-323",
+        "plate": "В 209 ТЕ 32",
+        "source": "platesmania",
+        "city": "Брянская область",
+        "year": 1984,
+        "photosTotal": 10
+      },
+      "photo": {
+        "photoId": 41527,
+        "url": "/images/remote/41527.webp",
+        "position": 12,
+        "disputed": false
+      },
+      "disputed": false,
+      "belongsTo": "RE-1984-143",
+      "reason": "Фото чужого автомобиля: красный седан с номером А 770 МВ 32"
+    },
+    {
+      "car": {
+        "id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "registryNo": "RE-1984-323",
+        "plate": "В 209 ТЕ 32",
+        "source": "platesmania",
+        "city": "Брянская область",
+        "year": 1984,
+        "photosTotal": 10
+      },
+      "photo": {
+        "photoId": 41529,
+        "url": "/images/remote/41529.webp",
+        "position": 14,
+        "disputed": false
+      },
+      "disputed": false,
+      "belongsTo": "RE-1984-143",
+      "reason": "Фото чужого автомобиля: красный седан с номером А 770 МВ 32"
     }
   ],
   "multiPhotos": [

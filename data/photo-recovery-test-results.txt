@@ -1,0 +1,61 @@
+Opel Rekord photo recovery — test results
+Date: 2026-12-29T22:28:09Z
+Branch: fix/photo-recovery-package
+
+=== npm test ===
+
+> rekord-e-registry@1.0.0 test
+> node --test tests/*.test.mjs
+
+✔ restore-orphan-photos: dry-run, apply, repeat, rollback on isolated copy (677.422782ms)
+✔ apply-photo-recovery-package: moves + orphan restore, repeat guard, full rollback (499.699477ms)
+✔ apply-photo-recovery-package: stale package is rejected after DB change (260.866428ms)
+✔ apply-photo-recovery-package: partial rollback failure is atomic and leaves backup/manifest intact (462.689544ms)
+✔ apply-photo-recovery-package: refuses move when photo is hidden (149.895729ms)
+✔ dry-run makes no DB changes (116.682469ms)
+✔ apply hides/disputes expected photos and saves originals (173.367424ms)
+✔ apply saves originals json (144.539219ms)
+✔ second apply is rejected (already applied) (232.850066ms)
+✔ apply is rejected if a photo is already hidden (105.034243ms)
+✔ apply is rejected if a photo is already disputed (90.193905ms)
+✔ rollback restores original values (218.088607ms)
+✔ rollback restores non-zero original values (218.219524ms)
+✔ wrong binding is rejected (photo in unexpected car) (92.66349ms)
+✔ wrong twin binding is rejected (95.725865ms)
+✔ apply rolls back all changes when an error occurs mid-transaction (121.661326ms)
+✔ rollback works after photo bindings and pHashes change (248.227499ms)
+✔ rollback refuses when a target row is missing and changes nothing else (243.193244ms)
+✔ rollback refuses without a matching manifest (111.232269ms)
+✔ rollback refuses a manifest from another database path (246.942986ms)
+✔ dry-run creates no files or backups (96.716605ms)
+✔ apply fails when backup directory cannot be created (157.853169ms)
+✔ rollback refuses a corrupted manifest (237.606316ms)
+✔ rollback refuses a manifest with a wrong id set (269.171977ms)
+✔ drive2UrlVariants handles host switch and strips trailing slash via caller (2.499782ms)
+✔ applyRecord dry-run does not change DB (1.803027ms)
+✔ applyRecord creates a car without SQL column mismatch (5.04958ms)
+✔ applyRecord does not merge by weak signals (owner/year/engine/city) (5.494591ms)
+✔ cleanup (0.813757ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3477.616511
+
+=== npm run build ===
+
+> rekord-e-registry@1.0.0 build
+> tsc --noEmit && vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 60 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.95 kB │ gzip:   0.62 kB
+dist/assets/index-CFXvq_et.css   37.44 kB │ gzip:   7.75 kB
+dist/assets/index-CHquDR_K.js   415.49 kB │ gzip: 119.10 kB
+✓ built in 11.97s

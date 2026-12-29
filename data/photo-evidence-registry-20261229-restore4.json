@@ -1,0 +1,100 @@
+{
+  "generatedAt": "2026-12-29T21:16:50.348018Z",
+  "stage": "restore_to_avoid_empty_card_4",
+  "note": "Local image visual check only. 4 of 26 restore_to_avoid_empty_card cases where OCR did not match either card.",
+  "entries": [
+    {
+      "photo_id": 3717,
+      "current_car_id": "65d2e8c1-55e3-4ebf-b411-44d769a39627",
+      "current_car_key": "RE-1982-667",
+      "source_image_url": "/images/platesmania/pm-3717.jpg",
+      "source_page_url": "https://platesmania.com/by/nomer9414036",
+      "source_vehicle_identifier": "A 945 AY 92 (visible on local image)",
+      "source_gallery_identifier": "PlatesMania (pm-3717.jpg, local file)",
+      "identified_vehicle": null,
+      "recommended_car_id": null,
+      "evidence": "Local image shows Opel Rekord 2.3D with plate \"A 945 AY 92 RUS\". Current card plate is 0842 ЕН-7 (different). No car with A945AY92 found in DB. Photo does not belong to RE-1982-667.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-3717.jpg",
+        "https://platesmania.com/by/nomer9414036"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_wrong",
+      "review_reason": "Plate mismatch. Target car not found in DB.",
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 4243,
+      "current_car_id": "78bfbbb4-c1cc-4a98-87d9-f9bcf62983aa",
+      "current_car_key": "RE-1982-1002",
+      "source_image_url": "/images/platesmania/pm-4243.jpg",
+      "source_page_url": "https://platesmania.com/ua/nomer6618558",
+      "source_vehicle_identifier": "5913-17XA (visible on local image)",
+      "source_gallery_identifier": "PlatesMania (pm-4243.jpg, local file)",
+      "identified_vehicle": null,
+      "recommended_car_id": null,
+      "evidence": "Local image shows white Opel Rekord station wagon with plate \"5913-17XA\". Current card plate is 21 913 17ХА (different). No car with 591317XA found in DB. Photo does not belong to RE-1982-1002.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-4243.jpg",
+        "https://platesmania.com/ua/nomer6618558"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_wrong",
+      "review_reason": "Plate mismatch. Target car not found in DB.",
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 7105,
+      "current_car_id": "cbca97be-4601-4371-8b99-92bc69b6969d",
+      "current_car_key": "RE-1977-555",
+      "source_image_url": "/images/platesmania/pm-7105.jpg",
+      "source_page_url": "https://platesmania.com/su/nomer23994841",
+      "source_vehicle_identifier": "E 197 KX 39 (visible on local image)",
+      "source_gallery_identifier": "PlatesMania (pm-7105.jpg, local file)",
+      "identified_vehicle": null,
+      "recommended_car_id": null,
+      "evidence": "Local image shows red Opel with plate \"E 197 KX 39 RUS\". Current card plate is Т7310МН (different). No car with E197KX39 found in DB. Photo does not belong to RE-1977-555.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-7105.jpg",
+        "https://platesmania.com/su/nomer23994841"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_wrong",
+      "review_reason": "Plate mismatch. Target car not found in DB.",
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 7793,
+      "current_car_id": "71a9fc0f-6820-4b60-99e4-049e8e2c8f96",
+      "current_car_key": "RE-1982-974",
+      "source_image_url": "/images/platesmania/pm-71a9fc0f.jpg",
+      "source_page_url": "https://platesmania.com/ua/nomer6186130",
+      "source_vehicle_identifier": "X 212 BT 93 (visible on local image)",
+      "source_gallery_identifier": "PlatesMania (pm-71a9fc0f.jpg, local file)",
+      "identified_vehicle": null,
+      "recommended_car_id": null,
+      "evidence": "Local image shows brown Opel Rekord with plate \"X 212 BT 93 RUS\". Same plate as photo 6926 (cross-card duplicate). Current card plate is АХ 6761 АТ (different). No car with X212BT93 found in DB. Photo does not belong to RE-1982-974.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-71a9fc0f.jpg",
+        "https://platesmania.com/ua/nomer6186130"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_wrong",
+      "review_reason": "Plate mismatch and cross-card duplicate with 6926. Target car not found in DB.",
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    }
+  ],
+  "summary": {
+    "total_verified": 4,
+    "decisions": {
+      "confirmed_wrong": 4
+    },
+    "confirmed_correct": 0,
+    "confirmed_wrong": 4,
+    "unresolved": 0
+  }
+}

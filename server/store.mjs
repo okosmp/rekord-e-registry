@@ -8,15 +8,16 @@ import { normalizePlate } from './plate.mjs';
 import { findDuplicateCandidates as findCarDuplicates } from './dupcars.mjs';
 import { scheduleAutoRecognize } from './auto-recognize.mjs';
 
-function drive2UrlVariants(url) {
+export function drive2UrlVariants(url) {
   const s = String(url || '');
   if (!s) return [];
   if (!/drive2\.(ru|com)/i.test(s)) return [s];
   const out = new Set([s]);
   out.add(s.replace(/drive2\.ru/i, 'drive2.com'));
   out.add(s.replace(/drive2\.com/i, 'drive2.ru'));
-  const m = s.match(/\/rekord\/(\d+)\/?$/i);
-  if (m) out.add(`/rekord/${m[1]}`);
+  // В базе URL Drive2 имеет вид https://www.drive2.ru/r/opel/rekord/<id>/.
+  // Вариант без префикса /r/opel/ в реальных данных не встречается,
+  // поэтому не добавляем его: он мог бы ложно склеить разные страницы.
   return [...out].filter(Boolean);
 }
 
@@ -237,7 +238,7 @@ function insertCar(record, extra = {}) {
       displacement, power, fuel, transmission, drivetrain, color_name, color_hex, country, city, city_source, region, price,
       currency, mileage, status, source, source_url, source_id, vin, plate, plate_source, owner, notes, features, demo,
       sources, created_at, updated_at, last_seen_at, year_confidence)
-     VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
+     VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
     [
       id, registryNo, record.series, record.year, record.build_date ?? null, record.body, record.body_source ?? 'import',
       record.doors ?? null, record.engine_label ?? null, record.engine_code ?? null,
@@ -299,45 +300,18 @@ export function applyRecord(rawRecord, opts = {}) {
   if (!existing && record.source_url) {
     existing = get('SELECT * FROM cars WHERE source_url = ? LIMIT 1', [record.source_url]);
   }
-  // Источник мог быть уже записан в массиве sources другой карточки
-  // (машина известна из нескольких мест) — ищем по вхождению URL или его id.
+  // Дополнительное сопоставление URL разрешено только по точному совпадению
+  // адреса или известного варианта Drive2. Не ищем URL как подстроку в notes:
+  // это может случайно склеить разные объявления/автомобили.
   if (!existing && record.source_url) {
-    const variants = drive2UrlVariants(record.source_url);
-    const rows = all('SELECT * FROM cars');
-    existing = rows.find((r) => {
-      let sources = [];
-      try { sources = JSON.parse(r.sources || '[]'); } catch { sources = []; }
-      const hay = [r.source_url, ...sources, r.notes].map((v) => String(v || ''));
-      return variants.some((u) => hay.some((h) => h.includes(u)));
-    }) || null;
+    const normalizeUrl = (value) => String(value || '').trim().replace(/\/+$/, '');
+    const variants = new Set(drive2UrlVariants(record.source_url).map(normalizeUrl));
+    const rows = all("SELECT * FROM cars WHERE source_url IS NOT NULL AND source_url <> ''");
+    existing = rows.find((r) => variants.has(normalizeUrl(r.source_url))) || null;
   }
-  // Drive2: одна и та же машина часто уже есть из другого источника под именем
-  // владельца + год + мотор + город. Схлопываем, чтобы не плодить дубли.
-  if (!existing && record.source === 'drive2' && record.owner && record.year && record.engine_label && record.city) {
-    const rows = all('SELECT * FROM cars WHERE year = ?', [record.year]);
-    existing = rows.find((r) => {
-      const c = carRow(r);
-      return c.owner === record.owner
-        && String(c.engine_label || '').toLowerCase() === String(record.engine_label).toLowerCase()
-        && String(c.city || '').toLowerCase() === String(record.city).toLowerCase();
-    }) || null;
-  }
-  if (!existing && record.plate && !record.demo) {
-    existing = get('SELECT * FROM cars WHERE upper(plate) = upper(?) LIMIT 1', [record.plate]);
-  }
-  // Отпечаток «год + кузов + мотор + цвет + город» схлопывает одинаковые по
-  // описанию машины, поэтому для записей с внешним id он не применяется:
-  // иначе сотня седанов одного цвета превратилась бы в одну запись.
-  // Город сам по себе не признак дубликата (много одинаковых машин в одном
-  // городе), поэтому отпечаток применяется только когда указан цвет.
-  if (!existing && !record.source_id && record.color_name) {
-    const fp = fingerprint(record);
-    const candidates = all('SELECT * FROM cars WHERE year = ? AND body = ?', [record.year, record.body]);
-    existing = candidates.find((c) => fingerprint(carRow(c)) === fp) || null;
-  }
-  if (!existing && record.vin) {
-    existing = get('SELECT * FROM cars WHERE upper(vin) = upper(?) LIMIT 1', [record.vin]);
-  }
+
+  // Слабые признаки не объединяют карточки автоматически.
+  // Совпадения остаются кандидатами для findDuplicatesForRecord().
 
   if (!existing) {
     if (dryRun) return { action: 'created', id: null, registryNo: '(dry-run)', changes: ['новая запись'] };

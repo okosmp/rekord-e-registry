@@ -1,4 +1,3 @@
-import { createWorker } from 'tesseract.js';
 import { REGION_CODES } from './region-codes.mjs';
 import { SU_REGIONS, suRegionFromCode } from './su-region-codes.mjs';
 import {
@@ -17,7 +16,10 @@ let workerPromise = null;
 
 async function getWorker() {
   if (!workerPromise) {
-    workerPromise = createWorker('rus+eng').catch((err) => {
+    workerPromise = (async () => {
+      const { createWorker } = await import('tesseract.js');
+      return createWorker('rus+eng');
+    })().catch((err) => {
       workerPromise = null;
       throw err;
     });

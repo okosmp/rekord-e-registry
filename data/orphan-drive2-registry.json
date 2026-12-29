@@ -1,0 +1,975 @@
+{
+  "generatedAt": "2026-12-29T21:46:38.290Z",
+  "total_orphans": 138,
+  "groups": [
+    {
+      "drive2_id": "1024986",
+      "registry_no": "RE-1986-418",
+      "plate": "04 445 НА",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "1024986-blog-1.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1178793",
+      "registry_no": "RE-1985-352",
+      "plate": "02 000 КМ",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "1178793-5.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1203324",
+      "registry_no": "RE-1978-108",
+      "plate": "В 941 СС 71",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "1203324-blog-5.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1234676",
+      "registry_no": "RE-1985-354",
+      "plate": "Е 624 СК 114",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "1234676-blog-0.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1261065",
+      "registry_no": "RE-1984-370",
+      "plate": "7103 ХР-",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "1261065-blog-3.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1276621",
+      "registry_no": "RE-1981-074",
+      "plate": "с062ев23",
+      "source": "drive2",
+      "files": 3,
+      "file_list": [
+        "1276621-blog-1.jpg",
+        "1276621-blog-4.jpg",
+        "1276621-blog-5.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1276941",
+      "registry_no": "RE-1985-355",
+      "plate": "407 ВЕА 13",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "1276941-blog-4.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1315938",
+      "registry_no": "RE-1984-194",
+      "plate": "М 378 МУ 47",
+      "source": "drive2",
+      "files": 4,
+      "file_list": [
+        "1315938-blog-4.jpg",
+        "1315938-blog-5.jpg",
+        "1315938-blog-6.jpg",
+        "1315938-blog-7.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1407452",
+      "registry_no": "RE-1980-193",
+      "plate": "К4553ВР",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "1407452-blog-1.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1415108",
+      "registry_no": "RE-1986-429",
+      "plate": "95-26 САН",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "1415108-blog-3.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1518673",
+      "registry_no": "RE-1978-181",
+      "plate": "33 009 ЛА",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "1518673-blog-4.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1571776",
+      "registry_no": "RE-1982-1100",
+      "plate": "69 281 ХО",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "1571776-blog-5.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1621229",
+      "registry_no": "RE-1986-498",
+      "plate": "С 147 УХ 61",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "1621229-0.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "1650802",
+      "registry_no": "RE-1984-375",
+      "plate": "80 417 КТ",
+      "source": "drive2",
+      "files": 3,
+      "file_list": [
+        "1650802-blog-2.jpg",
+        "1650802-blog-3.jpg",
+        "1650802-blog-4.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "17063",
+      "registry_no": "RE-1986-437",
+      "plate": null,
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "17063-blog-6.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "182922",
+      "registry_no": "RE-1985-190",
+      "plate": "Е807347",
+      "source": "drive2",
+      "files": 3,
+      "file_list": [
+        "182922-blog-12.jpg",
+        "182922-blog-15.jpg",
+        "182922-blog-16.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "186495",
+      "registry_no": "RE-1985-364",
+      "plate": "СЕ 0071 АЕ",
+      "source": "drive2",
+      "files": 3,
+      "file_list": [
+        "186495-blog-10.jpg",
+        "186495-blog-8.jpg",
+        "186495-blog-9.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "272647",
+      "registry_no": "RE-1986-441",
+      "plate": "С532030",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "272647-blog-7.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376151718330",
+      "registry_no": "RE-1981-080",
+      "plate": "Р7314ДО",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "288230376151718330-blog-5.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376151726319",
+      "registry_no": "RE-1986-204",
+      "plate": "36 335 ХА",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "288230376151726319-blog-5.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376151744588",
+      "registry_no": "RE-1984-177",
+      "plate": "М 202 НК 163",
+      "source": "drive2",
+      "files": 2,
+      "file_list": [
+        "288230376151744588-blog-3.jpg",
+        "288230376151744588-blog-6.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376151747397",
+      "registry_no": "RE-1985-204",
+      "plate": "Т 201 СС 199",
+      "source": "drive2",
+      "files": 2,
+      "file_list": [
+        "288230376151747397-blog-0.jpg",
+        "288230376151747397-blog-1.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376151760754",
+      "registry_no": "RE-1986-203",
+      "plate": "С 361 АС 60",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "288230376151760754-blog-0.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376151789704",
+      "registry_no": "RE-1986-206",
+      "plate": "О 533 ТО 39",
+      "source": "drive2",
+      "files": 4,
+      "file_list": [
+        "288230376151789704-blog-0.jpg",
+        "288230376151789704-blog-3.jpg",
+        "288230376151789704-blog-4.jpg",
+        "288230376151789704-blog-7.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376151835934",
+      "registry_no": "RE-1981-067",
+      "plate": "Е 716 КА 60",
+      "source": "drive2",
+      "files": 3,
+      "file_list": [
+        "288230376151835934-blog-1.jpg",
+        "288230376151835934-blog-6.jpg",
+        "288230376151835934-blog-7.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376151914049",
+      "registry_no": "RE-1985-368",
+      "plate": "66-22 АЕФ",
+      "source": "drive2",
+      "files": 2,
+      "file_list": [
+        "288230376151914049-2.jpg",
+        "288230376151914049-4.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376151951708",
+      "registry_no": "RE-1981-077",
+      "plate": "Е 529 ЕК 64",
+      "source": "drive2",
+      "files": 3,
+      "file_list": [
+        "288230376151951708-blog-2.jpg",
+        "288230376151951708-blog-5.jpg",
+        "288230376151951708-blog-6.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376151956493",
+      "registry_no": "RE-1980-105",
+      "plate": "Е 627 ЕУ 23",
+      "source": "drive2",
+      "files": 4,
+      "file_list": [
+        "288230376151956493-blog-0.jpg",
+        "288230376151956493-blog-2.jpg",
+        "288230376151956493-blog-3.jpg",
+        "288230376151956493-blog-4.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376151980431",
+      "registry_no": "RE-1982-1082",
+      "plate": "К5568ЕС",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "288230376151980431-blog-6.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376151988781",
+      "registry_no": "RE-1978-124",
+      "plate": null,
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "288230376151988781-blog-0.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376152008772",
+      "registry_no": "RE-1982-1317",
+      "plate": "40-29 ТОР",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "288230376152008772-blog-2.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376152029114",
+      "registry_no": "RE-1986-242",
+      "plate": "Т122801",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "288230376152029114-blog-6.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376152035129",
+      "registry_no": "RE-1980-114",
+      "plate": "Б6573СЖ",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "288230376152035129-blog-2.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "288230376152075089",
+      "registry_no": null,
+      "plate": null,
+      "source": null,
+      "files": 2,
+      "file_list": [
+        "288230376152075089-blog-0.jpg",
+        "288230376152075089-blog-3.jpg"
+      ],
+      "car_found": false
+    },
+    {
+      "drive2_id": "288230376152095753",
+      "registry_no": null,
+      "plate": null,
+      "source": null,
+      "files": 1,
+      "file_list": [
+        "288230376152095753-2.jpg"
+      ],
+      "car_found": false
+    },
+    {
+      "drive2_id": "4035225266124032413",
+      "registry_no": "RE-1984-382",
+      "plate": "Н 586 МХ 34",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "4035225266124032413-blog-3.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "4062246863888362675",
+      "registry_no": "RE-1985-188",
+      "plate": "ВХ 5240 ВК",
+      "source": "drive2",
+      "files": 2,
+      "file_list": [
+        "4062246863888362675-blog-0.jpg",
+        "4062246863888362675-blog-3.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "451471020310660579",
+      "registry_no": "RE-1978-117",
+      "plate": "С 247 РВ 178",
+      "source": "drive2",
+      "files": 3,
+      "file_list": [
+        "451471020310660579-blog-1.jpg",
+        "451471020310660579-blog-3.jpg",
+        "451471020310660579-blog-6.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "452216214316384804",
+      "registry_no": "RE-1978-129",
+      "plate": "К8922ХМ",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "452216214316384804-blog-3.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "456525475263548281",
+      "registry_no": "RE-1986-451",
+      "plate": null,
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "456525475263548281-blog-0.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "458351214321521528",
+      "registry_no": "RE-1980-101",
+      "plate": "Т 258 НР 93",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "458351214321521528-blog-1.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "471317205192016639",
+      "registry_no": "RE-1978-106",
+      "plate": "04 504 45АН",
+      "source": "drive2",
+      "files": 2,
+      "file_list": [
+        "471317205192016639-blog-1.jpg",
+        "471317205192016639-blog-4.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "475292214604333493",
+      "registry_no": "RE-1982-1323",
+      "plate": "44-40 ГНЕ",
+      "source": "drive2",
+      "files": 2,
+      "file_list": [
+        "475292214604333493-blog-2.jpg",
+        "475292214604333493-blog-3.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "486901408126206543",
+      "registry_no": "RE-1985-382",
+      "plate": "62 017 УЦ",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "486901408126206543-blog-5.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "491909958468633398",
+      "registry_no": "RE-1978-200",
+      "plate": "6141 МР-5",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "491909958468633398-blog-6.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "503769840641639219",
+      "registry_no": "RE-1986-209",
+      "plate": "Е 333 АМ 82",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "503769840641639219-1.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "504970232461263379",
+      "registry_no": "RE-1984-394",
+      "plate": "В 194 59 ВА",
+      "source": "drive2",
+      "files": 3,
+      "file_list": [
+        "504970232461263379-blog-2.jpg",
+        "504970232461263379-blog-5.jpg",
+        "504970232461263379-blog-7.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "515317186634449778",
+      "registry_no": "RE-1979-226",
+      "plate": "У 501 ЕУ 799",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "515317186634449778-blog-1.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "523418388307906023",
+      "registry_no": "RE-1986-467",
+      "plate": "84 110 АВ",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "523418388307906023-blog-2.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "525091845005377849",
+      "registry_no": "RE-1982-1098",
+      "plate": "М 643 ХЕ 178",
+      "source": "drive2",
+      "files": 2,
+      "file_list": [
+        "525091845005377849-blog-2.jpg",
+        "525091845005377849-blog-3.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "526118513987813893",
+      "registry_no": "RE-1978-191",
+      "plate": "У 585 АУ 33",
+      "source": "drive2",
+      "files": 2,
+      "file_list": [
+        "526118513987813893-blog-0.jpg",
+        "526118513987813893-blog-1.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "529128427068850305",
+      "registry_no": "RE-1986-469",
+      "plate": "2163 РК-",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "529128427068850305-blog-2.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "532201012312670575",
+      "registry_no": "RE-1985-388",
+      "plate": "ВО 4528 ВН",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "532201012312670575-2.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "539934427346633938",
+      "registry_no": "RE-1985-389",
+      "plate": "Р842604",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "539934427346633938-blog-5.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "543253852950888589",
+      "registry_no": "RE-1984-397",
+      "plate": "Х 357 НМ 61",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "543253852950888589-blog-3.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "55135",
+      "registry_no": "RE-1985-186",
+      "plate": "25 723 3ММ",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "55135-blog-4.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "555718741397078671",
+      "registry_no": "RE-1982-1335",
+      "plate": "91 317 ХА",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "555718741397078671-blog-4.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "555966681269142024",
+      "registry_no": null,
+      "plate": null,
+      "source": null,
+      "files": 1,
+      "file_list": [
+        "555966681269142024-blog-0.jpg"
+      ],
+      "car_found": false
+    },
+    {
+      "drive2_id": "561455443314999541",
+      "registry_no": "RE-1980-106",
+      "plate": "А 805 КН 164",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "561455443314999541-blog-5.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "564972506134348232",
+      "registry_no": "RE-1982-1336",
+      "plate": "М234567",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "564972506134348232-0.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "574645459679708709",
+      "registry_no": null,
+      "plate": null,
+      "source": null,
+      "files": 1,
+      "file_list": [
+        "574645459679708709-1.jpg._scaled.jpg"
+      ],
+      "car_found": false
+    },
+    {
+      "drive2_id": "586113",
+      "registry_no": null,
+      "plate": null,
+      "source": null,
+      "files": 2,
+      "file_list": [
+        "586113-4.jpg",
+        "586113-blog-0.jpg"
+      ],
+      "car_found": false
+    },
+    {
+      "drive2_id": "611640",
+      "registry_no": "RE-1982-1086",
+      "plate": "67 216 ХК",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "611640-blog-1.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "617241",
+      "registry_no": "RE-1980-205",
+      "plate": "СА 6680 АТ",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "617241-blog-2.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "621276297569516579",
+      "registry_no": null,
+      "plate": null,
+      "source": null,
+      "files": 5,
+      "file_list": [
+        "621276297569516579-0.jpg",
+        "621276297569516579-1.jpg",
+        "621276297569516579-2.jpg",
+        "621276297569516579-3.jpg",
+        "621276297569516579-5.jpg"
+      ],
+      "car_found": false
+    },
+    {
+      "drive2_id": "630101252771946316",
+      "registry_no": "RE-1980-206",
+      "plate": "0939 ВО-2",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "630101252771946316-blog-4.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "649985095926549484",
+      "registry_no": null,
+      "plate": null,
+      "source": null,
+      "files": 1,
+      "file_list": [
+        "649985095926549484-blog-0.jpg"
+      ],
+      "car_found": false
+    },
+    {
+      "drive2_id": "660210",
+      "registry_no": "RE-1983-382",
+      "plate": "Е 840 ХР 64",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "660210-blog-1.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "661220455495000588",
+      "registry_no": "RE-1986-482",
+      "plate": "Х 094 МР 193",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "661220455495000588-blog-0.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "6624",
+      "registry_no": "RE-1984-409",
+      "plate": "6888 ХУ-",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "6624-blog-4.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "665290297785202296",
+      "registry_no": "RE-1980-104",
+      "plate": "С 516 АВ 187",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "665290297785202296-blog-1.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "673157303481945809",
+      "registry_no": "RE-1978-111",
+      "plate": "К 362 СВ 116",
+      "source": "drive2",
+      "files": 2,
+      "file_list": [
+        "673157303481945809-blog-0.jpg",
+        "673157303481945809-blog-7.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "681608149853013383",
+      "registry_no": "RE-1979-231",
+      "plate": "А 095 КВ 44",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "681608149853013383-blog-3.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "686577667532664730",
+      "registry_no": "RE-1984-171",
+      "plate": "М 086 ТЕ 73",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "686577667532664730-blog-1.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "696877067827940010",
+      "registry_no": "RE-1982-1342",
+      "plate": "Х 242 ВТ 93",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "696877067827940010-blog-1.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "697668166444127754",
+      "registry_no": "RE-1984-164",
+      "plate": "59 592 ТЕ",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "697668166444127754-2.jpg._scaled.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "732591679400258287",
+      "registry_no": "RE-1985-223",
+      "plate": "А 620 ВА 51",
+      "source": "drive2",
+      "files": 2,
+      "file_list": [
+        "732591679400258287-blog-0.jpg",
+        "732591679400258287-blog-4.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "736520",
+      "registry_no": "RE-1980-097",
+      "plate": "Р 115 АР 93",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "736520-5.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "765968",
+      "registry_no": "RE-1986-214",
+      "plate": "У 049 ТХ 38",
+      "source": "drive2",
+      "files": 2,
+      "file_list": [
+        "765968-blog-0.jpg",
+        "765968-blog-2.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "774019",
+      "registry_no": "RE-1983-378",
+      "plate": "Л9637ДК",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "774019-blog-7.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "806710",
+      "registry_no": "RE-1982-1346",
+      "plate": "ВВ 9594 АН",
+      "source": "drive2",
+      "files": 2,
+      "file_list": [
+        "806710-blog-2.jpg",
+        "806710-blog-5.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "911664",
+      "registry_no": "RE-1986-492",
+      "plate": "АА 3899 НТ",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "911664-blog-0.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "942690",
+      "registry_no": "RE-1986-189",
+      "plate": "8329 К І - 1",
+      "source": "drive2",
+      "files": 3,
+      "file_list": [
+        "942690-blog-1.jpg",
+        "942690-blog-2.jpg",
+        "942690-blog-5.jpg"
+      ],
+      "car_found": true
+    },
+    {
+      "drive2_id": "979232",
+      "registry_no": "RE-1984-170",
+      "plate": "У 772 ХО 150",
+      "source": "drive2",
+      "files": 1,
+      "file_list": [
+        "979232-blog-2.jpg"
+      ],
+      "car_found": true
+    }
+  ]
+}

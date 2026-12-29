@@ -1,0 +1,1484 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-29T22:27:58.128Z",
+  "mode": "rollback",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-recovery-test.db",
+  "batch": "photo-recovery-package",
+  "batchId": "photo-recovery-package-20261229222752910-69548d40",
+  "manifestFile": "data/backups/photo-recovery-package-20261229222752910-69548d40-manifest.json",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-recovery-package-20261229222752910-69548d40.db",
+  "summary": {
+    "restoredMoves": 7,
+    "removedInserts": 109,
+    "photosBefore": 14383,
+    "photosAfter": 14274,
+    "originalPhotosBefore": 14274,
+    "originalPhotosAfter": 14383
+  },
+  "operations": [
+    {
+      "type": "rollback_move_photo",
+      "photo_id": 40613,
+      "url": "/images/remote/40613.webp",
+      "original": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323",
+        "hidden": 0,
+        "disputed": 0
+      },
+      "target": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "result": "restored_verified"
+    },
+    {
+      "type": "rollback_move_photo",
+      "photo_id": 40614,
+      "url": "/images/remote/40614.webp",
+      "original": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323",
+        "hidden": 0,
+        "disputed": 0
+      },
+      "target": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "result": "restored_verified"
+    },
+    {
+      "type": "rollback_move_photo",
+      "photo_id": 40615,
+      "url": "/images/remote/40615.webp",
+      "original": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323",
+        "hidden": 0,
+        "disputed": 0
+      },
+      "target": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "result": "restored_verified"
+    },
+    {
+      "type": "rollback_move_photo",
+      "photo_id": 40616,
+      "url": "/images/remote/40616.webp",
+      "original": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323",
+        "hidden": 0,
+        "disputed": 0
+      },
+      "target": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "result": "restored_verified"
+    },
+    {
+      "type": "rollback_move_photo",
+      "photo_id": 41526,
+      "url": "/images/remote/41526.webp",
+      "original": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143",
+        "hidden": 0,
+        "disputed": 0
+      },
+      "target": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "result": "restored_verified"
+    },
+    {
+      "type": "rollback_move_photo",
+      "photo_id": 41527,
+      "url": "/images/remote/41527.webp",
+      "original": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143",
+        "hidden": 0,
+        "disputed": 0
+      },
+      "target": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "result": "restored_verified"
+    },
+    {
+      "type": "rollback_move_photo",
+      "photo_id": 41529,
+      "url": "/images/remote/41529.webp",
+      "original": {
+        "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+        "car_key": "RE-1984-143",
+        "hidden": 0,
+        "disputed": 0
+      },
+      "target": {
+        "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+        "car_key": "RE-1984-323",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      },
+      "result": "restored_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49234,
+      "url": "/images/drive2/1024986-blog-1.jpg",
+      "original": {
+        "car_id": "6ad7b2d1-1ba4-4736-a82c-722904f74e03",
+        "registry_no": "RE-1986-418",
+        "md5": "2d8481e90daa2867f6ea6913fb382c62"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49235,
+      "url": "/images/drive2/1178793-5.jpg",
+      "original": {
+        "car_id": "784fc6f6-1730-43dc-8c2b-0c1c981f6471",
+        "registry_no": "RE-1985-352",
+        "md5": "5c2cbcc7ca23c094342af5f2046d3b8a"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49236,
+      "url": "/images/drive2/1203324-blog-5.jpg",
+      "original": {
+        "car_id": "ccdd0354-3f40-4fe2-bc13-eee6fa9ba70d",
+        "registry_no": "RE-1978-108",
+        "md5": "8b1c2fb9f60fed35174c1c084be09749"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49237,
+      "url": "/images/drive2/1234676-blog-0.jpg",
+      "original": {
+        "car_id": "b96a45de-01f7-49d4-9534-3677b6e8bef4",
+        "registry_no": "RE-1985-354",
+        "md5": "03184f3c0c84f6de9e180f9cc3f1335c"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49238,
+      "url": "/images/drive2/1261065-blog-3.jpg",
+      "original": {
+        "car_id": "9ce4bfe0-6b61-4570-911f-c11d87014cdf",
+        "registry_no": "RE-1984-370",
+        "md5": "54f675d74f7edfdf93dd3d2eafd2e7ae"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49239,
+      "url": "/images/drive2/1276621-blog-1.jpg",
+      "original": {
+        "car_id": "eef1f34e-f87b-4f39-85f9-db510feeebe0",
+        "registry_no": "RE-1981-074",
+        "md5": "1894b3f2bd1b33cf0849ae85f05d449d"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49240,
+      "url": "/images/drive2/1276621-blog-4.jpg",
+      "original": {
+        "car_id": "eef1f34e-f87b-4f39-85f9-db510feeebe0",
+        "registry_no": "RE-1981-074",
+        "md5": "0769414d6831c5a05561f6c476d8705f"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49241,
+      "url": "/images/drive2/1276621-blog-5.jpg",
+      "original": {
+        "car_id": "eef1f34e-f87b-4f39-85f9-db510feeebe0",
+        "registry_no": "RE-1981-074",
+        "md5": "508a2a974f52dd5a3eeca5bec6f7a7a4"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49242,
+      "url": "/images/drive2/1276941-blog-4.jpg",
+      "original": {
+        "car_id": "90a5e1e1-ea5a-4ec9-ba85-a374c4bdfeba",
+        "registry_no": "RE-1985-355",
+        "md5": "1c7d0ee03145925b63d92e38d2b32567"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49243,
+      "url": "/images/drive2/1315938-blog-4.jpg",
+      "original": {
+        "car_id": "275ac089-439a-4270-a2b6-355dd8b77be7",
+        "registry_no": "RE-1984-194",
+        "md5": "f3e7917f0b373bc9f5457c5224dab355"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49244,
+      "url": "/images/drive2/1315938-blog-5.jpg",
+      "original": {
+        "car_id": "275ac089-439a-4270-a2b6-355dd8b77be7",
+        "registry_no": "RE-1984-194",
+        "md5": "227e209fa7e0a50391057822a08a90b5"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49245,
+      "url": "/images/drive2/1315938-blog-6.jpg",
+      "original": {
+        "car_id": "275ac089-439a-4270-a2b6-355dd8b77be7",
+        "registry_no": "RE-1984-194",
+        "md5": "b38924b06da7603600cdd9049b66b097"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49246,
+      "url": "/images/drive2/1315938-blog-7.jpg",
+      "original": {
+        "car_id": "275ac089-439a-4270-a2b6-355dd8b77be7",
+        "registry_no": "RE-1984-194",
+        "md5": "f04cc2d3045052fc793eebe4631ed641"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49247,
+      "url": "/images/drive2/1407452-blog-1.jpg",
+      "original": {
+        "car_id": "37041f5c-85dd-4480-9dd0-c71fa0e79934",
+        "registry_no": "RE-1980-193",
+        "md5": "fd44206414e1f519ca5e320c45cfa1a3"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49248,
+      "url": "/images/drive2/1415108-blog-3.jpg",
+      "original": {
+        "car_id": "7e6c2be5-71f3-4852-92a5-a318209ea9a5",
+        "registry_no": "RE-1986-429",
+        "md5": "4ccaf76fec5a53e95c9ba49d2d183966"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49249,
+      "url": "/images/drive2/1518673-blog-4.jpg",
+      "original": {
+        "car_id": "10b649fb-1213-491a-a7ef-50558eb41c1c",
+        "registry_no": "RE-1978-181",
+        "md5": "7474cd8207f43ad8da2bfdb1465d99ec"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49250,
+      "url": "/images/drive2/1571776-blog-5.jpg",
+      "original": {
+        "car_id": "2d25cb76-e7b0-4f96-baa0-2f0223caaa53",
+        "registry_no": "RE-1982-1100",
+        "md5": "7afaad5c3fb5e114cfcd59df43bc5593"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49251,
+      "url": "/images/drive2/1621229-0.jpg",
+      "original": {
+        "car_id": "83426900-aac0-49ed-bd68-f40a59cc25ed",
+        "registry_no": "RE-1986-498",
+        "md5": "84648e58fb95250ecd9f447c39f383b5"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49252,
+      "url": "/images/drive2/1650802-blog-3.jpg",
+      "original": {
+        "car_id": "01fb2537-ee62-4f8c-9d36-50741f2e07e0",
+        "registry_no": "RE-1984-375",
+        "md5": "df97cb6fcfbc42dd6808cb49040ef780"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49253,
+      "url": "/images/drive2/1650802-blog-4.jpg",
+      "original": {
+        "car_id": "01fb2537-ee62-4f8c-9d36-50741f2e07e0",
+        "registry_no": "RE-1984-375",
+        "md5": "1ff49becbecd941eceb8c11facd237ba"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49254,
+      "url": "/images/drive2/17063-blog-6.jpg",
+      "original": {
+        "car_id": "03402c73-3a46-4588-9aad-6077b82a6db6",
+        "registry_no": "RE-1986-437",
+        "md5": "48d37d28c41991fb346b4b4b391f8b53"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49255,
+      "url": "/images/drive2/272647-blog-7.jpg",
+      "original": {
+        "car_id": "beb50f77-a530-4293-952a-3d5c1dc33bca",
+        "registry_no": "RE-1986-441",
+        "md5": "88902c0b860697e1cd483b7899cdc565"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49256,
+      "url": "/images/drive2/288230376151718330-blog-5.jpg",
+      "original": {
+        "car_id": "8a7e4192-28bc-46b5-a191-770be18f1afe",
+        "registry_no": "RE-1981-080",
+        "md5": "91b110496ec5c8081289b91dd87dbc19"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49257,
+      "url": "/images/drive2/288230376151726319-blog-5.jpg",
+      "original": {
+        "car_id": "5f0e25da-b0d6-4afb-bf72-8669ecaa4544",
+        "registry_no": "RE-1986-204",
+        "md5": "7a2095dcbbef269afbf37664e10791c2"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49258,
+      "url": "/images/drive2/288230376151744588-blog-3.jpg",
+      "original": {
+        "car_id": "3d489aba-9f05-4ff0-9f35-7d1aa5538db6",
+        "registry_no": "RE-1984-177",
+        "md5": "77c3a299c3992c2773dc9ded227c9103"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49259,
+      "url": "/images/drive2/288230376151744588-blog-6.jpg",
+      "original": {
+        "car_id": "3d489aba-9f05-4ff0-9f35-7d1aa5538db6",
+        "registry_no": "RE-1984-177",
+        "md5": "a8490ca4f51ab8ccdd8caf155073bfe9"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49260,
+      "url": "/images/drive2/288230376151747397-blog-0.jpg",
+      "original": {
+        "car_id": "924875fe-f11c-4627-b335-113147cead0d",
+        "registry_no": "RE-1985-204",
+        "md5": "6a7412aca49376e1b7771216fca0e47c"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49261,
+      "url": "/images/drive2/288230376151747397-blog-1.jpg",
+      "original": {
+        "car_id": "924875fe-f11c-4627-b335-113147cead0d",
+        "registry_no": "RE-1985-204",
+        "md5": "c8eb86154e7aaea06ab686bb9de6af16"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49262,
+      "url": "/images/drive2/288230376151760754-blog-0.jpg",
+      "original": {
+        "car_id": "229c593b-4eba-41fd-990f-e958dce221d9",
+        "registry_no": "RE-1986-203",
+        "md5": "211113eb4a8a31a967601c91a61f7761"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49263,
+      "url": "/images/drive2/288230376151789704-blog-0.jpg",
+      "original": {
+        "car_id": "1896f323-8372-4aeb-a1ac-2a1128ca19dd",
+        "registry_no": "RE-1986-206",
+        "md5": "cc90f403e81fd03532bbfe4923457f76"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49264,
+      "url": "/images/drive2/288230376151789704-blog-3.jpg",
+      "original": {
+        "car_id": "1896f323-8372-4aeb-a1ac-2a1128ca19dd",
+        "registry_no": "RE-1986-206",
+        "md5": "fc06bed3f7931d8dd477ba90a7956b6b"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49265,
+      "url": "/images/drive2/288230376151789704-blog-4.jpg",
+      "original": {
+        "car_id": "1896f323-8372-4aeb-a1ac-2a1128ca19dd",
+        "registry_no": "RE-1986-206",
+        "md5": "e812afdd28475fa301932127acf77943"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49266,
+      "url": "/images/drive2/288230376151789704-blog-7.jpg",
+      "original": {
+        "car_id": "1896f323-8372-4aeb-a1ac-2a1128ca19dd",
+        "registry_no": "RE-1986-206",
+        "md5": "7c4e819f38bc238eb657c46bf7546eff"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49267,
+      "url": "/images/drive2/288230376151835934-blog-1.jpg",
+      "original": {
+        "car_id": "ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc",
+        "registry_no": "RE-1981-067",
+        "md5": "17e21b8d07e391594836400168059c1b"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49268,
+      "url": "/images/drive2/288230376151835934-blog-6.jpg",
+      "original": {
+        "car_id": "ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc",
+        "registry_no": "RE-1981-067",
+        "md5": "878022cc504e44ddfae1220e2e46c1ce"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49269,
+      "url": "/images/drive2/288230376151835934-blog-7.jpg",
+      "original": {
+        "car_id": "ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc",
+        "registry_no": "RE-1981-067",
+        "md5": "19cc9420ac8deec02a701b29680058b3"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49270,
+      "url": "/images/drive2/288230376151914049-2.jpg",
+      "original": {
+        "car_id": "87132f52-cd92-4866-aa15-c2777f903a2d",
+        "registry_no": "RE-1985-368",
+        "md5": "bf1e3cc4cfba041c1a0b825a385c4003"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49271,
+      "url": "/images/drive2/288230376151914049-4.jpg",
+      "original": {
+        "car_id": "87132f52-cd92-4866-aa15-c2777f903a2d",
+        "registry_no": "RE-1985-368",
+        "md5": "c3caa9c77428c2b307165c3ef719d250"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49272,
+      "url": "/images/drive2/288230376151951708-blog-2.jpg",
+      "original": {
+        "car_id": "bc36b3b6-ef2f-4e0c-9463-da7d60f9f400",
+        "registry_no": "RE-1981-077",
+        "md5": "d4f212363b916a5c692d56370e4484c6"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49273,
+      "url": "/images/drive2/288230376151951708-blog-5.jpg",
+      "original": {
+        "car_id": "bc36b3b6-ef2f-4e0c-9463-da7d60f9f400",
+        "registry_no": "RE-1981-077",
+        "md5": "e32866905de0357ddda3859066123c60"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49274,
+      "url": "/images/drive2/288230376151951708-blog-6.jpg",
+      "original": {
+        "car_id": "bc36b3b6-ef2f-4e0c-9463-da7d60f9f400",
+        "registry_no": "RE-1981-077",
+        "md5": "63ebb6eb098bf6452ca6707a5d827455"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49275,
+      "url": "/images/drive2/288230376151956493-blog-0.jpg",
+      "original": {
+        "car_id": "34eb3fc3-e617-4ec0-aa7c-6ae3ea0296e4",
+        "registry_no": "RE-1980-105",
+        "md5": "fe6ec1dbec6f055bc08403cf5bc02690"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49276,
+      "url": "/images/drive2/288230376151956493-blog-2.jpg",
+      "original": {
+        "car_id": "34eb3fc3-e617-4ec0-aa7c-6ae3ea0296e4",
+        "registry_no": "RE-1980-105",
+        "md5": "100dd30cfa5d065b5c31e9e730d2c092"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49277,
+      "url": "/images/drive2/288230376151956493-blog-3.jpg",
+      "original": {
+        "car_id": "34eb3fc3-e617-4ec0-aa7c-6ae3ea0296e4",
+        "registry_no": "RE-1980-105",
+        "md5": "37729831806ebcffa15d66708b340eea"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49278,
+      "url": "/images/drive2/288230376151956493-blog-4.jpg",
+      "original": {
+        "car_id": "34eb3fc3-e617-4ec0-aa7c-6ae3ea0296e4",
+        "registry_no": "RE-1980-105",
+        "md5": "5710904939a5a35fb1b7531bb63af317"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49279,
+      "url": "/images/drive2/288230376151980431-blog-6.jpg",
+      "original": {
+        "car_id": "9f96cb26-1b5b-4f5c-9855-a5e325e78243",
+        "registry_no": "RE-1982-1082",
+        "md5": "eb6283de787ffea98e3317c4ae940106"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49280,
+      "url": "/images/drive2/288230376151988781-blog-0.jpg",
+      "original": {
+        "car_id": "864d03e3-a85f-4be7-9078-d8f9a994d410",
+        "registry_no": "RE-1978-124",
+        "md5": "5ea9bd69c2bd73b664b3cc972dbeadb3"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49281,
+      "url": "/images/drive2/288230376152008772-blog-2.jpg",
+      "original": {
+        "car_id": "3949e184-cddf-4606-9b98-5f2557583be0",
+        "registry_no": "RE-1982-1317",
+        "md5": "e20126a8b88431a6ac9e82b541f331e9"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49282,
+      "url": "/images/drive2/288230376152029114-blog-6.jpg",
+      "original": {
+        "car_id": "156ade05-a046-4cc1-8d69-39a43d3c34bb",
+        "registry_no": "RE-1986-242",
+        "md5": "2f66cdc5de1eb9943c97fa54c6514d0c"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49283,
+      "url": "/images/drive2/288230376152035129-blog-2.jpg",
+      "original": {
+        "car_id": "5b3cf3a1-34ed-4a20-beea-6bde45039b5d",
+        "registry_no": "RE-1980-114",
+        "md5": "671b84dafe3374995836ca47da93816a"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49284,
+      "url": "/images/drive2/4035225266124032413-blog-3.jpg",
+      "original": {
+        "car_id": "c921aa75-305c-4fcb-b784-143594d518f3",
+        "registry_no": "RE-1984-382",
+        "md5": "cb80fb0ab2b86301472743b285c40f8a"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49285,
+      "url": "/images/drive2/4062246863888362675-blog-0.jpg",
+      "original": {
+        "car_id": "6057ab84-968d-4853-9115-d9853a00c974",
+        "registry_no": "RE-1985-188",
+        "md5": "59521d9ef43de1152fab82146da24bbe"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49286,
+      "url": "/images/drive2/4062246863888362675-blog-3.jpg",
+      "original": {
+        "car_id": "6057ab84-968d-4853-9115-d9853a00c974",
+        "registry_no": "RE-1985-188",
+        "md5": "9ef7c240310dd96f24a22c19751daa5b"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49287,
+      "url": "/images/drive2/451471020310660579-blog-1.jpg",
+      "original": {
+        "car_id": "ece2bd13-9fae-4811-9682-f293e8bd403b",
+        "registry_no": "RE-1978-117",
+        "md5": "84842bb8f762a2edd68a9b8a99c21750"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49288,
+      "url": "/images/drive2/451471020310660579-blog-3.jpg",
+      "original": {
+        "car_id": "ece2bd13-9fae-4811-9682-f293e8bd403b",
+        "registry_no": "RE-1978-117",
+        "md5": "efc116851438191c17ecd9560314a04e"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49289,
+      "url": "/images/drive2/451471020310660579-blog-6.jpg",
+      "original": {
+        "car_id": "ece2bd13-9fae-4811-9682-f293e8bd403b",
+        "registry_no": "RE-1978-117",
+        "md5": "8e44af842d49c6032c83b38dab088600"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49290,
+      "url": "/images/drive2/452216214316384804-blog-3.jpg",
+      "original": {
+        "car_id": "d6a84235-bf98-42fe-9dc8-2feac13e7864",
+        "registry_no": "RE-1978-129",
+        "md5": "41b1785261a7edc82f760cbf197a4fdd"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49291,
+      "url": "/images/drive2/456525475263548281-blog-0.jpg",
+      "original": {
+        "car_id": "d5667cff-72d0-4ec0-9520-e5d006f719fd",
+        "registry_no": "RE-1986-451",
+        "md5": "9c1d29d1e30863902d8e5a934b6740c5"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49292,
+      "url": "/images/drive2/458351214321521528-blog-1.jpg",
+      "original": {
+        "car_id": "643778e3-07fd-4a8e-80bb-5d5259848292",
+        "registry_no": "RE-1980-101",
+        "md5": "83d6b4865dbcea0328b787e6eca252e9"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49293,
+      "url": "/images/drive2/471317205192016639-blog-1.jpg",
+      "original": {
+        "car_id": "f10d1b70-6c80-4eea-8ed6-b057d1dbb196",
+        "registry_no": "RE-1978-106",
+        "md5": "9e1182e0a4f357da59916bb255abd28a"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49294,
+      "url": "/images/drive2/471317205192016639-blog-4.jpg",
+      "original": {
+        "car_id": "f10d1b70-6c80-4eea-8ed6-b057d1dbb196",
+        "registry_no": "RE-1978-106",
+        "md5": "054e0b0fe6156ef6703b575dc2d95458"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49295,
+      "url": "/images/drive2/475292214604333493-blog-2.jpg",
+      "original": {
+        "car_id": "40c4d487-24d9-46c2-b9be-9c736ff22dad",
+        "registry_no": "RE-1982-1323",
+        "md5": "8dd6023244df18048d5e336de7cd694b"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49296,
+      "url": "/images/drive2/475292214604333493-blog-3.jpg",
+      "original": {
+        "car_id": "40c4d487-24d9-46c2-b9be-9c736ff22dad",
+        "registry_no": "RE-1982-1323",
+        "md5": "53827bd3657866fc51df7bd647f5c5d5"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49297,
+      "url": "/images/drive2/486901408126206543-blog-5.jpg",
+      "original": {
+        "car_id": "21826d68-3c2d-4537-997b-656a5f5ab097",
+        "registry_no": "RE-1985-382",
+        "md5": "33291dee96bee4b8cc0d0d1e28a2cec2"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49298,
+      "url": "/images/drive2/491909958468633398-blog-6.jpg",
+      "original": {
+        "car_id": "ea7e1db7-8e3e-4c85-a11b-1bb29f1a22d0",
+        "registry_no": "RE-1978-200",
+        "md5": "c2dbe8294388f627727637c92e53de7f"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49299,
+      "url": "/images/drive2/503769840641639219-1.jpg",
+      "original": {
+        "car_id": "4ea2e3ac-8a4d-4514-afad-c7104562a0c7",
+        "registry_no": "RE-1986-209",
+        "md5": "81d18c56d7b257df52dbb7a19d3a2809"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49300,
+      "url": "/images/drive2/504970232461263379-blog-2.jpg",
+      "original": {
+        "car_id": "74b914b3-ebe5-42ed-a8c7-524c14681957",
+        "registry_no": "RE-1984-394",
+        "md5": "f37558914d5206ba9c2488c3c28ceaeb"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49301,
+      "url": "/images/drive2/504970232461263379-blog-5.jpg",
+      "original": {
+        "car_id": "74b914b3-ebe5-42ed-a8c7-524c14681957",
+        "registry_no": "RE-1984-394",
+        "md5": "74ace64280649744b58188ced4957dd6"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49302,
+      "url": "/images/drive2/504970232461263379-blog-7.jpg",
+      "original": {
+        "car_id": "74b914b3-ebe5-42ed-a8c7-524c14681957",
+        "registry_no": "RE-1984-394",
+        "md5": "cc4a27713eb0ebf3f25100ad0385a520"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49303,
+      "url": "/images/drive2/515317186634449778-blog-1.jpg",
+      "original": {
+        "car_id": "ff869d72-c749-43ab-966f-e7b24d3692d0",
+        "registry_no": "RE-1979-226",
+        "md5": "e1c9d3956633b0492387289e06503e93"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49304,
+      "url": "/images/drive2/523418388307906023-blog-2.jpg",
+      "original": {
+        "car_id": "6c880e25-9a10-4a22-a80b-f6cece0eea1d",
+        "registry_no": "RE-1986-467",
+        "md5": "ed5a19e19b676a884ec1edf349df5849"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49305,
+      "url": "/images/drive2/525091845005377849-blog-2.jpg",
+      "original": {
+        "car_id": "656b716b-139d-4c22-9b87-3aed0af4cbdf",
+        "registry_no": "RE-1982-1098",
+        "md5": "b18cf38e82bdba32df997da61006744c"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49306,
+      "url": "/images/drive2/525091845005377849-blog-3.jpg",
+      "original": {
+        "car_id": "656b716b-139d-4c22-9b87-3aed0af4cbdf",
+        "registry_no": "RE-1982-1098",
+        "md5": "7ba955b09a2ba91c000d8bc0bff0b527"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49307,
+      "url": "/images/drive2/526118513987813893-blog-0.jpg",
+      "original": {
+        "car_id": "c369a619-7447-4964-8676-cdf309a282c0",
+        "registry_no": "RE-1978-191",
+        "md5": "d6f382fb7f451d638f9073bb0087da1c"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49308,
+      "url": "/images/drive2/526118513987813893-blog-1.jpg",
+      "original": {
+        "car_id": "c369a619-7447-4964-8676-cdf309a282c0",
+        "registry_no": "RE-1978-191",
+        "md5": "17db23f1e97a1505ecbd91fe7ffc9598"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49309,
+      "url": "/images/drive2/529128427068850305-blog-2.jpg",
+      "original": {
+        "car_id": "4c9bff46-c785-4458-bde9-7d5f174d509a",
+        "registry_no": "RE-1986-469",
+        "md5": "646d247158fb5bd51085298d34f362ab"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49310,
+      "url": "/images/drive2/532201012312670575-2.jpg",
+      "original": {
+        "car_id": "dfd4504a-11c6-4e75-b92c-4fe1fa63d60f",
+        "registry_no": "RE-1985-388",
+        "md5": "632d2fc648198cbc7e6dcf59be7cb2bd"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49311,
+      "url": "/images/drive2/539934427346633938-blog-5.jpg",
+      "original": {
+        "car_id": "bb99985e-0908-4c8e-9e5c-e82972efabc1",
+        "registry_no": "RE-1985-389",
+        "md5": "adf66613a5a87c10327c9de9144283b9"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49312,
+      "url": "/images/drive2/543253852950888589-blog-3.jpg",
+      "original": {
+        "car_id": "7ba33475-01ad-4602-981a-0e166e7132d1",
+        "registry_no": "RE-1984-397",
+        "md5": "4ef6223e6ffc4cf1ba8617b5e49c508b"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49313,
+      "url": "/images/drive2/55135-blog-4.jpg",
+      "original": {
+        "car_id": "70362498-e4de-4621-8c35-038733cafa8e",
+        "registry_no": "RE-1985-186",
+        "md5": "f25780f8521406151870392ef914d6be"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49314,
+      "url": "/images/drive2/555718741397078671-blog-4.jpg",
+      "original": {
+        "car_id": "a298c565-f8d1-400f-94a6-a53b25dcbecf",
+        "registry_no": "RE-1982-1335",
+        "md5": "58b931c81cdc62ea06869d128b3514e5"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49315,
+      "url": "/images/drive2/561455443314999541-blog-5.jpg",
+      "original": {
+        "car_id": "8a5b76ba-81f1-4392-81a8-57bf8db30560",
+        "registry_no": "RE-1980-106",
+        "md5": "0a737287ce3426801f0b8e43442bf9b0"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49316,
+      "url": "/images/drive2/564972506134348232-0.jpg",
+      "original": {
+        "car_id": "96c70493-6ce8-4be4-a71f-d52f05108273",
+        "registry_no": "RE-1982-1336",
+        "md5": "fb23e46cdf7c22f8f0661677cbcca8b4"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49317,
+      "url": "/images/drive2/611640-blog-1.jpg",
+      "original": {
+        "car_id": "3d69ac68-9878-46f9-b150-2773bb920314",
+        "registry_no": "RE-1982-1086",
+        "md5": "9f87f1da0b7971aed4ba03cfb5ef59f5"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49318,
+      "url": "/images/drive2/617241-blog-2.jpg",
+      "original": {
+        "car_id": "056f378e-8bf4-4d94-b623-5f1196e45160",
+        "registry_no": "RE-1980-205",
+        "md5": "38576a1f6867206ec7b3e31f349cbc51"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49319,
+      "url": "/images/drive2/630101252771946316-blog-4.jpg",
+      "original": {
+        "car_id": "75c04b38-cead-4aba-ad64-68d25c6e8bb6",
+        "registry_no": "RE-1980-206",
+        "md5": "024f4c1e797e98d9c2acbd315bd0be21"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49320,
+      "url": "/images/drive2/660210-blog-1.jpg",
+      "original": {
+        "car_id": "62229a75-89c9-4aac-b4c8-454f7dc34307",
+        "registry_no": "RE-1983-382",
+        "md5": "ff88975f8e06dd49fb9b4007745452ad"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49321,
+      "url": "/images/drive2/661220455495000588-blog-0.jpg",
+      "original": {
+        "car_id": "6c40747e-224c-4783-95eb-bc079eeae6e4",
+        "registry_no": "RE-1986-482",
+        "md5": "73b66483020efd4d1b892e150adb5b96"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49322,
+      "url": "/images/drive2/6624-blog-4.jpg",
+      "original": {
+        "car_id": "06a54a6a-985b-4e2d-a993-344bdc4e9e70",
+        "registry_no": "RE-1984-409",
+        "md5": "069a5f5e613895246361affb878ceb84"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49323,
+      "url": "/images/drive2/665290297785202296-blog-1.jpg",
+      "original": {
+        "car_id": "f8afe20f-8079-4eb8-bdd2-579aedd14a92",
+        "registry_no": "RE-1980-104",
+        "md5": "70d15bf48b95c634015f575250a4bef3"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49324,
+      "url": "/images/drive2/673157303481945809-blog-0.jpg",
+      "original": {
+        "car_id": "7e6805fa-2ce9-46ac-825c-87caaa3279bc",
+        "registry_no": "RE-1978-111",
+        "md5": "0cdfaff375eb5234305d126170c913a7"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49325,
+      "url": "/images/drive2/673157303481945809-blog-7.jpg",
+      "original": {
+        "car_id": "7e6805fa-2ce9-46ac-825c-87caaa3279bc",
+        "registry_no": "RE-1978-111",
+        "md5": "cb8c023f2b3ad025163a97f4028d32d3"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49326,
+      "url": "/images/drive2/681608149853013383-blog-3.jpg",
+      "original": {
+        "car_id": "18df0de8-6b6f-4692-9966-fb7cd0e720db",
+        "registry_no": "RE-1979-231",
+        "md5": "a0669514550baad45f444249f0f84226"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49327,
+      "url": "/images/drive2/686577667532664730-blog-1.jpg",
+      "original": {
+        "car_id": "357ad67d-e87d-493b-9ca0-7d087a73fe41",
+        "registry_no": "RE-1984-171",
+        "md5": "1e9bc8dd6694917ae31a37a2ec10a194"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49328,
+      "url": "/images/drive2/696877067827940010-blog-1.jpg",
+      "original": {
+        "car_id": "985efdbe-5906-4698-827f-048dd8c25e3e",
+        "registry_no": "RE-1982-1342",
+        "md5": "af3f5676a9e1397669e3149af804c0b9"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49329,
+      "url": "/images/drive2/697668166444127754-2.jpg._scaled.jpg",
+      "original": {
+        "car_id": "3d1655fb-af0b-4bbb-a06a-f76e80350cdd",
+        "registry_no": "RE-1984-164",
+        "md5": "e4dc5f1483d076ee0177c0392f64573f"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49330,
+      "url": "/images/drive2/732591679400258287-blog-0.jpg",
+      "original": {
+        "car_id": "4aca40a1-b875-4fb3-8997-544b4d9c9366",
+        "registry_no": "RE-1985-223",
+        "md5": "0b15386e2d4374c1176a517a64ac8679"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49331,
+      "url": "/images/drive2/732591679400258287-blog-4.jpg",
+      "original": {
+        "car_id": "4aca40a1-b875-4fb3-8997-544b4d9c9366",
+        "registry_no": "RE-1985-223",
+        "md5": "f2f3976c46f730ac069c0a8ddbc558c7"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49332,
+      "url": "/images/drive2/736520-5.jpg",
+      "original": {
+        "car_id": "f196af0d-ff2c-4431-a38f-2eeedbb04e76",
+        "registry_no": "RE-1980-097",
+        "md5": "aa2e7135ff7da8230059e926e9dceec3"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49333,
+      "url": "/images/drive2/765968-blog-0.jpg",
+      "original": {
+        "car_id": "d4f3a3eb-c7c5-4508-bec9-cd0d94c3b5a3",
+        "registry_no": "RE-1986-214",
+        "md5": "a18bcf4b1410675744a02a39e1762e12"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49334,
+      "url": "/images/drive2/765968-blog-2.jpg",
+      "original": {
+        "car_id": "d4f3a3eb-c7c5-4508-bec9-cd0d94c3b5a3",
+        "registry_no": "RE-1986-214",
+        "md5": "88d064c0efd0dd6c9eaedafed9d898eb"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49335,
+      "url": "/images/drive2/774019-blog-7.jpg",
+      "original": {
+        "car_id": "21d506eb-89b2-4f23-959e-6f0b9c88e1a4",
+        "registry_no": "RE-1983-378",
+        "md5": "a976b13e26055d1f61c0c9e8ab742dd8"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49336,
+      "url": "/images/drive2/806710-blog-2.jpg",
+      "original": {
+        "car_id": "c7d2c0de-64f3-48d3-9ddd-70968edbba63",
+        "registry_no": "RE-1982-1346",
+        "md5": "96f17226d849dc5b07b7b24dd1f82e91"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49337,
+      "url": "/images/drive2/806710-blog-5.jpg",
+      "original": {
+        "car_id": "c7d2c0de-64f3-48d3-9ddd-70968edbba63",
+        "registry_no": "RE-1982-1346",
+        "md5": "288cbe178bb08a1805f1dec88734ed20"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49338,
+      "url": "/images/drive2/911664-blog-0.jpg",
+      "original": {
+        "car_id": "28e178d3-dcc5-4fff-8eb0-9b7aabb0042f",
+        "registry_no": "RE-1986-492",
+        "md5": "3836e22e94620020516b6c79893fa53f"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49339,
+      "url": "/images/drive2/942690-blog-1.jpg",
+      "original": {
+        "car_id": "eb797ade-664d-4731-b387-b833b7d05f49",
+        "registry_no": "RE-1986-189",
+        "md5": "4334c384b613eeca2f4306b91956e77a"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49340,
+      "url": "/images/drive2/942690-blog-2.jpg",
+      "original": {
+        "car_id": "eb797ade-664d-4731-b387-b833b7d05f49",
+        "registry_no": "RE-1986-189",
+        "md5": "43b66b7db158d9e15d272daa3993626d"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49341,
+      "url": "/images/drive2/942690-blog-5.jpg",
+      "original": {
+        "car_id": "eb797ade-664d-4731-b387-b833b7d05f49",
+        "registry_no": "RE-1986-189",
+        "md5": "5030496d33f8dc8224b5706e1008648e"
+      },
+      "target": null,
+      "result": "removed_verified"
+    },
+    {
+      "type": "rollback_orphan_insert",
+      "photo_id": 49342,
+      "url": "/images/drive2/979232-blog-2.jpg",
+      "original": {
+        "car_id": "fab373d3-a41c-420b-8753-32babcdd672e",
+        "registry_no": "RE-1984-170",
+        "md5": "ee1040d8f9b5d5c9f9da8ed3e7eac1c6"
+      },
+      "target": null,
+      "result": "removed_verified"
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "checks": [
+      "all moved photos restored to original car and flags",
+      "all inserted rows removed",
+      "photo count equals pre-apply count",
+      "no duplicate car_id+url"
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "generatedAt": "2026-12-29T21:15:53.004167Z",
+  "stage": "high-risk-6",
+  "note": "Local image visual check only. Live source pages were not loaded (PlatesMania/Drive2 blocked or not fetched in this pass). Do not treat as live-source verification.",
+  "entries": [
+    {
+      "photo_id": 2832,
+      "current_car_id": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+      "current_car_key": "RE-1982-1217",
+      "source_image_url": "/images/platesmania/pm-2832.jpg",
+      "source_page_url": "https://platesmania.com/su/nomer6765814",
+      "source_vehicle_identifier": "K 28 25 XK (visible on local image)",
+      "source_gallery_identifier": "PlatesMania (pm-2832.jpg, local file)",
+      "identified_vehicle": "RE-1982-1217",
+      "recommended_car_id": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+      "evidence": "Local image shows rear plate \"K 28 25 XK\" on dark Opel Rekord. Matches current card plate К2825ХК and source URL nomer6765814.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-2832.jpg",
+        "https://platesmania.com/su/nomer6765814"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 3410,
+      "current_car_id": "ed405f92-fd7e-4abf-a431-2afe2113730c",
+      "current_car_key": "RE-1977-677",
+      "source_image_url": "/images/platesmania/pm-3410.jpg",
+      "source_page_url": "https://platesmania.com/su/nomer6825145",
+      "source_vehicle_identifier": "Б 5484 БШ (visible on local image)",
+      "source_gallery_identifier": "PlatesMania (pm-3410.jpg, local file)",
+      "identified_vehicle": "RE-1977-677",
+      "recommended_car_id": "ed405f92-fd7e-4abf-a431-2afe2113730c",
+      "evidence": "Local image shows front plate \"Б 5484 БШ\" on blue Opel sedan. Matches current card plate Б5484БШ. Prior audit noted same plate.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-3410.jpg",
+        "https://platesmania.com/su/nomer6825145"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 3481,
+      "current_car_id": "e812a9a4-6ddb-4330-887f-ce03e33ed35a",
+      "current_car_key": "RE-1977-610",
+      "source_image_url": "/images/platesmania/pm-3481.jpg",
+      "source_page_url": "https://platesmania.com/su/nomer9104137",
+      "source_vehicle_identifier": "В 4621 РМ (visual re-check: plate reads В4621РМ, not 84621PM)",
+      "source_gallery_identifier": "PlatesMania (pm-3481.jpg, local file)",
+      "identified_vehicle": "RE-1977-610",
+      "recommended_car_id": "e812a9a4-6ddb-4330-887f-ce03e33ed35a",
+      "evidence": "Local image shows Opel Rekord 2.0 with plate reading В 4621 РМ (not 84621PM as OCR reported). Matches current card RE-1977-610 (plate В4621РМ). The earlier OCR reading of 84621PM was erroneous. Photo is correctly assigned.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-3481.jpg",
+        "https://platesmania.com/su/nomer9104137"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 3851,
+      "current_car_id": "b85362fc-0fd2-4010-a61b-686418a5a87a",
+      "current_car_key": "RE-1980-082",
+      "source_image_url": "/images/platesmania/pm-3851.jpg",
+      "source_page_url": "https://platesmania.com/ru/nomer25813944",
+      "source_vehicle_identifier": "A 878 XO 77 (visible on local image)",
+      "source_gallery_identifier": "PlatesMania (pm-3851.jpg, local file)",
+      "identified_vehicle": "RE-1980-082",
+      "recommended_car_id": "b85362fc-0fd2-4010-a61b-686418a5a87a",
+      "evidence": "Local image shows rear plate \"A 878 XO 77 RUS\" on mint green Opel Rekord. Matches current card plate А 878 ХО 77.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-3851.jpg",
+        "https://platesmania.com/ru/nomer25813944"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 6926,
+      "current_car_id": "985efdbe-5906-4698-827f-048dd8c25e3e",
+      "current_car_key": "RE-1982-1342",
+      "source_image_url": "/images/platesmania/pm-6926.jpg",
+      "source_page_url": "https://www.drive2.ru/r/opel/rekord/696877067827940010/",
+      "source_vehicle_identifier": "X 212 BT 93 RUS (visible on local image)",
+      "source_gallery_identifier": "PlatesMania (pm-6926.jpg, local file; watermark PlatesMania.com)",
+      "identified_vehicle": null,
+      "recommended_car_id": null,
+      "evidence": "Local image shows rear plate \"X 212 BT 93 RUS\" on brown Opel Rekord. Current card plate is Х242ВТ93 (different). Card notes show merge/conflict history involving X212BT93 and X242BT93. No car with X212BT93 found in DB. Photo plate does not match current card plate.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-6926.jpg",
+        "https://www.drive2.ru/r/opel/rekord/696877067827940010/"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_wrong",
+      "review_reason": "Plate on photo (X212BT93) differs from current card (X242BT93). Target car by photo plate not found in DB. Card has merge conflict history; manual review needed.",
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    },
+    {
+      "photo_id": 32323,
+      "current_car_id": "90010448-e3c0-4e08-a707-6673afb81ba5",
+      "current_car_key": "RE-1977-703",
+      "source_image_url": "/images/drive2/526118513987813893-blog-3.jpg",
+      "source_page_url": "https://platesmania.com/su/nomer6742697",
+      "source_vehicle_identifier": "E799MA 797 (visible on local image; blue KIA, not Opel)",
+      "source_gallery_identifier": "Drive2 blog image (local file: /images/drive2/526118513987813893-blog-3.jpg)",
+      "identified_vehicle": null,
+      "recommended_car_id": null,
+      "evidence": "Local image shows three cars in snow: blue KIA (plate E799MA 797) in foreground, light beige sedan (possibly Opel Rekord) on right with partial plate \"Y 58...\", maroon station wagon on far left. The Rekord is present in the frame but its plate is not fully readable. Source URL matches RE-1977-703 (Е7997КР). The KIA plate (E799MA 797) is a different vehicle in the same frame, not the Rekord. Cannot confirm the Rekord is Е7997КР from image alone. Not confirmed_wrong.",
+      "evidence_urls": [
+        "local:/images/drive2/526118513987813893-blog-3.jpg",
+        "https://platesmania.com/su/nomer6742697"
+      ],
+      "confidence": "medium",
+      "decision": "unresolved",
+      "review_reason": "Rekord present in frame (beige sedan, right). Plate partially visible. Source matches RE-1977-703. Need live source or plate crop to confirm.",
+      "check_type": "local_image_visual",
+      "live_source_checked": false
+    }
+  ],
+  "summary": {
+    "total_verified": 6,
+    "decisions": {
+      "confirmed_correct": 4,
+      "confirmed_wrong": 1,
+      "unresolved": 1
+    },
+    "confirmed_correct": 4,
+    "confirmed_wrong": 1,
+    "unresolved": 1
+  }
+}

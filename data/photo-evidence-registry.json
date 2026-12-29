@@ -1,0 +1,426 @@
+{
+  "generatedAt": "2026-12-29",
+  "group": "RE-1984-143 / RE-1984-323 pair (PlatesMania + Nomerogram)",
+  "sourcesExamined": [
+    "PlatesMania: https://platesmania.com/ru/nomer4094504 (RE-1984-143)",
+    "PlatesMania: https://platesmania.com/ru/nomer10586412 (RE-1984-323)",
+    "Nomerogram: https://www.nomerogram.ru/n/a770mb32-11902db66/ (RE-1984-143)",
+    "Nomerogram: https://www.nomerogram.ru/n/b209te32-11226cea6/ (RE-1984-323)",
+    "Local image files in public/images/remote/ and public/images/platesmania/"
+  ],
+  "cars": {
+    "RE-1984-143": {
+      "id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "plate": "А 770 МВ 32",
+      "source": "platesmania",
+      "source_url": "https://platesmania.com/ru/nomer4094504",
+      "description": "Red Opel Rekord sedan, plate A 770 MB 32, region 32 (Bryansk)"
+    },
+    "RE-1984-323": {
+      "id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "plate": "В 209 ТЕ 32",
+      "source": "platesmania",
+      "source_url": "https://platesmania.com/ru/nomer10586412",
+      "description": "Silver Opel Rekord sedan, plate B 209 TE 32, region 32 (Bryansk)"
+    }
+  },
+  "entries": [
+    {
+      "photo_id": 40611,
+      "current_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "current_car_key": "RE-1984-143",
+      "source_image_url": "/images/remote/40611.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer4094504",
+      "source_vehicle_identifier": "A 770 MB 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-143",
+      "recommended_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "evidence": "Red sedan, front license plate clearly reads \"A 770 MB 32\" (region 32). Matches RE-1984-143 plate. Same pHash as 41526 (also red sedan A 770 MB 32).",
+      "evidence_urls": [
+        "local:/images/remote/40611.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "phash": "333213ebcb13131e",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 40612,
+      "current_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "current_car_key": "RE-1984-143",
+      "source_image_url": "/images/remote/40612.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer4094504",
+      "source_vehicle_identifier": "A 770 MB 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-143",
+      "recommended_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "evidence": "Red sedan, license plate \"A 770 MB 32\" visible. Matches RE-1984-143. Same pHash as 41527.",
+      "evidence_urls": [
+        "local:/images/remote/40612.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "phash": "f1190f46643e7a58",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 40618,
+      "current_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "current_car_key": "RE-1984-143",
+      "source_image_url": "/images/remote/40618.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer4094504",
+      "source_vehicle_identifier": null,
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-143",
+      "recommended_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "evidence": "Red sedan close-up (side/roof), no plate visible. Same pHash as 41529 (red sedan, plate A 770 MB 32). Color and body style match RE-1984-143. Part of same Nomerogram gallery set.",
+      "evidence_urls": [
+        "local:/images/remote/40618.webp"
+      ],
+      "confidence": "medium",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "phash": "450e92b676aba9c8",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 40653,
+      "current_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "current_car_key": "RE-1984-143",
+      "source_image_url": "/images/remote/40653.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer4094504",
+      "source_vehicle_identifier": "A 770 MB 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-143",
+      "recommended_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "evidence": "Red sedan with missing front wheel, plate \"A 770 MB 32\" visible. Matches RE-1984-143. From Nomerogram source.",
+      "evidence_urls": [
+        "local:/images/remote/40653.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "phash": "7a1b467334c2ad2c",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 3047,
+      "current_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "current_car_key": "RE-1984-323",
+      "source_image_url": "/images/platesmania/pm-3047.jpg",
+      "source_page_url": "https://platesmania.com/ru/nomer10586412",
+      "source_vehicle_identifier": "B 209 TE 32",
+      "source_gallery_identifier": "PlatesMania gallery",
+      "identified_vehicle": "RE-1984-323",
+      "recommended_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "evidence": "Silver sedan, rear plate \"B 209 TE 32\" visible. PlatesMania watermark. Matches RE-1984-323 plate.",
+      "evidence_urls": [
+        "local:/images/platesmania/pm-3047.jpg",
+        "https://platesmania.com/ru/nomer10586412"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "phash": "eda1d81f06777042",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 41522,
+      "current_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "current_car_key": "RE-1984-323",
+      "source_image_url": "/images/remote/41522.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer10586412",
+      "source_vehicle_identifier": "B 209 TE 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-323",
+      "recommended_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "evidence": "Silver sedan, front plate \"B 209 TE 32\" visible. Matches RE-1984-323.",
+      "evidence_urls": [
+        "local:/images/remote/41522.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "phash": "575f17d2f0c10d0c",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 41523,
+      "current_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "current_car_key": "RE-1984-323",
+      "source_image_url": "/images/remote/41523.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer10586412",
+      "source_vehicle_identifier": "B 209 TE 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-323",
+      "recommended_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "evidence": "Silver sedan, front plate \"B 209 TE 32\" visible. Matches RE-1984-323.",
+      "evidence_urls": [
+        "local:/images/remote/41523.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "phash": "252157defd898988",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 41524,
+      "current_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "current_car_key": "RE-1984-323",
+      "source_image_url": "/images/remote/41524.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer10586412",
+      "source_vehicle_identifier": "B 209 TE 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-323",
+      "recommended_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "evidence": "Silver sedan, front plate \"B 209 TE 32\" visible. Matches RE-1984-323.",
+      "evidence_urls": [
+        "local:/images/remote/41524.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "phash": "2ba3ebcc5c5494a4",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 41525,
+      "current_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "current_car_key": "RE-1984-323",
+      "source_image_url": "/images/remote/41525.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer10586412",
+      "source_vehicle_identifier": "B 209 TE 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-323",
+      "recommended_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "evidence": "Silver sedan, plate partially reads \"8209TE 32\" (B 209 TE 32). Matches RE-1984-323.",
+      "evidence_urls": [
+        "local:/images/remote/41525.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "phash": "2b6b4ace898acec2",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 41528,
+      "current_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "current_car_key": "RE-1984-323",
+      "source_image_url": "/images/remote/41528.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer10586412",
+      "source_vehicle_identifier": null,
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-323",
+      "recommended_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "evidence": "Silver sedan, plate unreadable. Same pHash as 40615 (silver sedan). Color and body style match RE-1984-323. Part of same Nomerogram gallery set.",
+      "evidence_urls": [
+        "local:/images/remote/41528.webp"
+      ],
+      "confidence": "medium",
+      "decision": "confirmed_correct",
+      "review_reason": null,
+      "phash": "a1a36a7cc181a5fc",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 40613,
+      "current_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "current_car_key": "RE-1984-143",
+      "source_image_url": "/images/remote/40613.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer4094504",
+      "source_vehicle_identifier": "B 209 TE 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-323",
+      "recommended_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "evidence": "Silver sedan, front plate \"B 209 TE 32\" visible. Does NOT match RE-1984-143 (red sedan, A 770 MB 32). Belongs to RE-1984-323. Same pHash as 41522 (B 209 TE 32).",
+      "evidence_urls": [
+        "local:/images/remote/40613.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_wrong",
+      "review_reason": null,
+      "phash": "575f17d2f0c10d0c",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 40614,
+      "current_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "current_car_key": "RE-1984-143",
+      "source_image_url": "/images/remote/40614.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer4094504",
+      "source_vehicle_identifier": "B 209 TE 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-323",
+      "recommended_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "evidence": "Silver sedan, front plate \"B 209 TE 32\" visible. Does NOT match RE-1984-143. Belongs to RE-1984-323. Same pHash as 41523.",
+      "evidence_urls": [
+        "local:/images/remote/40614.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_wrong",
+      "review_reason": null,
+      "phash": "252157defd898988",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 40615,
+      "current_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "current_car_key": "RE-1984-143",
+      "source_image_url": "/images/remote/40615.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer4094504",
+      "source_vehicle_identifier": null,
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-323",
+      "recommended_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "evidence": "Silver sedan, plate unreadable. Same pHash as 41528 (silver sedan, RE-1984-323). Does NOT match RE-1984-143 (red sedan). Belongs to RE-1984-323.",
+      "evidence_urls": [
+        "local:/images/remote/40615.webp"
+      ],
+      "confidence": "medium",
+      "decision": "confirmed_wrong",
+      "review_reason": null,
+      "phash": "a1a36a7cc181a5fc",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 40616,
+      "current_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "current_car_key": "RE-1984-143",
+      "source_image_url": "/images/remote/40616.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer4094504",
+      "source_vehicle_identifier": "B 209 TE 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-323",
+      "recommended_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "evidence": "Silver sedan, plate partially reads \"B109TE\" (B 209 TE 32). Does NOT match RE-1984-143. Belongs to RE-1984-323. Same pHash as 41525.",
+      "evidence_urls": [
+        "local:/images/remote/40616.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_wrong",
+      "review_reason": null,
+      "phash": "2b6b4ace898acec2",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 41526,
+      "current_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "current_car_key": "RE-1984-323",
+      "source_image_url": "/images/remote/41526.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer10586412",
+      "source_vehicle_identifier": "A 770 MB 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-143",
+      "recommended_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "evidence": "Red sedan, front plate \"A 770 MB 32\" visible. Does NOT match RE-1984-323 (silver sedan, B 209 TE 32). Belongs to RE-1984-143. Same pHash as 40611.",
+      "evidence_urls": [
+        "local:/images/remote/41526.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_wrong",
+      "review_reason": null,
+      "phash": "333213ebcb13131e",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 41527,
+      "current_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "current_car_key": "RE-1984-323",
+      "source_image_url": "/images/remote/41527.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer10586412",
+      "source_vehicle_identifier": "A 770 MB 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-143",
+      "recommended_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "evidence": "Red sedan, front plate \"A 770 MB 32\" visible. Does NOT match RE-1984-323. Belongs to RE-1984-143. Same pHash as 40612.",
+      "evidence_urls": [
+        "local:/images/remote/41527.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_wrong",
+      "review_reason": null,
+      "phash": "f1190f46643e7a58",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 41529,
+      "current_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "current_car_key": "RE-1984-323",
+      "source_image_url": "/images/remote/41529.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer10586412",
+      "source_vehicle_identifier": "A 770 MB 32",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": "RE-1984-143",
+      "recommended_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "evidence": "Red sedan, front plate \"A 770 MB 32\" visible. Does NOT match RE-1984-323. Belongs to RE-1984-143. Same pHash as 40618.",
+      "evidence_urls": [
+        "local:/images/remote/41529.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_wrong",
+      "review_reason": null,
+      "phash": "450e92b676aba9c8",
+      "hidden": 0,
+      "disputed": 0
+    },
+    {
+      "photo_id": 40617,
+      "current_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "current_car_key": "RE-1984-143",
+      "source_image_url": "/images/remote/40617.webp",
+      "source_page_url": "https://platesmania.com/ru/nomer4094504",
+      "source_vehicle_identifier": "P309TE 77",
+      "source_gallery_identifier": "Nomerogram.ru gallery",
+      "identified_vehicle": null,
+      "recommended_car_id": null,
+      "evidence": "Silver sedan, plate \"P309TE 77\" (region 77 = Moscow). Does NOT match RE-1984-143 or RE-1984-323. Belongs to an unknown car (not found in DB). Same pHash as 41524 but images are different (pHash collision / wrong phash).",
+      "evidence_urls": [
+        "local:/images/remote/40617.webp"
+      ],
+      "confidence": "high",
+      "decision": "confirmed_wrong",
+      "review_reason": "Plate P309TE77 (region 77, Moscow) does not match RE-1984-143 (A770MB32, Bryansk 32) or RE-1984-323 (B209TE32). Target car not found in registry by this plate. Same pHash as 41524 but different image content (pHash collision).",
+      "phash": "2ba3ebcc5c5494a4",
+      "hidden": 0,
+      "disputed": 0
+    }
+  ],
+  "summary": {
+    "total_verified": 18,
+    "decisions": {
+      "confirmed_correct": 10,
+      "confirmed_wrong": 8
+    },
+    "confirmed_correct": 10,
+    "confirmed_wrong": 8,
+    "orphan": 0,
+    "unresolved": 0,
+    "duplicate": 0
+  },
+  "notes": [
+    "PlatesMania pages are Cloudflare-protected in this environment (HTTP 403); source URLs recorded from DB. Local PlatesMania image (pm-3047.jpg) carries PlatesMania watermark and matches card plate.",
+    "Nomerogram pages are Cloudflare-protected in this environment (HTTP 403); source URLs recorded from car notes. Ownership established by visible plate numbers in local images.",
+    "pHash collision found: photo 40617 and 41524 share phash 2ba3ebcc5c5494a4 but are different images (different scenes, different plates). pHash must not be used as sole ownership proof.",
+    "Photo 40617 shows plate P309TE77 (region 77, Moscow). No matching car found in DB by this plate; marked confirmed_wrong for RE-1984-143 (do not auto-move)."
+  ]
+}

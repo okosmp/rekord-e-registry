@@ -1,0 +1,133 @@
+{
+  "generatedAt": "2026-12-29",
+  "group": "RE-1984-143 / RE-1984-323 pair",
+  "dryRunByDefault": true,
+  "requiresUserApproval": true,
+  "noProductionApply": true,
+  "moves": [
+    {
+      "photo_id": 40613,
+      "old_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "old_car_key": "RE-1984-143",
+      "new_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "new_car_key": "RE-1984-323",
+      "photo_url": "/images/remote/40613.webp",
+      "phash": "575f17d2f0c10d0c",
+      "evidence": "Silver sedan, plate B 209 TE 32 visible. Misassigned to red sedan RE-1984-143.",
+      "evidence_urls": [
+        "local:/images/remote/40613.webp"
+      ],
+      "confidence": "high",
+      "duplicate_in_target": false,
+      "current_hidden": false,
+      "current_disputed": false
+    },
+    {
+      "photo_id": 40614,
+      "old_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "old_car_key": "RE-1984-143",
+      "new_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "new_car_key": "RE-1984-323",
+      "photo_url": "/images/remote/40614.webp",
+      "phash": "252157defd898988",
+      "evidence": "Silver sedan, plate B 209 TE 32 visible. Misassigned to red sedan RE-1984-143.",
+      "evidence_urls": [
+        "local:/images/remote/40614.webp"
+      ],
+      "confidence": "high",
+      "duplicate_in_target": false,
+      "current_hidden": false,
+      "current_disputed": false
+    },
+    {
+      "photo_id": 40615,
+      "old_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "old_car_key": "RE-1984-143",
+      "new_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "new_car_key": "RE-1984-323",
+      "photo_url": "/images/remote/40615.webp",
+      "phash": "a1a36a7cc181a5fc",
+      "evidence": "Silver sedan, plate unreadable, pHash matches 41528 (RE-1984-323). Misassigned to red sedan RE-1984-143.",
+      "evidence_urls": [
+        "local:/images/remote/40615.webp"
+      ],
+      "confidence": "high",
+      "duplicate_in_target": false,
+      "current_hidden": false,
+      "current_disputed": false
+    },
+    {
+      "photo_id": 40616,
+      "old_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "old_car_key": "RE-1984-143",
+      "new_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "new_car_key": "RE-1984-323",
+      "photo_url": "/images/remote/40616.webp",
+      "phash": "2b6b4ace898acec2",
+      "evidence": "Silver sedan, plate B109TE (B 209 TE 32). Misassigned to red sedan RE-1984-143.",
+      "evidence_urls": [
+        "local:/images/remote/40616.webp"
+      ],
+      "confidence": "high",
+      "duplicate_in_target": false,
+      "current_hidden": false,
+      "current_disputed": false
+    },
+    {
+      "photo_id": 41526,
+      "old_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "old_car_key": "RE-1984-323",
+      "new_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "new_car_key": "RE-1984-143",
+      "photo_url": "/images/remote/41526.webp",
+      "phash": "333213ebcb13131e",
+      "evidence": "Red sedan, plate A 770 MB 32 visible. Misassigned to silver sedan RE-1984-323.",
+      "evidence_urls": [
+        "local:/images/remote/41526.webp"
+      ],
+      "confidence": "high",
+      "duplicate_in_target": false,
+      "current_hidden": false,
+      "current_disputed": false
+    },
+    {
+      "photo_id": 41527,
+      "old_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "old_car_key": "RE-1984-323",
+      "new_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "new_car_key": "RE-1984-143",
+      "photo_url": "/images/remote/41527.webp",
+      "phash": "f1190f46643e7a58",
+      "evidence": "Red sedan, plate A 770 MB 32 visible. Misassigned to silver sedan RE-1984-323.",
+      "evidence_urls": [
+        "local:/images/remote/41527.webp"
+      ],
+      "confidence": "high",
+      "duplicate_in_target": false,
+      "current_hidden": false,
+      "current_disputed": false
+    },
+    {
+      "photo_id": 41529,
+      "old_car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+      "old_car_key": "RE-1984-323",
+      "new_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+      "new_car_key": "RE-1984-143",
+      "photo_url": "/images/remote/41529.webp",
+      "phash": "450e92b676aba9c8",
+      "evidence": "Red sedan, plate A 770 MB 32 visible. Misassigned to silver sedan RE-1984-323.",
+      "evidence_urls": [
+        "local:/images/remote/41529.webp"
+      ],
+      "confidence": "high",
+      "duplicate_in_target": false,
+      "current_hidden": false,
+      "current_disputed": false
+    }
+  ],
+  "summary": {
+    "total_moves": 7,
+    "moves_with_duplicate_in_target": 0,
+    "moves_requiring_hidden_reset": 0
+  }
+}

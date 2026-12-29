@@ -135,18 +135,7 @@ function main() {
     for (const c of candMap.get(photoId) || []) add(c);
     return [...out];
   };
-  // Перенос после 24.12 остаётся, только если OCR ясно поддерживает новую карточку
-  const moveEvidence = (photoId, newPlate, oldPlate) => {
-    if (!isValidPlate(newPlate)) return false;
-    const primary = canonPlate(ocrMap[String(photoId)] || '');
-    const cands = candidatesOf(photoId);
-    const supports = (plate, usePrimaryNear) => {
-      if (!plate) return false;
-      if (cands.includes(plate)) return true;
-      return usePrimaryNear && primary.length >= 6 && lev(primary, plate) <= 1;
-    };
-    return supports(newPlate, true) && !supports(oldPlate, true);
-  };
+  // Все переносы после снимка 24.12 требуют отдельного ручного подтверждения.
   const log = (action, field, carId, reg, oldValue, newValue, note) => {
     if (DRY) return;
     db.prepare(`INSERT INTO changes (ts, car_id, registry_no, action, field, old_value, new_value, note, batch_id)
@@ -223,24 +212,10 @@ function main() {
         const curCar = cp.car_id;
         let finalCar = oldCar;
         if (curCar !== oldCar) {
-          const ocr = canonPlate(ocrMap[String(sp.id)] || '');
-          const pCur = canonPlate(curCars.get(curCar)?.plate);
-          const pOld = canonPlate(curCars.get(oldCar)?.plate);
-          const dCur = pCur ? lev(ocr, pCur) : 99;
-          const dOld = pOld ? lev(ocr, pOld) : 99;
-          // Перенос после 24.12 оставляем только при ясном OCR-совпадении с новой карточкой
-          const ocrNewPlate = canonPlate(curCars.get(curCar)?.plate);
-          const ocrOldPlate = canonPlate(curCars.get(oldCar)?.plate);
-          if (moveEvidence(sp.id, ocrNewPlate, ocrOldPlate) || (ocr.length >= 5 && dCur <= 1 && dCur < dOld && isValidPlate(ocrNewPlate))) {
-            finalCar = curCar;
-            report.keptVerifiedMove++;
-            jsonl({ action: 'keep_verified_move', photo_id: sp.id, from: oldCar, to: curCar, ocr, card_plate: curCars.get(curCar)?.plate });
-          } else {
-            report.revertedCarId++;
-            log('update', 'photo.car_id', oldCar, curCars.get(oldCar)?.registry_no, curCar, oldCar,
-              `реестр фото восстановлен на 24.12 (OCR «${ocr || '—'}» не подтверждает перенос)`);
-            jsonl({ action: 'revert_car_id', photo_id: sp.id, from: curCar, to: oldCar, ocr });
-          }
+          report.revertedCarId++;
+          log('update', 'photo.car_id', oldCar, curCars.get(oldCar)?.registry_no, curCar, oldCar,
+            'привязка восстановлена по снимку 24.12; автоматическое сохранение переноса отключено');
+          jsonl({ action: 'revert_car_id', photo_id: sp.id, from: curCar, to: oldCar, reason: 'manual confirmation required' });
         }
         const localUrl = cp.url || resolveLocalUrl(sp.id, sp.url, oldUrlToCurrent) || sp.url;
         if (!localUrl.startsWith('/images/') || !existsSync(join(ROOT, 'public', localUrl))) {

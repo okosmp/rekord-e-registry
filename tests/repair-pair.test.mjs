@@ -1,15 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, copyFileSync, readFileSync, existsSync } from 'node:fs';
+import { mkdtempSync, rmSync, copyFileSync, readFileSync, existsSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { DatabaseSync } from 'node:sqlite';
-import { readdirSync } from 'node:fs';
 
 const ROOT = process.cwd();
-function awaitImportFs() { return { writeFileSync: (p, d) => requireWrite(p, d) }; }
-import { writeFileSync as requireWrite } from 'node:fs';
 const SCRIPT = join(ROOT, 'scripts', 'repair-pair-143-323.mjs');
 
 const RED = 'c1ba98c4-1bf0-468b-8a32-93cee6da8cf2';
@@ -340,7 +337,6 @@ test('rollback refuses a manifest from another database path', () => {
     const manifestPath = join(backups, manifestFile);
     const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
     manifest.dbPath = dbPath + '.other';
-    const { writeFileSync } = awaitImportFs();
     writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
     const r2 = runScript(dbPath, '--rollback');
     assert.equal(r2.ok, false);

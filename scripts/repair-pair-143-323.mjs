@@ -65,7 +65,7 @@ db.exec('PRAGMA busy_timeout = 30000;');
 function fail(msg) { console.error('ERROR:', msg); process.exit(1); }
 
 // Проверки схемы
-for (const col of ['hidden', 'hidden_reason', 'disputed', 'disputed_reason', 'disputed_at', 'phash']) {
+for (const col of (ROLLBACK ? ['hidden', 'hidden_reason', 'disputed', 'disputed_reason', 'disputed_at'] : ['hidden', 'hidden_reason', 'disputed', 'disputed_reason', 'disputed_at', 'phash'])) {
   const cols = db.prepare('PRAGMA table_info(photos)').all().map(c => c.name);
   if (!cols.includes(col)) fail('missing column photos.' + col);
 }
@@ -177,7 +177,7 @@ if (ROLLBACK) {
       restored += res.changes;
     }
     if (restored !== expectedIds.length) throw new Error('rollback count mismatch');
-    db.prepare("UPDATE changes SET reverted = 1 WHERE batch_id = ?").run(BATCH);
+    try { db.prepare("UPDATE changes SET reverted = 1 WHERE batch_id = ?").run(BATCH); } catch { /* optional audit table */ }
     db.exec('COMMIT');
     console.log('rollback done. restored:', restored, 'rows.');
     console.log('restored from:', candidates[0].path);

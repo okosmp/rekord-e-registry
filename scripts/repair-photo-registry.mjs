@@ -9,12 +9,11 @@
 //     подтверждены точным OCR номера новой карточки.
 //  3. Удалённые (объединённые) карточки заменяет на карточку-получатель.
 //  4. Лишние фото, добавленные 27–28.12, скрывает (не удаляет).
-//  5. Точные OCR-несовпадения переносит в единственную подходящую карточку,
-//     близкие — помечает спорными и скрывает, если у карточки есть другие фото.
+//  5. OCR используется только для диагностики; автоматических переносов по OCR нет.
 //  6. Скрывает дубликаты внутри карточки (MD5 / pHash), не удаляя строки и
 //     не оставляя карточку без видимых фото. Межкарточные дубли — только спорные.
 //
-// Запуск: node scripts/repair-photo-registry.mjs [--dry-run]
+// Запуск: node scripts/repair-photo-registry.mjs (dry-run); изменения только с --apply
 import { DatabaseSync } from 'node:sqlite';
 import { existsSync, mkdirSync, readFileSync, writeFileSync, appendFileSync, statSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -26,7 +25,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DB_PATH = join(ROOT, 'data', 'rekord.db');
 const SNAP_DB = join(ROOT, 'tmp', 'zipdb', 'rekord.db');
 const ZIP_PATH = join(ROOT, 'rekord-current.zip');
-const DRY = process.argv.includes('--dry-run');
+const DRY = !process.argv.includes('--apply');
 const TS = new Date().toISOString();
 const BATCH = 'photo-registry-repair-' + TS.replace(/[-:.TZ]/g, '').slice(0, 14);
 
@@ -341,63 +340,8 @@ function main() {
       report.manualFixed = (report.manualFixed || 0) + 1;
     }
 
-    // --- 3. Сильная OCR-проверка: чужие номера на карточках ---
-    // Пластины всех текущих карточек (только правдоподобные форматы)
-    const byPlate = new Map(); // canon -> [carId]
-    for (const c of curCars.values()) {
-      const p = canonPlate(c.plate);
-      if (!isValidPlate(p)) continue;
-      if (!byPlate.has(p)) byPlate.set(p, []);
-      byPlate.get(p).push(c.id);
-    }
-    const allVisible = db.prepare('SELECT id, car_id, url, attr_source FROM photos WHERE COALESCE(hidden,0)=0').all();
-    for (const ph of allVisible) {
-      const car = curCars.get(ph.car_id);
-      if (!car) continue;
-      const own = canonPlate(car.plate);
-      if (!isValidPlate(own)) continue;
-      const cs = candidatesOf(ph.id);
-      if (!cs.length) continue;
-      // Если хотя бы один прочитанный номер близок к номеру карточки — фото не трогаем
-      if (cs.some(c => lev(c, own) <= 2)) continue;
-      const exactTargets = new Set();
-      const nearTargets = new Set();
-      for (const c of cs) {
-        const list = byPlate.get(c);
-        if (list) for (const id of list) if (id !== car.id) exactTargets.add(id);
-      }
-      const primary = canonPlate(ocrMap[String(ph.id)] || '');
-      if (isPlausibleOcr(primary)) {
-        const tryNear = (p2) => {
-          if (p2 === own) return;
-          const list = byPlate.get(p2);
-          if (list) for (const id of list) if (id !== car.id) nearTargets.add(id);
-        };
-        tryNear(primary);
-        for (const e of edits1(primary)) tryNear(e);
-      }
-      let targetId = null, exact = false;
-      if (exactTargets.size === 1) { targetId = [...exactTargets][0]; exact = true; }
-      else if (exactTargets.size === 0 && nearTargets.size === 1) { targetId = [...nearTargets][0]; exact = false; }
-      else if (exactTargets.size > 1 || nearTargets.size > 1) continue;
-      else continue;
-      const target = curCars.get(targetId);
-      if (!target) continue;
-      const targetPlate = canonPlate(target.plate);
-      const dupUrl = db.prepare('SELECT id FROM photos WHERE car_id=? AND url=?').get(targetId, ph.url);
-      const txt = ocrMap[String(ph.id)] || cs[0];
-      if (exact && !dupUrl && ph.attr_source !== 'human') {
-        movePhoto(ph.id, car.id, targetId,
-          `фото #${ph.id} перенесено в ${target.registry_no}: OCR «${txt}» точно совпал с номером карточки`);
-        report.exactOcrMoved++;
-        continue;
-      }
-      // иначе только помечаем спорным; скрываем, если у карточки есть другие видимые фото
-      const reason = `OCR номер «${txt}» не совпадает с номером карточки (${car.plate}); возможно, ${target.registry_no} (${target.plate})`;
-      if (hideIfPossible(ph.id, car.id, reason)) report.nearOcrDisputed++;
-      else report.nearOcrDisputedOnly = (report.nearOcrDisputedOnly || 0) + 1;
-      jsonl({ action: 'near_ocr_disputed', photo_id: ph.id, car: car.id, target: targetId, ocr: txt });
-    }
+    // OCR-кандидаты не изменяют привязки и видимость автоматически.
+    // Их следует разбирать отдельно; точный OCR сам по себе не доказывает принадлежность фото.
 
     // --- 4. Безопасная дедупликация внутри карточки ---
     const visibleRows = db.prepare('SELECT id, car_id, url, phash, position, attr_source, disputed FROM photos WHERE COALESCE(hidden,0)=0 ORDER BY car_id, position, id').all();
@@ -509,38 +453,8 @@ function main() {
       }
     }
 
-    // --- 5b. Карточки из снимка 24.12 без видимых фото после переносов ---
-    // Возвращаем одну из их исходных фотографий в карточку как спорную,
-    // чтобы карточка не осталась пустой. Ничего не удаляем.
-    const snapPhotoByCar = new Map();
-    for (const sp of snapPhotos) {
-      const oldMapped = mappedCarOfOldPhoto(sp);
-      if (!oldMapped) continue;
-      if (!snapPhotoByCar.has(oldMapped)) snapPhotoByCar.set(oldMapped, []);
-      snapPhotoByCar.get(oldMapped).push(sp.id);
-    }
-    report.emptyCardRestores = 0;
-    for (const [tgtCar, pids] of snapPhotoByCar) {
-      const visNow = db.prepare('SELECT COUNT(*) c FROM photos WHERE car_id=? AND COALESCE(hidden,0)=0').get(tgtCar).c;
-      if (visNow > 0) continue;
-      // исчезли ли фото из-за переносов?
-      for (const pid of pids) {
-        const ph = db.prepare('SELECT id, car_id, url, hidden FROM photos WHERE id=?').get(pid);
-        if (!ph || ph.car_id === tgtCar) continue;
-        const otherVis = db.prepare('SELECT COUNT(*) c FROM photos WHERE car_id=? AND COALESCE(hidden,0)=0').get(ph.car_id).c;
-        if (!ph.hidden && otherVis <= 1) continue;
-        const otherReg = curCars.get(ph.car_id)?.registry_no;
-        const reason = `фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к ${otherReg}`;
-        if (!DRY) {
-          db.prepare('UPDATE photos SET car_id=?, hidden=0, hidden_reason=NULL, disputed=1, disputed_reason=?, disputed_at=? WHERE id=?')
-            .run(tgtCar, reason, TS, pid);
-          log('update', 'photo.car_id', tgtCar, curCars.get(tgtCar)?.registry_no, ph.car_id, tgtCar, reason);
-        }
-        jsonl({ action: 'restore_to_avoid_empty_card', photo_id: pid, to: tgtCar, from: ph.car_id });
-        report.emptyCardRestores++;
-        break;
-      }
-    }
+    // Пустая карточка не является основанием возвращать ей чужую фотографию.
+    // Такие случаи остаются в отчёте для ручной проверки.
 
     // --- 6. Битые файлы: скрыть, если есть другое видимое фото ---
     const allVis = db.prepare('SELECT id, car_id, url FROM photos WHERE COALESCE(hidden,0)=0').all();

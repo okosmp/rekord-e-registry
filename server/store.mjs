@@ -310,8 +310,8 @@ export function applyRecord(rawRecord, opts = {}) {
     existing = rows.find((r) => variants.has(normalizeUrl(r.source_url))) || null;
   }
 
-  // Демо-записи не должны автоматически сливаться с реальными карточками.
-  // VIN-сопоставление уже выполнено выше с условием !record.demo.
+  // Слабые признаки не объединяют карточки автоматически.
+  // Совпадения остаются кандидатами для findDuplicatesForRecord().
 
   if (!existing) {
     if (dryRun) return { action: 'created', id: null, registryNo: '(dry-run)', changes: ['новая запись'] };

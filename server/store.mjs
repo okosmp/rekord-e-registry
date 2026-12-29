@@ -303,7 +303,7 @@ export function applyRecord(rawRecord, opts = {}) {
   // адреса или известного варианта Drive2. Не ищем URL как подстроку в notes:
   // это может случайно склеить разные объявления/автомобили.
   if (!existing && record.source_url) {
-    const normalizeUrl = (value) => String(value || '').trim().replace(/\\/+$/, '');
+    const normalizeUrl = (value) => String(value || '').trim().replace(/\/+$/, '');
     const variants = new Set(drive2UrlVariants(record.source_url).map(normalizeUrl));
     const rows = all("SELECT * FROM cars WHERE source_url IS NOT NULL AND source_url <> ''");
     existing = rows.find((r) => variants.has(normalizeUrl(r.source_url))) || null;

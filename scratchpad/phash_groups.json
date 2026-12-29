@@ -1,0 +1,1082 @@
+[
+ {
+  "phash": "e031b6b34a4e8d3c",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 1,
+  "distinct_urls": 2,
+  "all_same_md5": true,
+  "photos": [
+   {
+    "photo_id": 532,
+    "car_id": "3516cab1-4503-4905-8a15-58faee7c9811",
+    "registry": "RE-1985-124",
+    "plate": "К 734 ММ 05",
+    "url": "/images/forum/8001-3.png",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "0f693c08153989b678dc14ba546ed2c7"
+   },
+   {
+    "photo_id": 7919,
+    "car_id": "ef2260fe-a5ab-4eb3-abab-1e76d67cfd86",
+    "registry": "RE-1985-134",
+    "plate": null,
+    "url": "/images/forum/f-ef2260fe-0.png",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "0f693c08153989b678dc14ba546ed2c7"
+   }
+  ]
+ },
+ {
+  "phash": "f5874a7785c9c068",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 3350,
+    "car_id": "d8dd11db-eccd-428a-ab70-e94013616efa",
+    "registry": "RE-1984-340",
+    "plate": "О 843 СВ 76",
+    "url": "/images/platesmania/pm-3350.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "d6e4a46ccf32436937455de71be9f401"
+   },
+   {
+    "photo_id": 49137,
+    "car_id": "d52ffd06-ec01-4ad4-a983-8514998dfb67",
+    "registry": "RE-1978-164",
+    "plate": "А 151 УВ 32",
+    "url": "/images/platesmania/pm-49137.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "b4c3885407a1df279ab032c9405b437b"
+   }
+  ]
+ },
+ {
+  "phash": "fb8342590ae1d6ac",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 3611,
+    "car_id": "852e2879-5dd6-413e-a33e-819e84f46d6c",
+    "registry": "RE-1980-155",
+    "plate": "А 638 ТА 64",
+    "url": "/images/platesmania/pm-3611.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "7b3d3f2e31e1308d7348d555241c503e"
+   },
+   {
+    "photo_id": 49138,
+    "car_id": "94d03d64-7387-4205-96c0-17499d570ef6",
+    "registry": "RE-1982-1282",
+    "plate": "В 203 АА 39",
+    "url": "/images/platesmania/pm-49138.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "b91c0aeeb1c5874b2089f2269a40bc65"
+   }
+  ]
+ },
+ {
+  "phash": "dda162c78c395f04",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 4055,
+    "car_id": "e07d8b97-9814-4ef0-be3f-0c00ddcc4117",
+    "registry": "RE-1986-407",
+    "plate": "СЕ 8464 ВІ",
+    "url": "/images/platesmania/pm-4055.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "0eef993216774c04e2a9872221bb4b10"
+   },
+   {
+    "photo_id": 49148,
+    "car_id": "15850e42-c637-4e80-86dd-7f309923537f",
+    "registry": "RE-1982-1253",
+    "plate": "К 279 НЕ 61",
+    "url": "/images/platesmania/pm-49148.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "3bf57a812953f2a935c6fd72a19e3f17"
+   }
+  ]
+ },
+ {
+  "phash": "71a186452fb73a98",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 5069,
+    "car_id": "ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc",
+    "registry": "RE-1981-067",
+    "plate": "Е 716 КА 60",
+    "url": "/images/drive2/288230376151835934-1.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "999a334e89d53b8a78063b650b9e2226"
+   },
+   {
+    "photo_id": 42216,
+    "car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "registry": "RE-1985-376",
+    "plate": "А 789 РТ 31",
+    "url": "/images/remote/42216.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "b9dee5d4fd695db0a823efdce8493c94"
+   }
+  ]
+ },
+ {
+  "phash": "7f0ad06d2985e1b8",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 1,
+  "distinct_urls": 2,
+  "all_same_md5": true,
+  "photos": [
+   {
+    "photo_id": 5171,
+    "car_id": "bd673f21-b0f6-4481-8e5b-66b05db8228b",
+    "registry": "RE-1982-1065",
+    "plate": "12 089 КВ",
+    "url": "/images/autoria/40081775-5.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "aa6c4c1b24d5a0336a01f34b5b2197ba"
+   },
+   {
+    "photo_id": 5299,
+    "car_id": "6a9dccc6-d18b-4224-bbb2-7339494b11bb",
+    "registry": "RE-1982-1066",
+    "plate": "К6872ХТ",
+    "url": "/images/autoria/39200652-1.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "aa6c4c1b24d5a0336a01f34b5b2197ba"
+   }
+  ]
+ },
+ {
+  "phash": "5b2380ec2ee3387a",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 1,
+  "distinct_urls": 2,
+  "all_same_md5": true,
+  "photos": [
+   {
+    "photo_id": 5172,
+    "car_id": "bbec624d-6c30-43f0-b247-0742f7d58ec6",
+    "registry": "RE-1979-121",
+    "plate": "ВН 3445 ІК",
+    "url": "/images/autoria/40077709-0.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "5e39ec511ae03de80b9011878697973e"
+   },
+   {
+    "photo_id": 5248,
+    "car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+    "registry": "RE-1978-109",
+    "plate": "Е6906ХК",
+    "url": "/images/autoria/35256952-4.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "5e39ec511ae03de80b9011878697973e"
+   }
+  ]
+ },
+ {
+  "phash": "fb3980c16dc4749a",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 1,
+  "distinct_urls": 2,
+  "all_same_md5": true,
+  "photos": [
+   {
+    "photo_id": 5184,
+    "car_id": "001be269-3904-49f5-9e7a-e78d05510b6a",
+    "registry": "RE-1986-194",
+    "plate": "ВА 5714 СА",
+    "url": "/images/autoria/39218941-0.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "1dc7a40055251cabd4ef8202164909aa"
+   },
+   {
+    "photo_id": 5276,
+    "car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+    "registry": "RE-1985-177",
+    "plate": "89 345 КВ",
+    "url": "/images/autoria/36373783-2.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "1dc7a40055251cabd4ef8202164909aa"
+   }
+  ]
+ },
+ {
+  "phash": "3bbfa197845a21e0",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 1,
+  "distinct_urls": 2,
+  "all_same_md5": true,
+  "photos": [
+   {
+    "photo_id": 5247,
+    "car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+    "registry": "RE-1978-109",
+    "plate": "Е6906ХК",
+    "url": "/images/autoria/35256952-3.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "143da788c33a15cfff29f382f58f1d14"
+   },
+   {
+    "photo_id": 5256,
+    "car_id": "4a17f551-3f72-4eae-9e36-9aaaa0e26f59",
+    "registry": "RE-1978-110",
+    "plate": "16 351 41ОК",
+    "url": "/images/autoria/37930160-0.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "143da788c33a15cfff29f382f58f1d14"
+   }
+  ]
+ },
+ {
+  "phash": "0706a6ae7c3c2cec",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 5249,
+    "car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+    "registry": "RE-1978-109",
+    "plate": "Е6906ХК",
+    "url": "/images/autoria/35256952-5.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "e007d84cbbcdb293fbf1cd066807cfba"
+   },
+   {
+    "photo_id": 7847,
+    "car_id": "1e913139-9ff8-4467-9d80-52e3c8dfd480",
+    "registry": "RE-1982-1088",
+    "plate": null,
+    "url": "/images/autoria/x-1e913139-0.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "c0be93246bbf7e1c02fc9a6bba0bcc07"
+   }
+  ]
+ },
+ {
+  "phash": "ab280c3d75755b82",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 1,
+  "distinct_urls": 2,
+  "all_same_md5": true,
+  "photos": [
+   {
+    "photo_id": 5278,
+    "car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+    "registry": "RE-1985-177",
+    "plate": "89 345 КВ",
+    "url": "/images/autoria/36373783-4.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "a1f258d9c45fedd4d0e255ab8be0086f"
+   },
+   {
+    "photo_id": 5329,
+    "car_id": "3e8604e2-6e14-4e05-b080-b5d1943408d7",
+    "registry": "RE-1984-162",
+    "plate": "35 971 ТІ",
+    "url": "/images/autoria/39000884-1.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "a1f258d9c45fedd4d0e255ab8be0086f"
+   }
+  ]
+ },
+ {
+  "phash": "bb3390d5790b4392",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 1,
+  "distinct_urls": 2,
+  "all_same_md5": true,
+  "photos": [
+   {
+    "photo_id": 5279,
+    "car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+    "registry": "RE-1985-177",
+    "plate": "89 345 КВ",
+    "url": "/images/autoria/36373783-5.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "31bf1c460f3da65f7a313604db0b728c"
+   },
+   {
+    "photo_id": 5310,
+    "car_id": "bd8d23be-0ba2-43bc-b08d-4e7d246a3e09",
+    "registry": "RE-1985-171",
+    "plate": "НА 6024 СТ",
+    "url": "/images/autoria/37079059-0.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "31bf1c460f3da65f7a313604db0b728c"
+   }
+  ]
+ },
+ {
+  "phash": "815cdd899b620ee6",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 1,
+  "distinct_urls": 2,
+  "all_same_md5": true,
+  "photos": [
+   {
+    "photo_id": 5305,
+    "car_id": "e704ea90-6488-4362-a59e-6a3a38f1cf1d",
+    "registry": "RE-1982-1067",
+    "plate": "ВА 6827 ВН",
+    "url": "/images/autoria/39910748-1.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "43b372b266a76fc095e814c92cd66a4b"
+   },
+   {
+    "photo_id": 5393,
+    "car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+    "registry": "RE-1978-109",
+    "plate": "Е6906ХК",
+    "url": "/images/autoria/34634469-5.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "43b372b266a76fc095e814c92cd66a4b"
+   }
+  ]
+ },
+ {
+  "phash": "bf2dc0432981b9bc",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 5389,
+    "car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+    "registry": "RE-1978-109",
+    "plate": "Е6906ХК",
+    "url": "/images/autoria/34634469-1.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "3cbbcf3e304c122b9dddb20f661fdd62"
+   },
+   {
+    "photo_id": 7851,
+    "car_id": "da7a6446-434b-496c-bd84-dc1c98e1bc9a",
+    "registry": "RE-1983-190",
+    "plate": null,
+    "url": "/images/autoria/x-da7a6446-0.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "b50a875c8d717134bdfeacd0a100e8a9"
+   }
+  ]
+ },
+ {
+  "phash": "fe8c0861a5175f1a",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 6841,
+    "car_id": "2e1a2dda-b86e-4061-92fe-e3aebc780074",
+    "registry": "RE-1982-421",
+    "plate": "Р 110 АВ 98",
+    "url": "/images/forum/9444-3.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "9e45f63996003dfb79f15431ba165201"
+   },
+   {
+    "photo_id": 31255,
+    "car_id": "de82ec03-eed8-4ed6-9995-a3785239a482",
+    "registry": "RE-1986-493",
+    "plate": "7040 ЕР-",
+    "url": "/images/drive2/1006715-blog-2.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "e9d51b1be0d75e6dd9eba1bff79823d9"
+   }
+  ]
+ },
+ {
+  "phash": "842f7ad58a5bd520",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 6939,
+    "car_id": "7be01026-7970-4f79-b847-de78d044b1ec",
+    "registry": "RE-1982-1158",
+    "plate": "В2718ТЕ",
+    "url": "/images/platesmania/pm-6939.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "96bbfdca9f3242d75081cde38f95fa66"
+   },
+   {
+    "photo_id": 49170,
+    "car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+    "registry": "RE-1985-324",
+    "plate": "А 481 СМ 35",
+    "url": "/images/platesmania/pm-49170.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "d766614aa9934bb13892f366d71ab125"
+   }
+  ]
+ },
+ {
+  "phash": "bd0dc2f13403197e",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 7754,
+    "car_id": "e5e070af-29ae-4b18-bad3-c0b59dde61a9",
+    "registry": "RE-1982-937",
+    "plate": "21 765 42ХК",
+    "url": "/images/platesmania/pm-e5e070af.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "0447a03fcef8507d22471ae6438b8fc0"
+   },
+   {
+    "photo_id": 49152,
+    "car_id": "e3a3d7dd-00af-4c0c-9cdf-5d540cf19d21",
+    "registry": "RE-1977-469",
+    "plate": "Т 338 СН 35",
+    "url": "/images/platesmania/pm-49152.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "c805c49aa31f636f35d357dd78e77cca"
+   }
+  ]
+ },
+ {
+  "phash": "953576c38a39638a",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 7766,
+    "car_id": "c0791897-2c20-451a-b470-ee7ebb19c78a",
+    "registry": "RE-1982-949",
+    "plate": "АХ 2938 ВВ",
+    "url": "/images/platesmania/pm-c0791897.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "96bbfdca9f3242d75081cde38f95fa66"
+   },
+   {
+    "photo_id": 49154,
+    "car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+    "registry": "RE-1985-324",
+    "plate": "А 481 СМ 35",
+    "url": "/images/platesmania/pm-49154.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "72d8f2622644bd390726a320bb743748"
+   }
+  ]
+ },
+ {
+  "phash": "7b7f384d8980c598",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 7831,
+    "car_id": "6617a3a8-3651-4f73-b482-06a860e37d62",
+    "registry": "RE-1984-200",
+    "plate": null,
+    "url": "/images/drom/drom-6617a3a8-0.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "9c0f1e9c31803268e3743168c0407c41"
+   },
+   {
+    "photo_id": 7915,
+    "car_id": "7e1dac86-a53a-403b-a342-017abc587df5",
+    "registry": "RE-1986-257",
+    "plate": "А 001 00 54",
+    "url": "/images/drom/drom-7e1dac86-2.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "da414a400f88de06719f7eb5e57bae52"
+   }
+  ]
+ },
+ {
+  "phash": "64227ec3185de25e",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 1,
+  "distinct_urls": 2,
+  "all_same_md5": true,
+  "photos": [
+   {
+    "photo_id": 7845,
+    "car_id": "4074bc28-c7b1-497c-a499-443ea55f0426",
+    "registry": "RE-1981-070",
+    "plate": "66ЦХ799",
+    "url": "/images/drive2/x-4074bc28-0.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "8d06f706c73f403056cdf8858b5d7ac6"
+   },
+   {
+    "photo_id": 7854,
+    "car_id": "d6c81b8f-e198-41ae-b065-438169236d59",
+    "registry": "RE-1985-181",
+    "plate": null,
+    "url": "/images/drive2/x-d6c81b8f-0.jpg",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "8d06f706c73f403056cdf8858b5d7ac6"
+   }
+  ]
+ },
+ {
+  "phash": "f5016a058baf0ef8",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 7893,
+    "car_id": "aec1a688-7fc3-4047-b8a6-e29564bfac28",
+    "registry": "RE-1986-248",
+    "plate": null,
+    "url": "/images/drom/drom-aec1a688-0.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "ce5a81b730f2ca52718382bb235029a0"
+   },
+   {
+    "photo_id": 42633,
+    "car_id": "f8711d7f-52b1-421d-8081-300b101154d4",
+    "registry": "RE-1985-322",
+    "plate": "А 557 РО 70",
+    "url": "/images/remote/42633.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "26b90fbf48661f32d7e231ba5de7d440"
+   }
+  ]
+ },
+ {
+  "phash": "6187265d13cdf930",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 30976,
+    "car_id": "57d351f8-1d7e-4d88-93cc-5a27b059d2c4",
+    "registry": "RE-1977-372",
+    "plate": "Р 358 АА 51",
+    "url": "/images/drive2/586113-blog-4.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "52661cab48bcd8b31aefe0e4a541a21d"
+   },
+   {
+    "photo_id": 36420,
+    "car_id": "7b05b221-af16-422d-82d7-342f9a7946a5",
+    "registry": "RE-1980-152",
+    "plate": "М 967 МТ 51",
+    "url": "/images/remote/36420.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "dcaf215194fc8983b14976708c0fa605"
+   }
+  ]
+ },
+ {
+  "phash": "bb72acdc113630cc",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 30978,
+    "car_id": "57d351f8-1d7e-4d88-93cc-5a27b059d2c4",
+    "registry": "RE-1977-372",
+    "plate": "Р 358 АА 51",
+    "url": "/images/drive2/586113-blog-6.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "4d4b91ef3a44219736d17cb3f0085261"
+   },
+   {
+    "photo_id": 36423,
+    "car_id": "7b05b221-af16-422d-82d7-342f9a7946a5",
+    "registry": "RE-1980-152",
+    "plate": "М 967 МТ 51",
+    "url": "/images/remote/36423.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "76c168c188d7e75c0c96c1e244ce8723"
+   }
+  ]
+ },
+ {
+  "phash": "12425ba4f59c679a",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 31247,
+    "car_id": "469bc452-3a5c-424d-9f19-c3a7ef131882",
+    "registry": "RE-1983-348",
+    "plate": "Н 438 УХ 98",
+    "url": "/images/drive2/1001887-blog-2.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "7c77b55ed4aaeda01d1deb100823885c"
+   },
+   {
+    "photo_id": 48915,
+    "car_id": "fb74149b-62ac-45d6-ae4b-b93ca8ae9a89",
+    "registry": "RE-1986-464",
+    "plate": "У 484 КТ 178",
+    "url": "/images/remote/48915.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "224a575e81e3eb7a781b2d1424d84c90"
+   }
+  ]
+ },
+ {
+  "phash": "cdcc9c99b9314256",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 31290,
+    "car_id": "73ffc4f9-8cc7-41b3-923b-8bde71775856",
+    "registry": "RE-1982-1078",
+    "plate": "33 711 РО",
+    "url": "/images/drive2/1043747-blog-4.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "53c7aa9bd73349305883fd33facfca03"
+   },
+   {
+    "photo_id": 49076,
+    "car_id": "0ec27f37-a3ed-4e06-b380-10a8576cdd45",
+    "registry": "RE-1982-1329",
+    "plate": "А 206 НО 47",
+    "url": "/images/remote/49076.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "e0b5c17ae6cff0ccfc1b71df8d0f1f4f"
+   }
+  ]
+ },
+ {
+  "phash": "011d1f0fc7b1b2c6",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 31293,
+    "car_id": "73ffc4f9-8cc7-41b3-923b-8bde71775856",
+    "registry": "RE-1982-1078",
+    "plate": "33 711 РО",
+    "url": "/images/drive2/1043747-blog-7.jpg",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "1eb1ed4ebc0605fc4e80e66df3f7c5a6"
+   },
+   {
+    "photo_id": 49079,
+    "car_id": "0ec27f37-a3ed-4e06-b380-10a8576cdd45",
+    "registry": "RE-1982-1329",
+    "plate": "А 206 НО 47",
+    "url": "/images/remote/49079.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "71ab5e6e52f3d1972f93db74cc1f2996"
+   }
+  ]
+ },
+ {
+  "phash": "2be95454f0667ce0",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 1,
+  "distinct_urls": 2,
+  "all_same_md5": true,
+  "photos": [
+   {
+    "photo_id": 35256,
+    "car_id": "f61654ef-5973-4fcd-85a5-a9e31451110b",
+    "registry": "RE-1979-233",
+    "plate": "О 489 ВН 790",
+    "url": "/images/remote/35256.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "1b5739cb2dc6ea9604aed32914a2a4b7"
+   },
+   {
+    "photo_id": 41878,
+    "car_id": "69456b03-1e4e-4b0d-92ce-b25275d1dfa9",
+    "registry": "RE-1985-393",
+    "plate": "В 161 НХ 790",
+    "url": "/images/remote/41878.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "1b5739cb2dc6ea9604aed32914a2a4b7"
+   }
+  ]
+ },
+ {
+  "phash": "3ca7ae9b21a45866",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 1,
+  "distinct_urls": 2,
+  "all_same_md5": true,
+  "photos": [
+   {
+    "photo_id": 39276,
+    "car_id": "469bc452-3a5c-424d-9f19-c3a7ef131882",
+    "registry": "RE-1983-348",
+    "plate": "Н 438 УХ 98",
+    "url": "/images/remote/39276.webp",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "5432de1d69ec8ff03e3317b5cee96ae9"
+   },
+   {
+    "photo_id": 48917,
+    "car_id": "fb74149b-62ac-45d6-ae4b-b93ca8ae9a89",
+    "registry": "RE-1986-464",
+    "plate": "У 484 КТ 178",
+    "url": "/images/remote/48917.webp",
+    "hidden": 0,
+    "disputed": 1,
+    "md5": "5432de1d69ec8ff03e3317b5cee96ae9"
+   }
+  ]
+ },
+ {
+  "phash": "333213ebcb13131e",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 40611,
+    "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+    "registry": "RE-1984-143",
+    "plate": "А 770 МВ 32",
+    "url": "/images/remote/40611.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "f561574b0df5f46936af46144a7bb83d"
+   },
+   {
+    "photo_id": 41526,
+    "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+    "registry": "RE-1984-323",
+    "plate": "В 209 ТЕ 32",
+    "url": "/images/remote/41526.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "77ec360993c9c0af650162eb85e54182"
+   }
+  ]
+ },
+ {
+  "phash": "f1190f46643e7a58",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 40612,
+    "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+    "registry": "RE-1984-143",
+    "plate": "А 770 МВ 32",
+    "url": "/images/remote/40612.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "b327956451a372c03f0ba8be86102731"
+   },
+   {
+    "photo_id": 41527,
+    "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+    "registry": "RE-1984-323",
+    "plate": "В 209 ТЕ 32",
+    "url": "/images/remote/41527.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "fa1442341fa5d1744fad125ae9c94a4c"
+   }
+  ]
+ },
+ {
+  "phash": "575f17d2f0c10d0c",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 40613,
+    "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+    "registry": "RE-1984-143",
+    "plate": "А 770 МВ 32",
+    "url": "/images/remote/40613.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "b680682925162b01222c1aa0cef5b3fc"
+   },
+   {
+    "photo_id": 41522,
+    "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+    "registry": "RE-1984-323",
+    "plate": "В 209 ТЕ 32",
+    "url": "/images/remote/41522.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "f000fe14af97ce0b1af099cb2f6daf6a"
+   }
+  ]
+ },
+ {
+  "phash": "252157defd898988",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 40614,
+    "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+    "registry": "RE-1984-143",
+    "plate": "А 770 МВ 32",
+    "url": "/images/remote/40614.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "8d4796ef0310989582dc03e496977219"
+   },
+   {
+    "photo_id": 41523,
+    "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+    "registry": "RE-1984-323",
+    "plate": "В 209 ТЕ 32",
+    "url": "/images/remote/41523.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "c3381bb287cb15b00c40fac0ffac4fbf"
+   }
+  ]
+ },
+ {
+  "phash": "a1a36a7cc181a5fc",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 40615,
+    "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+    "registry": "RE-1984-143",
+    "plate": "А 770 МВ 32",
+    "url": "/images/remote/40615.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "2b462b370ae627dda3d8ef1da2482b83"
+   },
+   {
+    "photo_id": 41528,
+    "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+    "registry": "RE-1984-323",
+    "plate": "В 209 ТЕ 32",
+    "url": "/images/remote/41528.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "784c193033a4f4650a200eb12894acb8"
+   }
+  ]
+ },
+ {
+  "phash": "2b6b4ace898acec2",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 40616,
+    "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+    "registry": "RE-1984-143",
+    "plate": "А 770 МВ 32",
+    "url": "/images/remote/40616.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "9e1dbce77307a64f972009b7879b77ff"
+   },
+   {
+    "photo_id": 41525,
+    "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+    "registry": "RE-1984-323",
+    "plate": "В 209 ТЕ 32",
+    "url": "/images/remote/41525.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "79c29d907ef7244ea6a9ab9a38031ca6"
+   }
+  ]
+ },
+ {
+  "phash": "2ba3ebcc5c5494a4",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 40617,
+    "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+    "registry": "RE-1984-143",
+    "plate": "А 770 МВ 32",
+    "url": "/images/remote/40617.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "f004f514046230f691326fab7ecf2830"
+   },
+   {
+    "photo_id": 41524,
+    "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+    "registry": "RE-1984-323",
+    "plate": "В 209 ТЕ 32",
+    "url": "/images/remote/41524.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "68041dccbdffa303ccae126dbec2c91a"
+   }
+  ]
+ },
+ {
+  "phash": "450e92b676aba9c8",
+  "n_photos": 2,
+  "n_cars": 2,
+  "distinct_md5": 2,
+  "distinct_urls": 2,
+  "all_same_md5": false,
+  "photos": [
+   {
+    "photo_id": 40618,
+    "car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+    "registry": "RE-1984-143",
+    "plate": "А 770 МВ 32",
+    "url": "/images/remote/40618.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "c5d3d06adab30829e6edede8057d263d"
+   },
+   {
+    "photo_id": 41529,
+    "car_id": "ad38b3aa-5b01-4952-8d7c-b93431a00626",
+    "registry": "RE-1984-323",
+    "plate": "В 209 ТЕ 32",
+    "url": "/images/remote/41529.webp",
+    "hidden": 0,
+    "disputed": 0,
+    "md5": "78731a0ab70d3aaf36b1122f451f3fcb"
+   }
+  ]
+ }
+]

@@ -1,0 +1,4783 @@
+[
+ {
+  "photo_id": 2745,
+  "url": "/images/platesmania/pm-2745.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f143edd9-1fc0-4c84-b96a-8ddea4a6f336",
+  "old_registry": "RE-1986-246",
+  "old_plate": "Н 528 НМ 46",
+  "old_car_exists_current": true,
+  "new_car_id": "01e9ac42-0f82-4210-ba85-d10e97cc77e2",
+  "new_registry": "RE-1977-392",
+  "new_plate": "М 045 ТВ 47",
+  "ocr": "М045ТВ47",
+  "reassign_entries": [
+   {
+    "photo_id": 2745,
+    "from_car": "f143edd9-1fc0-4c84-b96a-8ddea4a6f336",
+    "to_car": "01e9ac42-0f82-4210-ba85-d10e97cc77e2",
+    "ocr_plate": "М045ТВ47",
+    "ts": "2026-12-27T14:43:48.752Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.615Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 2745,
+    "from_car": "f143edd9-1fc0-4c84-b96a-8ddea4a6f336",
+    "from_registry": "RE-1986-246",
+    "to_car": "01e9ac42-0f82-4210-ba85-d10e97cc77e2",
+    "to_registry": "RE-1977-392",
+    "ocr_plate": "М045ТВ47",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 2745,
+    "from": "f143edd9-1fc0-4c84-b96a-8ddea4a6f336",
+    "to": "01e9ac42-0f82-4210-ba85-d10e97cc77e2",
+    "ocr": "М045ТВ47",
+    "card_plate": "М 045 ТВ 47"
+   }
+  ]
+ },
+ {
+  "photo_id": 2775,
+  "url": "/images/platesmania/pm-2775.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "0171a811-1101-45a4-b988-02bc9d5695a5",
+  "old_registry": "RE-1986-286",
+  "old_plate": "Р 840 СН 64",
+  "old_car_exists_current": false,
+  "new_car_id": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+  "new_registry": "RE-1986-462",
+  "new_plate": "Р 840 СН 64",
+  "ocr": "Р840СН64",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T19:12:06.433Z",
+    "action": "reassign_candidate_exact",
+    "photo_id": 2775,
+    "from_car": "0171a811-1101-45a4-b988-02bc9d5695a5",
+    "to_car": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+    "to_registry": "RE-1986-462",
+    "method": "ocr-candidate-exact",
+    "reason": "an OCR candidate equals this card plate"
+   }
+  ],
+  "repair_entries": []
+ },
+ {
+  "photo_id": 2781,
+  "url": "/images/platesmania/pm-2781.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f5edeb7c-3695-49b5-ab26-a858a12868fb",
+  "old_registry": "RE-1983-115",
+  "old_plate": "М 480 РТ 61",
+  "old_car_exists_current": true,
+  "new_car_id": "967527f2-8661-4dd9-ac53-3568c4857c52",
+  "new_registry": "RE-1981-124",
+  "new_plate": "А 257 УК 76",
+  "ocr": "А257УК76",
+  "reassign_entries": [
+   {
+    "photo_id": 2781,
+    "from_car": "f5edeb7c-3695-49b5-ab26-a858a12868fb",
+    "to_car": "967527f2-8661-4dd9-ac53-3568c4857c52",
+    "ocr_plate": "А257УК76",
+    "ts": "2026-12-27T14:43:48.755Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.617Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 2781,
+    "from_car": "f5edeb7c-3695-49b5-ab26-a858a12868fb",
+    "from_registry": "RE-1983-115",
+    "to_car": "967527f2-8661-4dd9-ac53-3568c4857c52",
+    "to_registry": "RE-1981-124",
+    "ocr_plate": "А257УК76",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   },
+   {
+    "ts": "2026-12-28T13:18:07.134Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 2781,
+    "from_car": "f5edeb7c-3695-49b5-ab26-a858a12868fb",
+    "from_registry": "RE-1983-115",
+    "to_car": "967527f2-8661-4dd9-ac53-3568c4857c52",
+    "to_registry": "RE-1981-124",
+    "ocr_plate": "А257УК76",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 2781,
+    "from": "f5edeb7c-3695-49b5-ab26-a858a12868fb",
+    "to": "967527f2-8661-4dd9-ac53-3568c4857c52",
+    "ocr": "А257УК76",
+    "card_plate": "А 257 УК 76"
+   }
+  ]
+ },
+ {
+  "photo_id": 2832,
+  "url": "/images/platesmania/pm-2832.jpg",
+  "hidden": 0,
+  "disputed": 1,
+  "disputed_reason": "одинаковое фото есть в другой карточке (MD5 a88f9463a2)",
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+  "new_registry": "RE-1982-1217",
+  "new_plate": "К2825ХК",
+  "ocr": "К2825ХК",
+  "reassign_entries": [
+   {
+    "photo_id": 2832,
+    "from_car": "6770123e-8f90-4884-8448-950f9bc3092b",
+    "to_car": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+    "ocr_plate": "К2825ХК",
+    "ts": "2026-12-27T14:43:48.759Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.620Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 2832,
+    "from_car": "6770123e-8f90-4884-8448-950f9bc3092b",
+    "from_registry": "RE-1985-265",
+    "to_car": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+    "to_registry": "RE-1982-1217",
+    "ocr_plate": "К2825ХК",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 2832,
+    "from": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "to": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+    "ocr": "К2825ХК",
+    "card_plate": "К2825ХК"
+   }
+  ]
+ },
+ {
+  "photo_id": 2833,
+  "url": "/images/platesmania/pm-2833.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 2833,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/platesmania/pm-2833.jpg"
+   }
+  ]
+ },
+ {
+  "photo_id": 2834,
+  "url": "/images/platesmania/pm-2834.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 2834,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/platesmania/pm-2834.jpg"
+   }
+  ]
+ },
+ {
+  "photo_id": 2915,
+  "url": "/images/platesmania/pm-2915.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f27e100b-68ca-4afa-9ae2-7bc67299a78a",
+  "old_registry": "RE-1984-355",
+  "old_plate": "А 788 РМ 39",
+  "old_car_exists_current": true,
+  "new_car_id": "78ff14db-83de-41b2-940b-272657a9e958",
+  "new_registry": "RE-1977-558",
+  "new_plate": "Р0667ХО",
+  "ocr": "Р0667ХО",
+  "reassign_entries": [
+   {
+    "photo_id": 2915,
+    "from_car": "f27e100b-68ca-4afa-9ae2-7bc67299a78a",
+    "to_car": "78ff14db-83de-41b2-940b-272657a9e958",
+    "ocr_plate": "Р0667ХО",
+    "ts": "2026-12-27T14:43:48.785Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.622Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 2915,
+    "from_car": "f27e100b-68ca-4afa-9ae2-7bc67299a78a",
+    "from_registry": "RE-1984-355",
+    "to_car": "78ff14db-83de-41b2-940b-272657a9e958",
+    "to_registry": "RE-1977-558",
+    "ocr_plate": "Р0667ХО",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 2915,
+    "from": "f27e100b-68ca-4afa-9ae2-7bc67299a78a",
+    "to": "78ff14db-83de-41b2-940b-272657a9e958",
+    "ocr": "Р0667ХО",
+    "card_plate": "Р0667ХО"
+   }
+  ]
+ },
+ {
+  "photo_id": 2963,
+  "url": "/images/platesmania/pm-2963.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "0472cfa2-f162-4b06-b8b3-060cb14bdfb6",
+  "old_registry": "RE-1983-230",
+  "old_plate": "А 359 НН 39",
+  "old_car_exists_current": true,
+  "new_car_id": "3d8bac03-f794-4a13-ba6b-7c13a473fbfb",
+  "new_registry": "RE-1977-746",
+  "new_plate": "В6606РМ",
+  "ocr": "В6606РМ",
+  "reassign_entries": [
+   {
+    "photo_id": 2963,
+    "from_car": "0472cfa2-f162-4b06-b8b3-060cb14bdfb6",
+    "to_car": "3d8bac03-f794-4a13-ba6b-7c13a473fbfb",
+    "ocr_plate": "В6606РМ",
+    "ts": "2026-12-27T14:43:48.804Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.626Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 2963,
+    "from_car": "0472cfa2-f162-4b06-b8b3-060cb14bdfb6",
+    "from_registry": "RE-1983-230",
+    "to_car": "3d8bac03-f794-4a13-ba6b-7c13a473fbfb",
+    "to_registry": "RE-1977-746",
+    "ocr_plate": "В6606РМ",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 2963,
+    "from": "0472cfa2-f162-4b06-b8b3-060cb14bdfb6",
+    "to": "3d8bac03-f794-4a13-ba6b-7c13a473fbfb",
+    "ocr": "В6606РМ",
+    "card_plate": "В6606РМ"
+   }
+  ]
+ },
+ {
+  "photo_id": 2970,
+  "url": "/images/platesmania/pm-2970.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "40a52829-2d80-4b70-9274-f6d976995840",
+  "old_registry": "RE-1982-191",
+  "old_plate": "А 019 ЕМ 178",
+  "old_car_exists_current": true,
+  "new_car_id": "e7cbf94a-30af-41b9-bdf6-c46ebff72985",
+  "new_registry": "RE-1977-589",
+  "new_plate": "Х4250КХ",
+  "ocr": "Х4250КХ",
+  "reassign_entries": [
+   {
+    "photo_id": 2970,
+    "from_car": "40a52829-2d80-4b70-9274-f6d976995840",
+    "to_car": "e7cbf94a-30af-41b9-bdf6-c46ebff72985",
+    "ocr_plate": "Х4250КХ",
+    "ts": "2026-12-27T14:43:48.810Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.628Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 2970,
+    "from_car": "40a52829-2d80-4b70-9274-f6d976995840",
+    "from_registry": "RE-1982-191",
+    "to_car": "e7cbf94a-30af-41b9-bdf6-c46ebff72985",
+    "to_registry": "RE-1977-589",
+    "ocr_plate": "Х4250КХ",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 2970,
+    "from": "40a52829-2d80-4b70-9274-f6d976995840",
+    "to": "e7cbf94a-30af-41b9-bdf6-c46ebff72985",
+    "ocr": "Х4250КХ",
+    "card_plate": "Х4250КХ"
+   }
+  ]
+ },
+ {
+  "photo_id": 2990,
+  "url": "/images/platesmania/pm-2990.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "0e4a6379-d433-44d1-832c-6f2986cbd730",
+  "old_registry": "RE-1986-174",
+  "old_plate": "Х 399 АР 69",
+  "old_car_exists_current": true,
+  "new_car_id": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+  "new_registry": "RE-1982-1217",
+  "new_plate": "К2825ХК",
+  "ocr": "К2825ХК",
+  "reassign_entries": [
+   {
+    "photo_id": 2990,
+    "from_car": "0e4a6379-d433-44d1-832c-6f2986cbd730",
+    "to_car": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+    "ocr_plate": "К2825ХК",
+    "ts": "2026-12-27T14:43:48.816Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.630Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 2990,
+    "from_car": "0e4a6379-d433-44d1-832c-6f2986cbd730",
+    "from_registry": "RE-1986-174",
+    "to_car": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+    "to_registry": "RE-1982-1217",
+    "ocr_plate": "К2825ХК",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 2990,
+    "from": "0e4a6379-d433-44d1-832c-6f2986cbd730",
+    "to": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+    "ocr": "К2825ХК",
+    "card_plate": "К2825ХК"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_dup",
+    "photo_id": 2990,
+    "kept": 2832,
+    "car": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+    "md5": "a88f9463a2767621117d2a81e9d61f95"
+   }
+  ]
+ },
+ {
+  "photo_id": 3004,
+  "url": "/images/platesmania/pm-3004.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "9b4f1e5b-9d54-4f52-a01a-c7ee845bd4d7",
+  "old_registry": "RE-1983-114",
+  "old_plate": "Х 355 ЕН 60",
+  "old_car_exists_current": true,
+  "new_car_id": "90010448-e3c0-4e08-a707-6673afb81ba5",
+  "new_registry": "RE-1977-703",
+  "new_plate": "Е7997КР",
+  "ocr": "Е7997КР",
+  "reassign_entries": [
+   {
+    "photo_id": 3004,
+    "from_car": "9b4f1e5b-9d54-4f52-a01a-c7ee845bd4d7",
+    "to_car": "90010448-e3c0-4e08-a707-6673afb81ba5",
+    "ocr_plate": "Е7997КР",
+    "ts": "2026-12-27T14:43:48.821Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.632Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3004,
+    "from_car": "9b4f1e5b-9d54-4f52-a01a-c7ee845bd4d7",
+    "from_registry": "RE-1983-114",
+    "to_car": "90010448-e3c0-4e08-a707-6673afb81ba5",
+    "to_registry": "RE-1977-703",
+    "ocr_plate": "Е7997КР",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3004,
+    "from": "9b4f1e5b-9d54-4f52-a01a-c7ee845bd4d7",
+    "to": "90010448-e3c0-4e08-a707-6673afb81ba5",
+    "ocr": "Е7997КР",
+    "card_plate": "Е7997КР"
+   }
+  ]
+ },
+ {
+  "photo_id": 3010,
+  "url": "/images/platesmania/pm-3010.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "1ad96f3c-76d7-4b9e-9747-417b46a8d8e2",
+  "old_registry": "RE-1982-201",
+  "old_plate": "Е 555 ВХ 39",
+  "old_car_exists_current": true,
+  "new_car_id": "1b316b9c-2cc8-4484-ac42-380b769b4974",
+  "new_registry": "RE-1977-574",
+  "new_plate": "Т2725КУ",
+  "ocr": "Т2725КУ",
+  "reassign_entries": [
+   {
+    "photo_id": 3010,
+    "from_car": "1ad96f3c-76d7-4b9e-9747-417b46a8d8e2",
+    "to_car": "1b316b9c-2cc8-4484-ac42-380b769b4974",
+    "ocr_plate": "Т2725КУ",
+    "ts": "2026-12-27T14:43:48.825Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.634Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3010,
+    "from_car": "1ad96f3c-76d7-4b9e-9747-417b46a8d8e2",
+    "from_registry": "RE-1982-201",
+    "to_car": "1b316b9c-2cc8-4484-ac42-380b769b4974",
+    "to_registry": "RE-1977-574",
+    "ocr_plate": "Т2725КУ",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3010,
+    "from": "1ad96f3c-76d7-4b9e-9747-417b46a8d8e2",
+    "to": "1b316b9c-2cc8-4484-ac42-380b769b4974",
+    "ocr": "Т2725КУ",
+    "card_plate": "Т2725КУ"
+   }
+  ]
+ },
+ {
+  "photo_id": 3012,
+  "url": "/images/platesmania/pm-3012.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "402b7a0a-28fd-4084-9292-0bc12afe3e8c",
+  "old_registry": "RE-1983-337",
+  "old_plate": "М 670 РХ 70",
+  "old_car_exists_current": true,
+  "new_car_id": "ce5b47a4-28c2-4c8a-9b0b-f24ce2415d72",
+  "new_registry": "RE-1979-199",
+  "new_plate": "Р 814 КУ 23",
+  "ocr": "Р814КУ23",
+  "reassign_entries": [
+   {
+    "photo_id": 3012,
+    "from_car": "402b7a0a-28fd-4084-9292-0bc12afe3e8c",
+    "to_car": "ce5b47a4-28c2-4c8a-9b0b-f24ce2415d72",
+    "ocr_plate": "Р814КУ23",
+    "ts": "2026-12-27T14:43:48.833Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.686Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3012,
+    "from_car": "402b7a0a-28fd-4084-9292-0bc12afe3e8c",
+    "from_registry": "RE-1983-337",
+    "to_car": "ce5b47a4-28c2-4c8a-9b0b-f24ce2415d72",
+    "to_registry": "RE-1979-199",
+    "ocr_plate": "Р814КУ23",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3012,
+    "from": "402b7a0a-28fd-4084-9292-0bc12afe3e8c",
+    "to": "ce5b47a4-28c2-4c8a-9b0b-f24ce2415d72",
+    "ocr": "Р814КУ23",
+    "card_plate": "Р 814 КУ 23"
+   }
+  ]
+ },
+ {
+  "photo_id": 3020,
+  "url": "/images/platesmania/pm-3020.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "ac512856-a981-403e-9150-76b90e9ab9cc",
+  "old_registry": "RE-1982-208",
+  "old_plate": "В 321 ЕТ 52",
+  "old_car_exists_current": true,
+  "new_car_id": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+  "new_registry": "RE-1977-394",
+  "new_plate": "Е 671 ВР 66",
+  "ocr": "Е671ВР66",
+  "reassign_entries": [
+   {
+    "photo_id": 3020,
+    "from_car": "ac512856-a981-403e-9150-76b90e9ab9cc",
+    "to_car": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "ocr_plate": "Е671ВР66",
+    "ts": "2026-12-27T14:43:48.842Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.693Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3020,
+    "from_car": "ac512856-a981-403e-9150-76b90e9ab9cc",
+    "from_registry": "RE-1982-208",
+    "to_car": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "to_registry": "RE-1977-394",
+    "ocr_plate": "Е671ВР66",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   },
+   {
+    "ts": "2026-12-28T13:18:07.139Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3020,
+    "from_car": "ac512856-a981-403e-9150-76b90e9ab9cc",
+    "from_registry": "RE-1982-208",
+    "to_car": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "to_registry": "RE-1977-394",
+    "ocr_plate": "Е671ВР66",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3020,
+    "from": "ac512856-a981-403e-9150-76b90e9ab9cc",
+    "to": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "ocr": "Е671ВР66",
+    "card_plate": "Е 671 ВР 66"
+   }
+  ]
+ },
+ {
+  "photo_id": 3037,
+  "url": "/images/platesmania/pm-3037.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f147724c-4a49-4ae8-ab47-b7d704c313ea",
+  "old_registry": "RE-1986-375",
+  "old_plate": "С 831 ЕХ 51",
+  "old_car_exists_current": true,
+  "new_car_id": "a3e17b74-983e-41a2-bc77-e1bd0ca45299",
+  "new_registry": "RE-1980-087",
+  "new_plate": "У 457 ТТ 178",
+  "ocr": "У457ТТ178",
+  "reassign_entries": [
+   {
+    "photo_id": 3037,
+    "from_car": "f147724c-4a49-4ae8-ab47-b7d704c313ea",
+    "to_car": "a3e17b74-983e-41a2-bc77-e1bd0ca45299",
+    "ocr_plate": "У457ТТ178",
+    "ts": "2026-12-27T14:43:48.846Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.696Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3037,
+    "from_car": "f147724c-4a49-4ae8-ab47-b7d704c313ea",
+    "from_registry": "RE-1986-375",
+    "to_car": "a3e17b74-983e-41a2-bc77-e1bd0ca45299",
+    "to_registry": "RE-1980-087",
+    "ocr_plate": "У457ТТ178",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3037,
+    "from": "f147724c-4a49-4ae8-ab47-b7d704c313ea",
+    "to": "a3e17b74-983e-41a2-bc77-e1bd0ca45299",
+    "ocr": "У457ТТ178",
+    "card_plate": "У 457 ТТ 178"
+   }
+  ]
+ },
+ {
+  "photo_id": 3056,
+  "url": "/images/platesmania/pm-3056.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "4fed0683-3e19-487d-b07c-648bf5bc9fa3",
+  "old_registry": "RE-1986-307",
+  "old_plate": "Т 023 ОА 30",
+  "old_car_exists_current": true,
+  "new_car_id": "ff869d72-c749-43ab-966f-e7b24d3692d0",
+  "new_registry": "RE-1979-226",
+  "new_plate": "У 501 ЕУ 799",
+  "ocr": "У501ЕУ799",
+  "reassign_entries": [
+   {
+    "photo_id": 3056,
+    "from_car": "4fed0683-3e19-487d-b07c-648bf5bc9fa3",
+    "to_car": "ff869d72-c749-43ab-966f-e7b24d3692d0",
+    "ocr_plate": "У501ЕУ799",
+    "ts": "2026-12-27T14:43:48.850Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.699Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3056,
+    "from_car": "4fed0683-3e19-487d-b07c-648bf5bc9fa3",
+    "from_registry": "RE-1986-307",
+    "to_car": "ff869d72-c749-43ab-966f-e7b24d3692d0",
+    "to_registry": "RE-1979-226",
+    "ocr_plate": "У501ЕУ799",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3056,
+    "from": "4fed0683-3e19-487d-b07c-648bf5bc9fa3",
+    "to": "ff869d72-c749-43ab-966f-e7b24d3692d0",
+    "ocr": "У501ЕУ799",
+    "card_plate": "У 501 ЕУ 799"
+   }
+  ]
+ },
+ {
+  "photo_id": 3057,
+  "url": "/images/platesmania/pm-3057.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "1a5623ec-12fe-49f3-b015-546c56c17aef",
+  "old_registry": "RE-1986-293",
+  "old_plate": "Н 486 ВУ 39",
+  "old_car_exists_current": true,
+  "new_car_id": "bc1b617c-2222-4f5f-b0b3-80c1ff093f5c",
+  "new_registry": "RE-1980-167",
+  "new_plate": "Н 965 ХС 64",
+  "ocr": "20СН965",
+  "reassign_entries": [
+   {
+    "photo_id": 3057,
+    "from_car": "1a5623ec-12fe-49f3-b015-546c56c17aef",
+    "to_car": "6fe6c701-09b4-478c-88ea-25f443165461",
+    "ocr_plate": "20СН965",
+    "method": "near-lev4",
+    "ts": "2026-12-27T15:41:40.633Z"
+   },
+   {
+    "ts": "2026-12-28T19:12:06.504Z",
+    "action": "reassign_candidate_exact",
+    "photo_id": 3057,
+    "from_car": "1a5623ec-12fe-49f3-b015-546c56c17aef",
+    "to_car": "bc1b617c-2222-4f5f-b0b3-80c1ff093f5c",
+    "to_registry": "RE-1980-167",
+    "method": "ocr-candidate-exact",
+    "reason": "an OCR candidate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3057,
+    "from": "1a5623ec-12fe-49f3-b015-546c56c17aef",
+    "to": "bc1b617c-2222-4f5f-b0b3-80c1ff093f5c",
+    "ocr": "20СН965",
+    "card_plate": "Н 965 ХС 64"
+   }
+  ]
+ },
+ {
+  "photo_id": 3060,
+  "url": "/images/platesmania/pm-3060.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "e4451fe0-7ae3-4c99-be6b-77f8e48907b9",
+  "old_registry": "RE-1984-347",
+  "old_plate": "К 367 МС 82",
+  "old_car_exists_current": true,
+  "new_car_id": "710a7a5d-9877-4bcf-983d-681dd09c3dc6",
+  "new_registry": "RE-1980-151",
+  "new_plate": "Н 448 АМ 78",
+  "ocr": "89Н448АМ",
+  "reassign_entries": [
+   {
+    "photo_id": 3060,
+    "from_car": "e4451fe0-7ae3-4c99-be6b-77f8e48907b9",
+    "to_car": "710a7a5d-9877-4bcf-983d-681dd09c3dc6",
+    "ocr_plate": "89Н448АМ",
+    "method": "near-lev4",
+    "ts": "2026-12-27T15:41:40.651Z"
+   },
+   {
+    "ts": "2026-12-28T19:12:06.506Z",
+    "action": "reassign_candidate_exact",
+    "photo_id": 3060,
+    "from_car": "e4451fe0-7ae3-4c99-be6b-77f8e48907b9",
+    "to_car": "710a7a5d-9877-4bcf-983d-681dd09c3dc6",
+    "to_registry": "RE-1980-151",
+    "method": "ocr-candidate-exact",
+    "reason": "an OCR candidate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3060,
+    "from": "e4451fe0-7ae3-4c99-be6b-77f8e48907b9",
+    "to": "710a7a5d-9877-4bcf-983d-681dd09c3dc6",
+    "ocr": "89Н448АМ",
+    "card_plate": "Н 448 АМ 78"
+   }
+  ]
+ },
+ {
+  "photo_id": 3092,
+  "url": "/images/platesmania/pm-3092.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "e88d82d7-3847-4044-bb8d-a25df5276068",
+  "old_registry": "RE-1986-372",
+  "old_plate": "К 682 ВХ 82",
+  "old_car_exists_current": true,
+  "new_car_id": "9156ef10-9b7b-47cf-98f0-cbd43e206844",
+  "new_registry": "RE-1977-659",
+  "new_plate": "В0513МЯ",
+  "ocr": "B0513M9",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-27T22:41:26.273Z",
+    "action": "reassign_visual_check",
+    "photo_id": 3092,
+    "from_car": "e88d82d7-3847-4044-bb8d-a25df5276068",
+    "from_registry": "RE-1986-372",
+    "to_car": "9156ef10-9b7b-47cf-98f0-cbd43e206844",
+    "to_registry": "RE-1977-659",
+    "method": "md5-dup+eye",
+    "reason": "photo shows plate of target card (checked by eye)"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "revert_car_id",
+    "photo_id": 3092,
+    "from": "9156ef10-9b7b-47cf-98f0-cbd43e206844",
+    "to": "e88d82d7-3847-4044-bb8d-a25df5276068",
+    "ocr": "В0513М9"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "mark_cross_card_dup",
+    "photo_id": 3092,
+    "car": "e88d82d7-3847-4044-bb8d-a25df5276068",
+    "md5": "f8cd120ba65df80e6ead2b90cac6967f"
+   }
+  ]
+ },
+ {
+  "photo_id": 3122,
+  "url": "/images/platesmania/pm-3122.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "052bb8ca-7f12-4254-85e7-9ebdd7be5160",
+  "old_registry": "RE-1986-287",
+  "old_plate": "В 703 АМ 39",
+  "old_car_exists_current": true,
+  "new_car_id": "2fab5d12-f491-4f7d-abea-680364a19f37",
+  "new_registry": "RE-1977-441",
+  "new_plate": "В 360 СС 82",
+  "ocr": "В360СС82",
+  "reassign_entries": [
+   {
+    "photo_id": 3122,
+    "from_car": "052bb8ca-7f12-4254-85e7-9ebdd7be5160",
+    "to_car": "2fab5d12-f491-4f7d-abea-680364a19f37",
+    "ocr_plate": "В360СС82",
+    "ts": "2026-12-27T14:53:43.199Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.709Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3122,
+    "from_car": "052bb8ca-7f12-4254-85e7-9ebdd7be5160",
+    "from_registry": "RE-1986-287",
+    "to_car": "2fab5d12-f491-4f7d-abea-680364a19f37",
+    "to_registry": "RE-1977-441",
+    "ocr_plate": "В360СС82",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3122,
+    "from": "052bb8ca-7f12-4254-85e7-9ebdd7be5160",
+    "to": "2fab5d12-f491-4f7d-abea-680364a19f37",
+    "ocr": "В360СС82",
+    "card_plate": "В 360 СС 82"
+   }
+  ]
+ },
+ {
+  "photo_id": 3124,
+  "url": "/images/platesmania/pm-3124.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "4d00e2b3-660a-446d-9ab4-450790420bf5",
+  "old_registry": "RE-1982-279",
+  "old_plate": "А 301 ВС 57",
+  "old_car_exists_current": true,
+  "new_car_id": "4d06124d-2fe3-48ac-b1d4-1e98e3ad07ca",
+  "new_registry": "RE-1982-1262",
+  "new_plate": "К 908 АК 32",
+  "ocr": "К908АК32",
+  "reassign_entries": [
+   {
+    "photo_id": 3124,
+    "from_car": "4d00e2b3-660a-446d-9ab4-450790420bf5",
+    "to_car": "4d06124d-2fe3-48ac-b1d4-1e98e3ad07ca",
+    "ocr_plate": "К908АК32",
+    "ts": "2026-12-27T14:53:43.201Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.711Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3124,
+    "from_car": "4d00e2b3-660a-446d-9ab4-450790420bf5",
+    "from_registry": "RE-1982-279",
+    "to_car": "4d06124d-2fe3-48ac-b1d4-1e98e3ad07ca",
+    "to_registry": "RE-1982-1262",
+    "ocr_plate": "К908АК32",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   },
+   {
+    "ts": "2026-12-28T13:18:07.141Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3124,
+    "from_car": "4d00e2b3-660a-446d-9ab4-450790420bf5",
+    "from_registry": "RE-1982-279",
+    "to_car": "4d06124d-2fe3-48ac-b1d4-1e98e3ad07ca",
+    "to_registry": "RE-1982-1262",
+    "ocr_plate": "К908АК32",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3124,
+    "from": "4d00e2b3-660a-446d-9ab4-450790420bf5",
+    "to": "4d06124d-2fe3-48ac-b1d4-1e98e3ad07ca",
+    "ocr": "К908АК32",
+    "card_plate": "К 908 АК 32"
+   }
+  ]
+ },
+ {
+  "photo_id": 3147,
+  "url": "/images/platesmania/pm-3147.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "9b4dda87-4fd1-4560-8974-4e0a5fb1c8b0",
+  "old_registry": "RE-1985-282",
+  "old_plate": "Е 078 ЕЕ 60",
+  "old_car_exists_current": true,
+  "new_car_id": "7acdcaf2-9bbc-4aff-a859-3c18666b78c1",
+  "new_registry": "RE-1982-1197",
+  "new_plate": "Н3514ОТ",
+  "ocr": "Н3514ОТ",
+  "reassign_entries": [
+   {
+    "photo_id": 3147,
+    "from_car": "9b4dda87-4fd1-4560-8974-4e0a5fb1c8b0",
+    "to_car": "7acdcaf2-9bbc-4aff-a859-3c18666b78c1",
+    "ocr_plate": "Н3514ОТ",
+    "ts": "2026-12-27T14:53:43.203Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.716Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3147,
+    "from_car": "9b4dda87-4fd1-4560-8974-4e0a5fb1c8b0",
+    "from_registry": "RE-1985-282",
+    "to_car": "7acdcaf2-9bbc-4aff-a859-3c18666b78c1",
+    "to_registry": "RE-1982-1197",
+    "ocr_plate": "Н3514ОТ",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   },
+   {
+    "ts": "2026-12-28T13:18:07.143Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3147,
+    "from_car": "9b4dda87-4fd1-4560-8974-4e0a5fb1c8b0",
+    "from_registry": "RE-1985-282",
+    "to_car": "7acdcaf2-9bbc-4aff-a859-3c18666b78c1",
+    "to_registry": "RE-1982-1197",
+    "ocr_plate": "Н3514ОТ",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   },
+   {
+    "ts": "2026-12-28T13:18:23.936Z",
+    "action": "reassign_md5_dup",
+    "photo_id": 3147,
+    "from_car": "7acdcaf2-9bbc-4aff-a859-3c18666b78c1",
+    "from_registry": "RE-1982-1197",
+    "to_car": "b8bc8ee8-2d45-41ad-a871-164ae9b64bb3",
+    "to_registry": "RE-1977-118",
+    "ocr_plate": "Н3514ОТ",
+    "method": "md5-dup",
+    "reason": "ocr supports this card"
+   },
+   {
+    "ts": "2026-12-28T14:23:21.827Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3147,
+    "from_car": "b8bc8ee8-2d45-41ad-a871-164ae9b64bb3",
+    "from_registry": "RE-1977-118",
+    "to_car": "7acdcaf2-9bbc-4aff-a859-3c18666b78c1",
+    "to_registry": "RE-1982-1197",
+    "ocr_plate": "Н3514ОТ",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3147,
+    "from": "9b4dda87-4fd1-4560-8974-4e0a5fb1c8b0",
+    "to": "7acdcaf2-9bbc-4aff-a859-3c18666b78c1",
+    "ocr": "Н3514ОТ",
+    "card_plate": "Н3514ОТ"
+   }
+  ]
+ },
+ {
+  "photo_id": 3155,
+  "url": "/images/platesmania/pm-3155.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "d86c2702-a11c-48d3-b034-538e9c1c7e0e",
+  "old_registry": "RE-1986-363",
+  "old_plate": "Т 869 КУ 69",
+  "old_car_exists_current": true,
+  "new_car_id": "ce5b47a4-28c2-4c8a-9b0b-f24ce2415d72",
+  "new_registry": "RE-1979-199",
+  "new_plate": "Р 814 КУ 23",
+  "ocr": "Р814КУ23",
+  "reassign_entries": [
+   {
+    "photo_id": 3155,
+    "from_car": "d86c2702-a11c-48d3-b034-538e9c1c7e0e",
+    "to_car": "ce5b47a4-28c2-4c8a-9b0b-f24ce2415d72",
+    "ocr_plate": "Р814КУ23",
+    "ts": "2026-12-27T14:53:43.205Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.719Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3155,
+    "from_car": "d86c2702-a11c-48d3-b034-538e9c1c7e0e",
+    "from_registry": "RE-1986-363",
+    "to_car": "ce5b47a4-28c2-4c8a-9b0b-f24ce2415d72",
+    "to_registry": "RE-1979-199",
+    "ocr_plate": "Р814КУ23",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3155,
+    "from": "d86c2702-a11c-48d3-b034-538e9c1c7e0e",
+    "to": "ce5b47a4-28c2-4c8a-9b0b-f24ce2415d72",
+    "ocr": "Р814КУ23",
+    "card_plate": "Р 814 КУ 23"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_dup",
+    "photo_id": 3155,
+    "kept": 3012,
+    "car": "ce5b47a4-28c2-4c8a-9b0b-f24ce2415d72",
+    "md5": "569c83720e32ceffb3b0e38f4b8405a3"
+   }
+  ]
+ },
+ {
+  "photo_id": 3172,
+  "url": "/images/platesmania/pm-3172.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f78e0d5c-324f-4173-a8c3-267b77e8f619",
+  "old_registry": "RE-1984-358",
+  "old_plate": "К 128 УМ 63",
+  "old_car_exists_current": true,
+  "new_car_id": "7ee0606a-0e59-4ed9-8783-4f1a15eab798",
+  "new_registry": "RE-1977-413",
+  "new_plate": "А 165 КА 32",
+  "ocr": "А165КА32",
+  "reassign_entries": [
+   {
+    "photo_id": 3172,
+    "from_car": "f78e0d5c-324f-4173-a8c3-267b77e8f619",
+    "to_car": "7ee0606a-0e59-4ed9-8783-4f1a15eab798",
+    "ocr_plate": "А165КА32",
+    "ts": "2026-12-27T14:53:43.245Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.722Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3172,
+    "from_car": "f78e0d5c-324f-4173-a8c3-267b77e8f619",
+    "from_registry": "RE-1984-358",
+    "to_car": "7ee0606a-0e59-4ed9-8783-4f1a15eab798",
+    "to_registry": "RE-1977-413",
+    "ocr_plate": "А165КА32",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3172,
+    "from": "f78e0d5c-324f-4173-a8c3-267b77e8f619",
+    "to": "7ee0606a-0e59-4ed9-8783-4f1a15eab798",
+    "ocr": "А165КА32",
+    "card_plate": "А 165 КА 32"
+   }
+  ]
+ },
+ {
+  "photo_id": 3192,
+  "url": "/images/platesmania/pm-3192.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "54a5141d-796f-44cf-adee-52eb8bf9d6bb",
+  "old_registry": "RE-1985-260",
+  "old_plate": "Н 381 ЕС 161",
+  "old_car_exists_current": true,
+  "new_car_id": "b7e719ad-914c-49ac-8254-5dad5a01a687",
+  "new_registry": "RE-1982-1229",
+  "new_plate": "К4150ЕС",
+  "ocr": "К4150ЕС",
+  "reassign_entries": [
+   {
+    "photo_id": 3192,
+    "from_car": "54a5141d-796f-44cf-adee-52eb8bf9d6bb",
+    "to_car": "b7e719ad-914c-49ac-8254-5dad5a01a687",
+    "ocr_plate": "К4150ЕС",
+    "ts": "2026-12-27T14:53:43.251Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.724Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3192,
+    "from_car": "54a5141d-796f-44cf-adee-52eb8bf9d6bb",
+    "from_registry": "RE-1985-260",
+    "to_car": "b7e719ad-914c-49ac-8254-5dad5a01a687",
+    "to_registry": "RE-1982-1229",
+    "ocr_plate": "К4150ЕС",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3192,
+    "from": "54a5141d-796f-44cf-adee-52eb8bf9d6bb",
+    "to": "b7e719ad-914c-49ac-8254-5dad5a01a687",
+    "ocr": "К4150ЕС",
+    "card_plate": "К4150ЕС"
+   }
+  ]
+ },
+ {
+  "photo_id": 3195,
+  "url": "/images/platesmania/pm-3195.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "28ccbf77-edb5-4ae7-bfb5-2afe2c1e6a8e",
+  "old_registry": "RE-1984-268",
+  "old_plate": "С 561 УН 29",
+  "old_car_exists_current": true,
+  "new_car_id": "915e59bb-1543-43e2-8a61-d63b7d428cb1",
+  "new_registry": "RE-1978-140",
+  "new_plate": "Е0379ЕС",
+  "ocr": "Е0379ЕС",
+  "reassign_entries": [
+   {
+    "photo_id": 3195,
+    "from_car": "28ccbf77-edb5-4ae7-bfb5-2afe2c1e6a8e",
+    "to_car": "915e59bb-1543-43e2-8a61-d63b7d428cb1",
+    "ocr_plate": "Е0379ЕС",
+    "ts": "2026-12-27T14:53:43.253Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.726Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3195,
+    "from_car": "28ccbf77-edb5-4ae7-bfb5-2afe2c1e6a8e",
+    "from_registry": "RE-1984-268",
+    "to_car": "915e59bb-1543-43e2-8a61-d63b7d428cb1",
+    "to_registry": "RE-1978-140",
+    "ocr_plate": "Е0379ЕС",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3195,
+    "from": "28ccbf77-edb5-4ae7-bfb5-2afe2c1e6a8e",
+    "to": "915e59bb-1543-43e2-8a61-d63b7d428cb1",
+    "ocr": "Е0379ЕС",
+    "card_plate": "Е0379ЕС"
+   }
+  ]
+ },
+ {
+  "photo_id": 3197,
+  "url": "/images/platesmania/pm-3197.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f5c55cd4-28dd-4c24-9a52-19e0ed52651f",
+  "old_registry": "RE-1985-321",
+  "old_plate": "С 306 АК 51",
+  "old_car_exists_current": true,
+  "new_car_id": "97e38d1b-231a-4e70-87ac-56c16bd44e78",
+  "new_registry": "RE-1980-158",
+  "new_plate": "Н 066 СО 98",
+  "ocr": "Н066СО98",
+  "reassign_entries": [
+   {
+    "photo_id": 3197,
+    "from_car": "f5c55cd4-28dd-4c24-9a52-19e0ed52651f",
+    "to_car": "97e38d1b-231a-4e70-87ac-56c16bd44e78",
+    "ocr_plate": "Н066СО98",
+    "ts": "2026-12-27T14:53:43.255Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.728Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3197,
+    "from_car": "f5c55cd4-28dd-4c24-9a52-19e0ed52651f",
+    "from_registry": "RE-1985-321",
+    "to_car": "97e38d1b-231a-4e70-87ac-56c16bd44e78",
+    "to_registry": "RE-1980-158",
+    "ocr_plate": "Н066СО98",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3197,
+    "from": "f5c55cd4-28dd-4c24-9a52-19e0ed52651f",
+    "to": "97e38d1b-231a-4e70-87ac-56c16bd44e78",
+    "ocr": "Н066СО98",
+    "card_plate": "Н 066 СО 98"
+   }
+  ]
+ },
+ {
+  "photo_id": 3198,
+  "url": "/images/platesmania/pm-3198.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "9ccab729-b01e-4bb3-99f9-8fd559540c82",
+  "old_registry": "RE-1984-141",
+  "old_plate": "В 788 АА 39",
+  "old_car_exists_current": true,
+  "new_car_id": "97e38d1b-231a-4e70-87ac-56c16bd44e78",
+  "new_registry": "RE-1980-158",
+  "new_plate": "Н 066 СО 98",
+  "ocr": "Н066СО98",
+  "reassign_entries": [
+   {
+    "photo_id": 3198,
+    "from_car": "9ccab729-b01e-4bb3-99f9-8fd559540c82",
+    "to_car": "97e38d1b-231a-4e70-87ac-56c16bd44e78",
+    "ocr_plate": "Н066СО98",
+    "ts": "2026-12-27T14:53:43.259Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.730Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3198,
+    "from_car": "9ccab729-b01e-4bb3-99f9-8fd559540c82",
+    "from_registry": "RE-1984-141",
+    "to_car": "97e38d1b-231a-4e70-87ac-56c16bd44e78",
+    "to_registry": "RE-1980-158",
+    "ocr_plate": "Н066СО98",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   },
+   {
+    "ts": "2026-12-28T13:18:07.144Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3198,
+    "from_car": "9ccab729-b01e-4bb3-99f9-8fd559540c82",
+    "from_registry": "RE-1984-141",
+    "to_car": "97e38d1b-231a-4e70-87ac-56c16bd44e78",
+    "to_registry": "RE-1980-158",
+    "ocr_plate": "Н066СО98",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3198,
+    "from": "9ccab729-b01e-4bb3-99f9-8fd559540c82",
+    "to": "97e38d1b-231a-4e70-87ac-56c16bd44e78",
+    "ocr": "Н066СО98",
+    "card_plate": "Н 066 СО 98"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_dup",
+    "photo_id": 3198,
+    "kept": 3197,
+    "car": "97e38d1b-231a-4e70-87ac-56c16bd44e78",
+    "md5": "14a5cfffcf5d2d2e5e10f6dff0e528e0"
+   }
+  ]
+ },
+ {
+  "photo_id": 3216,
+  "url": "/images/platesmania/pm-3216.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+  "old_registry": "RE-1984-143",
+  "old_plate": "А 770 МВ 32",
+  "old_car_exists_current": true,
+  "new_car_id": "26111e94-9443-44e5-b397-98706604a0c9",
+  "new_registry": "RE-1977-449",
+  "new_plate": "Х 040 ЕВ 98",
+  "ocr": "Х040ЕВ98",
+  "reassign_entries": [
+   {
+    "photo_id": 3216,
+    "from_car": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+    "to_car": "26111e94-9443-44e5-b397-98706604a0c9",
+    "ocr_plate": "Х040ЕВ98",
+    "ts": "2026-12-27T14:53:43.261Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.733Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3216,
+    "from_car": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+    "from_registry": "RE-1984-143",
+    "to_car": "26111e94-9443-44e5-b397-98706604a0c9",
+    "to_registry": "RE-1977-449",
+    "ocr_plate": "Х040ЕВ98",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   },
+   {
+    "ts": "2026-12-28T13:18:07.146Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3216,
+    "from_car": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+    "from_registry": "RE-1984-143",
+    "to_car": "26111e94-9443-44e5-b397-98706604a0c9",
+    "to_registry": "RE-1977-449",
+    "ocr_plate": "Х040ЕВ98",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3216,
+    "from": "c1ba98c4-1bf0-468b-8a32-93cee6da8cf2",
+    "to": "26111e94-9443-44e5-b397-98706604a0c9",
+    "ocr": "Х040ЕВ98",
+    "card_plate": "Х 040 ЕВ 98"
+   }
+  ]
+ },
+ {
+  "photo_id": 3229,
+  "url": "/images/platesmania/pm-3229.jpg",
+  "hidden": 0,
+  "disputed": 1,
+  "disputed_reason": "одинаковое фото есть в другой карточке (MD5 ee60821557)",
+  "old_car_id": "22903e23-dfd2-45bc-a79b-e948a0d9f358",
+  "old_registry": "RE-1984-266",
+  "old_plate": "В 249 МУ 39",
+  "old_car_exists_current": false,
+  "new_car_id": "2ce28d3d-525d-4505-999f-458c5381b518",
+  "new_registry": "RE-1985-398",
+  "new_plate": "В 249 МУ 39",
+  "ocr": "3207АЛА",
+  "reassign_entries": [
+   {
+    "photo_id": 3229,
+    "from_car": "22903e23-dfd2-45bc-a79b-e948a0d9f358",
+    "to_car": "259e0a2f-e1b8-496f-859f-949106b44873",
+    "ocr_plate": "3207АЛА",
+    "method": "near-lev3",
+    "ts": "2026-12-27T15:37:41.621Z"
+   },
+   {
+    "ts": "2026-12-27T22:39:57.694Z",
+    "action": "reassign_md5_dup",
+    "photo_id": 3229,
+    "from_car": "22903e23-dfd2-45bc-a79b-e948a0d9f358",
+    "from_registry": "RE-1984-266",
+    "to_car": "259e0a2f-e1b8-496f-859f-949106b44873",
+    "to_registry": "RE-1982-1137",
+    "method": "md5-dup",
+    "reason": "duplicate file belongs to card with matching plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "revert_car_id",
+    "photo_id": 3229,
+    "from": "259e0a2f-e1b8-496f-859f-949106b44873",
+    "to": "2ce28d3d-525d-4505-999f-458c5381b518",
+    "ocr": "3207АЛА"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "mark_cross_card_dup",
+    "photo_id": 3229,
+    "car": "2ce28d3d-525d-4505-999f-458c5381b518",
+    "md5": "ee60821557b06a56df290405edd1962c"
+   }
+  ]
+ },
+ {
+  "photo_id": 3287,
+  "url": "/images/platesmania/pm-3287.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "87b940a3-8620-48ce-9c13-de47497061cb",
+  "old_registry": "RE-1986-328",
+  "old_plate": "Р 211 СО 24",
+  "old_car_exists_current": true,
+  "new_car_id": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+  "new_registry": "RE-1977-394",
+  "new_plate": "Е 671 ВР 66",
+  "ocr": "Е671ВР66",
+  "reassign_entries": [
+   {
+    "photo_id": 3287,
+    "from_car": "87b940a3-8620-48ce-9c13-de47497061cb",
+    "to_car": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "ocr_plate": "Е671ВР66",
+    "ts": "2026-12-27T15:21:41.014Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.740Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3287,
+    "from_car": "87b940a3-8620-48ce-9c13-de47497061cb",
+    "from_registry": "RE-1986-328",
+    "to_car": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "to_registry": "RE-1977-394",
+    "ocr_plate": "Е671ВР66",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   },
+   {
+    "ts": "2026-12-28T13:18:07.147Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3287,
+    "from_car": "87b940a3-8620-48ce-9c13-de47497061cb",
+    "from_registry": "RE-1986-328",
+    "to_car": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "to_registry": "RE-1977-394",
+    "ocr_plate": "Е671ВР66",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3287,
+    "from": "87b940a3-8620-48ce-9c13-de47497061cb",
+    "to": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "ocr": "Е671ВР66",
+    "card_plate": "Е 671 ВР 66"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_dup",
+    "photo_id": 3287,
+    "kept": 3020,
+    "car": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "md5": "5e7de89fe4531ecece4c008722b90107"
+   }
+  ]
+ },
+ {
+  "photo_id": 3296,
+  "url": "/images/platesmania/pm-3296.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "d75fccf4-872b-4722-a197-3032b26e5315",
+  "old_registry": "RE-1983-317",
+  "old_plate": "В 798 ТЕ 64",
+  "old_car_exists_current": true,
+  "new_car_id": "5fd71dfe-5bdb-4726-b4b5-b65d5db900c1",
+  "new_registry": "RE-1977-348",
+  "new_plate": "Т 790 НХ 98",
+  "ocr": "20Т790НХ",
+  "reassign_entries": [
+   {
+    "photo_id": 3296,
+    "from_car": "d75fccf4-872b-4722-a197-3032b26e5315",
+    "to_car": "5fd71dfe-5bdb-4726-b4b5-b65d5db900c1",
+    "ocr_plate": "20Т790НХ",
+    "method": "near-lev4",
+    "ts": "2026-12-27T15:41:41.181Z"
+   },
+   {
+    "ts": "2026-12-27T22:37:56.920Z",
+    "action": "reassign_md5_dup",
+    "photo_id": 3296,
+    "from_car": "d75fccf4-872b-4722-a197-3032b26e5315",
+    "from_registry": "RE-1983-317",
+    "to_car": "5fd71dfe-5bdb-4726-b4b5-b65d5db900c1",
+    "to_registry": "RE-1977-348",
+    "ocr_plate": "20Т790НХ",
+    "method": "md5-dup",
+    "reason": "ocr supports this card"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3296,
+    "from": "d75fccf4-872b-4722-a197-3032b26e5315",
+    "to": "5fd71dfe-5bdb-4726-b4b5-b65d5db900c1",
+    "ocr": "20Т790НХ",
+    "card_plate": "Т 790 НХ 98"
+   }
+  ]
+ },
+ {
+  "photo_id": 3300,
+  "url": "/images/platesmania/pm-3300.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "3b53d338-5dfb-4fa0-9475-76b39cc390c4",
+  "old_registry": "RE-1984-145",
+  "old_plate": "О 688 ВА 61",
+  "old_car_exists_current": true,
+  "new_car_id": "fad9be14-1e08-4530-8945-3078a7ce32ad",
+  "new_registry": "RE-1977-569",
+  "new_plate": "Р4369ВС",
+  "ocr": "Р4369ВС",
+  "reassign_entries": [
+   {
+    "photo_id": 3300,
+    "from_car": "3b53d338-5dfb-4fa0-9475-76b39cc390c4",
+    "to_car": "fad9be14-1e08-4530-8945-3078a7ce32ad",
+    "ocr_plate": "Р4369ВС",
+    "ts": "2026-12-27T15:21:41.017Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.785Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3300,
+    "from_car": "3b53d338-5dfb-4fa0-9475-76b39cc390c4",
+    "from_registry": "RE-1984-145",
+    "to_car": "fad9be14-1e08-4530-8945-3078a7ce32ad",
+    "to_registry": "RE-1977-569",
+    "ocr_plate": "Р4369ВС",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3300,
+    "from": "3b53d338-5dfb-4fa0-9475-76b39cc390c4",
+    "to": "fad9be14-1e08-4530-8945-3078a7ce32ad",
+    "ocr": "Р4369ВС",
+    "card_plate": "Р4369ВС"
+   }
+  ]
+ },
+ {
+  "photo_id": 3304,
+  "url": "/images/platesmania/pm-3304.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "1ef9452c-268d-4839-a2a7-ab513d9ee8e2",
+  "old_registry": "RE-1983-236",
+  "old_plate": "В 695 АО 39",
+  "old_car_exists_current": true,
+  "new_car_id": "ebb549c8-edc3-4050-9a93-46dae29ec0a6",
+  "new_registry": "RE-1984-351",
+  "new_plate": "С 447 ВУ 71",
+  "ocr": "С447ВУ71",
+  "reassign_entries": [
+   {
+    "photo_id": 3304,
+    "from_car": "1ef9452c-268d-4839-a2a7-ab513d9ee8e2",
+    "to_car": "ebb549c8-edc3-4050-9a93-46dae29ec0a6",
+    "ocr_plate": "С447ВУ71",
+    "ts": "2026-12-27T15:21:41.019Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.790Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3304,
+    "from_car": "1ef9452c-268d-4839-a2a7-ab513d9ee8e2",
+    "from_registry": "RE-1983-236",
+    "to_car": "ebb549c8-edc3-4050-9a93-46dae29ec0a6",
+    "to_registry": "RE-1984-351",
+    "ocr_plate": "С447ВУ71",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3304,
+    "from": "1ef9452c-268d-4839-a2a7-ab513d9ee8e2",
+    "to": "ebb549c8-edc3-4050-9a93-46dae29ec0a6",
+    "ocr": "С447ВУ71",
+    "card_plate": "С 447 ВУ 71"
+   }
+  ]
+ },
+ {
+  "photo_id": 3336,
+  "url": "/images/platesmania/pm-3336.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "14918571-c8b1-4511-9a40-155db687f6d3",
+  "old_registry": "RE-1986-289",
+  "old_plate": "В 812 ВВ 39",
+  "old_car_exists_current": true,
+  "new_car_id": "f374b475-f261-429e-9cca-4a488b1c30d8",
+  "new_registry": "RE-1980-175",
+  "new_plate": "А 254 АА 51",
+  "ocr": "А254АА50",
+  "reassign_entries": [
+   {
+    "photo_id": 3336,
+    "from_car": "14918571-c8b1-4511-9a40-155db687f6d3",
+    "to_car": "f374b475-f261-429e-9cca-4a488b1c30d8",
+    "ocr_plate": "А254АА50",
+    "method": "near-lev1",
+    "ts": "2026-12-27T15:35:51.787Z"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "near_ocr_disputed",
+    "photo_id": 3336,
+    "car": "14918571-c8b1-4511-9a40-155db687f6d3",
+    "target": "f374b475-f261-429e-9cca-4a488b1c30d8",
+    "ocr": "А254АА50"
+   }
+  ]
+ },
+ {
+  "photo_id": 3410,
+  "url": "/images/platesmania/pm-3410.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f9950ca5-485f-4aff-b7d2-18619cabc249",
+  "old_registry": "RE-1986-381",
+  "old_plate": "Н 591 ХЕ 29",
+  "old_car_exists_current": true,
+  "new_car_id": "ed405f92-fd7e-4abf-a431-2afe2113730c",
+  "new_registry": "RE-1977-677",
+  "new_plate": "Б5484БШ",
+  "ocr": "А496548",
+  "reassign_entries": [
+   {
+    "photo_id": 3410,
+    "from_car": "f9950ca5-485f-4aff-b7d2-18619cabc249",
+    "to_car": "72bebcee-40ac-4662-b62a-0815d710862d",
+    "ocr_plate": "А496548",
+    "method": "near-lev4",
+    "ts": "2026-12-27T15:41:41.382Z"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "move_verified",
+    "photo_id": 3410,
+    "from": "f9950ca5-485f-4aff-b7d2-18619cabc249",
+    "to": "ed405f92-fd7e-4abf-a431-2afe2113730c",
+    "note": "визуально: на фото номер Б5484БШ (та же машина на pm-7325), в карточке Н 591 ХЕ 29 фото чужое"
+   }
+  ]
+ },
+ {
+  "photo_id": 3480,
+  "url": "/images/platesmania/pm-3480.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "cab727df-b7e1-4a2a-9771-b50d2379b78d",
+  "old_registry": "RE-1986-355",
+  "old_plate": "В 239 МА 39",
+  "old_car_exists_current": true,
+  "new_car_id": "381e3577-2f3b-4414-9c4f-5f4c0dd7c33a",
+  "new_registry": "RE-1982-1223",
+  "new_plate": "Н8422МТ",
+  "ocr": "Н8422МТ",
+  "reassign_entries": [
+   {
+    "photo_id": 3480,
+    "from_car": "cab727df-b7e1-4a2a-9771-b50d2379b78d",
+    "to_car": "381e3577-2f3b-4414-9c4f-5f4c0dd7c33a",
+    "ocr_plate": "Н8422МТ",
+    "ts": "2026-12-27T15:21:41.027Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.807Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3480,
+    "from_car": "cab727df-b7e1-4a2a-9771-b50d2379b78d",
+    "from_registry": "RE-1986-355",
+    "to_car": "381e3577-2f3b-4414-9c4f-5f4c0dd7c33a",
+    "to_registry": "RE-1982-1223",
+    "ocr_plate": "Н8422МТ",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3480,
+    "from": "cab727df-b7e1-4a2a-9771-b50d2379b78d",
+    "to": "381e3577-2f3b-4414-9c4f-5f4c0dd7c33a",
+    "ocr": "Н8422МТ",
+    "card_plate": "Н8422МТ"
+   }
+  ]
+ },
+ {
+  "photo_id": 3481,
+  "url": "/images/platesmania/pm-3481.jpg",
+  "hidden": 0,
+  "disputed": 1,
+  "disputed_reason": "Фото не совпадает с карточкой: на фото номер 84621PM (UA), на карточке В4621РМ; карточка с номером 84621PM (UA) в базе не найдена",
+  "old_car_id": "d8c5b5cd-0fc3-48b6-86a4-becff3a195bb",
+  "old_registry": "RE-1986-364",
+  "old_plate": "М 659 ТВ 68",
+  "old_car_exists_current": true,
+  "new_car_id": "e812a9a4-6ddb-4330-887f-ce03e33ed35a",
+  "new_registry": "RE-1977-610",
+  "new_plate": "В4621РМ",
+  "ocr": "04621РМ",
+  "reassign_entries": [
+   {
+    "photo_id": 3481,
+    "from_car": "d8c5b5cd-0fc3-48b6-86a4-becff3a195bb",
+    "to_car": "e812a9a4-6ddb-4330-887f-ce03e33ed35a",
+    "ocr_plate": "04621РМ",
+    "method": "near-lev1",
+    "ts": "2026-12-27T15:35:52.075Z"
+   },
+   {
+    "ts": "2026-12-27T22:37:57.013Z",
+    "action": "reassign_md5_dup",
+    "photo_id": 3481,
+    "from_car": "d8c5b5cd-0fc3-48b6-86a4-becff3a195bb",
+    "from_registry": "RE-1986-364",
+    "to_car": "e812a9a4-6ddb-4330-887f-ce03e33ed35a",
+    "to_registry": "RE-1977-610",
+    "ocr_plate": "04621РМ",
+    "method": "md5-dup",
+    "reason": "ocr supports this card"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3481,
+    "from": "d8c5b5cd-0fc3-48b6-86a4-becff3a195bb",
+    "to": "e812a9a4-6ddb-4330-887f-ce03e33ed35a",
+    "ocr": "04621РМ",
+    "card_plate": "В4621РМ"
+   }
+  ]
+ },
+ {
+  "photo_id": 3496,
+  "url": "/images/platesmania/pm-3496.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "def00b8e-fa9d-4fa4-bfc4-3897e9858f83",
+  "old_registry": "RE-1983-321",
+  "old_plate": "А 783 ТК 39",
+  "old_car_exists_current": true,
+  "new_car_id": "67959349-d3ff-4e79-9c33-f9618e69b13f",
+  "new_registry": "RE-1977-497",
+  "new_plate": "К 287 ВА 96",
+  "ocr": "К287ВА96",
+  "reassign_entries": [
+   {
+    "photo_id": 3496,
+    "from_car": "def00b8e-fa9d-4fa4-bfc4-3897e9858f83",
+    "to_car": "67959349-d3ff-4e79-9c33-f9618e69b13f",
+    "ocr_plate": "К287ВА96",
+    "ts": "2026-12-27T15:21:41.028Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.810Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3496,
+    "from_car": "def00b8e-fa9d-4fa4-bfc4-3897e9858f83",
+    "from_registry": "RE-1983-321",
+    "to_car": "67959349-d3ff-4e79-9c33-f9618e69b13f",
+    "to_registry": "RE-1977-497",
+    "ocr_plate": "К287ВА96",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3496,
+    "from": "def00b8e-fa9d-4fa4-bfc4-3897e9858f83",
+    "to": "67959349-d3ff-4e79-9c33-f9618e69b13f",
+    "ocr": "К287ВА96",
+    "card_plate": "К 287 ВА 96"
+   }
+  ]
+ },
+ {
+  "photo_id": 3568,
+  "url": "/images/platesmania/pm-3568.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "ebd6de72-83de-434b-9839-f486c8bcbfee",
+  "old_registry": "RE-1983-327",
+  "old_plate": "У 398 ХВ 54",
+  "old_car_exists_current": true,
+  "new_car_id": "e4fb756d-6aeb-4afd-99f8-425ce2eaac10",
+  "new_registry": "RE-1977-740",
+  "new_plate": "В3404ХК",
+  "ocr": "В3404ХК",
+  "reassign_entries": [
+   {
+    "photo_id": 3568,
+    "from_car": "ebd6de72-83de-434b-9839-f486c8bcbfee",
+    "to_car": "e4fb756d-6aeb-4afd-99f8-425ce2eaac10",
+    "ocr_plate": "В3404ХК",
+    "ts": "2026-12-27T15:21:41.030Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.813Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3568,
+    "from_car": "ebd6de72-83de-434b-9839-f486c8bcbfee",
+    "from_registry": "RE-1983-327",
+    "to_car": "e4fb756d-6aeb-4afd-99f8-425ce2eaac10",
+    "to_registry": "RE-1977-740",
+    "ocr_plate": "В3404ХК",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   },
+   {
+    "ts": "2026-12-28T13:18:07.150Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3568,
+    "from_car": "ebd6de72-83de-434b-9839-f486c8bcbfee",
+    "from_registry": "RE-1983-327",
+    "to_car": "e4fb756d-6aeb-4afd-99f8-425ce2eaac10",
+    "to_registry": "RE-1977-740",
+    "ocr_plate": "В3404ХК",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3568,
+    "from": "ebd6de72-83de-434b-9839-f486c8bcbfee",
+    "to": "e4fb756d-6aeb-4afd-99f8-425ce2eaac10",
+    "ocr": "В3404ХК",
+    "card_plate": "В3404ХК"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_dup",
+    "photo_id": 3568,
+    "kept": 7436,
+    "car": "e4fb756d-6aeb-4afd-99f8-425ce2eaac10",
+    "md5": "01b7dcf879f9ecd2dbc46bae9d1ad78d"
+   }
+  ]
+ },
+ {
+  "photo_id": 3824,
+  "url": "/images/platesmania/pm-3824.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "31f68522-dfcd-4c28-850f-30d4094d89f0",
+  "old_registry": "RE-1977-078",
+  "old_plate": "57-90 ОАХ",
+  "old_car_exists_current": true,
+  "new_car_id": "7d4d8b98-5fec-418f-879d-0c15c2d29fc6",
+  "new_registry": "RE-1982-1271",
+  "new_plate": "В 655 ВН 60",
+  "ocr": "В655ВН60",
+  "reassign_entries": [
+   {
+    "photo_id": 3824,
+    "from_car": "31f68522-dfcd-4c28-850f-30d4094d89f0",
+    "to_car": "7d4d8b98-5fec-418f-879d-0c15c2d29fc6",
+    "ocr_plate": "В655ВН60",
+    "ts": "2026-12-27T15:34:13.294Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.821Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3824,
+    "from_car": "31f68522-dfcd-4c28-850f-30d4094d89f0",
+    "from_registry": "RE-1977-078",
+    "to_car": "7d4d8b98-5fec-418f-879d-0c15c2d29fc6",
+    "to_registry": "RE-1982-1271",
+    "ocr_plate": "В655ВН60",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3824,
+    "from": "31f68522-dfcd-4c28-850f-30d4094d89f0",
+    "to": "7d4d8b98-5fec-418f-879d-0c15c2d29fc6",
+    "ocr": "В655ВН60",
+    "card_plate": "В 655 ВН 60"
+   }
+  ]
+ },
+ {
+  "photo_id": 3838,
+  "url": "/images/platesmania/pm-3838.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "1d044fce-1bd4-4a77-8d39-b4988b944176",
+  "old_registry": "RE-1977-088",
+  "old_plate": "88-64 МАН",
+  "old_car_exists_current": true,
+  "new_car_id": "71205c34-9b24-4b28-934d-8fdb988a6a89",
+  "new_registry": "RE-1978-104",
+  "new_plate": "Е 549 АН 78",
+  "ocr": "Е549АН78",
+  "reassign_entries": [
+   {
+    "photo_id": 3838,
+    "from_car": "1d044fce-1bd4-4a77-8d39-b4988b944176",
+    "to_car": "71205c34-9b24-4b28-934d-8fdb988a6a89",
+    "ocr_plate": "Е549АН78",
+    "ts": "2026-12-27T15:34:13.296Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.823Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3838,
+    "from_car": "1d044fce-1bd4-4a77-8d39-b4988b944176",
+    "from_registry": "RE-1977-088",
+    "to_car": "71205c34-9b24-4b28-934d-8fdb988a6a89",
+    "to_registry": "RE-1978-104",
+    "ocr_plate": "Е549АН78",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3838,
+    "from": "1d044fce-1bd4-4a77-8d39-b4988b944176",
+    "to": "71205c34-9b24-4b28-934d-8fdb988a6a89",
+    "ocr": "Е549АН78",
+    "card_plate": "Е 549 АН 78"
+   }
+  ]
+ },
+ {
+  "photo_id": 3851,
+  "url": "/images/platesmania/pm-3851.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "8d07aa81-c53d-41bc-ac49-39ddfe602833",
+  "old_registry": "RE-1977-096",
+  "old_plate": "1290 ЕА-",
+  "old_car_exists_current": true,
+  "new_car_id": "b85362fc-0fd2-4010-a61b-686418a5a87a",
+  "new_registry": "RE-1980-082",
+  "new_plate": "А 878 ХО 77",
+  "ocr": "78Х077РЦ",
+  "reassign_entries": [
+   {
+    "photo_id": 3851,
+    "from_car": "8d07aa81-c53d-41bc-ac49-39ddfe602833",
+    "to_car": "b85362fc-0fd2-4010-a61b-686418a5a87a",
+    "method": "manual-review",
+    "ts": "2026-12-28T18:47:19.602Z"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "revert_car_id",
+    "photo_id": 3851,
+    "from": "b85362fc-0fd2-4010-a61b-686418a5a87a",
+    "to": "8d07aa81-c53d-41bc-ac49-39ddfe602833",
+    "ocr": "78Х077РЦ"
+   }
+  ]
+ },
+ {
+  "photo_id": 3890,
+  "url": "/images/platesmania/pm-3890.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+  "old_registry": "RE-1977-122",
+  "old_plate": "1426 МК-5",
+  "old_car_exists_current": true,
+  "new_car_id": "0cfd8899-0686-4d09-921b-aa9dcea518fd",
+  "new_registry": "RE-1977-398",
+  "new_plate": "Р 186 КХ 98",
+  "ocr": "Р186КХ98",
+  "reassign_entries": [
+   {
+    "photo_id": 3890,
+    "from_car": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "to_car": "0cfd8899-0686-4d09-921b-aa9dcea518fd",
+    "ocr_plate": "Р186КХ98",
+    "ts": "2026-12-27T15:34:13.297Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.826Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 3890,
+    "from_car": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "from_registry": "RE-1977-122",
+    "to_car": "0cfd8899-0686-4d09-921b-aa9dcea518fd",
+    "to_registry": "RE-1977-398",
+    "ocr_plate": "Р186КХ98",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 3890,
+    "from": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "to": "0cfd8899-0686-4d09-921b-aa9dcea518fd",
+    "ocr": "Р186КХ98",
+    "card_plate": "Р 186 КХ 98"
+   }
+  ]
+ },
+ {
+  "photo_id": 4030,
+  "url": "/images/platesmania/pm-4030.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "03b56e60-b0bc-4b3b-9c58-161a3ac4e35b",
+  "old_registry": "RE-1984-366",
+  "old_plate": "АВ 7960 СЕ",
+  "old_car_exists_current": false,
+  "new_car_id": "48fca432-07fa-4590-8755-a945d8e6766b",
+  "new_registry": "RE-1984-390",
+  "new_plate": "АВ 7960 СЕ",
+  "ocr": "АВ7960СЕ",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 4030,
+    "car": "48fca432-07fa-4590-8755-a945d8e6766b",
+    "url": "/images/platesmania/pm-4030.jpg"
+   }
+  ]
+ },
+ {
+  "photo_id": 4326,
+  "url": "/images/platesmania/pm-4326.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "8f65120d-1072-4fc5-8529-669eac7c2c10",
+  "old_registry": "RE-1980-191",
+  "old_plate": "СВ 7428 ВН",
+  "old_car_exists_current": true,
+  "new_car_id": "8f4bad67-933d-4e3c-869f-3a09ba59a430",
+  "new_registry": "RE-1983-224",
+  "new_plate": "E 0125 MB",
+  "ocr": "Е0125НВ",
+  "reassign_entries": [
+   {
+    "photo_id": 4326,
+    "from_car": "8f65120d-1072-4fc5-8529-669eac7c2c10",
+    "to_car": "8f4bad67-933d-4e3c-869f-3a09ba59a430",
+    "ocr_plate": "Е0125НВ",
+    "method": "near-lev1",
+    "ts": "2026-12-27T16:20:57.602Z"
+   },
+   {
+    "ts": "2026-12-27T22:37:57.139Z",
+    "action": "reassign_md5_dup",
+    "photo_id": 4326,
+    "from_car": "8f65120d-1072-4fc5-8529-669eac7c2c10",
+    "from_registry": "RE-1980-191",
+    "to_car": "8f4bad67-933d-4e3c-869f-3a09ba59a430",
+    "to_registry": "RE-1983-224",
+    "ocr_plate": "Е0125НВ",
+    "method": "md5-dup",
+    "reason": "ocr supports this card"
+   },
+   {
+    "ts": "2026-12-28T13:18:23.993Z",
+    "action": "reassign_md5_dup",
+    "photo_id": 4326,
+    "from_car": "8f65120d-1072-4fc5-8529-669eac7c2c10",
+    "from_registry": "RE-1980-191",
+    "to_car": "8f4bad67-933d-4e3c-869f-3a09ba59a430",
+    "to_registry": "RE-1983-224",
+    "ocr_plate": "Е0125НВ",
+    "method": "md5-dup",
+    "reason": "ocr supports this card"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 4326,
+    "from": "8f65120d-1072-4fc5-8529-669eac7c2c10",
+    "to": "8f4bad67-933d-4e3c-869f-3a09ba59a430",
+    "ocr": "Е0125НВ",
+    "card_plate": "E 0125 MB"
+   }
+  ]
+ },
+ {
+  "photo_id": 4342,
+  "url": "/images/platesmania/pm-4342.jpg",
+  "hidden": 0,
+  "disputed": 1,
+  "disputed_reason": "одинаковое фото есть в другой карточке (MD5 3ac88daaa6)",
+  "old_car_id": "1b947e28-2b34-45ba-b0a8-693d98d6b983",
+  "old_registry": "RE-1977-180",
+  "old_plate": "АХ 1352 СА",
+  "old_car_exists_current": false,
+  "new_car_id": "cbcc33c1-f508-4444-8b34-d45949043b8a",
+  "new_registry": "RE-1981-083",
+  "new_plate": "АХ 1352 СА",
+  "ocr": "Л8893КХ",
+  "reassign_entries": [
+   {
+    "photo_id": 4342,
+    "from_car": "1b947e28-2b34-45ba-b0a8-693d98d6b983",
+    "to_car": "9bceeb62-c773-4217-a44a-005793a384ad",
+    "ocr_plate": "Л8893КХ",
+    "method": "near-lev1",
+    "ts": "2026-12-27T16:20:57.617Z"
+   },
+   {
+    "ts": "2026-12-27T22:37:57.142Z",
+    "action": "reassign_md5_dup",
+    "photo_id": 4342,
+    "from_car": "1b947e28-2b34-45ba-b0a8-693d98d6b983",
+    "from_registry": "RE-1977-180",
+    "to_car": "9bceeb62-c773-4217-a44a-005793a384ad",
+    "to_registry": "RE-1977-747",
+    "ocr_plate": "Л8893КХ",
+    "method": "md5-dup",
+    "reason": "ocr supports this card"
+   },
+   {
+    "ts": "2026-12-28T19:13:26.018Z",
+    "action": "reassign_crosscar_phash",
+    "photo_id": 4342,
+    "from_car": "9bceeb62-c773-4217-a44a-005793a384ad",
+    "to_car": "cbcc33c1-f508-4444-8b34-d45949043b8a",
+    "to_registry": "RE-1981-083",
+    "method": "phash-crosscar",
+    "reason": "identical photo on different cars; OCR match on target"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "mark_cross_card_dup",
+    "photo_id": 4342,
+    "car": "cbcc33c1-f508-4444-8b34-d45949043b8a",
+    "md5": "3ac88daaa6320440e17827a39bddea3d"
+   }
+  ]
+ },
+ {
+  "photo_id": 4379,
+  "url": "/images/platesmania/pm-4379.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "937642fe-1782-4aa8-bd27-8faf623f0fc5",
+  "old_registry": "RE-1980-188",
+  "old_plate": "ВІ 7544 СВ",
+  "old_car_exists_current": false,
+  "new_car_id": "f49273bf-c611-4f9f-8992-5b69ba62c59b",
+  "new_registry": "RE-1980-192",
+  "new_plate": "ВІ 7544 СВ",
+  "ocr": "В17544СВ",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 4379,
+    "car": "f49273bf-c611-4f9f-8992-5b69ba62c59b",
+    "url": "/images/platesmania/pm-4379.jpg"
+   }
+  ]
+ },
+ {
+  "photo_id": 4381,
+  "url": "/images/platesmania/pm-4381.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "285648dd-47bb-4c24-bdf8-ce3c7ccfc9b9",
+  "old_registry": "RE-1977-207",
+  "old_plate": "СА 6509 ВВ",
+  "old_car_exists_current": true,
+  "new_car_id": "bf1abd17-1fd2-4f35-9df3-be942e82ab50",
+  "new_registry": "RE-1978-077",
+  "new_plate": "С 731 АЕ 136",
+  "ocr": "С731АЕ136",
+  "reassign_entries": [
+   {
+    "photo_id": 4381,
+    "from_car": "285648dd-47bb-4c24-bdf8-ce3c7ccfc9b9",
+    "to_car": "bf1abd17-1fd2-4f35-9df3-be942e82ab50",
+    "ocr_plate": "С731АЕ136",
+    "ts": "2026-12-27T16:20:55.228Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.889Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 4381,
+    "from_car": "285648dd-47bb-4c24-bdf8-ce3c7ccfc9b9",
+    "from_registry": "RE-1977-207",
+    "to_car": "bf1abd17-1fd2-4f35-9df3-be942e82ab50",
+    "to_registry": "RE-1978-077",
+    "ocr_plate": "С731АЕ136",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 4381,
+    "from": "285648dd-47bb-4c24-bdf8-ce3c7ccfc9b9",
+    "to": "bf1abd17-1fd2-4f35-9df3-be942e82ab50",
+    "ocr": "С731АЕ136",
+    "card_plate": "С 731 АЕ 136"
+   }
+  ]
+ },
+ {
+  "photo_id": 5277,
+  "url": "/images/autoria/36373783-3.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+  "old_registry": "RE-1985-177",
+  "old_plate": "89 345 КВ",
+  "old_car_exists_current": true,
+  "new_car_id": "984cfedd-e8e6-4c81-a385-c919c7eada6d",
+  "new_registry": "RE-1984-161",
+  "new_plate": "ВА 1547 АЕ",
+  "ocr": "ВА1547АЕ",
+  "reassign_entries": [
+   {
+    "photo_id": 5277,
+    "from_car": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+    "to_car": "984cfedd-e8e6-4c81-a385-c919c7eada6d",
+    "method": "manual-review",
+    "ts": "2026-12-29T14:02:26.569Z"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 5277,
+    "car": "dbcb960b-6750-41bc-abf8-73eb7c0baa74",
+    "url": "/images/autoria/36373783-3.jpg"
+   }
+  ]
+ },
+ {
+  "photo_id": 5603,
+  "url": "/images/drive2/ext-4a9fac4a69a3272b.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+  "old_registry": "RE-1982-1073",
+  "old_plate": "14-26 МКЛ",
+  "old_car_exists_current": true,
+  "new_car_id": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+  "new_registry": "RE-1977-122",
+  "new_plate": "1426 МК-5",
+  "ocr": "У1426МК",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T19:12:07.319Z",
+    "action": "reassign_candidate_exact",
+    "photo_id": 5603,
+    "from_car": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+    "to_car": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "to_registry": "RE-1977-122",
+    "method": "ocr-candidate-exact",
+    "reason": "an OCR candidate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 5603,
+    "from": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+    "to": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "ocr": "У1426МК",
+    "card_plate": "1426 МК-5"
+   }
+  ]
+ },
+ {
+  "photo_id": 5604,
+  "url": "/images/drive2/ext-08446c06f0b26bf5.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+  "old_registry": "RE-1982-1073",
+  "old_plate": "14-26 МКЛ",
+  "old_car_exists_current": true,
+  "new_car_id": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+  "new_registry": "RE-1977-122",
+  "new_plate": "1426 МК-5",
+  "ocr": "У1426МК",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T19:12:07.325Z",
+    "action": "reassign_candidate_exact",
+    "photo_id": 5604,
+    "from_car": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+    "to_car": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "to_registry": "RE-1977-122",
+    "method": "ocr-candidate-exact",
+    "reason": "an OCR candidate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 5604,
+    "from": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+    "to": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "ocr": "У1426МК",
+    "card_plate": "1426 МК-5"
+   }
+  ]
+ },
+ {
+  "photo_id": 5605,
+  "url": "/images/drive2/ext-1316a68e56411b82.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+  "old_registry": "RE-1982-1073",
+  "old_plate": "14-26 МКЛ",
+  "old_car_exists_current": true,
+  "new_car_id": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+  "new_registry": "RE-1977-122",
+  "new_plate": "1426 МК-5",
+  "ocr": "1426МК5",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T19:12:07.338Z",
+    "action": "reassign_candidate_exact",
+    "photo_id": 5605,
+    "from_car": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+    "to_car": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "to_registry": "RE-1977-122",
+    "method": "ocr-candidate-exact",
+    "reason": "an OCR candidate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 5605,
+    "from": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+    "to": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "ocr": "1426МК5",
+    "card_plate": "1426 МК-5"
+   }
+  ]
+ },
+ {
+  "photo_id": 5606,
+  "url": "/images/drive2/ext-be8f93c153eda682.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+  "old_registry": "RE-1982-1073",
+  "old_plate": "14-26 МКЛ",
+  "old_car_exists_current": true,
+  "new_car_id": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+  "new_registry": "RE-1977-122",
+  "new_plate": "1426 МК-5",
+  "ocr": "1426МК5",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T19:12:07.343Z",
+    "action": "reassign_candidate_exact",
+    "photo_id": 5606,
+    "from_car": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+    "to_car": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "to_registry": "RE-1977-122",
+    "method": "ocr-candidate-exact",
+    "reason": "an OCR candidate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 5606,
+    "from": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+    "to": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "ocr": "1426МК5",
+    "card_plate": "1426 МК-5"
+   }
+  ]
+ },
+ {
+  "photo_id": 6926,
+  "url": "/images/platesmania/pm-6926.jpg",
+  "hidden": 0,
+  "disputed": 1,
+  "disputed_reason": "одинаковое фото есть в другой карточке (MD5 e10149d0d0)",
+  "old_car_id": "97e972a4-b9b2-46ac-b167-be667f6f8ce7",
+  "old_registry": "RE-1982-1151",
+  "old_plate": "А0753ЯН",
+  "old_car_exists_current": true,
+  "new_car_id": "985efdbe-5906-4698-827f-048dd8c25e3e",
+  "new_registry": "RE-1982-1342",
+  "new_plate": "Х 242 ВТ 93",
+  "ocr": "Х212ВТ93",
+  "reassign_entries": [
+   {
+    "photo_id": 6926,
+    "from_car": "97e972a4-b9b2-46ac-b167-be667f6f8ce7",
+    "to_car": "985efdbe-5906-4698-827f-048dd8c25e3e",
+    "ocr_plate": "Х212ВТ93",
+    "method": "near-lev3",
+    "ts": "2026-12-27T17:57:36.307Z"
+   },
+   {
+    "ts": "2026-12-27T22:37:57.327Z",
+    "action": "reassign_md5_dup",
+    "photo_id": 6926,
+    "from_car": "97e972a4-b9b2-46ac-b167-be667f6f8ce7",
+    "from_registry": "RE-1982-1151",
+    "to_car": "985efdbe-5906-4698-827f-048dd8c25e3e",
+    "to_registry": "RE-1982-1342",
+    "ocr_plate": "Х212ВТ93",
+    "method": "md5-dup",
+    "reason": "ocr plate maps to car Х242ВТ93"
+   },
+   {
+    "ts": "2026-12-28T13:18:24.062Z",
+    "action": "reassign_md5_dup",
+    "photo_id": 6926,
+    "from_car": "e658c11d-6cff-40c3-9b48-243af9899852",
+    "from_registry": "RE-1982-633",
+    "to_car": "985efdbe-5906-4698-827f-048dd8c25e3e",
+    "to_registry": "RE-1982-1342",
+    "ocr_plate": "Х212ВТ93",
+    "method": "md5-dup",
+    "reason": "ocr plate maps to car Х242ВТ93"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 6926,
+    "from": "97e972a4-b9b2-46ac-b167-be667f6f8ce7",
+    "to": "985efdbe-5906-4698-827f-048dd8c25e3e",
+    "ocr": "Х212ВТ93",
+    "card_plate": "Х 242 ВТ 93"
+   }
+  ]
+ },
+ {
+  "photo_id": 7081,
+  "url": "/images/platesmania/pm-7081.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "bed4a200-2962-4c2f-838a-2f24e52ed9b5",
+  "old_registry": "RE-1979-154",
+  "old_plate": "Е4799РЯ",
+  "old_car_exists_current": true,
+  "new_car_id": "b9f9799b-c478-49bd-9228-4946552602dc",
+  "new_registry": "RE-1977-707",
+  "new_plate": "Е9474ХК",
+  "ocr": "Е9474ХК",
+  "reassign_entries": [
+   {
+    "photo_id": 7081,
+    "from_car": "bed4a200-2962-4c2f-838a-2f24e52ed9b5",
+    "to_car": "b9f9799b-c478-49bd-9228-4946552602dc",
+    "ocr_plate": "Е9474ХК",
+    "ts": "2026-12-27T18:51:28.628Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.908Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 7081,
+    "from_car": "bed4a200-2962-4c2f-838a-2f24e52ed9b5",
+    "from_registry": "RE-1979-154",
+    "to_car": "b9f9799b-c478-49bd-9228-4946552602dc",
+    "to_registry": "RE-1977-707",
+    "ocr_plate": "Е9474ХК",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 7081,
+    "from": "bed4a200-2962-4c2f-838a-2f24e52ed9b5",
+    "to": "b9f9799b-c478-49bd-9228-4946552602dc",
+    "ocr": "Е9474ХК",
+    "card_plate": "Е9474ХК"
+   }
+  ]
+ },
+ {
+  "photo_id": 7100,
+  "url": "/images/platesmania/pm-7100.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "085550b7-4a99-4d94-9945-85e15f833320",
+  "old_registry": "RE-1978-084",
+  "old_plate": "Э0543ЛД",
+  "old_car_exists_current": true,
+  "new_car_id": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+  "new_registry": "RE-1977-394",
+  "new_plate": "Е 671 ВР 66",
+  "ocr": "Е671ВР66",
+  "reassign_entries": [
+   {
+    "photo_id": 7100,
+    "from_car": "085550b7-4a99-4d94-9945-85e15f833320",
+    "to_car": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "ocr_plate": "Е671ВР66",
+    "ts": "2026-12-27T20:25:23.912Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.914Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 7100,
+    "from_car": "085550b7-4a99-4d94-9945-85e15f833320",
+    "from_registry": "RE-1978-084",
+    "to_car": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "to_registry": "RE-1977-394",
+    "ocr_plate": "Е671ВР66",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 7100,
+    "from": "085550b7-4a99-4d94-9945-85e15f833320",
+    "to": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "ocr": "Е671ВР66",
+    "card_plate": "Е 671 ВР 66"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_dup",
+    "photo_id": 7100,
+    "kept": 3020,
+    "car": "22b19c91-32bf-4323-8d87-9c92ebe7eb0c",
+    "md5": "5e7de89fe4531ecece4c008722b90107"
+   }
+  ]
+ },
+ {
+  "photo_id": 7175,
+  "url": "/images/platesmania/pm-7175.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "2655e806-b4de-4f23-b4fb-7a4e04b0b88a",
+  "old_registry": "RE-1977-591",
+  "old_plate": "А9900ОІ",
+  "old_car_exists_current": true,
+  "new_car_id": "2b37cab0-73ba-4827-a50d-a14b0da06a86",
+  "new_registry": "RE-1980-098",
+  "new_plate": "А990001",
+  "ocr": "А990001",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T19:12:08.134Z",
+    "action": "reassign_candidate_exact",
+    "photo_id": 7175,
+    "from_car": "2655e806-b4de-4f23-b4fb-7a4e04b0b88a",
+    "to_car": "2b37cab0-73ba-4827-a50d-a14b0da06a86",
+    "to_registry": "RE-1980-098",
+    "method": "ocr-candidate-exact",
+    "reason": "an OCR candidate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 7175,
+    "from": "2655e806-b4de-4f23-b4fb-7a4e04b0b88a",
+    "to": "2b37cab0-73ba-4827-a50d-a14b0da06a86",
+    "ocr": "А990001",
+    "card_plate": "А990001"
+   }
+  ]
+ },
+ {
+  "photo_id": 7176,
+  "url": "/images/platesmania/pm-7176.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f093e8f2-5311-47b1-be8e-e1a96d4a9c59",
+  "old_registry": "RE-1977-592",
+  "old_plate": "К2639ОТ",
+  "old_car_exists_current": false,
+  "new_car_id": "28b5b958-b1b4-454c-b46f-9f7971a57858",
+  "new_registry": "RE-1986-504",
+  "new_plate": "К2639ОТ",
+  "ocr": "26390ТА",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 7176,
+    "car": "28b5b958-b1b4-454c-b46f-9f7971a57858",
+    "url": "/images/platesmania/pm-7176.jpg"
+   }
+  ]
+ },
+ {
+  "photo_id": 7177,
+  "url": "/images/platesmania/pm-7177.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f093e8f2-5311-47b1-be8e-e1a96d4a9c59",
+  "old_registry": "RE-1977-592",
+  "old_plate": "К2639ОТ",
+  "old_car_exists_current": false,
+  "new_car_id": "28b5b958-b1b4-454c-b46f-9f7971a57858",
+  "new_registry": "RE-1986-504",
+  "new_plate": "К2639ОТ",
+  "ocr": "K26390T",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "revert_car_id",
+    "photo_id": 7177,
+    "from": "fecb5c52-18dc-4534-9149-2f68aa28af56",
+    "to": "28b5b958-b1b4-454c-b46f-9f7971a57858",
+    "ocr": "К26390Т"
+   }
+  ]
+ },
+ {
+  "photo_id": 7311,
+  "url": "/images/platesmania/pm-7311.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "1f89ef95-6b2e-46b2-b1f9-3079324aa977",
+  "old_registry": "RE-1977-670",
+  "old_plate": "О2578ХО",
+  "old_car_exists_current": true,
+  "new_car_id": "71205c34-9b24-4b28-934d-8fdb988a6a89",
+  "new_registry": "RE-1978-104",
+  "new_plate": "Е 549 АН 78",
+  "ocr": "Е549АН78",
+  "reassign_entries": [
+   {
+    "photo_id": 7311,
+    "from_car": "1f89ef95-6b2e-46b2-b1f9-3079324aa977",
+    "to_car": "71205c34-9b24-4b28-934d-8fdb988a6a89",
+    "ocr_plate": "Е549АН78",
+    "ts": "2026-12-27T20:25:23.922Z"
+   },
+   {
+    "ts": "2026-12-27T22:32:53.917Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 7311,
+    "from_car": "1f89ef95-6b2e-46b2-b1f9-3079324aa977",
+    "from_registry": "RE-1977-670",
+    "to_car": "71205c34-9b24-4b28-934d-8fdb988a6a89",
+    "to_registry": "RE-1978-104",
+    "ocr_plate": "Е549АН78",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 7311,
+    "from": "1f89ef95-6b2e-46b2-b1f9-3079324aa977",
+    "to": "71205c34-9b24-4b28-934d-8fdb988a6a89",
+    "ocr": "Е549АН78",
+    "card_plate": "Е 549 АН 78"
+   }
+  ]
+ },
+ {
+  "photo_id": 7441,
+  "url": "/images/platesmania/pm-7441.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "423844d3-4dcc-4e26-8178-2f17f539a590",
+  "old_registry": "RE-1977-742",
+  "old_plate": "А7744АЛ",
+  "old_car_exists_current": true,
+  "new_car_id": "985efdbe-5906-4698-827f-048dd8c25e3e",
+  "new_registry": "RE-1982-1342",
+  "new_plate": "Х 242 ВТ 93",
+  "ocr": "Х212ВТ93",
+  "reassign_entries": [
+   {
+    "photo_id": 7441,
+    "from_car": "423844d3-4dcc-4e26-8178-2f17f539a590",
+    "to_car": "985efdbe-5906-4698-827f-048dd8c25e3e",
+    "ocr_plate": "Х212ВТ93",
+    "method": "near-lev3",
+    "ts": "2026-12-27T20:25:31.996Z"
+   },
+   {
+    "ts": "2026-12-27T22:37:57.330Z",
+    "action": "reassign_md5_dup",
+    "photo_id": 7441,
+    "from_car": "423844d3-4dcc-4e26-8178-2f17f539a590",
+    "from_registry": "RE-1977-742",
+    "to_car": "985efdbe-5906-4698-827f-048dd8c25e3e",
+    "to_registry": "RE-1982-1342",
+    "ocr_plate": "Х212ВТ93",
+    "method": "md5-dup",
+    "reason": "ocr plate maps to car Х242ВТ93"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 7441,
+    "from": "423844d3-4dcc-4e26-8178-2f17f539a590",
+    "to": "985efdbe-5906-4698-827f-048dd8c25e3e",
+    "ocr": "Х212ВТ93",
+    "card_plate": "Х 242 ВТ 93"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_dup",
+    "photo_id": 7441,
+    "kept": 6926,
+    "car": "985efdbe-5906-4698-827f-048dd8c25e3e",
+    "md5": "e10149d0d0c286ae227061fa926aa0ef"
+   }
+  ]
+ },
+ {
+  "photo_id": 29898,
+  "url": "/images/drive2/4062246863888190218-0.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "13dfdb72-6859-48fc-91d6-ac0d3de08580",
+  "old_registry": "RE-1983-359",
+  "old_plate": "09 650 ТВ",
+  "old_car_exists_current": true,
+  "new_car_id": "c3135f20-fb7a-4a92-93b8-4acc1728b03e",
+  "new_registry": "RE-1984-379",
+  "new_plate": "09 650 ТВ",
+  "ocr": "09650ТВ",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T19:12:09.267Z",
+    "action": "reassign_candidate_exact",
+    "photo_id": 29898,
+    "from_car": "13dfdb72-6859-48fc-91d6-ac0d3de08580",
+    "to_car": "c3135f20-fb7a-4a92-93b8-4acc1728b03e",
+    "to_registry": "RE-1984-379",
+    "method": "ocr-candidate-exact",
+    "reason": "an OCR candidate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "revert_car_id",
+    "photo_id": 29898,
+    "from": "c3135f20-fb7a-4a92-93b8-4acc1728b03e",
+    "to": "13dfdb72-6859-48fc-91d6-ac0d3de08580",
+    "ocr": "09650ТВ"
+   }
+  ]
+ },
+ {
+  "photo_id": 30590,
+  "url": "/images/drive2/914785-1.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "8714c67b-7216-43b9-9471-ae6772be7967",
+  "old_registry": "RE-1978-199",
+  "old_plate": "Е3790ТЕ",
+  "old_car_exists_current": true,
+  "new_car_id": "ae537168-f34f-4027-ae8c-590d51eef4f3",
+  "new_registry": "RE-1978-081",
+  "new_plate": "2789 ЕВ-",
+  "ocr": "2789ЕВ",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T10:30:51.440Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 30590,
+    "from_car": "8714c67b-7216-43b9-9471-ae6772be7967",
+    "from_registry": "RE-1978-199",
+    "to_car": "ae537168-f34f-4027-ae8c-590d51eef4f3",
+    "to_registry": "RE-1978-081",
+    "ocr_plate": "2789ЕВ",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 30590,
+    "from": "8714c67b-7216-43b9-9471-ae6772be7967",
+    "to": "ae537168-f34f-4027-ae8c-590d51eef4f3",
+    "ocr": "2789ЕВ",
+    "card_plate": "2789 ЕВ-"
+   }
+  ]
+ },
+ {
+  "photo_id": 30664,
+  "url": "/images/drive2/4062246863888369768-0.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+  "old_registry": "RE-1985-402",
+  "old_plate": null,
+  "old_car_exists_current": true,
+  "new_car_id": "24d2308d-6380-46c9-829c-6586777cf285",
+  "new_registry": "RE-1985-107",
+  "new_plate": "37 006 СК",
+  "ocr": "37006СК",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T13:00:25.219Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 30664,
+    "from_car": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+    "from_registry": "RE-1985-402",
+    "to_car": "24d2308d-6380-46c9-829c-6586777cf285",
+    "to_registry": "RE-1985-107",
+    "ocr_plate": "37006СК",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 30664,
+    "from": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+    "to": "24d2308d-6380-46c9-829c-6586777cf285",
+    "ocr": "37006СК",
+    "card_plate": "37 006 СК"
+   }
+  ]
+ },
+ {
+  "photo_id": 30665,
+  "url": "/images/drive2/4062246863888369768-1.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+  "old_registry": "RE-1985-402",
+  "old_plate": null,
+  "old_car_exists_current": true,
+  "new_car_id": "24d2308d-6380-46c9-829c-6586777cf285",
+  "new_registry": "RE-1985-107",
+  "new_plate": "37 006 СК",
+  "ocr": "37006СК",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T13:00:25.223Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 30665,
+    "from_car": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+    "from_registry": "RE-1985-402",
+    "to_car": "24d2308d-6380-46c9-829c-6586777cf285",
+    "to_registry": "RE-1985-107",
+    "ocr_plate": "37006СК",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 30665,
+    "from": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+    "to": "24d2308d-6380-46c9-829c-6586777cf285",
+    "ocr": "37006СК",
+    "card_plate": "37 006 СК"
+   }
+  ]
+ },
+ {
+  "photo_id": 30667,
+  "url": "/images/drive2/4062246863888369768-3.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+  "old_registry": "RE-1985-402",
+  "old_plate": null,
+  "old_car_exists_current": true,
+  "new_car_id": "24d2308d-6380-46c9-829c-6586777cf285",
+  "new_registry": "RE-1985-107",
+  "new_plate": "37 006 СК",
+  "ocr": "37006СК",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T13:00:25.226Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 30667,
+    "from_car": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+    "from_registry": "RE-1985-402",
+    "to_car": "24d2308d-6380-46c9-829c-6586777cf285",
+    "to_registry": "RE-1985-107",
+    "ocr_plate": "37006СК",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 30667,
+    "from": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+    "to": "24d2308d-6380-46c9-829c-6586777cf285",
+    "ocr": "37006СК",
+    "card_plate": "37 006 СК"
+   }
+  ]
+ },
+ {
+  "photo_id": 30668,
+  "url": "/images/drive2/4062246863888369768-4.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+  "old_registry": "RE-1985-402",
+  "old_plate": null,
+  "old_car_exists_current": true,
+  "new_car_id": "24d2308d-6380-46c9-829c-6586777cf285",
+  "new_registry": "RE-1985-107",
+  "new_plate": "37 006 СК",
+  "ocr": "137006СК",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T19:12:09.396Z",
+    "action": "reassign_candidate_exact",
+    "photo_id": 30668,
+    "from_car": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+    "to_car": "24d2308d-6380-46c9-829c-6586777cf285",
+    "to_registry": "RE-1985-107",
+    "method": "ocr-candidate-exact",
+    "reason": "an OCR candidate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 30668,
+    "from": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+    "to": "24d2308d-6380-46c9-829c-6586777cf285",
+    "ocr": "137006СК",
+    "card_plate": "37 006 СК"
+   }
+  ]
+ },
+ {
+  "photo_id": 30669,
+  "url": "/images/drive2/4062246863888369768-5.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+  "old_registry": "RE-1985-402",
+  "old_plate": null,
+  "old_car_exists_current": true,
+  "new_car_id": "24d2308d-6380-46c9-829c-6586777cf285",
+  "new_registry": "RE-1985-107",
+  "new_plate": "37 006 СК",
+  "ocr": "37006СК",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T13:00:25.229Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 30669,
+    "from_car": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+    "from_registry": "RE-1985-402",
+    "to_car": "24d2308d-6380-46c9-829c-6586777cf285",
+    "to_registry": "RE-1985-107",
+    "ocr_plate": "37006СК",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 30669,
+    "from": "e97d4fc6-0588-4127-a6e2-359e65b0f3ad",
+    "to": "24d2308d-6380-46c9-829c-6586777cf285",
+    "ocr": "37006СК",
+    "card_plate": "37 006 СК"
+   }
+  ]
+ },
+ {
+  "photo_id": 31820,
+  "url": "/images/drive2/288230376151811480-blog-0.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "2b775a8b-5d6a-414a-83e1-c8e3a28caedc",
+  "old_registry": "RE-1986-202",
+  "old_plate": "О 311 НХ 39",
+  "old_car_exists_current": true,
+  "new_car_id": "698f4684-ec2b-43e9-bcfc-1ee0bb230cd7",
+  "new_registry": "RE-1986-453",
+  "new_plate": "А241602",
+  "ocr": "А241602",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T14:23:21.844Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 31820,
+    "from_car": "2b775a8b-5d6a-414a-83e1-c8e3a28caedc",
+    "from_registry": "RE-1986-202",
+    "to_car": "698f4684-ec2b-43e9-bcfc-1ee0bb230cd7",
+    "to_registry": "RE-1986-453",
+    "ocr_plate": "А241602",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 31820,
+    "from": "2b775a8b-5d6a-414a-83e1-c8e3a28caedc",
+    "to": "698f4684-ec2b-43e9-bcfc-1ee0bb230cd7",
+    "ocr": "А241602",
+    "card_plate": "А241602"
+   }
+  ]
+ },
+ {
+  "photo_id": 32059,
+  "url": "/images/drive2/466099197884498326-blog-1.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+  "old_registry": "RE-1982-1073",
+  "old_plate": "14-26 МКЛ",
+  "old_car_exists_current": true,
+  "new_car_id": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+  "new_registry": "RE-1977-122",
+  "new_plate": "1426 МК-5",
+  "ocr": "00010ВУ",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T19:12:10.823Z",
+    "action": "reassign_candidate_exact",
+    "photo_id": 32059,
+    "from_car": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+    "to_car": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "to_registry": "RE-1977-122",
+    "method": "ocr-candidate-exact",
+    "reason": "an OCR candidate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 32059,
+    "from": "f4e3f31d-7435-472b-bc1c-674cbd74f92e",
+    "to": "e6657cac-2e5b-4eaa-9557-be507ee43436",
+    "ocr": "00010ВУ",
+    "card_plate": "1426 МК-5"
+   }
+  ]
+ },
+ {
+  "photo_id": 32323,
+  "url": "/images/drive2/526118513987813893-blog-3.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "c369a619-7447-4964-8676-cdf309a282c0",
+  "old_registry": "RE-1978-191",
+  "old_plate": "У 585 АУ 33",
+  "old_car_exists_current": true,
+  "new_car_id": "90010448-e3c0-4e08-a707-6673afb81ba5",
+  "new_registry": "RE-1977-703",
+  "new_plate": "Е7997КР",
+  "ocr": "Е799МА797",
+  "reassign_entries": [
+   {
+    "photo_id": 32323,
+    "from_car": "c369a619-7447-4964-8676-cdf309a282c0",
+    "to_car": "90010448-e3c0-4e08-a707-6673afb81ba5",
+    "ocr_plate": "Е799МА797",
+    "method": "near-lev4",
+    "ts": "2026-12-27T17:57:48.716Z"
+   }
+  ],
+  "repair_entries": []
+ },
+ {
+  "photo_id": 35238,
+  "url": "/images/remote/35238.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "f61654ef-5973-4fcd-85a5-a9e31451110b",
+  "old_registry": "RE-1979-233",
+  "old_plate": "О 489 ВН 790",
+  "old_car_exists_current": true,
+  "new_car_id": "985efdbe-5906-4698-827f-048dd8c25e3e",
+  "new_registry": "RE-1982-1342",
+  "new_plate": "Х 242 ВТ 93",
+  "ocr": "Х212ВТ93",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 35238,
+    "from": "f61654ef-5973-4fcd-85a5-a9e31451110b",
+    "to": "985efdbe-5906-4698-827f-048dd8c25e3e",
+    "ocr": "Х212ВТ93",
+    "card_plate": "Х 242 ВТ 93"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_phash",
+    "photo_id": 35238,
+    "kept": 32709,
+    "car": "985efdbe-5906-4698-827f-048dd8c25e3e"
+   }
+  ]
+ },
+ {
+  "photo_id": 39270,
+  "url": "/images/remote/39270.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "469bc452-3a5c-424d-9f19-c3a7ef131882",
+  "old_registry": "RE-1983-348",
+  "old_plate": "Н 438 УХ 98",
+  "old_car_exists_current": true,
+  "new_car_id": "fb74149b-62ac-45d6-ae4b-b93ca8ae9a89",
+  "new_registry": "RE-1986-464",
+  "new_plate": "У 484 КТ 178",
+  "ocr": "У484КТ178",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T13:00:25.238Z",
+    "action": "reassign_exact_ocr",
+    "photo_id": 39270,
+    "from_car": "469bc452-3a5c-424d-9f19-c3a7ef131882",
+    "from_registry": "RE-1983-348",
+    "to_car": "fb74149b-62ac-45d6-ae4b-b93ca8ae9a89",
+    "to_registry": "RE-1986-464",
+    "ocr_plate": "У484КТ178",
+    "method": "exact-plate",
+    "reason": "OCR plate equals this card plate"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "keep_verified_move",
+    "photo_id": 39270,
+    "from": "469bc452-3a5c-424d-9f19-c3a7ef131882",
+    "to": "fb74149b-62ac-45d6-ae4b-b93ca8ae9a89",
+    "ocr": "У484КТ178",
+    "card_plate": "У 484 КТ 178"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_dup",
+    "photo_id": 39270,
+    "kept": 48903,
+    "car": "fb74149b-62ac-45d6-ae4b-b93ca8ae9a89",
+    "md5": "2d9aee5887d91e6fd9aef79bdab4c6c0"
+   }
+  ]
+ },
+ {
+  "photo_id": 41082,
+  "url": "/images/remote/41082.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "22903e23-dfd2-45bc-a79b-e948a0d9f358",
+  "old_registry": "RE-1984-266",
+  "old_plate": "В 249 МУ 39",
+  "old_car_exists_current": false,
+  "new_car_id": "2ce28d3d-525d-4505-999f-458c5381b518",
+  "new_registry": "RE-1985-398",
+  "new_plate": "В 249 МУ 39",
+  "ocr": "В249МУ39",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 41082,
+    "car": "2ce28d3d-525d-4505-999f-458c5381b518",
+    "url": "/images/remote/41082.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 41083,
+  "url": "/images/remote/41083.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "22903e23-dfd2-45bc-a79b-e948a0d9f358",
+  "old_registry": "RE-1984-266",
+  "old_plate": "В 249 МУ 39",
+  "old_car_exists_current": false,
+  "new_car_id": "2ce28d3d-525d-4505-999f-458c5381b518",
+  "new_registry": "RE-1985-398",
+  "new_plate": "В 249 МУ 39",
+  "ocr": "В249МУ39",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 41083,
+    "car": "2ce28d3d-525d-4505-999f-458c5381b518",
+    "url": "/images/remote/41083.webp"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_phash",
+    "photo_id": 41083,
+    "kept": 30548,
+    "car": "2ce28d3d-525d-4505-999f-458c5381b518"
+   }
+  ]
+ },
+ {
+  "photo_id": 41084,
+  "url": "/images/remote/41084.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "22903e23-dfd2-45bc-a79b-e948a0d9f358",
+  "old_registry": "RE-1984-266",
+  "old_plate": "В 249 МУ 39",
+  "old_car_exists_current": false,
+  "new_car_id": "2ce28d3d-525d-4505-999f-458c5381b518",
+  "new_registry": "RE-1985-398",
+  "new_plate": "В 249 МУ 39",
+  "ocr": "В249МУ39",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 41084,
+    "car": "2ce28d3d-525d-4505-999f-458c5381b518",
+    "url": "/images/remote/41084.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42214,
+  "url": "/images/remote/42214.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42214,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42214.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42215,
+  "url": "/images/disputed/42215.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": null,
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42215,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/disputed/42215.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42216,
+  "url": "/images/remote/42216.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "omC",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "revert_car_id",
+    "photo_id": 42216,
+    "from": "ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc",
+    "to": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "ocr": "ОМС"
+   }
+  ]
+ },
+ {
+  "photo_id": 42217,
+  "url": "/images/disputed/42217.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42217,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/disputed/42217.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42218,
+  "url": "/images/disputed/42218.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42218,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/disputed/42218.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42219,
+  "url": "/images/remote/42219.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ351",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42219,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42219.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42220,
+  "url": "/images/disputed/42220.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "4759T5",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42220,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/disputed/42220.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42221,
+  "url": "/images/disputed/42221.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": null,
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42221,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/disputed/42221.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42223,
+  "url": "/images/disputed/42223.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": null,
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42223,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/disputed/42223.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42224,
+  "url": "/images/disputed/42224.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": null,
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42224,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/disputed/42224.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42226,
+  "url": "/images/disputed/42226.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "Avito",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42226,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/disputed/42226.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42228,
+  "url": "/images/disputed/42228.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": null,
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42228,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/disputed/42228.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42229,
+  "url": "/images/disputed/42229.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": null,
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42229,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/disputed/42229.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42233,
+  "url": "/images/remote/42233.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "31А789РТ",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42233,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42233.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42234,
+  "url": "/images/remote/42234.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42234,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42234.webp"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_phash",
+    "photo_id": 42234,
+    "kept": 2833,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f"
+   }
+  ]
+ },
+ {
+  "photo_id": 42235,
+  "url": "/images/remote/42235.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42235,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42235.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42236,
+  "url": "/images/remote/42236.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42236,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42236.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42237,
+  "url": "/images/remote/42237.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42237,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42237.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42238,
+  "url": "/images/remote/42238.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42238,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42238.webp"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_phash",
+    "photo_id": 42238,
+    "kept": 32042,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f"
+   }
+  ]
+ },
+ {
+  "photo_id": 42239,
+  "url": "/images/remote/42239.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42239,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42239.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42240,
+  "url": "/images/remote/42240.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42240,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42240.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42241,
+  "url": "/images/remote/42241.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "31А789РТ",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42241,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42241.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42242,
+  "url": "/images/remote/42242.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "00173РЕ",
+  "reassign_entries": [
+   {
+    "photo_id": 42242,
+    "from_car": "6770123e-8f90-4884-8448-950f9bc3092b",
+    "to_car": "f258bf6c-6ea0-4d1c-94f2-21fa235a77e9",
+    "ocr_plate": "00173РЕ",
+    "method": "near-lev4",
+    "ts": "2026-12-27T21:31:40.714Z"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42242,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42242.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42243,
+  "url": "/images/remote/42243.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "SE",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42243,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42243.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42244,
+  "url": "/images/remote/42244.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": ",",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42244,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42244.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42245,
+  "url": "/images/remote/42245.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "2",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42245,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42245.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42246,
+  "url": "/images/remote/42246.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": ":",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42246,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42246.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42247,
+  "url": "/images/remote/42247.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42247,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42247.webp"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_phash",
+    "photo_id": 42247,
+    "kept": 30008,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f"
+   }
+  ]
+ },
+ {
+  "photo_id": 42248,
+  "url": "/images/remote/42248.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42248,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42248.webp"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_phash",
+    "photo_id": 42248,
+    "kept": 30010,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f"
+   }
+  ]
+ },
+ {
+  "photo_id": 42249,
+  "url": "/images/remote/42249.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42249,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42249.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42250,
+  "url": "/images/remote/42250.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42250,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42250.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42251,
+  "url": "/images/remote/42251.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42251,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42251.webp"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_phash",
+    "photo_id": 42251,
+    "kept": 30006,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f"
+   }
+  ]
+ },
+ {
+  "photo_id": 42252,
+  "url": "/images/remote/42252.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42252,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42252.webp"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_phash",
+    "photo_id": 42252,
+    "kept": 30007,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f"
+   }
+  ]
+ },
+ {
+  "photo_id": 42253,
+  "url": "/images/remote/42253.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42253,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42253.webp"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_phash",
+    "photo_id": 42253,
+    "kept": 30005,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f"
+   }
+  ]
+ },
+ {
+  "photo_id": 42254,
+  "url": "/images/remote/42254.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": null,
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_phash",
+    "photo_id": 42254,
+    "kept": 30009,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f"
+   }
+  ]
+ },
+ {
+  "photo_id": 42255,
+  "url": "/images/remote/42255.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "ЕМЕРВЕРКИ",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42255,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42255.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42256,
+  "url": "/images/remote/42256.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "А789РТ31",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42256,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42256.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42257,
+  "url": "/images/remote/42257.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": null,
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42257,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42257.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42258,
+  "url": "/images/remote/42258.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "OPEL",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42258,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42258.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42261,
+  "url": "/images/remote/42261.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "TOURIN",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42261,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42261.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42262,
+  "url": "/images/remote/42262.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "REKORD",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42262,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42262.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42263,
+  "url": "/images/remote/42263.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "Awito",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42263,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42263.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42264,
+  "url": "/images/remote/42264.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "Н200840",
+  "reassign_entries": [
+   {
+    "photo_id": 42264,
+    "from_car": "6770123e-8f90-4884-8448-950f9bc3092b",
+    "to_car": "15214a25-d278-49ce-a6c8-731212476c28",
+    "ocr_plate": "Н200840",
+    "method": "near-lev4",
+    "ts": "2026-12-27T21:31:40.723Z"
+   }
+  ],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42264,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42264.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 42265,
+  "url": "/images/remote/42265.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "a",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 42265,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/42265.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 43726,
+  "url": "/images/remote/43726.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "0171a811-1101-45a4-b988-02bc9d5695a5",
+  "old_registry": "RE-1986-286",
+  "old_plate": "Р 840 СН 64",
+  "old_car_exists_current": false,
+  "new_car_id": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+  "new_registry": "RE-1986-462",
+  "new_plate": "Р 840 СН 64",
+  "ocr": "М026НР790",
+  "reassign_entries": [
+   {
+    "ts": "2026-12-28T19:12:10.568Z",
+    "action": "reassign_candidate_exact",
+    "photo_id": 43726,
+    "from_car": "0171a811-1101-45a4-b988-02bc9d5695a5",
+    "to_car": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+    "to_registry": "RE-1986-462",
+    "method": "ocr-candidate-exact",
+    "reason": "an OCR candidate equals this card plate"
+   }
+  ],
+  "repair_entries": []
+ },
+ {
+  "photo_id": 43727,
+  "url": "/images/remote/43727.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "0171a811-1101-45a4-b988-02bc9d5695a5",
+  "old_registry": "RE-1986-286",
+  "old_plate": "Р 840 СН 64",
+  "old_car_exists_current": false,
+  "new_car_id": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+  "new_registry": "RE-1986-462",
+  "new_plate": "Р 840 СН 64",
+  "ocr": "67МР840",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 43727,
+    "car": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+    "url": "/images/remote/43727.jpg"
+   }
+  ]
+ },
+ {
+  "photo_id": 43728,
+  "url": "/images/remote/43728.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "0171a811-1101-45a4-b988-02bc9d5695a5",
+  "old_registry": "RE-1986-286",
+  "old_plate": "Р 840 СН 64",
+  "old_car_exists_current": false,
+  "new_car_id": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+  "new_registry": "RE-1986-462",
+  "new_plate": "Р 840 СН 64",
+  "ocr": "К287УН164",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 43728,
+    "car": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+    "url": "/images/remote/43728.jpg"
+   }
+  ]
+ },
+ {
+  "photo_id": 43729,
+  "url": "/images/remote/43729.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "0171a811-1101-45a4-b988-02bc9d5695a5",
+  "old_registry": "RE-1986-286",
+  "old_plate": "Р 840 СН 64",
+  "old_car_exists_current": false,
+  "new_car_id": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+  "new_registry": "RE-1986-462",
+  "new_plate": "Р 840 СН 64",
+  "ocr": "P8<0CH",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 43729,
+    "car": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+    "url": "/images/remote/43729.jpg"
+   }
+  ]
+ },
+ {
+  "photo_id": 47965,
+  "url": "/images/remote/47965.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": ":Avito",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 47965,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/47965.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 47966,
+  "url": "/images/remote/47966.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "6770123e-8f90-4884-8448-950f9bc3092b",
+  "old_registry": "RE-1985-265",
+  "old_plate": "А 789 РТ 31",
+  "old_car_exists_current": false,
+  "new_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "new_registry": "RE-1985-376",
+  "new_plate": "А 789 РТ 31",
+  "ocr": "Avito",
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 47966,
+    "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+    "url": "/images/remote/47966.webp"
+   }
+  ]
+ },
+ {
+  "photo_id": 49097,
+  "url": "/images/platesmania/pm-4357.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "old_car_id": "09bd9940-4226-4048-a922-08e42b0cdf32",
+  "old_registry": "RE-1983-386",
+  "old_plate": "E 0125 MB",
+  "old_car_exists_current": false,
+  "new_car_id": "8f4bad67-933d-4e3c-869f-3a09ba59a430",
+  "new_registry": "RE-1983-224",
+  "new_plate": "E 0125 MB",
+  "ocr": null,
+  "reassign_entries": [],
+  "repair_entries": [
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "restore_row",
+    "photo_id": 49097,
+    "car": "8f4bad67-933d-4e3c-869f-3a09ba59a430",
+    "url": "/images/platesmania/pm-4357.jpg"
+   },
+   {
+    "ts": "2026-12-28T23:38:21.931Z",
+    "action": "hide_within_dup",
+    "photo_id": 49097,
+    "kept": 4326,
+    "car": "8f4bad67-933d-4e3c-869f-3a09ba59a430",
+    "md5": "9baa0883b54ac103c99059182fa7d178"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1790 @@
+[
+ {
+  "photo_id": 49129,
+  "car": "8f4bad67-933d-4e3c-869f-3a09ba59a430",
+  "registry": "RE-1983-224",
+  "url": "/images/platesmania/pm-4357.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "9baa0883b54ac103c99059182fa7d178",
+  "phash": "113b68d3824eedb8",
+  "same_url_in_car": [],
+  "same_md5_in_car": [
+   4326
+  ],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49130,
+  "car": "78629ede-2ae5-4043-b653-bff22b2cb845",
+  "registry": "RE-1983-277",
+  "url": "/images/platesmania/pm-49130.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "7fab54ad99f870dfa3a236b438889e91",
+  "phash": "e48b72d19be09c62",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   3036
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49131,
+  "car": "3ed9cae2-0097-4c4f-a98f-140eb65ec76a",
+  "registry": "RE-1984-140",
+  "url": "/images/platesmania/pm-49131.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "aea880fd5abf1127ff0849843766a661",
+  "phash": "5507c2d92af3165c",
+  "same_url_in_car": [
+   49131
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49132,
+  "car": "26d2b3da-59a4-403a-8c3e-2f437c28b48d",
+  "registry": "RE-1982-262",
+  "url": "/images/platesmania/pm-49132.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "0a1f36eee261748fae0e95f20223a4c3",
+  "phash": "520baae115aef712",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   3104
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49133,
+  "car": "462cd513-af45-4957-ade8-5c2a5cfe600e",
+  "registry": "RE-1982-271",
+  "url": "/images/platesmania/pm-49133.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "ccff266666fc77638d4af2331c1705c9",
+  "phash": "3c96c2c93925f4d2",
+  "same_url_in_car": [
+   49133
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49134,
+  "car": "699e2f40-fbc8-439b-a975-cfbe0273f21d",
+  "registry": "RE-1982-285",
+  "url": "/images/platesmania/pm-49134.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "40fbe93d68362d334254b40b60e8f775",
+  "phash": "b188c67f2ec1708e",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   3133
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49135,
+  "car": "e22f8679-84e2-42b6-aea5-17e4e35a17bf",
+  "registry": "RE-1983-153",
+  "url": "/images/platesmania/pm-49135.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "f49a17681b4fef8930edf860f985b0d0",
+  "phash": "31296bdd8c7e9484",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   3174
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49137,
+  "car": "d52ffd06-ec01-4ad4-a983-8514998dfb67",
+  "registry": "RE-1978-164",
+  "url": "/images/platesmania/pm-49137.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "b4c3885407a1df279ab032c9405b437b",
+  "phash": "f5874a7785c9c068",
+  "same_url_in_car": [
+   49137
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49138,
+  "car": "94d03d64-7387-4205-96c0-17499d570ef6",
+  "registry": "RE-1982-1282",
+  "url": "/images/platesmania/pm-49138.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "b91c0aeeb1c5874b2089f2269a40bc65",
+  "phash": "fb8342590ae1d6ac",
+  "same_url_in_car": [
+   49138
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49139,
+  "car": "22fe6e7a-6c7d-4aec-9d50-984ce1127093",
+  "registry": "RE-1982-658",
+  "url": "/images/platesmania/pm-49139.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "9c1b34cb1e613b7a8452f5d2d22e1a41",
+  "phash": "39b54269bd15c2ca",
+  "same_url_in_car": [
+   49139
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49140,
+  "car": "65d2e8c1-55e3-4ebf-b411-44d769a39627",
+  "registry": "RE-1982-667",
+  "url": "/images/platesmania/pm-49140.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "3515aff8c31e3ee3dcaf5af824fa4b44",
+  "phash": "7fa980f7064ba950",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   3717
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49143,
+  "car": "f711a25a-ff59-474e-b29c-b0738982ab00",
+  "registry": "RE-1977-130",
+  "url": "/images/platesmania/pm-49143.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "40d98c4f6e359971e1d31c5560a38c53",
+  "phash": "159deae183471e68",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   7543
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49144,
+  "car": "6833a61d-e63d-42ef-9e78-30017a02e5fd",
+  "registry": "RE-1982-805",
+  "url": "/images/platesmania/pm-49144.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "fecc714e4dbb8b0a8ec815a565a81655",
+  "phash": "7529c87f32c0ad86",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   4005
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49145,
+  "car": "adff4808-678d-4914-b278-28b266d606cb",
+  "registry": "RE-1985-338",
+  "url": "/images/platesmania/pm-49145.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "5179fc77373ab57a72d653dd5eeadf81",
+  "phash": "d52178d9827531ce",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   4033
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49146,
+  "car": "6514a520-89ae-4409-bef4-628144bce54b",
+  "registry": "RE-1982-829",
+  "url": "/images/platesmania/pm-49146.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "66ffc3b1fe72929b9cc09d21534481d2",
+  "phash": "6d28de75605b8662",
+  "same_url_in_car": [
+   49146
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49147,
+  "car": "3661b259-9f47-4bf7-910a-8a32de877846",
+  "registry": "RE-1982-836",
+  "url": "/images/platesmania/pm-49147.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "ec19ca1b240a2ead712ba8ffb32e024e",
+  "phash": "be9cca4181e13e5a",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   4042
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49148,
+  "car": "15850e42-c637-4e80-86dd-7f309923537f",
+  "registry": "RE-1982-1253",
+  "url": "/images/platesmania/pm-49148.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "3bf57a812953f2a935c6fd72a19e3f17",
+  "phash": "dda162c78c395f04",
+  "same_url_in_car": [
+   49148
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49149,
+  "car": "0f9ee0a8-0297-46e9-a8fd-a85382b6e593",
+  "registry": "RE-1982-867",
+  "url": "/images/platesmania/pm-49149.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "0434dfd6db4f4c046c2fd75acb5c0043",
+  "phash": "d53574d1326dcd80",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49150,
+  "car": "b4919298-9524-4f9c-b2b4-b11c185ee199",
+  "registry": "RE-1982-931",
+  "url": "/images/platesmania/pm-49150.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "dc751c4c684e20abbceaa2f2f05d0702",
+  "phash": "6f8782d9b463630c",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   7749
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49151,
+  "car": "0a0732c7-605a-4f04-b69a-0ce2c2d2d2c2",
+  "registry": "RE-1982-935",
+  "url": "/images/platesmania/pm-49151.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "99f226b0caf3f9ce1414937aaa2d2847",
+  "phash": "df0b2065a6d19a5a",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   7752
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49152,
+  "car": "e3a3d7dd-00af-4c0c-9cdf-5d540cf19d21",
+  "registry": "RE-1977-469",
+  "url": "/images/platesmania/pm-49152.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "c805c49aa31f636f35d357dd78e77cca",
+  "phash": "bd0dc2f13403197e",
+  "same_url_in_car": [
+   49152
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49153,
+  "car": "67bfdade-fdbd-47dc-aafc-4fe9fc7c7323",
+  "registry": "RE-1982-940",
+  "url": "/images/platesmania/pm-49153.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "b606b8d1edd69d8d592c9596f53d21ab",
+  "phash": "7533606fcdc18c4c",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   7757
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49154,
+  "car": "fcaf36db-cb37-49c8-931f-021d72d07357",
+  "registry": "RE-1985-324",
+  "url": "/images/platesmania/pm-49154.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "72d8f2622644bd390726a320bb743748",
+  "phash": "953576c38a39638a",
+  "same_url_in_car": [
+   49154
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49155,
+  "car": "377924d1-a28e-4eb2-b67d-d3cbe286fabf",
+  "registry": "RE-1982-967",
+  "url": "/images/platesmania/pm-49155.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "ade7033320426dc3ccf58537f27a32d4",
+  "phash": "801b7ee5815f3f20",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   7786
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49156,
+  "car": "71a9fc0f-6820-4b60-99e4-049e8e2c8f96",
+  "registry": "RE-1982-974",
+  "url": "/images/platesmania/pm-49156.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "075e6f1bb0692d18b4f5af824a9b6cf8",
+  "phash": "d591684bc2f386ac",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   7793
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49157,
+  "car": "846d77fe-0d04-423b-aeee-c219b743e7ee",
+  "registry": "RE-1982-975",
+  "url": "/images/platesmania/pm-49157.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "cfd474c1070507bbd5b13a4d76f9bdc4",
+  "phash": "b59d8a6516632276",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   7796
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49158,
+  "car": "577ec525-dc00-4b85-b46a-ca79c9b0b2ab",
+  "registry": "RE-1982-1302",
+  "url": "/images/platesmania/pm-49158.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "a2d8fae9b23599d2c43ed2b64d03963e",
+  "phash": "5625e8d383cd2972",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   4339
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49160,
+  "car": "e1bd95ac-00f7-4e4f-88eb-f24594c63ad0",
+  "registry": "RE-1977-185",
+  "url": "/images/platesmania/pm-49160.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "b2822e17cbcab5465c220f591c0b95c4",
+  "phash": "2da9905faa71d50a",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   4351
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49161,
+  "car": "e89622a2-83da-4d8f-b3b5-4d030218f5ac",
+  "registry": "RE-1977-197",
+  "url": "/images/platesmania/pm-49161.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "64d7fd688e8d144a4be1e7b5c4e92e5e",
+  "phash": "dd816a5f0261b566",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   4368
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49162,
+  "car": "6d03693d-fb36-4762-bf11-5dd2964d2062",
+  "registry": "RE-1977-201",
+  "url": "/images/platesmania/pm-49162.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "d85bf6d51a54da085176ae00554db130",
+  "phash": "7f77f0d58d2d0800",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   4374
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49163,
+  "car": "cf790515-7980-4cb7-aafd-71927b91dbb7",
+  "registry": "RE-1977-204",
+  "url": "/images/platesmania/pm-49163.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "c5f251da9149d735e69a7b3a3d828cc4",
+  "phash": "f50522df96e1e444",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   4378
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49164,
+  "car": "9d96b47a-a6d8-4cf2-b5e4-161f4603431b",
+  "registry": "RE-1977-211",
+  "url": "/images/platesmania/pm-49164.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "9893867319dcc58b60026f21ebe07de0",
+  "phash": "2dbb5223a8d7312a",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49165,
+  "car": "0c7c236b-13e6-437a-8012-836440321652",
+  "registry": "RE-1977-717",
+  "url": "/images/platesmania/pm-49165.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "Точный дубль внутри карточки (phash=0)",
+  "md5": "558d9aead37e4495066f8d211c342924",
+  "phash": "d98976970e6f8824",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49166,
+  "car": "fc317091-b157-4848-b52a-39dac2efd7b9",
+  "registry": "RE-1977-229",
+  "url": "/images/platesmania/pm-49166.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "971d9bdb94c474f3b9b7cf5c0d792154",
+  "phash": "3f31705f2a392e48",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   7564
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49167,
+  "car": "12020fed-8840-4544-84ac-ae273a11eeeb",
+  "registry": "RE-1978-146",
+  "url": "/images/platesmania/pm-49167.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "9a8dab011186be686e33b8438ae6060a",
+  "phash": "533b88d73d4d20e4",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   4583
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49168,
+  "car": "48c5a1e2-2b44-480b-8242-4d045e154647",
+  "registry": "RE-1982-1005",
+  "url": "/images/platesmania/pm-49168.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "bf03588cdc2a01a452e7783cf317ad0b",
+  "phash": "191cf4d726c8705e",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   4249
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49169,
+  "car": "559f010e-42d7-41ec-92f8-54204abdae7f",
+  "registry": "RE-1982-1150",
+  "url": "/images/platesmania/pm-49169.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "498364bb7bf71865b1e86a3ce3bf8876",
+  "phash": "db8b08dd86e15266",
+  "same_url_in_car": [
+   49169
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49170,
+  "car": "fcaf36db-cb37-49c8-931f-021d72d07357",
+  "registry": "RE-1985-324",
+  "url": "/images/platesmania/pm-49170.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "d766614aa9934bb13892f366d71ab125",
+  "phash": "842f7ad58a5bd520",
+  "same_url_in_car": [
+   49170
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49171,
+  "car": "1d12f227-39dc-4b58-91c0-fa3677bd9f56",
+  "registry": "RE-1982-1159",
+  "url": "/images/platesmania/pm-49171.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "9fc1c4f6b260ea33854295ea3e345201",
+  "phash": "bf0540792cd594ce",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   6940
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49172,
+  "car": "cbca97be-4601-4371-8b99-92bc69b6969d",
+  "registry": "RE-1977-555",
+  "url": "/images/platesmania/pm-49172.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "1e124f8f6a67d90c6a592a44020eebf1",
+  "phash": "1f0fc0f9be4150d2",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   7105
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49173,
+  "car": "a91d0ed2-3765-4aa7-b807-9da7bef0b7e1",
+  "registry": "RE-1977-578",
+  "url": "/images/platesmania/pm-49173.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "23372c31471be007626f940821ad69bb",
+  "phash": "3383447da905de6a",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   7146
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49174,
+  "car": "903bffbe-e359-4027-a85f-51cde3252038",
+  "registry": "RE-1977-750",
+  "url": "/images/platesmania/pm-49174.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "deb13605d675aecf155594b8bd2da80f",
+  "phash": "5e1c60e5a4775ac2",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   7460
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49175,
+  "car": "f49273bf-c611-4f9f-8992-5b69ba62c59b",
+  "registry": "RE-1980-192",
+  "url": "/images/platesmania/pm-4379.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "34714c0f363031af80d50fb8e40339b3",
+  "phash": "87277cd9a1495670",
+  "same_url_in_car": [
+   4379
+  ],
+  "same_md5_in_car": [
+   4379
+  ],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49176,
+  "car": "cbcc33c1-f508-4444-8b34-d45949043b8a",
+  "registry": "RE-1981-083",
+  "url": "/images/platesmania/pm-49159.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "81dc1ef56baffb2693414789436b0254",
+  "phash": "fd0f0275a7614a46",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   4342
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49177,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/platesmania/pm-2833.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "a6f4de1b2548bc8b94dc68147bdd2b54",
+  "phash": "989998f13f807d0e",
+  "same_url_in_car": [
+   2833
+  ],
+  "same_md5_in_car": [
+   2833
+  ],
+  "same_phash_in_car": [
+   2833
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49178,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/platesmania/pm-2834.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "61ef385b75bb0ac41f87ee6d4a6b1cbf",
+  "phash": "d8bc423bb0d76862",
+  "same_url_in_car": [
+   2834
+  ],
+  "same_md5_in_car": [
+   2834
+  ],
+  "same_phash_in_car": [
+   2834
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49179,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42214.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "a1cc88592b49efbb287503b5b7887d3e",
+  "phash": "79713273a06ec4d8",
+  "same_url_in_car": [
+   42214
+  ],
+  "same_md5_in_car": [
+   42214
+  ],
+  "same_phash_in_car": [
+   42214
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49180,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/disputed/42217.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "755e896393c98c72a6a80c9a6a7336ee",
+  "phash": "7107232f1d1993ae",
+  "same_url_in_car": [
+   49180
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49181,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/disputed/42218.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "orphan-label-junk",
+  "md5": "0abd4b225ac43819afb9fb982915ca7d",
+  "phash": "4db5292d5b4f4944",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49182,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42219.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "54acb59ac0a0e29a19cfc7f925f81a9a",
+  "phash": "8f2a3cfac6d09988",
+  "same_url_in_car": [
+   42219
+  ],
+  "same_md5_in_car": [
+   42219
+  ],
+  "same_phash_in_car": [
+   42219
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49183,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/disputed/42220.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "orphan-label-junk",
+  "md5": "c4119da43ced94ebb2a36e12884ae815",
+  "phash": "7c994f4622f0526e",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49184,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/disputed/42226.webp",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "1e40ba350a13a37f801eb867c3d9f306",
+  "phash": "65432b55952fab84",
+  "same_url_in_car": [
+   49184
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49185,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/47965.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "c98c47df71555948bd05372f71499fca",
+  "phash": "3301c98583af7e36",
+  "same_url_in_car": [
+   47965
+  ],
+  "same_md5_in_car": [
+   47965
+  ],
+  "same_phash_in_car": [
+   47965
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49186,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/47966.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "0b6f688be61e35cfb4f938bbd9e987f0",
+  "phash": "37e18a1a41c5ec6e",
+  "same_url_in_car": [
+   47966
+  ],
+  "same_md5_in_car": [
+   47966
+  ],
+  "same_phash_in_car": [
+   47966
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49187,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42233.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "7614f42f10188fd8d52a7ba5854e233e",
+  "phash": "7d2df09f84b384c0",
+  "same_url_in_car": [
+   42233
+  ],
+  "same_md5_in_car": [
+   42233
+  ],
+  "same_phash_in_car": [
+   42233
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49188,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42234.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "ae5eaeab65c6d2632c9a4e23d0229a4a",
+  "phash": "989998f13f807d0e",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   2833
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49189,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42235.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "b62d9451b4463d2faa5e5bd8228c94a6",
+  "phash": "612d1f5f064d0976",
+  "same_url_in_car": [
+   42235
+  ],
+  "same_md5_in_car": [
+   42235
+  ],
+  "same_phash_in_car": [
+   42235
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49190,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42236.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "8d07e545e718131dc4b3e87668bb6cb5",
+  "phash": "69787ad68e8c9216",
+  "same_url_in_car": [
+   42236
+  ],
+  "same_md5_in_car": [
+   42236
+  ],
+  "same_phash_in_car": [
+   42236
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49191,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42237.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "e23b455d0c20131e2044857d1f62f751",
+  "phash": "c38797d7255385c0",
+  "same_url_in_car": [
+   42237
+  ],
+  "same_md5_in_car": [
+   42237
+  ],
+  "same_phash_in_car": [
+   42237
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49192,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42238.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "93220da354db83a7b5a8093d6e8df879",
+  "phash": "f2fabc1d0f4a4304",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49193,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42239.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "e58b48fcda8c853100c5d1fa94935fd6",
+  "phash": "63a2594dabb30572",
+  "same_url_in_car": [
+   42239
+  ],
+  "same_md5_in_car": [
+   42239
+  ],
+  "same_phash_in_car": [
+   42239
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49194,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42240.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "8df42ab9e631bf3af82eaa5574ed4a86",
+  "phash": "e9a363df9321092c",
+  "same_url_in_car": [
+   42240
+  ],
+  "same_md5_in_car": [
+   42240
+  ],
+  "same_phash_in_car": [
+   42240
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49195,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42241.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "373b8396f7627953014c76cceb5fd8da",
+  "phash": "5381c1f3a2d4bc6a",
+  "same_url_in_car": [
+   42241
+  ],
+  "same_md5_in_car": [
+   42241
+  ],
+  "same_phash_in_car": [
+   42241
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49196,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42242.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "Точный дубль внутри карточки (phash=0)",
+  "md5": "2138696c7a22a72b234e5460f7c443dd",
+  "phash": "91ab3e42de83b12c",
+  "same_url_in_car": [
+   42242
+  ],
+  "same_md5_in_car": [
+   42242
+  ],
+  "same_phash_in_car": [
+   42242
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49197,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42243.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "8fecd164e36986644d9f4620ef6e73fb",
+  "phash": "df892a7aa426c61c",
+  "same_url_in_car": [
+   42243
+  ],
+  "same_md5_in_car": [
+   42243
+  ],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49198,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42244.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "42f75a0b2e9cd0872f5d3d5ef143b0de",
+  "phash": "9d63518d6b8e6036",
+  "same_url_in_car": [
+   42244
+  ],
+  "same_md5_in_car": [
+   42244
+  ],
+  "same_phash_in_car": [
+   42244
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49199,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42245.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "ed56b6d335b7d86e6e0b139f82a58678",
+  "phash": "8b9375d38379d048",
+  "same_url_in_car": [
+   42245
+  ],
+  "same_md5_in_car": [
+   42245
+  ],
+  "same_phash_in_car": [
+   42245
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49200,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42246.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "f01af355548e02f2b2ee62b797b4d44c",
+  "phash": "ffe7a52a00025e2e",
+  "same_url_in_car": [
+   42246
+  ],
+  "same_md5_in_car": [
+   42246
+  ],
+  "same_phash_in_car": [
+   42246
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49201,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42247.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "37b2c4b09cdc8ee44105c8d5d5ba42a7",
+  "phash": "697978f24c8c8e46",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   30008
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49202,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42248.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "dbdaa7477608aa98333f36c29b1f6054",
+  "phash": "2934d6c2c8d97366",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   30010
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49203,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42249.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "5a9e0602c82e3f9a2973f9bf88a0e129",
+  "phash": "23a4514dfaace712",
+  "same_url_in_car": [
+   42249
+  ],
+  "same_md5_in_car": [
+   42249
+  ],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49204,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42250.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "87168a6f48209ed87f31827797f82605",
+  "phash": "eda060d6b2f19670",
+  "same_url_in_car": [
+   42250
+  ],
+  "same_md5_in_car": [
+   42250
+  ],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49205,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42251.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "f5acb530fc251ce7e9027e29af75dd76",
+  "phash": "c187939f643386d2",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   30006
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49206,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42252.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "a863e33ac6ddb3555f240ff0bca4f56d",
+  "phash": "61253ff7464d0964",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   30007
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49207,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42253.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "8100a223beeba492c04a26e81989e27a",
+  "phash": "e2f2b01d2c6b0b4e",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   30005
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49208,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42255.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "0b9731fe186b6c6bb0df4fee5e0f8f21",
+  "phash": "772332d5504f1fc0",
+  "same_url_in_car": [
+   42255
+  ],
+  "same_md5_in_car": [
+   42255
+  ],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49209,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42256.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "3c6b23cd3e0f1899157329772114f850",
+  "phash": "6aab0445837e7cd2",
+  "same_url_in_car": [
+   42256
+  ],
+  "same_md5_in_car": [
+   42256
+  ],
+  "same_phash_in_car": [
+   42256
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49210,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42257.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "a7b8d3df453961aeadf84ec1c0777310",
+  "phash": "5e9aa4709d6d6914",
+  "same_url_in_car": [
+   42257
+  ],
+  "same_md5_in_car": [
+   42257
+  ],
+  "same_phash_in_car": [
+   42257
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49211,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42258.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "766032d5c6d2f871a853ace76a847297",
+  "phash": "996b4c585e707ce0",
+  "same_url_in_car": [
+   42258
+  ],
+  "same_md5_in_car": [
+   42258
+  ],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49212,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42261.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "b65bc9ffc23930898b8345e76ae6f531",
+  "phash": "f1812a04c6d75f2e",
+  "same_url_in_car": [
+   42261
+  ],
+  "same_md5_in_car": [
+   42261
+  ],
+  "same_phash_in_car": [
+   42261
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49213,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42262.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "bb0da8dc71be2c716dce122d10b7b002",
+  "phash": "4fe58c832a3da992",
+  "same_url_in_car": [
+   42262
+  ],
+  "same_md5_in_car": [
+   42262
+  ],
+  "same_phash_in_car": [
+   42262
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49214,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42263.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "8d63159acbef06989ae2cf71f19984be",
+  "phash": "e3cb8b264896b6c4",
+  "same_url_in_car": [
+   42263
+  ],
+  "same_md5_in_car": [
+   42263
+  ],
+  "same_phash_in_car": [
+   42263
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49215,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42264.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "Точный дубль внутри карточки (phash=0)",
+  "md5": "66e9fc26d6a5c2d278fde22f2c0fe6a8",
+  "phash": "5755dd7140caea60",
+  "same_url_in_car": [
+   42264
+  ],
+  "same_md5_in_car": [
+   42264
+  ],
+  "same_phash_in_car": [
+   42264
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49216,
+  "car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+  "registry": "RE-1985-376",
+  "url": "/images/remote/42265.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "28381ed9f7fdbd1d8fb5c9ac947aa49a",
+  "phash": "0ff5a62a3c0e3b84",
+  "same_url_in_car": [
+   42265
+  ],
+  "same_md5_in_car": [
+   42265
+  ],
+  "same_phash_in_car": [
+   42265
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49217,
+  "car": "48fca432-07fa-4590-8755-a945d8e6766b",
+  "registry": "RE-1984-390",
+  "url": "/images/platesmania/pm-4030.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "5f412fb6fef67c7f9fcc03a8c7303161",
+  "phash": "d436578bac351354",
+  "same_url_in_car": [
+   4030
+  ],
+  "same_md5_in_car": [
+   4030
+  ],
+  "same_phash_in_car": [
+   4030
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49218,
+  "car": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+  "registry": "RE-1986-462",
+  "url": "/images/remote/43727.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "33d8d74b604518dca2ea0658691e8edf",
+  "phash": "2b6b8c0f48c8e6e6",
+  "same_url_in_car": [
+   49218
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49219,
+  "car": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+  "registry": "RE-1986-462",
+  "url": "/images/remote/43728.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "15108f85beeb8237380868a6399310e2",
+  "phash": "0f4be3a8c85362ec",
+  "same_url_in_car": [
+   49219
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49220,
+  "car": "d4b856e7-41c6-408c-aaed-a605da5eb4a4",
+  "registry": "RE-1986-462",
+  "url": "/images/remote/43729.jpg",
+  "hidden": 0,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": null,
+  "md5": "eb5d6e4e353529b06e0935ab4ddeeeaf",
+  "phash": "32883e3788fd67a0",
+  "same_url_in_car": [
+   49220
+  ],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49221,
+  "car": "28b5b958-b1b4-454c-b46f-9f7971a57858",
+  "registry": "RE-1986-504",
+  "url": "/images/platesmania/pm-7176.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "дубликат фото в карточке (MD5 35691b5b26), оставлен #7176",
+  "md5": "35691b5b2603c503ca8ccd9eb539242b",
+  "phash": "0527da59849ede70",
+  "same_url_in_car": [
+   7176
+  ],
+  "same_md5_in_car": [
+   7176
+  ],
+  "same_phash_in_car": [],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49230,
+  "car": "2ce28d3d-525d-4505-999f-458c5381b518",
+  "registry": "RE-1985-398",
+  "url": "/images/drive2/801969-0.jpg",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "51796097fb6438f2a65061a7b88bbad8",
+  "phash": "91b2759983a7ad84",
+  "same_url_in_car": [
+   30548
+  ],
+  "same_md5_in_car": [
+   30548
+  ],
+  "same_phash_in_car": [
+   30548
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49231,
+  "car": "2ce28d3d-525d-4505-999f-458c5381b518",
+  "registry": "RE-1985-398",
+  "url": "/images/remote/41082.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "df6f9f58aaf87ed915c1614dff03cac9",
+  "phash": "e0b18341753f2e66",
+  "same_url_in_car": [
+   41082
+  ],
+  "same_md5_in_car": [
+   41082
+  ],
+  "same_phash_in_car": [
+   41082
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49232,
+  "car": "2ce28d3d-525d-4505-999f-458c5381b518",
+  "registry": "RE-1985-398",
+  "url": "/images/remote/41083.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "b45a4c2a91f72cad6af8ff6bb34cc727",
+  "phash": "91b2759983a7ad84",
+  "same_url_in_car": [],
+  "same_md5_in_car": [],
+  "same_phash_in_car": [
+   30548
+  ],
+  "file_exists": true
+ },
+ {
+  "photo_id": 49233,
+  "car": "2ce28d3d-525d-4505-999f-458c5381b518",
+  "registry": "RE-1985-398",
+  "url": "/images/remote/41084.webp",
+  "hidden": 1,
+  "disputed": 0,
+  "disputed_reason": null,
+  "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+  "md5": "7ad79659a04cbe79a3eb80ed686506c8",
+  "phash": "0c8872f58a5efd30",
+  "same_url_in_car": [
+   41084
+  ],
+  "same_md5_in_car": [
+   41084
+  ],
+  "same_phash_in_car": [
+   41084
+  ],
+  "file_exists": true
+ }
+]

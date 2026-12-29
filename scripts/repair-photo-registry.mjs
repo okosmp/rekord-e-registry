@@ -30,6 +30,8 @@ const BATCH = 'photo-registry-repair-' + TS.replace(/[-:.TZ]/g, '').slice(0, 14)
 
 function ensureSnapshot() {
   if (existsSync(SNAP_DB)) return;
+  if (DRY) throw new Error('DRY-RUN: снимок не найден в tmp/zipdb/rekord.db. Dry-run не извлекает архив и не создаёт файлы; подготовьте снимок отдельно или запускайте --apply только после отдельного разрешения.');
+  if (!existsSync(ZIP_PATH)) throw new Error('snapshot archive not found: ' + ZIP_PATH);
   mkdirSync(dirname(SNAP_DB), { recursive: true });
   execFileSync('unzip', ['-o', '-j', ZIP_PATH, 'data/rekord.db', '-d', dirname(SNAP_DB)]);
 }
@@ -175,7 +177,7 @@ function main() {
 
   const report = {
     startedAt: TS, batch: BATCH, restoredRows: 0, restoredRowsSkippedNoFile: [],
-    revertedCarId: 0, keptVerifiedMove: 0, hiddenNewDuringIncident: 0, keptNewPhotos: 0,
+    ownershipConflicts: [], newPhotosForReview: [], keptNewPhotos: 0,
     exactOcrMoved: 0, nearOcrDisputed: 0, crossCardDuplicates: [], withinCardHidden: 0,
     hiddenBroken: 0, skippedNoFile: [],
   };
@@ -199,31 +201,27 @@ function main() {
       'phash', 'dhash', 'color_hash', 'orb_count', 'disputed', 'disputed_reason', 'disputed_at',
       'angle', 'angle_conf', 'photo_type', 'photo_type_conf', 'attr_source', 'hidden', 'hidden_reason'];
     const ins = DRY ? null : db.prepare(`INSERT INTO photos (${insCols.join(',')}) VALUES (${insCols.map(() => '?').join(',')})`);
-    const updCar = DRY ? null : db.prepare('UPDATE photos SET car_id=?, hidden=0, hidden_reason=NULL, disputed=?, disputed_reason=?, disputed_at=? WHERE id=?');
-    const hideNew = DRY ? null : db.prepare('UPDATE photos SET hidden=1, hidden_reason=? WHERE id=?');
+    // Существующие строки не перепривязываем и не раскрываем автоматически:
+    // снимок 24.12 — источник сравнения, а не разрешение перезаписать текущую историю.
 
     for (const sp of snapPhotos) {
       const targetCar = mappedCarOfOldPhoto(sp);
       if (!targetCar) { report.restoredRowsSkippedNoFile.push({ id: sp.id, reason: 'no car' }); continue; }
       const cp = curPhotos.get(sp.id);
       if (cp) {
-        const oldCar = targetCar;
-        const curCar = cp.car_id;
-        let finalCar = oldCar;
-        if (curCar !== oldCar) {
-          report.revertedCarId++;
-          log('update', 'photo.car_id', oldCar, curCars.get(oldCar)?.registry_no, curCar, oldCar,
-            'привязка восстановлена по снимку 24.12; автоматическое сохранение переноса отключено');
-          jsonl({ action: 'revert_car_id', photo_id: sp.id, from: curCar, to: oldCar, reason: 'manual confirmation required' });
-        }
         const localUrl = cp.url || resolveLocalUrl(sp.id, sp.url, oldUrlToCurrent) || sp.url;
-        if (!localUrl.startsWith('/images/') || !existsSync(join(ROOT, 'public', localUrl))) {
-          report.skippedNoFile.push({ id: sp.id, car: curCars.get(finalCar)?.registry_no, url: localUrl, reason: 'baseline photo file missing' });
+        if (cp.car_id !== targetCar) {
+          report.ownershipConflicts.push({
+            id: sp.id,
+            registryAtSnapshot: snapCars.get(sp.car_id)?.registry_no || null,
+            expectedCarId: targetCar,
+            currentCarId: cp.car_id,
+            currentRegistry: curCars.get(cp.car_id)?.registry_no || null,
+            note: 'не менять автоматически: требуется подтверждение принадлежности'
+          });
         }
-        // URL оставляем текущий локальный; скрытие/споры возвращаем к снимку
-        if (!DRY) {
-          updCar.run(finalCar, sp.disputed ?? 0, sp.disputed_reason ?? null, sp.disputed_at ?? null, sp.id);
-          if (localUrl !== cp.url) db.prepare('UPDATE photos SET url=? WHERE id=?').run(localUrl, sp.id);
+        if (!localUrl.startsWith('/images/') || !existsSync(join(ROOT, 'public', localUrl))) {
+          report.skippedNoFile.push({ id: sp.id, car: curCars.get(cp.car_id)?.registry_no, url: localUrl, reason: 'baseline photo file missing' });
         }
       } else {
         const localUrl = resolveLocalUrl(sp.id, sp.url, oldUrlToCurrent);
@@ -245,19 +243,18 @@ function main() {
       }
     }
 
-    // --- 2. Новые фото, добавленные 27–28.12 ---
+    // --- 2. Новые фото после снимка: только список на проверку.
+    // Сам факт отсутствия в snapshot не доказывает, что фото ошибочное.
     for (const cp of curPhotos.values()) {
       if (snapPhotoIds.has(cp.id)) continue;
-      const carHasBaseline = (baselineByCar.get(cp.car_id) || 0) > 0;
-      if (carHasBaseline) {
-        if (!DRY) hideNew.run('добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12', cp.id);
-        log('update', 'photo.hidden', cp.car_id, curCars.get(cp.car_id)?.registry_no, '0', '1',
-          `фото #${cp.id} скрыто: добавлено во время сбоя, у карточки есть фото из снимка 24.12`);
-        jsonl({ action: 'hide_new_photo', photo_id: cp.id, car: cp.car_id });
-        report.hiddenNewDuringIncident++;
-      } else {
-        report.keptNewPhotos++;
-      }
+      report.newPhotosForReview.push({
+        id: cp.id,
+        carId: cp.car_id,
+        registry: curCars.get(cp.car_id)?.registry_no || null,
+        url: cp.url,
+        hidden: cp.hidden ?? 0,
+        disputed: cp.disputed ?? 0
+      });
     }
 
     // --- 2b. Визуально подтверждённые чужие фото (photo-audit.json) ---
@@ -384,23 +381,21 @@ function main() {
           hiddenHere++; visibleCount--;
         }
       }
-      // pHash: почти одинаковые кадры в этой же карточке (Hamming <= 2)
-      const remaining = list.filter(p => !DRY ? !db.prepare('SELECT hidden FROM photos WHERE id=?').get(p.id)?.hidden : true);
+      // pHash-похожие кадры только фиксируем для проверки.
+      // Даже Hamming <= 2 не доказывает, что это один и тот же кадр.
+      const remaining = list;
       const used = new Set();
       for (let i = 0; i < remaining.length; i++) {
         const a = remaining[i];
-        if (!a.phash || used.has(a.id)) continue;
+        if (!a.phash) continue;
         for (let j = i + 1; j < remaining.length; j++) {
           const b = remaining[j];
-          if (!b.phash || used.has(b.id)) continue;
-          if (ham(a.phash, b.phash) > 2) continue;
-          if (visibleCount <= 1) break;
-          const keep = better(a, b) ? a : b;
-          const drop = keep === a ? b : a;
-          if (!DRY) hideDup.run(`похожий кадр в карточке (pHash), оставлен #${keep.id}`, drop.id);
-          log('update', 'photo.hidden', carId, reg, '0', '1', `фото #${drop.id} скрыто: похожий кадр #${keep.id} в этой же карточке`);
-          jsonl({ action: 'hide_within_phash', photo_id: drop.id, kept: keep.id, car: carId });
-          used.add(drop.id); hiddenHere++; visibleCount--;
+          if (!b.phash) continue;
+          const distance = ham(a.phash, b.phash);
+          if (distance <= 2) report.similarWithinCard = (report.similarWithinCard || []).concat([{
+            car: reg, photoA: a.id, photoB: b.id, hamming: distance,
+            note: 'только кандидат; автоматически не скрывать'
+          }]);
         }
       }
       report.withinCardHidden += hiddenHere;
@@ -430,18 +425,15 @@ function main() {
     // Пустая карточка не является основанием возвращать ей чужую фотографию.
     // Такие случаи остаются в отчёте для ручной проверки.
 
-    // --- 6. Битые файлы: скрыть, если есть другое видимое фото ---
+    // --- 6. Битые файлы: только отчёт. Отсутствие файла сейчас не доказывает,
+    // что строку нужно скрыть: путь может восстановиться из архива/облака.
     const allVis = db.prepare('SELECT id, car_id, url FROM photos WHERE COALESCE(hidden,0)=0').all();
-    const visCount = new Map();
-    for (const r of allVis) visCount.set(r.car_id, (visCount.get(r.car_id) || 0) + 1);
     for (const r of allVis) {
       if (!r.url.startsWith('/images/')) continue;
-      if (existsSync(join(ROOT, 'public', r.url))) continue;
-      if ((visCount.get(r.car_id) || 0) > 1) {
-        if (!DRY) hideDup.run('файл фото отсутствует', r.id);
-        log('update', 'photo.hidden', r.car_id, curCars.get(r.car_id)?.registry_no, '0', '1', `фото #${r.id} скрыто: файл отсутствует`);
-        report.hiddenBroken++;
-        visCount.set(r.car_id, visCount.get(r.car_id) - 1);
+      if (!existsSync(join(ROOT, 'public', r.url))) {
+        report.brokenFileCandidates = (report.brokenFileCandidates || []).concat([{
+          id: r.id, registry: curCars.get(r.car_id)?.registry_no || null, url: r.url
+        }]);
       }
     }
 

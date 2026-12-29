@@ -3,7 +3,8 @@
 // По умолчанию dry-run. Применение только с --apply.
 // Откат: --rollback
 import { DatabaseSync } from 'node:sqlite';
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync, unlinkSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { randomUUID } from 'node:crypto';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -74,28 +75,29 @@ for (const col of ['id', 'registry_no']) {
 }
 
 // Проверки существования карточек
-for (const id of [RED, BLUE]) {
-  const row = db.prepare('SELECT id, registry_no FROM cars WHERE id = ?').get(id);
-  if (!row) fail('car not found: ' + id);
+if (!ROLLBACK) {
+  for (const id of [RED, BLUE]) {
+    const row = db.prepare('SELECT id, registry_no FROM cars WHERE id = ?').get(id);
+    if (!row) fail('car not found: ' + id);
+  }
 }
 
-// Проверки фотографий и pHash
+// Rollback is deliberately independent of current photo ownership and pHash:
+// photos may have been legitimately moved or their files/hashes refreshed since apply.
 const photoById = new Map(db.prepare('SELECT * FROM photos').all().map(r => [r.id, r]));
 const allChanged = [...HIDE.map(x => x[0]), ...DISPUTE];
-for (const pid of allChanged) {
-  if (!photoById.has(pid)) fail('photo not found: ' + pid);
-}
-for (const [a, b] of PAIRS) {
-  const pa = photoById.get(a);
-  const pb = photoById.get(b);
-  if (!pa || !pb) fail('pair photo missing: ' + a + ' / ' + b);
-  if (!pa.phash || !pb.phash) fail('phash missing for ' + a + ' or ' + b);
-  if (pa.phash !== pb.phash) fail('phash mismatch for pair ' + a + ' / ' + b);
-  if (hammingHex(pa.phash, pb.phash) !== 0) fail('phash not exact for pair ' + a + ' / ' + b);
-}
 
-// Проверка привязки фото к карточкам (не по номеру photo_id, а по фактическому car_id)
-function checkBinding() {
+if (!ROLLBACK) {
+  for (const [a, b] of PAIRS) {
+    const pa = photoById.get(a);
+    const pb = photoById.get(b);
+    if (!pa || !pb) fail('pair photo missing: ' + a + ' / ' + b);
+    if (!pa.phash || !pb.phash) fail('phash missing for ' + a + ' or ' + b);
+    if (pa.phash !== pb.phash || hammingHex(pa.phash, pb.phash) !== 0) {
+      fail('phash mismatch for pair ' + a + ' / ' + b);
+    }
+  }
+
   for (const [pid, expectedCar] of PHOTO_EXPECTED_CAR) {
     const p = photoById.get(pid);
     if (!p) fail('photo not found: ' + pid);
@@ -105,30 +107,13 @@ function checkBinding() {
     const tw = photoById.get(twin);
     if (!tw) fail('twin photo not found: ' + twin);
     const expectedTwinCar = TWIN_EXPECTED_CAR.get(twin);
-    if (expectedTwinCar && tw.car_id !== expectedTwinCar) fail('wrong binding: twin photo ' + twin + ' is in ' + tw.car_id + ', expected ' + expectedTwinCar);
+    if (expectedTwinCar && tw.car_id !== expectedTwinCar) {
+      fail('wrong binding: twin photo ' + twin + ' is in ' + tw.car_id + ', expected ' + expectedTwinCar);
+    }
   }
-}
-checkBinding();
 
-if (!ROLLBACK) {
-  // Проверка, что операция ещё не применена
-  for (const [pid] of HIDE) {
-    const p = photoById.get(pid);
-    if (p.hidden === 1 && String(p.hidden_reason || '').startsWith(BATCH)) {
-      fail('already applied (hidden): ' + pid);
-    }
-    if (p.hidden === 1) {
-      fail('photo already hidden: ' + pid);
-    }
-  }
-  for (const pid of DISPUTE) {
-    const p = photoById.get(pid);
-    if (p.disputed === 1 && String(p.disputed_reason || '').startsWith(BATCH)) {
-      fail('already applied (disputed): ' + pid);
-    }
-    if (p.disputed === 1) {
-      fail('photo already disputed: ' + pid);
-    }
+  for (const pid of allChanged) {
+    if (!photoById.has(pid)) fail('photo not found: ' + pid);
   }
 }
 
@@ -148,49 +133,54 @@ const backupDir = dirname(DB_PATH) + '/backups';
 mkdirSync(backupDir, { recursive: true });
 
 if (ROLLBACK) {
-  // Найти последний файл с исходными значениями
-  let originals = null;
-  let originalsFile = null;
-  try {
-    const files = readdirSync(backupDir)
-      .filter(f => f.startsWith('pair-recovery-') && f.endsWith('-originals.json'))
-      .sort();
-    if (files.length) {
-      originalsFile = join(backupDir, files[files.length - 1]);
-      originals = JSON.parse(readFileSync(originalsFile, 'utf8'));
+  const candidates = readdirSync(backupDir)
+    .filter(name => name.startsWith('pair-recovery-') && name.endsWith('-originals.json'))
+    .map(name => ({ name, path: join(backupDir, name) }))
+    .map(item => {
+      try { return { ...item, data: JSON.parse(readFileSync(item.path, 'utf8')) }; }
+      catch { return null; }
+    })
+    .filter(item => item && item.data?.version === 1 &&
+      item.data.batch === BATCH && item.data.dbPath === DB_PATH);
+
+  if (candidates.length !== 1) {
+    fail('rollback requires exactly one valid originals manifest for this DB and batch; found ' + candidates.length);
+  }
+  const manifest = candidates[0].data;
+  const originals = manifest.originals;
+  if (!Array.isArray(originals) || originals.length !== allChanged.length) {
+    fail('invalid originals manifest: expected exactly ' + allChanged.length + ' rows');
+  }
+  const ids = originals.map(o => o?.id).sort((a,b) => a-b);
+  const expectedIds = [...allChanged].sort((a,b) => a-b);
+  if (JSON.stringify(ids) !== JSON.stringify(expectedIds)) fail('invalid originals manifest: target ID set mismatch');
+  for (const o of originals) {
+    if (!Number.isInteger(o.id) || ![0,1].includes(o.hidden) || ![0,1].includes(o.disputed) ||
+        !(o.hidden_reason === null || typeof o.hidden_reason === 'string') ||
+        !(o.disputed_reason === null || typeof o.disputed_reason === 'string') ||
+        !(o.disputed_at === null || typeof o.disputed_at === 'string')) {
+      fail('invalid originals manifest row for photo ' + o.id);
     }
-  } catch (e) {
-    originals = null;
   }
 
   db.exec('BEGIN IMMEDIATE');
   try {
-    let restored = 0;
-    if (originals && Array.isArray(originals)) {
-      const stmt = db.prepare(`UPDATE photos SET hidden = ?, hidden_reason = ?, disputed = ?, disputed_reason = ?, disputed_at = ? WHERE id = ?`);
-      for (const o of originals) {
-        const res = stmt.run(
-          o.hidden ?? 0, o.hidden_reason ?? null,
-          o.disputed ?? 0, o.disputed_reason ?? null, o.disputed_at ?? null,
-          o.id,
-        );
-        restored += res.changes;
-      }
-    } else {
-      // Запасной вариант: очищаем только записи этого пакета.
-      const updHidden = db.prepare("UPDATE photos SET hidden = 0, hidden_reason = NULL WHERE hidden_reason LIKE ? || ':%'");
-      const updDisputed = db.prepare("UPDATE photos SET disputed = 0, disputed_reason = NULL, disputed_at = NULL WHERE disputed_reason LIKE ? || ':%'");
-      const h = updHidden.run(BATCH);
-      const d = updDisputed.run(BATCH);
-      restored = h.changes + d.changes;
+    const present = db.prepare(`SELECT id FROM photos WHERE id IN (${expectedIds.join(',')})`).all().map(r => r.id).sort((a,b) => a-b);
+    if (JSON.stringify(present) !== JSON.stringify(expectedIds)) {
+      throw new Error('rollback refused: one or more target photo rows are missing');
     }
-    // Отметить записи журнала как отменённые.
-    try {
-      db.prepare("UPDATE changes SET reverted = 1 WHERE batch_id = ?").run(BATCH);
-    } catch (e) { /* колонка может отсутствовать */ }
+    const stmt = db.prepare(`UPDATE photos SET hidden = ?, hidden_reason = ?, disputed = ?, disputed_reason = ?, disputed_at = ? WHERE id = ?`);
+    let restored = 0;
+    for (const o of originals) {
+      const res = stmt.run(o.hidden, o.hidden_reason, o.disputed, o.disputed_reason, o.disputed_at, o.id);
+      if (res.changes !== 1) throw new Error('rollback expected 1 row for photo ' + o.id + ', got ' + res.changes);
+      restored += res.changes;
+    }
+    if (restored !== expectedIds.length) throw new Error('rollback count mismatch');
+    db.prepare("UPDATE changes SET reverted = 1 WHERE batch_id = ?").run(BATCH);
     db.exec('COMMIT');
     console.log('rollback done. restored:', restored, 'rows.');
-    if (originalsFile) console.log('restored from:', originalsFile);
+    console.log('restored from:', candidates[0].path);
   } catch (e) {
     db.exec('ROLLBACK');
     console.error('rollback failed:', e.message);
@@ -200,7 +190,7 @@ if (ROLLBACK) {
 }
 
 // APPLY
-// Сохранить исходные значения всех изменяемых полей каждого фото.
+// Save a unique, DB-bound manifest only after the SQLite backup succeeds.
 const originals = allChanged.map(pid => {
   const p = photoById.get(pid);
   return {
@@ -212,13 +202,21 @@ const originals = allChanged.map(pid => {
     disputed_at: p.disputed_at ?? null,
   };
 });
-const stamp = new Date().toISOString().replace(/[-:.TZ]/g, '').slice(0, 14);
-const originalsFile = backupDir + '/pair-recovery-' + stamp + '-originals.json';
-writeFileSync(originalsFile, JSON.stringify(originals, null, 2));
-console.log('originals saved:', originalsFile);
-
-const backup = backupDir + '/pair-recovery-' + stamp + '.db';
+const runId = new Date().toISOString().replace(/[-:.TZ]/g, '') + '-' + randomUUID();
+const backup = join(backupDir, 'pair-recovery-' + runId + '.db');
+const originalsFile = join(backupDir, 'pair-recovery-' + runId + '-originals.json');
+if (existsSync(backup) || existsSync(originalsFile)) fail('backup run ID collision: ' + runId);
 db.exec("VACUUM INTO '" + backup.replace(/'/g, "''") + "'");
+const manifest = {
+  version: 1,
+  batch: BATCH,
+  runId,
+  dbPath: DB_PATH,
+  backupFile: backup,
+  originals,
+};
+writeFileSync(originalsFile, JSON.stringify(manifest, null, 2), { flag: 'wx' });
+console.log('originals saved:', originalsFile);
 console.log('backup:', backup);
 
 const ts = new Date().toISOString();

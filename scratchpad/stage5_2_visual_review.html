@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>Stage 5.2 — Визуальная проверка (read-only)</title>
+<style>
+body{font-family:system-ui,Arial,sans-serif;margin:20px;background:#f7f7f7;color:#222}
+section.case{background:#fff;padding:16px;margin:24px 0;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+h1,h2,h3{margin:.4em 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.card{background:#fafafa;border:1px solid #ddd;border-radius:6px;padding:6px}
+.card img{width:100%;height:auto;display:block;border-radius:4px}
+.meta{font-size:11px;line-height:1.35;margin-top:4px;word-break:break-word}
+.missing{padding:16px;text-align:center;color:#a33;background:#fee;border-radius:4px;font-size:12px}
+.carinfo{font-size:13px;margin:4px 0}
+table{border-collapse:collapse;font-size:13px;margin:8px 0}
+td,th{border:1px solid #ddd;padding:4px 8px;vertical-align:top}
+th{background:#eee}
+.bigimg{max-width:100%;height:auto;border:1px solid #ccc;border-radius:6px}
+.eval{background:#f0f7ff;padding:12px;border-radius:6px;margin-top:12px}
+.eval label{display:block;margin:4px 0}
+textarea{width:100%;min-height:60px}
+button{padding:6px 12px;margin:4px 2px;cursor:pointer}
+.status{font-size:12px;color:#555;margin-top:6px}
+</style></head><body>
+<h1>Stage 5.2 — Визуальная проверка трёх скрытых фотографий (только чтение)</h1>
+<p>Локальный просмотрщик. Файлы берутся из <code>public/images</code> по URL из БД. Отсутствующие файлы помечены. База данных, журналы и отчёты не изменяются. Автоматических выводов о принадлежности не делается.</p>
+<p><b>Случаи:</b> photo_id 49149 (RE-1982-867), 49164 (RE-1977-211), 49192 (RE-1985-376). Все три фотографии найдены на диске. Для RE-1985-376 доступно много фотографий для сравнения; для двух других — только одна дополнительная фотография карточки.</p>
+
+<section class="case" id="case-49149">
+<h2>Случай 1 — photo_id 49149, карточка RE-1982-867</h2>
+<h3>1. Спорная фотография (максимальное разрешение)</h3>
+<img class="bigimg" src="../public/images/platesmania/pm-49149.jpg" alt="photo 49149">
+<table>
+<tr><th>photo_id</th><td>49149</td></tr>
+<tr><th>car_id (текущий)</th><td>0f9ee0a8-0297-46e9-a8fd-a85382b6e593</td></tr>
+<tr><th>URL</th><td>/images/platesmania/pm-49149.jpg</td></tr>
+<tr><th>OCR / год снимка</th><td>year=2017; caption=PlatesMania.com</td></tr>
+<tr><th>Дата добавления</th><td>2026-12-28T01:31:56.512Z</td></tr>
+<tr><th>hidden</th><td>1 (добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12)</td></tr>
+<tr><th>disputed</th><td>0 ()</td></tr>
+<tr><th>pHash</th><td>d53574d1326dcd80</td></tr>
+<tr><th>angle / type</th><td>front34 / exterior</td></tr>
+<tr><th>Файл на диске</th><td>есть (проверено)</td></tr>
+</table>
+<h3>2. Карточка автомобиля, к которому привязана сейчас</h3>
+<table>
+<tr><th>id</th><td>0f9ee0a8-0297-46e9-a8fd-a85382b6e593</td></tr>
+<tr><th>registry_no</th><td>RE-1982-867</td></tr>
+<tr><th>series</th><td>E2</td></tr>
+<tr><th>year</th><td>1982</td></tr>
+<tr><th>body</th><td>sedan4</td></tr>
+<tr><th>doors</th><td>4</td></tr>
+<tr><th>engine_label</th><td></td></tr>
+<tr><th>color_name</th><td></td></tr>
+<tr><th>city</th><td>Черниговская</td></tr>
+<tr><th>region</th><td>Украина</td></tr>
+<tr><th>plate</th><td>СВ 1348 АІ</td></tr>
+<tr><th>source</th><td>platesmania</td></tr>
+<tr><th>source_url</th><td>https://platesmania.com/ua/nomer9672591</td></tr>
+<tr><th>vin</th><td></td></tr>
+<tr><th>owner</th><td></td></tr>
+<tr><th>created_at</th><td>2026-12-04T23:25:41.244Z</td></tr>
+<tr><th>notes</th><td>PlatesMania.com: поколение E2 (1982–1986). Год выпуска на сайте не указан — в карточке только поколение.
+
+⚠ Год выпуска неточный: указано поколение (E1/E2) по PlatesMania.</td></tr>
+</table>
+<h3>3. Другие фотографии этого автомобиля (из текущей БД)</h3>
+<p>Всего фотографий карточки: 2; показано 1.</p>
+<div class="grid">
+<div class="card"><img src="../public/images/platesmania/pm-4080.jpg" loading="lazy" alt="photo 4080" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 4080<br>hidden: 0 disputed: 1<br>2026-12-04T23:40:07.171Z<br>/images/platesmania/pm-4080.jpg</div></div>
+</div>
+<h3>4. Карточка автомобиля, от которого фотография могла быть перенесена</h3>
+<p>Фотография создана 28.12.2026 (новая строка, отсутствует в снимке 24.12). Известного автомобиля, от которого она могла быть перенесена, не установлено. Скрыта только как добавленная во время сбоя.</p>
+<h3>5. Другие фотографии предполагаемого исходного автомобиля</h3>
+<p>Фотография создана 28.12.2026 (новая строка, отсутствует в снимке 24.12). Известного автомобиля, от которого она могла быть перенесена, не установлено. Скрыта только как добавленная во время сбоя.</p>
+<h3>6. История привязки (changes, read-only)</h3>
+<table><tr><th>id</th><th>ts</th><th>action</th><th>field</th><th>old</th><th>new</th><th>note</th><th>batch</th></tr>
+<tr><td>69932</td><td>2026-12-28T23:38:21.931Z</td><td>update</td><td>photo.hidden</td><td>0</td><td>1</td><td>фото #49149 скрыто: добавлено во время сбоя, у карточки есть фото из снимка 24.12</td><td>photo-registry-repair-20261228233821</td></tr>
+</table>
+<p>Дополнительно: снимок 24.12 не содержит строку photo_id 49149 (фотография новая). pHash совпадений с другими карточками не найдено.</p>
+<h3>7. Ручное заключение (фиксируется локально, не меняет БД)</h3>
+<div class="eval">
+<form data-pid="49149">
+<label><input type="radio" name="verdict_49149" value="confirmed"> Принадлежность подтверждена</label>
+<label><input type="radio" name="verdict_49149" value="refuted"> Принадлежность опровергнута</label>
+<label><input type="radio" name="verdict_49149" value="insufficient"> Недостаточно данных</label>
+<p>Комментарий / обоснование:</p><textarea name="comment_49149" placeholder="Опишите визуальные признаки, на которые опираетесь"></textarea>
+<br><button type="button" onclick="saveVerdict(49149)">Сохранить в браузере</button>
+<span class="status" id="status_49149"></span>
+</form>
+</div>
+</section>
+<section class="case" id="case-49164">
+<h2>Случай 2 — photo_id 49164, карточка RE-1977-211</h2>
+<h3>1. Спорная фотография (максимальное разрешение)</h3>
+<img class="bigimg" src="../public/images/platesmania/pm-49164.jpg" alt="photo 49164">
+<table>
+<tr><th>photo_id</th><td>49164</td></tr>
+<tr><th>car_id (текущий)</th><td>9d96b47a-a6d8-4cf2-b5e4-161f4603431b</td></tr>
+<tr><th>URL</th><td>/images/platesmania/pm-49164.jpg</td></tr>
+<tr><th>OCR / год снимка</th><td>year=2016; caption=PlatesMania.com</td></tr>
+<tr><th>Дата добавления</th><td>2026-12-28T01:31:56.512Z</td></tr>
+<tr><th>hidden</th><td>1 (добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12)</td></tr>
+<tr><th>disputed</th><td>0 ()</td></tr>
+<tr><th>pHash</th><td>2dbb5223a8d7312a</td></tr>
+<tr><th>angle / type</th><td>front34 / exterior</td></tr>
+<tr><th>Файл на диске</th><td>есть (проверено)</td></tr>
+</table>
+<h3>2. Карточка автомобиля, к которому привязана сейчас</h3>
+<table>
+<tr><th>id</th><td>9d96b47a-a6d8-4cf2-b5e4-161f4603431b</td></tr>
+<tr><th>registry_no</th><td>RE-1977-211</td></tr>
+<tr><th>series</th><td>E1</td></tr>
+<tr><th>year</th><td>1977</td></tr>
+<tr><th>body</th><td>sedan4</td></tr>
+<tr><th>doors</th><td>4</td></tr>
+<tr><th>engine_label</th><td></td></tr>
+<tr><th>color_name</th><td></td></tr>
+<tr><th>city</th><td></td></tr>
+<tr><th>region</th><td>Украина</td></tr>
+<tr><th>plate</th><td>21 344 30ХА</td></tr>
+<tr><th>source</th><td>platesmania</td></tr>
+<tr><th>source_url</th><td>https://platesmania.com/ua/nomer8720709</td></tr>
+<tr><th>vin</th><td></td></tr>
+<tr><th>owner</th><td></td></tr>
+<tr><th>created_at</th><td>2026-12-04T23:25:46.654Z</td></tr>
+<tr><th>notes</th><td>PlatesMania.com: поколение E1 (1977–1982). Год выпуска на сайте не указан — в карточке только поколение.
+
+⚠ Год выпуска неточный: указано поколение (E1/E2) по PlatesMania.</td></tr>
+</table>
+<h3>3. Другие фотографии этого автомобиля (из текущей БД)</h3>
+<p>Всего фотографий карточки: 2; показано 1.</p>
+<div class="grid">
+<div class="card"><img src="../public/images/platesmania/pm-4387.jpg" loading="lazy" alt="photo 4387" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 4387<br>hidden: 0 disputed: 1<br>2026-12-04T23:40:11.179Z<br>/images/platesmania/pm-4387.jpg</div></div>
+</div>
+<h3>4. Карточка автомобиля, от которого фотография могла быть перенесена</h3>
+<p>Фотография создана 28.12.2026 (новая строка, отсутствует в снимке 24.12). Известного автомобиля, от которого она могла быть перенесена, не установлено. Скрыта только как добавленная во время сбоя.</p>
+<h3>5. Другие фотографии предполагаемого исходного автомобиля</h3>
+<p>Фотография создана 28.12.2026 (новая строка, отсутствует в снимке 24.12). Известного автомобиля, от которого она могла быть перенесена, не установлено. Скрыта только как добавленная во время сбоя.</p>
+<h3>6. История привязки (changes, read-only)</h3>
+<table><tr><th>id</th><th>ts</th><th>action</th><th>field</th><th>old</th><th>new</th><th>note</th><th>batch</th></tr>
+<tr><td>69946</td><td>2026-12-28T23:38:21.931Z</td><td>update</td><td>photo.hidden</td><td>0</td><td>1</td><td>фото #49164 скрыто: добавлено во время сбоя, у карточки есть фото из снимка 24.12</td><td>photo-registry-repair-20261228233821</td></tr>
+</table>
+<p>Дополнительно: снимок 24.12 не содержит строку photo_id 49164 (фотография новая). pHash совпадений с другими карточками не найдено.</p>
+<h3>7. Ручное заключение (фиксируется локально, не меняет БД)</h3>
+<div class="eval">
+<form data-pid="49164">
+<label><input type="radio" name="verdict_49164" value="confirmed"> Принадлежность подтверждена</label>
+<label><input type="radio" name="verdict_49164" value="refuted"> Принадлежность опровергнута</label>
+<label><input type="radio" name="verdict_49164" value="insufficient"> Недостаточно данных</label>
+<p>Комментарий / обоснование:</p><textarea name="comment_49164" placeholder="Опишите визуальные признаки, на которые опираетесь"></textarea>
+<br><button type="button" onclick="saveVerdict(49164)">Сохранить в браузере</button>
+<span class="status" id="status_49164"></span>
+</form>
+</div>
+</section>
+<section class="case" id="case-49192">
+<h2>Случай 3 — photo_id 49192, карточка RE-1985-376</h2>
+<h3>1. Спорная фотография (максимальное разрешение)</h3>
+<img class="bigimg" src="../public/images/remote/42238.webp" alt="photo 49192">
+<table>
+<tr><th>photo_id</th><td>49192</td></tr>
+<tr><th>car_id (текущий)</th><td>82a3ef78-661b-4390-bfff-47ea30c93a4f</td></tr>
+<tr><th>URL</th><td>/images/remote/42238.webp</td></tr>
+<tr><th>OCR / год снимка</th><td>year=None; caption=Nomerogram.ru (оригинал)</td></tr>
+<tr><th>Дата добавления</th><td>2026-12-28T13:39:54.614Z</td></tr>
+<tr><th>hidden</th><td>1 (добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12)</td></tr>
+<tr><th>disputed</th><td>0 ()</td></tr>
+<tr><th>pHash</th><td>f2fabc1d0f4a4304</td></tr>
+<tr><th>angle / type</th><td>front34 / exterior</td></tr>
+<tr><th>Файл на диске</th><td>есть (проверено)</td></tr>
+</table>
+<h3>2. Карточка автомобиля, к которому привязана сейчас</h3>
+<table>
+<tr><th>id</th><td>82a3ef78-661b-4390-bfff-47ea30c93a4f</td></tr>
+<tr><th>registry_no</th><td>RE-1985-376</td></tr>
+<tr><th>series</th><td>E2</td></tr>
+<tr><th>year</th><td>1985</td></tr>
+<tr><th>body</th><td>sedan4</td></tr>
+<tr><th>doors</th><td>4</td></tr>
+<tr><th>engine_label</th><td>1.8</td></tr>
+<tr><th>color_name</th><td></td></tr>
+<tr><th>city</th><td>Белгород</td></tr>
+<tr><th>region</th><td>Белгородская область</td></tr>
+<tr><th>plate</th><td>А 789 РТ 31</td></tr>
+<tr><th>source</th><td>drive2</td></tr>
+<tr><th>source_url</th><td>https://www.drive2.ru/r/opel/rekord/463817986134770286/</td></tr>
+<tr><th>vin</th><td></td></tr>
+<tr><th>owner</th><td>chappiz</td></tr>
+<tr><th>created_at</th><td>2026-12-21T22:20:47.711Z</td></tr>
+<tr><th>notes</th><td>Drive2.ru: Владелец Opel Rekord E с 1.8 бензиновым двигателем, 90 л. с., МКПП, задний привод делится опытом эксплуатации, фото, тюнингом и обслуживанием своей машины 1985 года на DRIVE2.
+
+--- объединено из RE-1985-265 ---
+PlatesMania.com: поколение E2 (1982–1986). Год выпуска на сайте не указан — в карточке только поколение. Описания фото: Белгород
+
+⚠ Год выпуска неточный: указано поколение (E1/E2) по PlatesMania.
+
+⚠ avtocod.ru: год выпуска уточнён
+Nomerogram: https://www.nomerogram.ru/n/a789pt31-1f1ea1091/
+
+⚠ Конфликт данных при слиянии с RE-1985-265: source_url (было «https://www.drive2.ru/r/opel/rekord/463817986134770286/», у дубликата «https://platesmania.com/ru/nomer12678257»); displacement (было «1800», у дубликата «1798»); power (было «90», у дубликата «79»); color_source (было «local», у дубликата «human»); city (было «Белгород», у дубликата «Белгородская область»); city_source (было «manual», у дубликата «plate»)</td></tr>
+</table>
+<h3>3. Другие фотографии этого автомобиля (из текущей БД)</h3>
+<p>Всего фотографий карточки: 102; показано 101.</p>
+<div class="grid">
+<div class="card"><img src="../public/images/platesmania/pm-2833.jpg" loading="lazy" alt="photo 2833" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 2833<br>hidden: 0 disputed: 0<br>2026-12-04T23:39:51.538Z<br>/images/platesmania/pm-2833.jpg</div></div>
+<div class="card"><img src="../public/images/platesmania/pm-2834.jpg" loading="lazy" alt="photo 2834" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 2834<br>hidden: 0 disputed: 0<br>2026-12-04T23:39:51.546Z<br>/images/platesmania/pm-2834.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-0.jpg" loading="lazy" alt="photo 30005" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 30005<br>hidden: 0 disputed: 0<br>2026-12-21T22:20:47.715Z<br>/images/drive2/463817986134770286-0.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-1.jpg" loading="lazy" alt="photo 30006" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 30006<br>hidden: 0 disputed: 0<br>2026-12-21T22:20:47.717Z<br>/images/drive2/463817986134770286-1.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-2.jpg" loading="lazy" alt="photo 30007" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 30007<br>hidden: 0 disputed: 0<br>2026-12-21T22:20:47.718Z<br>/images/drive2/463817986134770286-2.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-3.jpg" loading="lazy" alt="photo 30008" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 30008<br>hidden: 0 disputed: 0<br>2026-12-21T22:20:47.719Z<br>/images/drive2/463817986134770286-3.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-4.jpg" loading="lazy" alt="photo 30009" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 30009<br>hidden: 0 disputed: 0<br>2026-12-21T22:20:47.720Z<br>/images/drive2/463817986134770286-4.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-5.jpg" loading="lazy" alt="photo 30010" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 30010<br>hidden: 0 disputed: 0<br>2026-12-21T22:20:47.721Z<br>/images/drive2/463817986134770286-5.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-blog-0.jpg" loading="lazy" alt="photo 32040" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 32040<br>hidden: 0 disputed: 0<br>2026-12-22T00:02:56.660Z<br>/images/drive2/463817986134770286-blog-0.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-blog-1.jpg" loading="lazy" alt="photo 32041" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 32041<br>hidden: 0 disputed: 0<br>2026-12-22T00:02:58.153Z<br>/images/drive2/463817986134770286-blog-1.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-blog-2.jpg" loading="lazy" alt="photo 32042" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 32042<br>hidden: 0 disputed: 0<br>2026-12-22T00:02:59.403Z<br>/images/drive2/463817986134770286-blog-2.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-blog-3.jpg" loading="lazy" alt="photo 32043" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 32043<br>hidden: 0 disputed: 0<br>2026-12-22T00:03:00.660Z<br>/images/drive2/463817986134770286-blog-3.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-blog-4.jpg" loading="lazy" alt="photo 32044" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 32044<br>hidden: 0 disputed: 0<br>2026-12-22T00:03:02.088Z<br>/images/drive2/463817986134770286-blog-4.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-blog-5.jpg" loading="lazy" alt="photo 32045" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 32045<br>hidden: 0 disputed: 0<br>2026-12-22T00:03:03.499Z<br>/images/drive2/463817986134770286-blog-5.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-blog-6.jpg" loading="lazy" alt="photo 32046" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 32046<br>hidden: 0 disputed: 0<br>2026-12-22T00:03:04.775Z<br>/images/drive2/463817986134770286-blog-6.jpg</div></div>
+<div class="card"><img src="../public/images/drive2/463817986134770286-blog-7.jpg" loading="lazy" alt="photo 32047" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 32047<br>hidden: 0 disputed: 0<br>2026-12-22T00:03:05.995Z<br>/images/drive2/463817986134770286-blog-7.jpg</div></div>
+<div class="card"><img src="../public/images/remote/42214.webp" loading="lazy" alt="photo 42214" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42214<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.129Z<br>/images/remote/42214.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42215.webp" loading="lazy" alt="photo 42215" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42215<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.155Z<br>/images/disputed/42215.webp</div></div>
+<div class="card"><img src="../public/images/remote/42216.webp" loading="lazy" alt="photo 42216" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42216<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.174Z<br>/images/remote/42216.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42217.webp" loading="lazy" alt="photo 42217" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42217<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.204Z<br>/images/disputed/42217.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42218.webp" loading="lazy" alt="photo 42218" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42218<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.225Z<br>/images/disputed/42218.webp</div></div>
+<div class="card"><img src="../public/images/remote/42219.webp" loading="lazy" alt="photo 42219" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42219<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.250Z<br>/images/remote/42219.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42220.webp" loading="lazy" alt="photo 42220" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42220<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.268Z<br>/images/disputed/42220.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42221.webp" loading="lazy" alt="photo 42221" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42221<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.289Z<br>/images/disputed/42221.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42223.webp" loading="lazy" alt="photo 42223" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42223<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.334Z<br>/images/disputed/42223.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42224.webp" loading="lazy" alt="photo 42224" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42224<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.358Z<br>/images/disputed/42224.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42226.webp" loading="lazy" alt="photo 42226" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42226<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.427Z<br>/images/disputed/42226.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42228.webp" loading="lazy" alt="photo 42228" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42228<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.460Z<br>/images/disputed/42228.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42229.webp" loading="lazy" alt="photo 42229" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42229<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.477Z<br>/images/disputed/42229.webp</div></div>
+<div class="card"><img src="../public/images/remote/42233.webp" loading="lazy" alt="photo 42233" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42233<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.568Z<br>/images/remote/42233.webp</div></div>
+<div class="card"><img src="../public/images/remote/42234.webp" loading="lazy" alt="photo 42234" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42234<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.585Z<br>/images/remote/42234.webp</div></div>
+<div class="card"><img src="../public/images/remote/42235.webp" loading="lazy" alt="photo 42235" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42235<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.604Z<br>/images/remote/42235.webp</div></div>
+<div class="card"><img src="../public/images/remote/42236.webp" loading="lazy" alt="photo 42236" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42236<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.623Z<br>/images/remote/42236.webp</div></div>
+<div class="card"><img src="../public/images/remote/42237.webp" loading="lazy" alt="photo 42237" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42237<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.640Z<br>/images/remote/42237.webp</div></div>
+<div class="card"><img src="../public/images/remote/42238.webp" loading="lazy" alt="photo 42238" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42238<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.656Z<br>/images/remote/42238.webp</div></div>
+<div class="card"><img src="../public/images/remote/42239.webp" loading="lazy" alt="photo 42239" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42239<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.679Z<br>/images/remote/42239.webp</div></div>
+<div class="card"><img src="../public/images/remote/42240.webp" loading="lazy" alt="photo 42240" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42240<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.706Z<br>/images/remote/42240.webp</div></div>
+<div class="card"><img src="../public/images/remote/42241.webp" loading="lazy" alt="photo 42241" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42241<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.731Z<br>/images/remote/42241.webp</div></div>
+<div class="card"><img src="../public/images/remote/42242.webp" loading="lazy" alt="photo 42242" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42242<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.754Z<br>/images/remote/42242.webp</div></div>
+<div class="card"><img src="../public/images/remote/42243.webp" loading="lazy" alt="photo 42243" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42243<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.773Z<br>/images/remote/42243.webp</div></div>
+<div class="card"><img src="../public/images/remote/42244.webp" loading="lazy" alt="photo 42244" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42244<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.793Z<br>/images/remote/42244.webp</div></div>
+<div class="card"><img src="../public/images/remote/42245.webp" loading="lazy" alt="photo 42245" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42245<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.818Z<br>/images/remote/42245.webp</div></div>
+<div class="card"><img src="../public/images/remote/42246.webp" loading="lazy" alt="photo 42246" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42246<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.837Z<br>/images/remote/42246.webp</div></div>
+<div class="card"><img src="../public/images/remote/42247.webp" loading="lazy" alt="photo 42247" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42247<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.862Z<br>/images/remote/42247.webp</div></div>
+<div class="card"><img src="../public/images/remote/42248.webp" loading="lazy" alt="photo 42248" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42248<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.892Z<br>/images/remote/42248.webp</div></div>
+<div class="card"><img src="../public/images/remote/42249.webp" loading="lazy" alt="photo 42249" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42249<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.922Z<br>/images/remote/42249.webp</div></div>
+<div class="card"><img src="../public/images/remote/42250.webp" loading="lazy" alt="photo 42250" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42250<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:40.948Z<br>/images/remote/42250.webp</div></div>
+<div class="card"><img src="../public/images/remote/42251.webp" loading="lazy" alt="photo 42251" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42251<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.965Z<br>/images/remote/42251.webp</div></div>
+<div class="card"><img src="../public/images/remote/42252.webp" loading="lazy" alt="photo 42252" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42252<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:40.994Z<br>/images/remote/42252.webp</div></div>
+<div class="card"><img src="../public/images/remote/42253.webp" loading="lazy" alt="photo 42253" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42253<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:41.022Z<br>/images/remote/42253.webp</div></div>
+<div class="card"><img src="../public/images/remote/42254.webp" loading="lazy" alt="photo 42254" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42254<br>hidden: 1 disputed: 0<br>2026-12-23T13:58:41.057Z<br>/images/remote/42254.webp</div></div>
+<div class="card"><img src="../public/images/remote/42255.webp" loading="lazy" alt="photo 42255" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42255<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:41.083Z<br>/images/remote/42255.webp</div></div>
+<div class="card"><img src="../public/images/remote/42256.webp" loading="lazy" alt="photo 42256" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42256<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:41.112Z<br>/images/remote/42256.webp</div></div>
+<div class="card"><img src="../public/images/remote/42257.webp" loading="lazy" alt="photo 42257" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42257<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:41.137Z<br>/images/remote/42257.webp</div></div>
+<div class="card"><img src="../public/images/remote/42258.webp" loading="lazy" alt="photo 42258" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42258<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:41.161Z<br>/images/remote/42258.webp</div></div>
+<div class="card"><img src="../public/images/remote/42261.webp" loading="lazy" alt="photo 42261" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42261<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:41.229Z<br>/images/remote/42261.webp</div></div>
+<div class="card"><img src="../public/images/remote/42262.webp" loading="lazy" alt="photo 42262" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42262<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:41.251Z<br>/images/remote/42262.webp</div></div>
+<div class="card"><img src="../public/images/remote/42263.webp" loading="lazy" alt="photo 42263" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42263<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:41.272Z<br>/images/remote/42263.webp</div></div>
+<div class="card"><img src="../public/images/remote/42264.webp" loading="lazy" alt="photo 42264" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42264<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:41.289Z<br>/images/remote/42264.webp</div></div>
+<div class="card"><img src="../public/images/remote/42265.webp" loading="lazy" alt="photo 42265" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 42265<br>hidden: 0 disputed: 0<br>2026-12-23T13:58:41.316Z<br>/images/remote/42265.webp</div></div>
+<div class="card"><img src="../public/images/remote/47965.webp" loading="lazy" alt="photo 47965" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 47965<br>hidden: 0 disputed: 0<br>2026-12-23T16:57:43.450Z<br>/images/remote/47965.webp</div></div>
+<div class="card"><img src="../public/images/remote/47966.webp" loading="lazy" alt="photo 47966" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 47966<br>hidden: 0 disputed: 0<br>2026-12-23T16:57:43.524Z<br>/images/remote/47966.webp</div></div>
+<div class="card"><img src="../public/images/platesmania/pm-2833.jpg" loading="lazy" alt="photo 49177" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49177<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.538Z<br>/images/platesmania/pm-2833.jpg</div></div>
+<div class="card"><img src="../public/images/platesmania/pm-2834.jpg" loading="lazy" alt="photo 49178" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49178<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.566Z<br>/images/platesmania/pm-2834.jpg</div></div>
+<div class="card"><img src="../public/images/remote/42214.webp" loading="lazy" alt="photo 49179" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49179<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.569Z<br>/images/remote/42214.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42217.webp" loading="lazy" alt="photo 49180" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49180<br>hidden: 0 disputed: 0<br>2026-12-28T13:39:54.572Z<br>/images/disputed/42217.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42218.webp" loading="lazy" alt="photo 49181" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49181<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.575Z<br>/images/disputed/42218.webp</div></div>
+<div class="card"><img src="../public/images/remote/42219.webp" loading="lazy" alt="photo 49182" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49182<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.578Z<br>/images/remote/42219.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42220.webp" loading="lazy" alt="photo 49183" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49183<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.582Z<br>/images/disputed/42220.webp</div></div>
+<div class="card"><img src="../public/images/disputed/42226.webp" loading="lazy" alt="photo 49184" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49184<br>hidden: 0 disputed: 0<br>2026-12-28T13:39:54.584Z<br>/images/disputed/42226.webp</div></div>
+<div class="card"><img src="../public/images/remote/47965.webp" loading="lazy" alt="photo 49185" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49185<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.587Z<br>/images/remote/47965.webp</div></div>
+<div class="card"><img src="../public/images/remote/47966.webp" loading="lazy" alt="photo 49186" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49186<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.590Z<br>/images/remote/47966.webp</div></div>
+<div class="card"><img src="../public/images/remote/42233.webp" loading="lazy" alt="photo 49187" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49187<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.593Z<br>/images/remote/42233.webp</div></div>
+<div class="card"><img src="../public/images/remote/42234.webp" loading="lazy" alt="photo 49188" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49188<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.595Z<br>/images/remote/42234.webp</div></div>
+<div class="card"><img src="../public/images/remote/42235.webp" loading="lazy" alt="photo 49189" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49189<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.598Z<br>/images/remote/42235.webp</div></div>
+<div class="card"><img src="../public/images/remote/42236.webp" loading="lazy" alt="photo 49190" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49190<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.602Z<br>/images/remote/42236.webp</div></div>
+<div class="card"><img src="../public/images/remote/42237.webp" loading="lazy" alt="photo 49191" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49191<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.609Z<br>/images/remote/42237.webp</div></div>
+<div class="card"><img src="../public/images/remote/42239.webp" loading="lazy" alt="photo 49193" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49193<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.619Z<br>/images/remote/42239.webp</div></div>
+<div class="card"><img src="../public/images/remote/42240.webp" loading="lazy" alt="photo 49194" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49194<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.623Z<br>/images/remote/42240.webp</div></div>
+<div class="card"><img src="../public/images/remote/42241.webp" loading="lazy" alt="photo 49195" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49195<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.629Z<br>/images/remote/42241.webp</div></div>
+<div class="card"><img src="../public/images/remote/42242.webp" loading="lazy" alt="photo 49196" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49196<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.632Z<br>/images/remote/42242.webp</div></div>
+<div class="card"><img src="../public/images/remote/42243.webp" loading="lazy" alt="photo 49197" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49197<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.637Z<br>/images/remote/42243.webp</div></div>
+<div class="card"><img src="../public/images/remote/42244.webp" loading="lazy" alt="photo 49198" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49198<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.641Z<br>/images/remote/42244.webp</div></div>
+<div class="card"><img src="../public/images/remote/42245.webp" loading="lazy" alt="photo 49199" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49199<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.647Z<br>/images/remote/42245.webp</div></div>
+<div class="card"><img src="../public/images/remote/42246.webp" loading="lazy" alt="photo 49200" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49200<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.651Z<br>/images/remote/42246.webp</div></div>
+<div class="card"><img src="../public/images/remote/42247.webp" loading="lazy" alt="photo 49201" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49201<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.654Z<br>/images/remote/42247.webp</div></div>
+<div class="card"><img src="../public/images/remote/42248.webp" loading="lazy" alt="photo 49202" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49202<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.668Z<br>/images/remote/42248.webp</div></div>
+<div class="card"><img src="../public/images/remote/42249.webp" loading="lazy" alt="photo 49203" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49203<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.670Z<br>/images/remote/42249.webp</div></div>
+<div class="card"><img src="../public/images/remote/42250.webp" loading="lazy" alt="photo 49204" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49204<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.672Z<br>/images/remote/42250.webp</div></div>
+<div class="card"><img src="../public/images/remote/42251.webp" loading="lazy" alt="photo 49205" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49205<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.673Z<br>/images/remote/42251.webp</div></div>
+<div class="card"><img src="../public/images/remote/42252.webp" loading="lazy" alt="photo 49206" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49206<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.675Z<br>/images/remote/42252.webp</div></div>
+<div class="card"><img src="../public/images/remote/42253.webp" loading="lazy" alt="photo 49207" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49207<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.676Z<br>/images/remote/42253.webp</div></div>
+<div class="card"><img src="../public/images/remote/42255.webp" loading="lazy" alt="photo 49208" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49208<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.678Z<br>/images/remote/42255.webp</div></div>
+<div class="card"><img src="../public/images/remote/42256.webp" loading="lazy" alt="photo 49209" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49209<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.680Z<br>/images/remote/42256.webp</div></div>
+<div class="card"><img src="../public/images/remote/42257.webp" loading="lazy" alt="photo 49210" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49210<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.683Z<br>/images/remote/42257.webp</div></div>
+<div class="card"><img src="../public/images/remote/42258.webp" loading="lazy" alt="photo 49211" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49211<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.685Z<br>/images/remote/42258.webp</div></div>
+<div class="card"><img src="../public/images/remote/42261.webp" loading="lazy" alt="photo 49212" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49212<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.687Z<br>/images/remote/42261.webp</div></div>
+<div class="card"><img src="../public/images/remote/42262.webp" loading="lazy" alt="photo 49213" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49213<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.689Z<br>/images/remote/42262.webp</div></div>
+<div class="card"><img src="../public/images/remote/42263.webp" loading="lazy" alt="photo 49214" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49214<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.692Z<br>/images/remote/42263.webp</div></div>
+<div class="card"><img src="../public/images/remote/42264.webp" loading="lazy" alt="photo 49215" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49215<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.695Z<br>/images/remote/42264.webp</div></div>
+<div class="card"><img src="../public/images/remote/42265.webp" loading="lazy" alt="photo 49216" onerror="this.outerHTML='<div class=missing>Файл недоступен</div>'"><div class="meta">photo_id: 49216<br>hidden: 1 disputed: 0<br>2026-12-28T13:39:54.697Z<br>/images/remote/42265.webp</div></div>
+</div>
+<h3>4. Карточка автомобиля, от которого фотография могла быть перенесена</h3>
+<table>
+<tr><th>id</th><td>6770123e-8f90-4884-8448-950f9bc3092b</td></tr>
+<tr><th>registry_no</th><td>RE-1985-265</td></tr>
+<tr><th>series</th><td>E1</td></tr>
+<tr><th>year</th><td>1985</td></tr>
+<tr><th>body</th><td>sedan4</td></tr>
+<tr><th>doors</th><td>4</td></tr>
+<tr><th>engine_label</th><td></td></tr>
+<tr><th>color_name</th><td></td></tr>
+<tr><th>city</th><td>Белгородская область</td></tr>
+<tr><th>region</th><td>Белгородская область</td></tr>
+<tr><th>plate</th><td>А 789 РТ 31</td></tr>
+<tr><th>source</th><td>platesmania</td></tr>
+<tr><th>source_url</th><td>https://platesmania.com/ru/nomer12678257</td></tr>
+<tr><th>vin</th><td></td></tr>
+<tr><th>owner</th><td></td></tr>
+<tr><th>created_at</th><td>2026-12-04T23:25:16.075Z</td></tr>
+<tr><th>notes</th><td>PlatesMania.com: поколение E2 (1982–1986). Год выпуска на сайте не указан — в карточке только поколение. Описания фото: Белгород
+
+⚠ Год выпуска неточный: указано поколение (E1/E2) по PlatesMania.
+
+⚠ avtocod.ru: год выпуска уточнён
+Nomerogram: https://www.nomerogram.ru/n/a789pt31-1f1ea1091/</td></tr>
+</table>
+<h3>5. Другие фотографии предполагаемого исходного автомобиля</h3>
+<p>Всего в снимке 24.12: 49.</p>
+<div class="grid">
+<div class="card"><img src="../public/images/platesmania/pm-2832.jpg" loading="lazy" alt="photo 2832" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 2832<br>disputed: 0<br>2026-12-04T23:39:51.531Z<br>/images/platesmania/pm-2832.jpg</div></div>
+<div class="card"><img src="../public/images/platesmania/pm-2833.jpg" loading="lazy" alt="photo 2833" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 2833<br>disputed: 0<br>2026-12-04T23:39:51.538Z<br>/images/platesmania/pm-2833.jpg</div></div>
+<div class="card"><img src="../public/images/platesmania/pm-2834.jpg" loading="lazy" alt="photo 2834" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 2834<br>disputed: 0<br>2026-12-04T23:39:51.546Z<br>/images/platesmania/pm-2834.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/uTFZcPPjlVeXjdSXGruye1CL7kiby7Sj1D3XSzjsclq010nrzMafYSfyfE4OcY4IokedUN19kwdyBewJlOgcsou2Bg.jpg" loading="lazy" alt="photo 42214" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42214<br>disputed: 0<br>2026-12-23T13:58:40.129Z<br>https://s.nomerogram.ru/photo/uTFZcPPjlVeXjdSXGruye1CL7kiby7Sj1D3XSzjsclq010nrzMafYSfyfE4OcY4IokedUN19kwdyBewJlOgcsou2Bg.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/Qy--5_sdWsh4AmLPGDXQsM34afxL1yLFRnWkjdWWidcf5mfLbnIDpAveh75WSr0cpuzjP3tJ-8Eq2lwikD1d_FCu5A.jpg" loading="lazy" alt="photo 42215" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42215<br>disputed: 1<br>2026-12-23T13:58:40.155Z<br>https://s.nomerogram.ru/photo/Qy--5_sdWsh4AmLPGDXQsM34afxL1yLFRnWkjdWWidcf5mfLbnIDpAveh75WSr0cpuzjP3tJ-8Eq2lwikD1d_FCu5A.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/tZkPWIAKty6JzRxDNUJHU4WN1V_Oq1x9xJE2rChu8WIxq07XY_G92PKF8WXQ-HoMpp1SXQ0jzNBbvCqFiTMXFoImvQ.jpg" loading="lazy" alt="photo 42216" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42216<br>disputed: 0<br>2026-12-23T13:58:40.174Z<br>https://s.nomerogram.ru/photo/tZkPWIAKty6JzRxDNUJHU4WN1V_Oq1x9xJE2rChu8WIxq07XY_G92PKF8WXQ-HoMpp1SXQ0jzNBbvCqFiTMXFoImvQ.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/DnQeDAN_O8xt3Gqp6s_eC9aiMzTBVt9URjcPzLr7nnUYw6glN6MaQjWmGQja6d8tHRVu5kNlOD7qv4QYpd4wTZTd.jpg" loading="lazy" alt="photo 42217" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42217<br>disputed: 1<br>2026-12-23T13:58:40.204Z<br>https://s.nomerogram.ru/photo/DnQeDAN_O8xt3Gqp6s_eC9aiMzTBVt9URjcPzLr7nnUYw6glN6MaQjWmGQja6d8tHRVu5kNlOD7qv4QYpd4wTZTd.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/kbP0bBCc0kbrG13OQkcUXnCRo2_k4MVG3f-rqu0Py8pAKFFdzV6jSUCwzIPHuAb7U4Bzgr9OtjbtWWyS2iYEWuBD.jpg" loading="lazy" alt="photo 42218" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42218<br>disputed: 1<br>2026-12-23T13:58:40.225Z<br>https://s.nomerogram.ru/photo/kbP0bBCc0kbrG13OQkcUXnCRo2_k4MVG3f-rqu0Py8pAKFFdzV6jSUCwzIPHuAb7U4Bzgr9OtjbtWWyS2iYEWuBD.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/JEVzoa-kOdKI6zL0YTcMYncDWPwEjBXXF_sIaLcqNwwDbm4fZYP9gr_H8k5Vhuree3PZ-fBfzH_F2wNZf356opK5.jpg" loading="lazy" alt="photo 42219" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42219<br>disputed: 0<br>2026-12-23T13:58:40.250Z<br>https://s.nomerogram.ru/photo/JEVzoa-kOdKI6zL0YTcMYncDWPwEjBXXF_sIaLcqNwwDbm4fZYP9gr_H8k5Vhuree3PZ-fBfzH_F2wNZf356opK5.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/PndrS5O_ng_crbzNECU7xKnydhBbh4c-JgmRQUM8OwXX51JuY-ekL4bWenJusp0LyStfyudR9HebUyH5WTSCHeOm.jpg" loading="lazy" alt="photo 42220" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42220<br>disputed: 1<br>2026-12-23T13:58:40.268Z<br>https://s.nomerogram.ru/photo/PndrS5O_ng_crbzNECU7xKnydhBbh4c-JgmRQUM8OwXX51JuY-ekL4bWenJusp0LyStfyudR9HebUyH5WTSCHeOm.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/vG9Hvn-k4fsr3-eOVIwTl2oeGp7StcZ5Pnz4FeHAfWltzD5nF1SfIB1PIFEX2-y3WUc-4VWmTqYs-wQ2s8r_DZaf.jpg" loading="lazy" alt="photo 42221" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42221<br>disputed: 1<br>2026-12-23T13:58:40.289Z<br>https://s.nomerogram.ru/photo/vG9Hvn-k4fsr3-eOVIwTl2oeGp7StcZ5Pnz4FeHAfWltzD5nF1SfIB1PIFEX2-y3WUc-4VWmTqYs-wQ2s8r_DZaf.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/DMMfXZY6hlqeRNBHuDY8hZMXj5QyNhk9GP1mXDLV2giTgRl1lPV3evv7m_TE3swAwfNz016yue7Lzyzr6ZDoA7QA.jpg" loading="lazy" alt="photo 42223" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42223<br>disputed: 1<br>2026-12-23T13:58:40.334Z<br>https://s.nomerogram.ru/photo/DMMfXZY6hlqeRNBHuDY8hZMXj5QyNhk9GP1mXDLV2giTgRl1lPV3evv7m_TE3swAwfNz016yue7Lzyzr6ZDoA7QA.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/nPOtu9KBNBEXj0oTQWmH-Ccx7ooV-LDEy4-5nA0zrL13WwTKBg-0DLjOV3QBIR7u_G8vffWEuG86Ru3sO3k95fXg.jpg" loading="lazy" alt="photo 42224" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42224<br>disputed: 1<br>2026-12-23T13:58:40.358Z<br>https://s.nomerogram.ru/photo/nPOtu9KBNBEXj0oTQWmH-Ccx7ooV-LDEy4-5nA0zrL13WwTKBg-0DLjOV3QBIR7u_G8vffWEuG86Ru3sO3k95fXg.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/EB2rrwRjRwgFOiVvJwYzEkWAuqBrzS6IhoR49nVbv341qDFFSiScHCCZn7sLMAdnS_zMJvY7eNAYO6LWdBWT6Mi7.jpg" loading="lazy" alt="photo 42226" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42226<br>disputed: 1<br>2026-12-23T13:58:40.427Z<br>https://s.nomerogram.ru/photo/EB2rrwRjRwgFOiVvJwYzEkWAuqBrzS6IhoR49nVbv341qDFFSiScHCCZn7sLMAdnS_zMJvY7eNAYO6LWdBWT6Mi7.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/kHf5n21YYRwrZbVJKpTjcT1SSQgzHEnqStUdqeJEVYLIwVn_r0eSUj816EnKa0Ocrjj0CxsqEsn1W7nUy6-TXyN8.jpg" loading="lazy" alt="photo 42228" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42228<br>disputed: 1<br>2026-12-23T13:58:40.460Z<br>https://s.nomerogram.ru/photo/kHf5n21YYRwrZbVJKpTjcT1SSQgzHEnqStUdqeJEVYLIwVn_r0eSUj816EnKa0Ocrjj0CxsqEsn1W7nUy6-TXyN8.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/5dR_7xU2_454Gk2HMs-ai2zQpchlxzMcuAi8YmDHsm80_oH6of8ZoJ2G5UZX3sreSWd6pd2MijNKxUQodHi7Md8j.jpg" loading="lazy" alt="photo 42229" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42229<br>disputed: 1<br>2026-12-23T13:58:40.477Z<br>https://s.nomerogram.ru/photo/5dR_7xU2_454Gk2HMs-ai2zQpchlxzMcuAi8YmDHsm80_oH6of8ZoJ2G5UZX3sreSWd6pd2MijNKxUQodHi7Md8j.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/PebXFI91S18Wx0866u1DGJc-nKwIx6xoOM-yzuATmpBaDS8wgsBK-7iRgoJ1Gg2N7Q7gneXCvSQ7Flir_d1d_tOc.jpg" loading="lazy" alt="photo 42233" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42233<br>disputed: 0<br>2026-12-23T13:58:40.568Z<br>https://s.nomerogram.ru/photo/PebXFI91S18Wx0866u1DGJc-nKwIx6xoOM-yzuATmpBaDS8wgsBK-7iRgoJ1Gg2N7Q7gneXCvSQ7Flir_d1d_tOc.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/n-iWuoHyc-QKZm_RY2llkoIRFCwtPZdVi4vKrUIGVCocUoOAmaHbvjbRK23Ok9kG9jezj4V-bx6Rks_7MrmizgEI.jpg" loading="lazy" alt="photo 42234" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42234<br>disputed: 0<br>2026-12-23T13:58:40.585Z<br>https://s.nomerogram.ru/photo/n-iWuoHyc-QKZm_RY2llkoIRFCwtPZdVi4vKrUIGVCocUoOAmaHbvjbRK23Ok9kG9jezj4V-bx6Rks_7MrmizgEI.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/3xLqTnpWNIKUZ7tO1qssdaMFLzICU8f46XtGqVlk48Fs_W-xcTKOqanOEQCPGvMc9eFSadoqwffnx-t7pZFRvUvD.jpg" loading="lazy" alt="photo 42235" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42235<br>disputed: 0<br>2026-12-23T13:58:40.604Z<br>https://s.nomerogram.ru/photo/3xLqTnpWNIKUZ7tO1qssdaMFLzICU8f46XtGqVlk48Fs_W-xcTKOqanOEQCPGvMc9eFSadoqwffnx-t7pZFRvUvD.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/xYBWSvkaqAdNK89w10-Ve5DEob_A_6yaGqd0F8wLA8fPTF26MI3__I7zhvatzYLDfwz8bDRtg98tdr4Hfryyy--b.jpg" loading="lazy" alt="photo 42236" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42236<br>disputed: 0<br>2026-12-23T13:58:40.623Z<br>https://s.nomerogram.ru/photo/xYBWSvkaqAdNK89w10-Ve5DEob_A_6yaGqd0F8wLA8fPTF26MI3__I7zhvatzYLDfwz8bDRtg98tdr4Hfryyy--b.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/SUt_HufBgVdh4HOSLsGJaIho377ytR61ltNou4RjUaCqVkJq6BcG85-JO_NJ5uL5Y-_qhf9AeZGPABBEBqPuSn0p.jpg" loading="lazy" alt="photo 42237" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42237<br>disputed: 0<br>2026-12-23T13:58:40.640Z<br>https://s.nomerogram.ru/photo/SUt_HufBgVdh4HOSLsGJaIho377ytR61ltNou4RjUaCqVkJq6BcG85-JO_NJ5uL5Y-_qhf9AeZGPABBEBqPuSn0p.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/gRiemvNrrl2qpm5XwaD3bo-Ux8zzG9MWCI3gVfXmtfdEK9uwJIWSDAVU7HTVkr0JEikO5bzxEX17sPiWCxYIn8yL.jpg" loading="lazy" alt="photo 42238" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42238<br>disputed: 0<br>2026-12-23T13:58:40.656Z<br>https://s.nomerogram.ru/photo/gRiemvNrrl2qpm5XwaD3bo-Ux8zzG9MWCI3gVfXmtfdEK9uwJIWSDAVU7HTVkr0JEikO5bzxEX17sPiWCxYIn8yL.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/3GH7EFTMu-S36ZS6p2zuDe1vHubMixry1O-75dJPr6hDtBo8h_0kFVNBesS6w_PWTMPrJI5w2VGL4qlhD5dG2vfaRw.jpg" loading="lazy" alt="photo 42239" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42239<br>disputed: 0<br>2026-12-23T13:58:40.679Z<br>https://s.nomerogram.ru/photo/3GH7EFTMu-S36ZS6p2zuDe1vHubMixry1O-75dJPr6hDtBo8h_0kFVNBesS6w_PWTMPrJI5w2VGL4qlhD5dG2vfaRw.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/cXh8uQJSfSrUbMwb_XJYpaY-xIBlPE06mv9sp-scKAIzmKOpqeRebzlqul7vGoJvGdYR_1pOlgpIobnVMjMTFCvxhQ.jpg" loading="lazy" alt="photo 42240" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42240<br>disputed: 0<br>2026-12-23T13:58:40.706Z<br>https://s.nomerogram.ru/photo/cXh8uQJSfSrUbMwb_XJYpaY-xIBlPE06mv9sp-scKAIzmKOpqeRebzlqul7vGoJvGdYR_1pOlgpIobnVMjMTFCvxhQ.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/l2ria7fJIOOnmjnJltSVRgxrM1SW_8Kq5AbZgSLA7h78qTgyNiWLCziU33B_iwMxYHv9AB6AcWOB9UYSbYi2t1f4cQ.jpg" loading="lazy" alt="photo 42241" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42241<br>disputed: 0<br>2026-12-23T13:58:40.731Z<br>https://s.nomerogram.ru/photo/l2ria7fJIOOnmjnJltSVRgxrM1SW_8Kq5AbZgSLA7h78qTgyNiWLCziU33B_iwMxYHv9AB6AcWOB9UYSbYi2t1f4cQ.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/vR7i57CO4sOJRjf5gjavK9M0bEWXuAhzq9jCsOmDlkAkchL26pvbnl0HIzyQF6KmtUQo2UPNuVf5c9ZQtCbQfu1udw.jpg" loading="lazy" alt="photo 42242" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42242<br>disputed: 0<br>2026-12-23T13:58:40.754Z<br>https://s.nomerogram.ru/photo/vR7i57CO4sOJRjf5gjavK9M0bEWXuAhzq9jCsOmDlkAkchL26pvbnl0HIzyQF6KmtUQo2UPNuVf5c9ZQtCbQfu1udw.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/r-XKmGwv17trbSnJFlQhimSg4Op-nbxauHmJjGbjWXoKfmKmdU6veOkj0S4jgCZLxMEe3eykOhKDrIUmiyQpcM_lxg.jpg" loading="lazy" alt="photo 42243" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42243<br>disputed: 0<br>2026-12-23T13:58:40.773Z<br>https://s.nomerogram.ru/photo/r-XKmGwv17trbSnJFlQhimSg4Op-nbxauHmJjGbjWXoKfmKmdU6veOkj0S4jgCZLxMEe3eykOhKDrIUmiyQpcM_lxg.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/BY5TXcs-3SHntLODeoVUcF7g4sAKuaefO3_ad2HliqX31g_6IHbM_TY5TvoNs8JDiCQR6WplzDzOabRKosXzY4QRSQ.jpg" loading="lazy" alt="photo 42244" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42244<br>disputed: 0<br>2026-12-23T13:58:40.793Z<br>https://s.nomerogram.ru/photo/BY5TXcs-3SHntLODeoVUcF7g4sAKuaefO3_ad2HliqX31g_6IHbM_TY5TvoNs8JDiCQR6WplzDzOabRKosXzY4QRSQ.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/ewE3UfxUvgggWsMSl5meZSxLAhxvpT1uIa3wzw3CnnHMoMwSYm1QT7omWwhz7pBiycf7CvJ__zwOW1qsaRkJqNlMgQ.jpg" loading="lazy" alt="photo 42245" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42245<br>disputed: 0<br>2026-12-23T13:58:40.818Z<br>https://s.nomerogram.ru/photo/ewE3UfxUvgggWsMSl5meZSxLAhxvpT1uIa3wzw3CnnHMoMwSYm1QT7omWwhz7pBiycf7CvJ__zwOW1qsaRkJqNlMgQ.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/YCF2M9KvrcI_qmd62lDiGOJZAkkj6xcXpiGr0eLqLu7920-dX0GYtnRCTiACPA8Hj30DDH9d9EZjqu1N4NioTDC2pw.jpg" loading="lazy" alt="photo 42246" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42246<br>disputed: 0<br>2026-12-23T13:58:40.837Z<br>https://s.nomerogram.ru/photo/YCF2M9KvrcI_qmd62lDiGOJZAkkj6xcXpiGr0eLqLu7920-dX0GYtnRCTiACPA8Hj30DDH9d9EZjqu1N4NioTDC2pw.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/0xSVE1k4G7iAExf4qRj8AGLseb3i4TgFIQP85ZIg2DH1kRcOYFZI_bdfQLoFLfBx0rNFLSCTanK4QBwcsd_6_w4e.jpg" loading="lazy" alt="photo 42247" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42247<br>disputed: 0<br>2026-12-23T13:58:40.862Z<br>https://s.nomerogram.ru/photo/0xSVE1k4G7iAExf4qRj8AGLseb3i4TgFIQP85ZIg2DH1kRcOYFZI_bdfQLoFLfBx0rNFLSCTanK4QBwcsd_6_w4e.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/GkkP8rEHPAHEvoq3m5sqYwU2iNwDhayODScpbHQ-EPueDregNSNcXcmH6Q9YtK9SflNIXP3trMDKcGS2Geb5y_Os.jpg" loading="lazy" alt="photo 42248" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42248<br>disputed: 0<br>2026-12-23T13:58:40.892Z<br>https://s.nomerogram.ru/photo/GkkP8rEHPAHEvoq3m5sqYwU2iNwDhayODScpbHQ-EPueDregNSNcXcmH6Q9YtK9SflNIXP3trMDKcGS2Geb5y_Os.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/5QgQ6SvYLlgMdryjWRO1mA-4QlwMi9eAxbhTxp04qOOwEdBKqoS4MpK2U-zKTYCqZ-SgDKL768nqnKJF_u-W416w.jpg" loading="lazy" alt="photo 42249" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42249<br>disputed: 0<br>2026-12-23T13:58:40.922Z<br>https://s.nomerogram.ru/photo/5QgQ6SvYLlgMdryjWRO1mA-4QlwMi9eAxbhTxp04qOOwEdBKqoS4MpK2U-zKTYCqZ-SgDKL768nqnKJF_u-W416w.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/Zu6DyKaljxRNWh1uoeOmGT5pcP3J6HfVLVCRczIlxXoobMUmIcaM124pXKxyD3z2GNn77S1XiAokl2y01DEuijv4.jpg" loading="lazy" alt="photo 42250" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42250<br>disputed: 0<br>2026-12-23T13:58:40.948Z<br>https://s.nomerogram.ru/photo/Zu6DyKaljxRNWh1uoeOmGT5pcP3J6HfVLVCRczIlxXoobMUmIcaM124pXKxyD3z2GNn77S1XiAokl2y01DEuijv4.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/gboR3yKOCqZ2EchZnuSJZJHnOb1AzPVgwTPJ_2_nf4iNlDS-xvGDRRkg59Alpa1_cjx_bFgzhBDeWkeicgQkp1Yq.jpg" loading="lazy" alt="photo 42251" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42251<br>disputed: 0<br>2026-12-23T13:58:40.965Z<br>https://s.nomerogram.ru/photo/gboR3yKOCqZ2EchZnuSJZJHnOb1AzPVgwTPJ_2_nf4iNlDS-xvGDRRkg59Alpa1_cjx_bFgzhBDeWkeicgQkp1Yq.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/qVqHKcMp4LUPAX8fuWjQdUtIMGBL70DlwhHkZtNNZFisaxqkbOgUmg-S47rNZ7jUSXd7yqUtQzW4rk-yeaNXj1RJ.jpg" loading="lazy" alt="photo 42252" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42252<br>disputed: 0<br>2026-12-23T13:58:40.994Z<br>https://s.nomerogram.ru/photo/qVqHKcMp4LUPAX8fuWjQdUtIMGBL70DlwhHkZtNNZFisaxqkbOgUmg-S47rNZ7jUSXd7yqUtQzW4rk-yeaNXj1RJ.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/RUSEwfb0hFgYCIM7S3Xncm9eeTNdoNwVzhlKESPLIdY9QYN_vV3-o-r0JjPIOe4eEwxNPz6MY5rK-9gfj0h3u6Qu.jpg" loading="lazy" alt="photo 42253" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42253<br>disputed: 0<br>2026-12-23T13:58:41.022Z<br>https://s.nomerogram.ru/photo/RUSEwfb0hFgYCIM7S3Xncm9eeTNdoNwVzhlKESPLIdY9QYN_vV3-o-r0JjPIOe4eEwxNPz6MY5rK-9gfj0h3u6Qu.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/unNx8-nmJbULl0RjxUb1l68pB731DWB1cLwuxmjoWAf527ymfxdkTvtZuirbone6rX8ZoGdlbjRvHJ7VsSTtVTjT.jpg" loading="lazy" alt="photo 42254" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42254<br>disputed: 0<br>2026-12-23T13:58:41.057Z<br>https://s.nomerogram.ru/photo/unNx8-nmJbULl0RjxUb1l68pB731DWB1cLwuxmjoWAf527ymfxdkTvtZuirbone6rX8ZoGdlbjRvHJ7VsSTtVTjT.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/dSLo2jCQj2tiVP7GhRtA_apr48Qj1CyPfPtOXd9i_spJPGt9DQViiIcVGf17Un-sCCZE48h38CUnu46zak3GiAOW.jpg" loading="lazy" alt="photo 42255" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42255<br>disputed: 0<br>2026-12-23T13:58:41.083Z<br>https://s.nomerogram.ru/photo/dSLo2jCQj2tiVP7GhRtA_apr48Qj1CyPfPtOXd9i_spJPGt9DQViiIcVGf17Un-sCCZE48h38CUnu46zak3GiAOW.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/15io3Hp1DkM1GDsWrfGsqDEP_CwNdCEYU3CPHbTr78Plzt97QM9nOq62SaZ9iyRcfItZHupyJe6BzcG9irRSlA2ggA.jpg" loading="lazy" alt="photo 42256" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42256<br>disputed: 0<br>2026-12-23T13:58:41.112Z<br>https://s.nomerogram.ru/photo/15io3Hp1DkM1GDsWrfGsqDEP_CwNdCEYU3CPHbTr78Plzt97QM9nOq62SaZ9iyRcfItZHupyJe6BzcG9irRSlA2ggA.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/KtuGzxa_-Me3eSEjYnrCub1gtCqbOvWOD6gyZevPflvS0JW79myEK8BLcJxD2KrfvLe_lKtvzvNUAQfEgdKq05ArwA.jpg" loading="lazy" alt="photo 42257" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42257<br>disputed: 0<br>2026-12-23T13:58:41.137Z<br>https://s.nomerogram.ru/photo/KtuGzxa_-Me3eSEjYnrCub1gtCqbOvWOD6gyZevPflvS0JW79myEK8BLcJxD2KrfvLe_lKtvzvNUAQfEgdKq05ArwA.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/xz4a120DFq3bFmTavcoqiFvDQvzw75fbJeS8H_UHDIGzUSrDuLAKTp1janNWZWiXOYredHZ1NnG58RWXijJvSXNsgg.jpg" loading="lazy" alt="photo 42258" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42258<br>disputed: 0<br>2026-12-23T13:58:41.161Z<br>https://s.nomerogram.ru/photo/xz4a120DFq3bFmTavcoqiFvDQvzw75fbJeS8H_UHDIGzUSrDuLAKTp1janNWZWiXOYredHZ1NnG58RWXijJvSXNsgg.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/tfWYxaxjG6R1CHaDKH0IESyqITfQHKE6L7FebopqlNYnZhutMLTLE9jXdzmlQsYbNCaCDdCYQL5KMUGFPrvpczoF6w.jpg" loading="lazy" alt="photo 42261" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42261<br>disputed: 0<br>2026-12-23T13:58:41.229Z<br>https://s.nomerogram.ru/photo/tfWYxaxjG6R1CHaDKH0IESyqITfQHKE6L7FebopqlNYnZhutMLTLE9jXdzmlQsYbNCaCDdCYQL5KMUGFPrvpczoF6w.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/yqj_WPFmMZpfef4Rruc2uuTb3xM-I0D4RE3lK_WKEA72zPHy9_jEk3i7WpqaUxdI9FEC_Vtg3OT0yai62vyHD4c7jg.jpg" loading="lazy" alt="photo 42262" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42262<br>disputed: 0<br>2026-12-23T13:58:41.251Z<br>https://s.nomerogram.ru/photo/yqj_WPFmMZpfef4Rruc2uuTb3xM-I0D4RE3lK_WKEA72zPHy9_jEk3i7WpqaUxdI9FEC_Vtg3OT0yai62vyHD4c7jg.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/gQW6108IKYh4miCoddDK1HtwhzrJxbgFqmFzwmJplYGitrmlbfwOAiojDc1eMJtPyy0m0iWZbAsqOv2ctOsjpJykww.jpg" loading="lazy" alt="photo 42263" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42263<br>disputed: 0<br>2026-12-23T13:58:41.272Z<br>https://s.nomerogram.ru/photo/gQW6108IKYh4miCoddDK1HtwhzrJxbgFqmFzwmJplYGitrmlbfwOAiojDc1eMJtPyy0m0iWZbAsqOv2ctOsjpJykww.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/cMXaq9l_AI7xyVRfPqafdq6K9OhTc4gA6DXhStyMIUdvhgeb143BVTY10YhTnKzGeEyrJRglfJLFslOExAs3yam69g.jpg" loading="lazy" alt="photo 42264" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42264<br>disputed: 0<br>2026-12-23T13:58:41.289Z<br>https://s.nomerogram.ru/photo/cMXaq9l_AI7xyVRfPqafdq6K9OhTc4gA6DXhStyMIUdvhgeb143BVTY10YhTnKzGeEyrJRglfJLFslOExAs3yam69g.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/mCR0_iSHU8Jj40Xq6FNgnp2ZkOgP4kQMIsAGcIJuYNFLUu6sjXJFq0AXzwuZxpSonr-avTz_n8QvdpipoYna2qHN2A.jpg" loading="lazy" alt="photo 42265" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 42265<br>disputed: 0<br>2026-12-23T13:58:41.316Z<br>https://s.nomerogram.ru/photo/mCR0_iSHU8Jj40Xq6FNgnp2ZkOgP4kQMIsAGcIJuYNFLUu6sjXJFq0AXzwuZxpSonr-avTz_n8QvdpipoYna2qHN2A.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/iV-Ehte416Yr1UPCuZTGKIeJYldxOucl8FImwljeD0AeR1D5ndIZ-8OnqPwCYhXwqQzjpK80F2aVYyoRJx-VF0XmLw.jpg" loading="lazy" alt="photo 47965" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 47965<br>disputed: 0<br>2026-12-23T16:57:43.450Z<br>https://s.nomerogram.ru/photo/iV-Ehte416Yr1UPCuZTGKIeJYldxOucl8FImwljeD0AeR1D5ndIZ-8OnqPwCYhXwqQzjpK80F2aVYyoRJx-VF0XmLw.jpg</div></div>
+<div class="card"><img src="https://s.nomerogram.ru/photo/nSM6b-CBAQ-932NHqQ55g6nBXOsSpDKm9BwH2WnPsU-w01vZIKts09FetgHWF9NHpoljSZoCV16SzVC_Z1DpofWhBw.jpg" loading="lazy" alt="photo 47966" onerror="this.outerHTML='<div class=missing>Файл недоступен (внешний URL)</div>'"><div class="meta">photo_id: 47966<br>disputed: 0<br>2026-12-23T16:57:43.524Z<br>https://s.nomerogram.ru/photo/nSM6b-CBAQ-932NHqQ55g6nBXOsSpDKm9BwH2WnPsU-w01vZIKts09FetgHWF9NHpoljSZoCV16SzVC_Z1DpofWhBw.jpg</div></div>
+</div>
+<h3>6. История привязки (changes, read-only)</h3>
+<table><tr><th>id</th><th>ts</th><th>action</th><th>field</th><th>old</th><th>new</th><th>note</th><th>batch</th></tr>
+<tr><td>69974</td><td>2026-12-28T23:38:21.931Z</td><td>update</td><td>photo.hidden</td><td>0</td><td>1</td><td>фото #49192 скрыто: добавлено во время сбоя, у карточки есть фото из снимка 24.12</td><td>photo-registry-repair-20261228233821</td></tr>
+</table>
+<p>Дополнительно: снимок 24.12 не содержит строку photo_id 49192 (фотография новая). pHash совпадений с другими карточками не найдено.</p>
+<h3>7. Ручное заключение (фиксируется локально, не меняет БД)</h3>
+<div class="eval">
+<form data-pid="49192">
+<label><input type="radio" name="verdict_49192" value="confirmed"> Принадлежность подтверждена</label>
+<label><input type="radio" name="verdict_49192" value="refuted"> Принадлежность опровергнута</label>
+<label><input type="radio" name="verdict_49192" value="insufficient"> Недостаточно данных</label>
+<p>Комментарий / обоснование:</p><textarea name="comment_49192" placeholder="Опишите визуальные признаки, на которые опираетесь"></textarea>
+<br><button type="button" onclick="saveVerdict(49192)">Сохранить в браузере</button>
+<span class="status" id="status_49192"></span>
+</form>
+</div>
+</section>
+
+<h2>Экспорт результатов</h2>
+<p>Результаты сохраняются в localStorage браузера. Нажмите кнопку, чтобы скачать JSON-файл (его можно положить в <code>scratchpad/</code>).</p>
+<button type="button" onclick="exportResults()">Скачать результаты (JSON)</button>
+<button type="button" onclick="clearResults()">Очистить сохранённые результаты</button>
+<div class="status" id="export_status"></div>
+
+<script>
+const STORAGE_KEY='stage5_2_results';
+function loadAll(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}');}catch(e){return {};}}
+function saveAll(o){localStorage.setItem(STORAGE_KEY,JSON.stringify(o));}
+function saveVerdict(pid){
+  const v=document.querySelector('input[name="verdict_'+pid+'"]:checked');
+  const c=document.querySelector('textarea[name="comment_'+pid+'"]').value;
+  const all=loadAll();
+  all[pid]={verdict:v?v.value:null,comment:c,saved_at:new Date().toISOString()};
+  saveAll(all);
+  document.getElementById('status_'+pid).textContent='Сохранено: '+(v?v.value:'без verdict')+' — '+new Date().toLocaleString();
+}
+function restoreVerdicts(){
+  const all=loadAll();
+  for(const pid in all){
+    const r=all[pid];
+    if(r.verdict){const el=document.querySelector('input[name="verdict_'+pid+'"][value="'+r.verdict+'"]'); if(el) el.checked=true;}
+    const ta=document.querySelector('textarea[name="comment_'+pid+'"]'); if(ta && r.comment) ta.value=r.comment;
+    const st=document.getElementById('status_'+pid); if(st && r.saved_at) st.textContent='Восстановлено: '+(r.verdict||'—')+' ('+r.saved_at+')';
+  }
+}
+function exportResults(){
+  const all=loadAll();
+  const blob=new Blob([JSON.stringify(all,null,2)],{type:'application/json'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='stage5_2_review_results.json'; a.click();
+  document.getElementById('export_status').textContent='Файл скачан.';
+}
+function clearResults(){localStorage.removeItem(STORAGE_KEY); document.getElementById('export_status').textContent='Очищено.';}
+window.addEventListener('DOMContentLoaded',restoreVerdicts);
+</script>
+</body></html>

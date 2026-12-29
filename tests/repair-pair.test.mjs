@@ -268,17 +268,18 @@ test('wrong twin binding is rejected', () => {
   }
 });
 
-test('apply fails and rolls back when a target photo row is missing at update time', () => {
+test('apply rolls back all changes when an error occurs mid-transaction', () => {
   const { dir, dbPath } = makeTmpDb();
   try {
-    // Remove one disputed photo after checks would pass? We can't remove after checks inside same process.
-    // Instead simulate by making id missing: delete photo 40618.
     const db = new DatabaseSync(dbPath);
-    db.prepare('DELETE FROM photos WHERE id = ?').run(40618);
+    db.exec("CREATE TRIGGER fail_hide BEFORE UPDATE ON photos WHEN NEW.id = 41527 BEGIN SELECT RAISE(ABORT, 'boom'); END;");
     db.close();
+    const before = readPhotos(dbPath);
     const r = runScript(dbPath, '--apply');
     assert.equal(r.ok, false);
-    assert.match(r.err + r.out, /photo not found: 40618/);
+    assert.match(r.err + r.out, /boom/);
+    const after = readPhotos(dbPath);
+    assert.deepEqual(after, before);
   } finally {
     cleanup(dir);
   }
@@ -297,7 +298,7 @@ test('rollback works after photo bindings and pHashes change', () => {
     const r2 = runScript(dbPath, '--rollback');
     assert.equal(r2.ok, true, r2.err || r2.out);
     const after = readPhotos(dbPath);
-    const expected = before.map(row => row.id === 40615 ? { ...row, car_id: BLUE } : row);
+    const expected = before.map(row => row.id === 40615 ? { __proto__: null, ...row, car_id: BLUE } : row);
     assert.deepEqual(after, expected);
   } finally { cleanup(dir); }
 });
@@ -341,5 +342,59 @@ test('rollback refuses a manifest from another database path', () => {
     const r2 = runScript(dbPath, '--rollback');
     assert.equal(r2.ok, false);
     assert.match(r2.err + r2.out, /exactly one valid originals manifest/);
+  } finally { cleanup(dir); }
+});
+
+test('dry-run creates no files or backups', () => {
+  const { dir, dbPath } = makeTmpDb();
+  try {
+    const beforeFiles = existsSync(join(dir, 'backups')) ? readdirSync(join(dir, 'backups')) : [];
+    const r = runScript(dbPath);
+    assert.equal(r.ok, true, r.err || r.out);
+    const afterFiles = existsSync(join(dir, 'backups')) ? readdirSync(join(dir, 'backups')) : [];
+    assert.deepEqual(afterFiles, beforeFiles);
+  } finally { cleanup(dir); }
+});
+
+test('apply fails when backup directory cannot be created', () => {
+  const { dir, dbPath } = makeTmpDb();
+  try {
+    writeFileSync(join(dir, 'backups'), 'blocker');
+    const before = readPhotos(dbPath);
+    const r = runScript(dbPath, '--apply');
+    assert.equal(r.ok, false);
+    const after = readPhotos(dbPath);
+    assert.deepEqual(after, before);
+  } finally { cleanup(dir); }
+});
+
+test('rollback refuses a corrupted manifest', () => {
+  const { dir, dbPath } = makeTmpDb();
+  try {
+    const r1 = runScript(dbPath, '--apply');
+    assert.equal(r1.ok, true, r1.err || r1.out);
+    const backups = join(dir, 'backups');
+    const manifestFile = readdirSync(backups).find(f => f.endsWith('-originals.json'));
+    writeFileSync(join(backups, manifestFile), '{not json');
+    const r2 = runScript(dbPath, '--rollback');
+    assert.equal(r2.ok, false);
+    assert.match(r2.err + r2.out, /exactly one valid originals manifest/);
+  } finally { cleanup(dir); }
+});
+
+test('rollback refuses a manifest with a wrong id set', () => {
+  const { dir, dbPath } = makeTmpDb();
+  try {
+    const r1 = runScript(dbPath, '--apply');
+    assert.equal(r1.ok, true, r1.err || r1.out);
+    const backups = join(dir, 'backups');
+    const manifestFile = readdirSync(backups).find(f => f.endsWith('-originals.json'));
+    const manifestPath = join(backups, manifestFile);
+    const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
+    manifest.originals[0].id = 99999;
+    writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
+    const r2 = runScript(dbPath, '--rollback');
+    assert.equal(r2.ok, false);
+    assert.match(r2.err + r2.out, /target ID set mismatch|invalid originals manifest/);
   } finally { cleanup(dir); }
 });

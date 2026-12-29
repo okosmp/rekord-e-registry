@@ -59,7 +59,7 @@ function hammingHex(a, b) {
   return n;
 }
 
-const db = new DatabaseSync(DB_PATH);
+const db = DRY ? new DatabaseSync(DB_PATH, { readOnly: true }) : new DatabaseSync(DB_PATH);
 db.exec('PRAGMA busy_timeout = 30000;');
 
 function fail(msg) { console.error('ERROR:', msg); process.exit(1); }
@@ -115,6 +115,22 @@ if (!ROLLBACK) {
   for (const pid of allChanged) {
     if (!photoById.has(pid)) fail('photo not found: ' + pid);
   }
+
+  // Отказ если операция уже применена или фото уже скрыто/спорно.
+  for (const [pid] of HIDE) {
+    const p = photoById.get(pid);
+    if (p.hidden === 1 && String(p.hidden_reason || '').startsWith(BATCH)) {
+      fail('already applied (hidden): ' + pid);
+    }
+    if (p.hidden === 1) fail('photo already hidden: ' + pid);
+  }
+  for (const pid of DISPUTE) {
+    const p = photoById.get(pid);
+    if (p.disputed === 1 && String(p.disputed_reason || '').startsWith(BATCH)) {
+      fail('already applied (disputed): ' + pid);
+    }
+    if (p.disputed === 1) fail('photo already disputed: ' + pid);
+  }
 }
 
 console.log('mode:', DRY ? 'dry-run' : (ROLLBACK ? 'rollback' : 'apply'));
@@ -150,6 +166,9 @@ if (ROLLBACK) {
   const originals = manifest.originals;
   if (!Array.isArray(originals) || originals.length !== allChanged.length) {
     fail('invalid originals manifest: expected exactly ' + allChanged.length + ' rows');
+  }
+  if (typeof manifest.backupFile !== 'string' || !existsSync(manifest.backupFile)) {
+    fail('backup file missing for manifest: ' + manifest.backupFile);
   }
   const ids = originals.map(o => o?.id).sort((a,b) => a-b);
   const expectedIds = [...allChanged].sort((a,b) => a-b);
@@ -207,6 +226,7 @@ const backup = join(backupDir, 'pair-recovery-' + runId + '.db');
 const originalsFile = join(backupDir, 'pair-recovery-' + runId + '-originals.json');
 if (existsSync(backup) || existsSync(originalsFile)) fail('backup run ID collision: ' + runId);
 db.exec("VACUUM INTO '" + backup.replace(/'/g, "''") + "'");
+if (!existsSync(backup)) fail('backup creation failed: ' + backup);
 const manifest = {
   version: 1,
   batch: BATCH,

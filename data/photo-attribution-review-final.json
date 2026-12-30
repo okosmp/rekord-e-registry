@@ -610,9 +610,9 @@
       "best_dhash_dist": 0,
       "best_match_url": "/images/drive2/681608149853013383-blog-2.jpg",
       "position": 57,
-      "category": "unresolved",
+      "category": "confirmed_wrong",
       "shows_card_car": false,
-      "basis": "отражение старого белого авто в стекле; не доказано, что это автомобиль карточки (ph=0 с существующим фото)",
+      "basis": "в стекле отражается белый автомобиль, карточка — синий Opel Rekord; не фото автомобиля карточки",
       "restore_safe": false
     },
     {
@@ -1180,9 +1180,9 @@
       "best_dhash_dist": 0,
       "best_match_url": "/images/remote/45970.webp",
       "position": 213,
-      "category": "unresolved",
-      "shows_card_car": false,
-      "basis": "выхлопная система/колесо снизу крупно; не идентифицирует автомобиль",
+      "category": "probable_correct",
+      "shows_card_car": true,
+      "basis": "в кадре виден тёмный винтажный автомобиль с номером, начинающимся E 716, совпадает с номером карточки RE-1981-067; цвет/кузов не подтверждены полностью",
       "restore_safe": false
     },
     {
@@ -1788,9 +1788,9 @@
       "best_dhash_dist": 23,
       "best_match_url": "/images/drive2/555718741397078671-blog-0.jpg",
       "position": 14,
-      "category": "unresolved",
-      "shows_card_car": false,
-      "basis": "мужчина варит/режет металл в гараже, не фотография автомобиля",
+      "category": "probable_correct",
+      "shows_card_car": true,
+      "basis": "на заднем плане виден серебристый автомобиль; карточка RE-1982-1335 серебристый седан; номер не виден, принадлежность не доказана",
       "restore_safe": false
     },
     {
@@ -3270,9 +3270,9 @@
       "best_dhash_dist": 28,
       "best_match_url": "/images/drive2/539934427346633938-blog-1.jpg",
       "position": 14,
-      "category": "unresolved",
-      "shows_card_car": false,
-      "basis": "крупный план жабо/стекла с бутылкой; не идентифицирует автомобиль",
+      "category": "probable_correct",
+      "shows_card_car": true,
+      "basis": "на фото тёмный автомобиль сзади с наклейками; похоже на Opel Rekord, но номер не виден; принадлежность не доказана",
       "restore_safe": false
     },
     {
@@ -3384,9 +3384,9 @@
       "best_dhash_dist": 1,
       "best_match_url": "/images/drive2/942690-3.jpg",
       "position": 16,
-      "category": "unresolved",
+      "category": "confirmed_wrong",
       "shows_card_car": false,
-      "basis": "тёмный Opel Rekord сзади, номер на фото 2816 AX-5 не совпадает с номером карточки 8329 К І - 1; происхождение из той же страницы Drive2, но принадлежность требует ручной проверки",
+      "basis": "на фото серо-фиолетовый седан с номером 2816 AX-5, не совпадает с номером карточки 8329 К І - 1; не автомобиль карточки",
       "restore_safe": false
     },
     {
@@ -4030,9 +4030,9 @@
       "best_dhash_dist": 26,
       "best_match_url": "/images/drive2/529128427068850305-blog-7.jpg",
       "position": 14,
-      "category": "unresolved",
-      "shows_card_car": false,
-      "basis": "рука с бутылкой в салоне у руля; не идентифицирует автомобиль",
+      "category": "confirmed_correct",
+      "shows_card_car": true,
+      "basis": "интерьер Opel Rekord: руль с эмблемой Opel и приборная панель; фото из той же публикации Drive2 (source_id совпадает); салон соответствует карточке RE-1986-469",
       "restore_safe": false
     },
     {
@@ -4106,9 +4106,9 @@
       "best_dhash_dist": 26,
       "best_match_url": "/images/drive2/911664-blog-4.jpg",
       "position": 7,
-      "category": "unresolved",
+      "category": "confirmed_wrong",
       "shows_card_car": false,
-      "basis": "мужчина у перевёрнутого/повреждённого белого авто в кювете; номер не виден, принадлежность не доказана",
+      "basis": "на фото внедорожник Lada Niva в грязи, не Opel Rekord карточки",
       "restore_safe": false
     },
     {

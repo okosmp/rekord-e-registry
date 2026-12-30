@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "batch": "orphan-drive2-restore",
+  "runId": "20261230094726826-8aa6ee91",
+  "batchId": "orphan-drive2-restore-20261230094726826-8aa6ee91",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/orphan-drive2-restore-20261230094726826-8aa6ee91.db",
+  "backupMd5": "c86a4e755c5fbdf65e0c9987f79b26b6",
+  "stateFingerprint": "685fc4b0353853843ab8efbb4d68b34323f5b38b8b4de279c5fcca119f2d10b1",
+  "originals": [],
+  "inserts": [
+    {
+      "photo_id": 49273,
+      "url": "/images/drive2/529128427068850305-blog-2.jpg",
+      "car_id": "4c9bff46-c785-4458-bde9-7d5f174d509a",
+      "registry_no": "RE-1986-469",
+      "position": 14,
+      "md5": "646d247158fb5bd51085298d34f362ab"
+    }
+  ],
+  "photosBefore": 14313,
+  "photosAfter": 14314
+}

@@ -13,11 +13,13 @@ test('UI has retrain and recognize buttons calling correct APIs', () => {
   assert.ok(src.includes('api.junkRecognize()'));
 });
 
-test('UI has exactly three main counters with correct sources', () => {
+test('UI shows needed, junk and returned-to-registry counters', () => {
   assert.ok(src.includes('на проверке'));
+  assert.ok(src.includes('нужных фото'));
+  assert.ok(src.includes('мусора'));
   assert.ok(src.includes('возвращено в реестр из очереди'));
-  assert.ok(src.includes('скрыто пользователем'));
   assert.ok(src.includes('data?.manual?.restored'));
+  assert.ok(src.includes('labels ? labels.keep'));
   assert.ok(src.includes('labels ? labels.junk'));
 });
 

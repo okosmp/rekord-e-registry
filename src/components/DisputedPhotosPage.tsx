@@ -261,12 +261,16 @@ export default function DisputedPhotosPage({
           <div className="stat-label">на проверке</div>
         </div>
         <div className="stat">
-          <div className="stat-value">{data?.manual?.restored ?? 0}</div>
-          <div className="stat-label">возвращено в реестр из очереди</div>
+          <div className="stat-value">{labels ? labels.keep : '—'}</div>
+          <div className="stat-label">нужных фото</div>
         </div>
         <div className="stat">
           <div className="stat-value">{labels ? labels.junk : '—'}</div>
-          <div className="stat-label">скрыто пользователем</div>
+          <div className="stat-label">мусора</div>
+        </div>
+        <div className="stat">
+          <div className="stat-value">{data?.manual?.restored ?? 0}</div>
+          <div className="stat-label">возвращено в реестр из очереди</div>
         </div>
       </div>
 

@@ -140,7 +140,10 @@ def latest_labels():
     con.close()
     latest = {}
     for r in rows:
-        latest[r['url']] = r
+        # Метка относится к конкретной записи фото, а не только к URL:
+        # один и тот же файл может быть связан с разными карточками.
+        key = ('photo', r['photo_id']) if r['photo_id'] is not None else ('url', r['url'])
+        latest[key] = r
     return list(latest.values())
 
 
@@ -682,8 +685,10 @@ def scan(scope=None):
     if scope == 'drive2':
         sql += " WHERE c.source = 'drive2'"
     rows = con.execute(sql, params).fetchall()
-    latest = {r['url']: r for r in latest_labels()}
-    keep_urls = {u for u, r in latest.items() if r['label'] == 'keep'}
+    latest_rows = latest_labels()
+    latest = {r['url']: r for r in latest_rows}
+    keep_urls = {r['url'] for r in latest_rows if r['label'] == 'keep' and r['photo_id'] is None}
+    keep_photo_ids = {r['photo_id'] for r in latest_rows if r['label'] == 'keep' and r['photo_id'] is not None}
     cache, _ = load_emb_cache()
     missing = []
     for r in rows:
@@ -772,7 +777,7 @@ def scan(scope=None):
                     con.execute('UPDATE photos SET disputed_reason = ? WHERE id = ?', (new_reason, j['id']))
         elif prob >= AUTO_DISPUTE_PROB:
             candidates += 1
-            if r['url'] in keep_urls:
+            if r['id'] in keep_photo_ids or r['url'] in keep_urls:
                 skipped_keep += 1
                 continue
             v = cache.get(r['url'])

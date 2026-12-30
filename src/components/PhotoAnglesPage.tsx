@@ -186,6 +186,22 @@ export default function PhotoAnglesPage({
     }
   };
 
+  const markJunk = async (ids: number[]) => {
+    if (!ids.length) return;
+    setBusy(true);
+    try {
+      await api.disputePhotos(ids, 'Мусорное фото (страница ракурсов)');
+      const r = await api.deleteDisputed(ids);
+      toast?.(`Удалено как мусор: ${r.deleted ?? ids.length}`);
+      clearSelection();
+      reload?.();
+    } catch (e: any) {
+      toast?.(e.message || 'Ошибка', 'error');
+    } finally {
+      setBusy(false);
+    }
+  };
+
   const run = async () => {
     setBusy(true);
     try {
@@ -280,6 +296,9 @@ export default function PhotoAnglesPage({
           <button className="btn btn--sm btn--primary" onClick={applyBulk} disabled={busy}>
             Применить
           </button>
+          <button className="btn btn--sm btn--danger" onClick={() => markJunk([...selected])} disabled={busy}>
+            Удалить выбранное как мусор
+          </button>
         </div>
       ) : null}
 
@@ -346,6 +365,15 @@ export default function PhotoAnglesPage({
               >
                 {TYPES.map((t) => <option key={t} value={t}>{TYPE_LABELS[t] || t}</option>)}
               </select>
+              <button
+                className="btn btn--sm btn--danger"
+                onClick={() => markJunk([photo.id])}
+                disabled={busy}
+                style={{ fontSize: 11 }}
+                title="Пометить как мусор и удалить"
+              >
+                Мусор
+              </button>
             </div>
           </div>
         ))}

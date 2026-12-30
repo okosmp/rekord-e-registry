@@ -1033,9 +1033,12 @@ def cmd_junk(recognize_only=False):
     con = sqlite3.connect(DB); con.row_factory = sqlite3.Row
     rows = photo_rows(con)
     clip_res = load_clip()
+    # Метка относится к конкретной записи фото/привязке, а не только к URL:
+    # один и тот же файл может быть связан с разными карточками.
     latest = {}
     for lr in con.execute('SELECT * FROM photo_labels ORDER BY id ASC'):
-        latest[lr['url']] = dict(lr)
+        key = ('photo', lr['photo_id']) if lr['photo_id'] is not None else ('url', lr['url'])
+        latest[key] = dict(lr)
     labels = list(latest.values())
 
     def junk_category(url):
@@ -1099,19 +1102,25 @@ def cmd_junk(recognize_only=False):
                  b=b_.astype(np.float32), thr=np.array([0.5], np.float32))
         json.dump({'trainedAt': ts(), 'labels': len(labels), 'used': int(len(y)),
                    'junk': int((y == 1).sum()), 'keep': int((y == 0).sum()),
-                   'features': 'CLIP ViT-B/32 (512)', 'folds': 5, 'oofAuc': eval_res['auc'] if eval_res else None,
+                   'features': 'CLIP ViT-B/32 (512)', 'folds': 5,
+                   'oofAuc': eval_res['auc'] if eval_res else None,
+                   'oofAccuracy': eval_res['accuracy'] if eval_res else None,
+                   'oofPrecisionJunk': eval_res['precisionJunk'] if eval_res else None,
+                   'oofRecallJunk': eval_res['recallJunk'] if eval_res else None,
+                   'foldAuc': eval_res['auc'] if eval_res else None,
+                   'foldAccuracy': eval_res['accuracy'] if eval_res else None,
+                   'foldPrecisionJunk': eval_res['precisionJunk'] if eval_res else None,
+                   'foldRecallJunk': eval_res['recallJunk'] if eval_res else None,
                    'threshold': 0.70, 'recommendationOnly': True, 'eval': eval_res, 'model': 'логистическая регрессия (numpy)'},
                   open(os.path.join(DATA, 'junk-model.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     md = np.load(os.path.join(DATA, 'junk-model-clip.npz'))
     w, b = md['w'], float(md['b'][0])
-    keep_urls = {u for u, r in latest.items() if r['label'] == 'keep'}
+    labeled_photo_ids = {int(r['photo_id']) for r in labels if r.get('photo_id') is not None}
+    legacy_labeled_urls = {r['url'] for r in labels if r.get('photo_id') is None}
     now = ts()
-    # Модель НЕ скрывает фото автоматически. Она только формирует рекомендации
-    # (junk-candidates.json, junk-scores.jsonl) и диагностическую информацию.
-    # Решение принимает человек.
-    added = 0
-    restored = 0
-    skipped_keep = 0
+    # Только рекомендации: модель не меняет disputed/hidden и не убирает фото
+    # из карточек. Человек отдельно подтверждает мусор или оставляет фото нужным.
+    skipped_labeled = 0
     scores = []
     for r in rows:
         v = clip_res.get(r['url'])
@@ -1119,35 +1128,42 @@ def cmd_junk(recognize_only=False):
             continue
         v = clip_unit(v)
         prob = float(1.0 / (1.0 + np.exp(-(float(v @ w) + b))))
+        already_labeled = int(r['id']) in labeled_photo_ids or r['url'] in legacy_labeled_urls
         scores.append({'id': r['id'], 'car_id': r['car_id'], 'registry_no': r['registry_no'],
                        'url': r['url'], 'prob': round(prob, 4), 'disputed': bool(r['disputed']),
-                       'attr_source': r['attr_source']})
-        # Ручные метки keep/junk не перезаписываются и не теряются.
-        if r['url'] in keep_urls and r['attr_source'] != 'human':
-            skipped_keep += 1
+                       'attr_source': r['attr_source'], 'alreadyLabeled': already_labeled})
+        if already_labeled:
+            skipped_labeled += 1
     con.commit()
     with open(os.path.join(DATA, 'junk-scores.jsonl'), 'w', encoding='utf-8') as f:
         for s in scores:
             f.write(json.dumps(s, ensure_ascii=False) + '\n')
     # Рекомендации: только с высокой уверенностью; порог для рекомендации, не для действия.
     REC_THRESHOLD = 0.70
-    candidates = sorted([s for s in scores if s['prob'] >= REC_THRESHOLD], key=lambda s: -s['prob'])
-    uncertain = sorted([s for s in scores if 0.35 <= s['prob'] < REC_THRESHOLD], key=lambda s: -s['prob'])
+    # В очередь рекомендаций идут только неразмеченные и ещё не спорные фото.
+    reviewable = [s for s in scores if not s['alreadyLabeled'] and not s['disputed']]
+    candidates = sorted([s for s in reviewable if s['prob'] >= REC_THRESHOLD], key=lambda s: -s['prob'])
+    uncertain = sorted([s for s in reviewable if 0.35 <= s['prob'] < REC_THRESHOLD], key=lambda s: -s['prob'])
     with open(os.path.join(DATA, 'junk-candidates.json'), 'w', encoding='utf-8') as f:
         json.dump({'generatedAt': now, 'recommendationThreshold': REC_THRESHOLD,
-                   'note': 'Модель только рекомендует. Решение принимает человек. Фото не скрыты автоматически.',
+                   'note': 'Только рекомендации. Фото не скрываются и не снимаются с карточек автоматически.',
                    'candidates': candidates[:2000],
                    'uncertain': uncertain[:2000]}, f, ensure_ascii=False, indent=1)
     scan = {'total': len(rows), 'scored': len(scores), 'missing': len(rows) - len(scores),
-            'recommendationThreshold': REC_THRESHOLD, 'candidates': len(candidates),
-            'uncertain': len(uncertain), 'added': 0, 'restored': 0, 'skippedKeep': skipped_keep,
+            'recommendationThreshold': REC_THRESHOLD, 'threshold': REC_THRESHOLD,
+            'autoThreshold': 0.35, 'candidates': len(candidates) + len(uncertain),
+            'highConfidence': len(candidates), 'uncertain': len(uncertain),
+            'added': len(candidates) + len(uncertain), 'restored': 0,
+            'skippedKeep': skipped_labeled, 'newEmbed': None, 'seconds': None,
             'autoRemovalDisabled': True}
     with open(os.path.join(DATA, 'junk-job.json'), 'w', encoding='utf-8') as f:
         json.dump({'running': False, 'phase': 'done', 'label': 'Готово: модель обучена, рекомендации сформированы (без автоскрытия)',
                    'done': 1, 'total': 1, 'percent': 100, 'scan': scan, 'error': None,
                    'startedAt': now, 'finishedAt': now, 'updatedAt': now}, f, ensure_ascii=False, indent=1)
     con.close()
-    log(cmd, f'Готово: оценено {len(scores)}, рекомендаций {len(candidates)}, сомнительных {len(uncertain)}, keep пропущено {skipped_keep}. Автоскрытие отключено.')
+    log(cmd, f'Готово: оценено {len(scores)}, новых рекомендаций {len(candidates) + len(uncertain)} '
+             f'(высокая вероятность {len(candidates)}, средняя {len(uncertain)}), '
+             f'уже размечено пропущено {skipped_labeled}. Автоматических изменений фото нет.')
 
 
 COMMANDS = {'photoattr': cmd_photoattr, 'color': cmd_color, 'body': cmd_body,

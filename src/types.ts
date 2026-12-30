@@ -279,6 +279,8 @@ export interface DisputedPhoto {
   phash: string | null;
   reason: string | null;
   disputed_at: string | null;
+  candidate?: number;
+  probability?: number | null;
 }
 
 export interface JunkModelReport {
@@ -312,14 +314,14 @@ export interface JunkScanResult {
   total: number;
   scored: number;
   missing: number;
-  newEmbed: number;
+  newEmbed: number | null;
   threshold: number;
   autoThreshold: number;
   candidates: number;
   added: number;
   restored: number;
   skippedKeep: number;
-  seconds: number;
+  seconds: number | null;
 }
 
 export interface JunkJobStatus {

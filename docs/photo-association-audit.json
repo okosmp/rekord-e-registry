@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:53:53.337387+00:00",
+  "generated_at": "2026-12-30T20:56:57.643587+00:00",
   "database": "data/rekord-working.db",
   "scope": "Suspicious photo-to-car associations across the whole available system",
   "summary": {
@@ -7234,7 +7234,7 @@
         "RE-1982-1149",
         "RE-1979-371"
       ],
-      "now_same_card": true,
+      "now_same_card": false,
       "suspected_correct_car": null,
       "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {

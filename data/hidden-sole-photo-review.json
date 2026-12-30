@@ -1,0 +1,25 @@
+{
+  "createdAt": "2026-12-30T00:00:00.000Z",
+  "scope": "hidden photos that are the only photo of their card",
+  "checkedCount": 2,
+  "unhiddenCount": 0,
+  "photos": [
+    {
+      "photo_id": 41607,
+      "registry_no": "RE-1984-344",
+      "plate": "Т 912 ВТ 123",
+      "hidden_reason": "ручная метка пользователя: мусор (photo_labels #3356)",
+      "decision": "keep_hidden",
+      "reason": "Пользовательская метка junk подтверждена визуально: на фото читаются номера T 912 ET 123 и O 106 HC 193, но не номер карточки Т 912 ВТ 123. Восстановление запрещено."
+    },
+    {
+      "photo_id": 49164,
+      "registry_no": "RE-1977-211",
+      "plate": "21 344 30ХА",
+      "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12",
+      "decision": "keep_hidden",
+      "reason": "На фото читается номер 344-30 XA, а номер карточки — 21 344 30ХА. Префикс/символы не подтверждены, доказательств принадлежности недостаточно. Внешний источник недоступен из-за Cloudflare."
+    }
+  ],
+  "dbChanges": false
+}

@@ -3,10 +3,9 @@ import { spawn } from 'node:child_process';
 import { join } from 'node:path';
 import { ROOT, DATA_DIR, all, get, run, assertWritable } from './db.mjs';
 
-// Очередь «Спорные фото»: фото убирается из реестра (disputed = 1), но остаётся
-// в базе. Пользователь на странице удаляет мусор навсегда или возвращает
-// нужное фото в реестр. Каждое решение пишется в photo_labels и идёт в обучение
-// модели распознавания мусорных фото.
+// Очередь ручной проверки объединяет уже спорные фото и рекомендации модели.
+// Рекомендации остаются в обычных карточках до решения пользователя.
+// Ручные ответы сохраняются в photo_labels и используются при обучении.
 
 const MODEL_SCRIPT = join(ROOT, 'scratchpad', 'relabel.py');
 const MODEL_REPORT = join(DATA_DIR, 'junk-model.json');
@@ -175,7 +174,7 @@ export function restorePhotos(ids, note = 'Пользователь подтве
   let restored = 0;
   let skipped = 0;
   for (const id of list) {
-    const row = disputedRow(id);
+    const row = reviewRow(id);
     if (!row) {
       skipped += 1;
       continue;

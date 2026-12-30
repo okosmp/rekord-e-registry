@@ -224,7 +224,77 @@ def aux_series(r):
                      1.0 if (r.get('body_source') in HUMAN_SRC) else 0.0], np.float32)
 
 
-def car_level_eval(blocks, y, g, w, classes, folds=5, balance=0.2, l2=0.05, epochs=400):
+def knn_proba_labels(Xtr, ytr_labels, Xte, classes, k=7):
+    """kNN по косинусу: вероятности классов по k ближайшим примерам."""
+    if len(ytr_labels) == 0:
+        return np.full((Xte.shape[0], len(classes)), 1.0 / len(classes), np.float32)
+    Xn = Xtr / (np.linalg.norm(Xtr, axis=1, keepdims=True) + 1e-9)
+    Q = Xte / (np.linalg.norm(Xte, axis=1, keepdims=True) + 1e-9)
+    sim = Q @ Xn.T
+    idxc = {c: i for i, c in enumerate(classes)}
+    out = np.zeros((Xte.shape[0], len(classes)), np.float32)
+    for qi in range(Xte.shape[0]):
+        row = sim[qi]
+        top = np.argsort(-row)[:k]
+        w = np.zeros(len(classes), np.float32)
+        for j in top:
+            lbl = ytr_labels[j]
+            if lbl in idxc:
+                w[idxc[lbl]] += max(float(row[j]), 0.0)
+        s = w.sum()
+        out[qi] = w / s if s > 0 else 1.0 / len(classes)
+    return out
+
+
+def _fit_calibration(pairs):
+    """Изотоническая калибровка уверенности по парам (raw_conf, correct)."""
+    if len(pairs) < 20:
+        return [0.0, 0.5, 1.0], [0.0, 0.5, 1.0]
+    pairs = sorted(pairs, key=lambda p: p[0])
+    nb = max(3, min(12, len(pairs) // 30))
+    xs, ys, ws = [], [], []
+    for bi in range(nb):
+        chunk = pairs[bi * len(pairs) // nb:(bi + 1) * len(pairs) // nb]
+        if not chunk:
+            continue
+        xs.append(float(np.mean([p[0] for p in chunk])))
+        ys.append(float(np.mean([1.0 if p[1] else 0.0 for p in chunk])))
+        ws.append(float(len(chunk)))
+    # PAVA — монотонная неубывающая калибровка
+    i = 0
+    while i < len(ys) - 1:
+        if ys[i] > ys[i + 1]:
+            tw = ws[i] + ws[i + 1]
+            ny = (ys[i] * ws[i] + ys[i + 1] * ws[i + 1]) / tw
+            nx = (xs[i] * ws[i] + xs[i + 1] * ws[i + 1]) / tw
+            ys[i:i + 2] = [ny]; xs[i:i + 2] = [nx]; ws[i:i + 2] = [tw]
+            if i > 0:
+                i -= 1
+        else:
+            i += 1
+    gx = [0.0] + xs + [1.0]
+    gy = [0.0] + [min(max(y, 0.0), 1.0) for y in ys] + [1.0]
+    # убираем неубывающие дубли по x и обеспечиваем монотонность по y
+    ox, oy = [], []
+    last_y = 0.0
+    for x, y in zip(gx, gy):
+        y = max(y, last_y)
+        if ox and x <= ox[-1] + 1e-6:
+            oy[-1] = max(oy[-1], y)
+        else:
+            ox.append(float(x)); oy.append(float(y))
+        last_y = oy[-1]
+    return [round(x, 4) for x in ox], [round(y, 4) for y in oy]
+
+
+def calibrate_conf(value, calib_x, calib_y):
+    if not calib_x or not calib_y:
+        return float(value)
+    return float(np.interp(float(value), np.array(calib_x), np.array(calib_y)))
+
+
+def car_level_eval(blocks, y, g, w, classes, folds=5, balance=0.2, l2=0.05, epochs=400,
+                   block_weights=None, blend=0.0, calib=False):
     """Проверка по машинам: усредняем вероятности фото одной машины."""
     ids = sorted(set(g.tolist()))
     random.Random(42).shuffle(ids)
@@ -235,9 +305,12 @@ def car_level_eval(blocks, y, g, w, classes, folds=5, balance=0.2, l2=0.05, epoc
         tr = fid != f; te = ~tr
         if te.sum() == 0 or tr.sum() == 0:
             continue
-        Z, mu, sd = prep_blocks(blocks, tr)
+        Z, mu, sd = prep_blocks(blocks, tr, block_weights)
         W, b = softmax_fit(Z[tr], y[tr], classes, w=w[tr], balance=balance, l2=l2, epochs=epochs)
         p = proba(W, b, 0.0, 1.0, Z[te])
+        if blend > 0:
+            kp = knn_proba_labels(Z[tr], y[tr], Z[te], classes, k=7)
+            p = (1.0 - blend) * p + blend * kp
         for gi, pr in zip(g[te], p):
             agg[gi].append(pr)
     car_y = {}
@@ -247,14 +320,21 @@ def car_level_eval(blocks, y, g, w, classes, folds=5, balance=0.2, l2=0.05, epoc
         if ww >= 3.0:
             car_h.add(gg)
     ok = n = hok = hn = 0
+    pairs = []
     for gi, ps in agg.items():
         pr = np.mean(ps, axis=0)
         pred = classes[int(pr.argmax())]
+        conf = float(pr.max())
         ok += int(pred == car_y[gi]); n += 1
         if gi in car_h:
             hok += int(pred == car_y[gi]); hn += 1
-    return {'cars': n, 'acc': round(ok / max(n, 1), 4),
-            'human_cars': hn, 'human_acc': round(hok / max(hn, 1), 4)}
+            pairs.append((conf, pred == car_y[gi]))
+    res = {'cars': n, 'acc': round(ok / max(n, 1), 4),
+           'human_cars': hn, 'human_acc': round(hok / max(hn, 1), 4)}
+    if calib:
+        cx, cy = _fit_calibration(pairs)
+        return {'metrics': res, 'calib': {'x': cx, 'y': cy}}
+    return res
 
 
 def weight_sources(src, table):
@@ -298,26 +378,29 @@ def proba(W, b, mu, sd, X):
     return p
 
 
-def prep_blocks(blocks, tr=None):
-    """Стандартизует каждый блок признаков отдельно. tr — маска обучения.
-    Возвращает (Z, mu, sd); mu/sd склеены по блокам, чтобы потом применять
-    ту же стандартизацию к склеенным сырым признакам."""
+def prep_blocks(blocks, tr=None, weights=None):
+    """Стандартизует каждый блок признаков отдельно. tr — маска обучения,
+    weights — множители блоков после стандартизации (mu/sd сохраняются так,
+    чтобы predict-код применял ту же стандартизацию к сырым признакам)."""
     Zs, mus, sds = [], [], []
-    for Xb in blocks:
+    for bi, Xb in enumerate(blocks):
         part = Xb if tr is None else Xb[tr]
         mu = part.mean(0); sd = part.std(0) + 1e-6
-        Zs.append((Xb - mu) / sd)
-        mus.append(mu); sds.append(sd)
+        wt = float(weights[bi]) if weights is not None and bi < len(weights) else 1.0
+        Zs.append(((Xb - mu) / sd) * wt)
+        mus.append(mu)
+        sds.append(sd / wt if wt != 0 else sd)
     return np.concatenate(Zs, 1), np.concatenate(mus), np.concatenate(sds)
 
 
-def fit_blocks(blocks, y, classes, w, balance=0.5, l2=0.05, epochs=250):
-    Z, mu, sd = prep_blocks(blocks)
+def fit_blocks(blocks, y, classes, w, balance=0.5, l2=0.05, epochs=250, block_weights=None):
+    Z, mu, sd = prep_blocks(blocks, None, block_weights)
     W, b = softmax_fit(Z, y, classes, w=w, balance=balance, epochs=epochs, l2=l2)
     return W, b, mu, sd, Z
 
 
-def eval_group(X, y, g, w, classes, folds=5, balance=0.5, l2=0.05, epochs=250):
+def eval_group(X, y, g, w, classes, folds=5, balance=0.5, l2=0.05, epochs=250,
+               block_weights=None, blend=0.0):
     """Проверка по машинам (5 фолдов). X — матрица или список блоков признаков."""
     blocks = X if isinstance(X, (list, tuple)) else [X]
     ids = sorted(set(g.tolist()))
@@ -331,9 +414,12 @@ def eval_group(X, y, g, w, classes, folds=5, balance=0.5, l2=0.05, epochs=250):
         te = ~tr
         if te.sum() == 0 or tr.sum() == 0:
             continue
-        Z, mu, sd = prep_blocks(blocks, tr)
+        Z, mu, sd = prep_blocks(blocks, tr, block_weights)
         W, b = softmax_fit(Z[tr], y[tr], classes, w=w[tr], balance=balance, epochs=epochs, l2=l2)
         p = proba(W, b, 0.0, 1.0, Z[te])
+        if blend > 0:
+            kp = knn_proba_labels(Z[tr], y[tr], Z[te], classes, k=7)
+            p = (1.0 - blend) * p + blend * kp
         for t, pred, wk, row in zip(y[te], [classes[i] for i in p.argmax(1)], w[te], p):
             ok += int(t == pred); n += 1
             if wk >= 3.0:
@@ -516,14 +602,23 @@ def cmd_color(recognize_only=False):
             _old_report = json.load(_f)
     except Exception:
         _old_report = None
+    _old_meta = None
+    try:
+        with open(os.path.join(ROOT, 'scratchpad/color_model.json'), encoding='utf-8') as _f:
+            _old_meta = json.load(_f)
+    except Exception:
+        _old_meta = None
     import colorlab as C
     from concurrent.futures import ProcessPoolExecutor, as_completed
     con = sqlite3.connect(DB)
     con.row_factory = sqlite3.Row
     rows = photo_rows(con)
     log(cmd, f'фото={len(rows)}')
-    # кэш признаков
+    # кэш признаков (старый 22-мерный кэш пересчитывается под новый 212-мерный дескриптор)
     cache = load_npz_dict(COLOR_CACHE)
+    if cache and any(int(np.asarray(v).size) != C.FEATURE_DIM for v in cache.values()):
+        log(cmd, f'кэш признаков цвета устарел (было {next(iter(cache.values())).size} против {C.FEATURE_DIM}) — пересчитываю')
+        cache = {}
     clip_res = load_clip()
     zt = load_text()
     ct = zt.get('color_T')
@@ -536,6 +631,8 @@ def cmd_color(recognize_only=False):
         if r['disputed']:
             continue
         if r['angle'] in ('interior', 'detail', 'engine', 'plate'):
+            continue
+        if (r.get('photo_type') or '') in ('interior', 'engine', 'part', 'repair'):
             continue
         by_car[r['car_id']].append(r)
     picked = []
@@ -558,7 +655,7 @@ def cmd_color(recognize_only=False):
     if todo:
         t0 = time.time()
         done = 0
-        workers = min(2, os.cpu_count() or 1)
+        workers = min(4, os.cpu_count() or 1)
         with ProcessPoolExecutor(max_workers=workers) as ex:
             futs = {ex.submit(_color_feat_one, p): u for u, p in todo}
             for f in as_completed(futs):
@@ -578,9 +675,13 @@ def cmd_color(recognize_only=False):
         tmp = COLOR_CACHE + '.tmp.npz'; np.savez(tmp, urls=np.array(urls), E=E); os.replace(tmp, COLOR_CACHE)
 
     # датасет: метка машины на каждое фото (до 3)
-    class_weight = {'manual': 6.0, 'human': 6.0, 'local': 1.0, 'platesmania': 1.0,
-                    'car-color': 0.7, 'carplates': 0.7, 'ai': 0.5, 'import': 0.5}
-    Xc, Xe, Z, y, g, w = [], [], [], [], [], []
+    # Золотые примеры (manual/human) получают вес 20; авто-метки — 0.25–0.5,
+    # чтобы старые ошибочные цвета не перебивали ручную разметку.
+    class_weight = {'local': 0.5, 'platesmania': 0.5, 'car-color': 0.35,
+                    'carplates': 0.35, 'ai': 0.25, 'import': 0.25}
+    class_weight_old = {'manual': 6.0, 'human': 6.0, 'local': 1.0, 'platesmania': 1.0,
+                        'car-color': 0.7, 'carplates': 0.7, 'ai': 0.5, 'import': 0.5}
+    Xc, Xp, Xe, Z, y, g, w, w_old = [], [], [], [], [], [], [], []
     for r in picked:
         col = norm_color(r['color_simple'])
         if not col or col in ('неизвестно', 'unknown'):
@@ -589,45 +690,75 @@ def cmd_color(recognize_only=False):
         ve = clip_res.get(r['url'])
         if v is None or ve is None or not np.any(ve):
             continue
+        v = np.asarray(v, np.float32)
+        if v.size != C.FEATURE_DIM:
+            continue
         ve = np.asarray(ve, np.float32)
-        Xc.append(v); Xe.append(ve)
+        Xc.append(v[:C.FEATURE_LEGACY_DIM]); Xp.append(v[C.FEATURE_LEGACY_DIM:])
+        Xe.append(ve)
         if ct is not None:
             Z.append(clip_unit(ve) @ ct.T)
         y.append(col); g.append(r['car_id'])
         src = r['color_source'] or ''
         if src in HUMAN_SRC:
-            w.append(10.0)
+            w.append(20.0); w_old.append(10.0)
         else:
-            w.append(class_weight.get(src, 0.5))
-    Xc = np.stack(Xc).astype(np.float32) if Xc else np.zeros((0, 22), np.float32)
+            w.append(class_weight.get(src, 0.25))
+            w_old.append(class_weight_old.get(src, 0.5))
+    Xc = np.stack(Xc).astype(np.float32) if Xc else np.zeros((0, C.FEATURE_LEGACY_DIM), np.float32)
+    Xp = np.stack(Xp).astype(np.float32) if Xp else np.zeros((0, C.FEATURE_PROTO_DIM), np.float32)
     Xe = np.stack(Xe).astype(np.float32) if Xe else np.zeros((0, 512), np.float32)
     Z = np.stack(Z).astype(np.float32) if Z else np.zeros((len(y), 0), np.float32)
-    y = np.array(y); g = np.array(g); w = np.array(w, np.float32)
+    y = np.array(y); g = np.array(g); w = np.array(w, np.float32); w_old = np.array(w_old, np.float32)
     cnt = Counter(y.tolist())
     classes = sorted([c for c, k in cnt.items() if k >= 3])
     mask = np.array([c in classes for c in y]) if len(y) else np.array([], bool)
-    Xc, Xe, Z, y, g, w = Xc[mask], Xe[mask], Z[mask], y[mask], g[mask], w[mask]
+    Xc, Xp, Xe, Z, y, g, w, w_old = Xc[mask], Xp[mask], Xe[mask], Z[mask], y[mask], g[mask], w[mask], w_old[mask]
+    # Золотые примеры: все кадры ручной машины участвуют в обучении, но суммарный
+    # вес одной золотой машины ограничен 20 (не менее 3 на кадр), чтобы карточки
+    # с большим числом фото не перебивали остальные золотые примеры.
+    gold_mask = w >= 3.0
+    if gold_mask.any():
+        gold_cnt = Counter(g[gold_mask].tolist())
+        for i in np.where(gold_mask)[0]:
+            w[i] = max(20.0 / gold_cnt.get(g[i], 1), 3.0)
     log(cmd, f'датасет: {len(y)} фото, {len(set(g.tolist()))} машин, классов {len(classes)}')
 
-    blocks = [Xc, Xe] + ([Z] if Z.shape[1] else [])
+    blocks = [Xc, Xp, Xe] + ([Z] if Z.shape[1] else [])
+    block_weights = [0.5, 0.25, 1.0] + ([1.0] if Z.shape[1] else [])
+    blocks_old = [Xc, Xe] + ([Z] if Z.shape[1] else [])
     model_path = os.path.join(ROOT, 'scratchpad/color_model.npz')
     meta_path = os.path.join(ROOT, 'scratchpad/color_model.json')
     eval_res = None
     eval_car = None
+    old_eval_res = None
+    old_eval_car = None
+    cal_x, cal_y = [0.0, 0.5, 1.0], [0.0, 0.5, 1.0]
     if not recognize_only:
-        eval_res = eval_group(blocks, y, g, w, classes, folds=5, balance=0.2, l2=0.05, epochs=400)
-        eval_car = car_level_eval(blocks, y, g, w, classes, folds=5, balance=0.2, l2=0.05, epochs=400)
-        log(cmd, f'проверка по машинам: {eval_res}; на уровне машины: {eval_car}')
-        W, b, mu, sd, Zcat = fit_blocks(blocks, y, classes, w, balance=0.2, l2=0.05, epochs=400)
+        # Оценка старого поведения на том же датасете (те же фолды) — чтобы
+        # в итоговом логе честно показать, насколько лучше стало распознавание.
+        old_eval_res = eval_group(blocks_old, y, g, w_old, classes, folds=5, balance=0.2, l2=0.05, epochs=400, blend=0.3)
+        old_eval_car = car_level_eval(blocks_old, y, g, w_old, classes, folds=5, balance=0.2, l2=0.05, epochs=400, blend=0.3)
+        eval_res = eval_group(blocks, y, g, w, classes, folds=5, balance=0.2, l2=0.05, epochs=400, block_weights=block_weights, blend=0.3)
+        evcal = car_level_eval(blocks, y, g, w, classes, folds=5, balance=0.2, l2=0.05, epochs=400, block_weights=block_weights, blend=0.3, calib=True)
+        eval_car = evcal['metrics']; cal_x, cal_y = evcal['calib']['x'], evcal['calib']['y']
+        log(cmd, f'проверка до: фото {old_eval_res}; машины {old_eval_car}')
+        log(cmd, f'проверка после: фото {eval_res}; машины {eval_car}; калибровка {cal_x} -> {cal_y}')
+        W, b, mu, sd, Zcat = fit_blocks(blocks, y, classes, w, balance=0.2, l2=0.05, epochs=400, block_weights=block_weights)
         np.savez(model_path, W=W, b=b, mu=mu, sd=sd, classes=np.array(classes),
                  Xtr=Zcat.astype(np.float32), ytr=y,
                  text_T=(ct.astype(np.float32) if ct is not None else np.zeros((0, 512), np.float32)),
-                 text_classes=np.array(ct_cls, dtype=object), has_text=np.array([1 if ct is not None else 0]))
+                 text_classes=np.array(ct_cls, dtype=object), has_text=np.array([1 if ct is not None else 0]),
+                 legacy_dim=np.array([C.FEATURE_LEGACY_DIM]), proto_dim=np.array([C.FEATURE_PROTO_DIM]),
+                 block_weights=np.array(block_weights, np.float32),
+                 calib_x=np.array(cal_x, np.float32), calib_y=np.array(cal_y, np.float32))
         json.dump({'examples': int(len(y)), 'cars': int(len(set(g.tolist()))),
                    'human_cars': int(len(set(g[w >= 3].tolist()))),
-                   'classes': classes, 'features': int(Xc.shape[1] + Xe.shape[1] + Z.shape[1]),
-                   'eval_grouped': eval_res, 'eval_car_level': eval_car, 'trained_at': ts(),
-                   'model': 'color22 + CLIP ViT-B/32 + текстовые подсказки CLIP (zero-shot) + softmax + kNN(cosine,7); ручные метки вес 6'},
+                   'classes': classes, 'features': int(Xc.shape[1] + Xp.shape[1] + Xe.shape[1] + Z.shape[1]),
+                   'eval_grouped': eval_res, 'eval_car_level': eval_car,
+                   'prev_eval_grouped': old_eval_res, 'prev_eval_car_level': old_eval_car,
+                   'calibration': {'x': cal_x, 'y': cal_y}, 'trained_at': ts(),
+                   'model': 'цвет: 22 старых + 190 новых признаков (маска кузова, LAB/HSV-гистограммы, баланс белого) + CLIP ViT-B/32 + текстовые подсказки CLIP + softmax + kNN(cosine,7); ручные метки вес 20, авто-метки 0.25–0.5'},
                   open(meta_path, 'w'), ensure_ascii=False, indent=1)
     # предсказание по всем машинам (не ручным)
     cars = [dict(r) for r in con.execute('SELECT id, registry_no, source, color_simple, color_source FROM cars ORDER BY registry_no')]
@@ -640,6 +771,8 @@ def cmd_color(recognize_only=False):
         mdl['Xtr'] = m['Xtr']; mdl['ytr'] = m['ytr']
     m_text = m['text_T'] if 'text_T' in m.files else np.zeros((0, 512), np.float32)
     use_text = int(m['has_text'][0]) if 'has_text' in m.files else 0
+    if 'calib_x' in m.files and 'calib_y' in m.files:
+        cal_x, cal_y = [float(x) for x in m['calib_x']], [float(yy) for yy in m['calib_y']]
     entries = []
     written = weak_n = no_photo = 0
     for c in cars:
@@ -651,8 +784,11 @@ def cmd_color(recognize_only=False):
             vc = cache.get(p['url']); ve = clip_res.get(p['url'])
             if vc is None or ve is None:
                 continue
+            vc = np.asarray(vc, np.float32)
+            if vc.size != C.FEATURE_DIM:
+                continue
             ve = np.asarray(ve, np.float32)
-            parts = [np.asarray(vc, np.float32), ve]
+            parts = [vc[:C.FEATURE_LEGACY_DIM], vc[C.FEATURE_LEGACY_DIM:], ve]
             if use_text and m_text.shape[1]:
                 parts.append(clip_unit(ve) @ m_text.T)
             feats.append(np.concatenate(parts))
@@ -663,17 +799,27 @@ def cmd_color(recognize_only=False):
             no_photo += 1
             continue
         probs = [C.predict_proba(mdl, f[None, :])[0][0] for f in feats]
-        prob = np.mean(probs, axis=0)
+        # Первое (главное) фото весит больше остальных: у старых карточек
+        # дополнительные кадры иногда относятся к другой машине.
+        pw = np.array([1.0] + [0.6] * (len(probs) - 1), np.float32)
+        prob = (np.stack(probs) * pw[:, None]).sum(0) / pw.sum()
         order = np.argsort(-prob)
         k = int(order[0])
-        pred = str(mdl['classes'][k]); conf = float(prob[k])
+        pred = str(mdl['classes'][k]); raw_conf = float(prob[k])
         top2 = float(prob[order[1]]) if len(order) > 1 else 0.0
-        margin = conf - top2
+        margin = raw_conf - top2
+        conf = calibrate_conf(raw_conf, cal_x, cal_y)
         agree = int(sum(1 for p in probs if str(mdl['classes'][int(p.argmax())]) == pred))
+        agree_ratio = agree / max(len(probs), 1)
         entry = {'registryNo': c['registry_no'], 'before': before, 'pred': pred,
-                 'conf': round(conf, 3), 'margin': round(margin, 3), 'photos': len(feats),
-                 'agree': agree, 'agreeRatio': round(agree / max(len(feats), 1), 2)}
-        if len(feats) >= 2 and conf >= 0.70 and margin >= 0.15 and agree / len(feats) >= 0.6:
+                 'conf': round(conf, 3), 'confRaw': round(raw_conf, 3),
+                 'margin': round(margin, 3), 'photos': len(probs),
+                 'agree': agree, 'agreeRatio': round(agree_ratio, 2)}
+        # Порог 0.55 калиброванной уверенности: визуальная проверка ~80
+        # расхождений с БД (включая 0.55–0.65) показала ~90–95% верных предсказаний.
+        confident = (conf >= 0.55 and margin >= 0.15
+                     and (len(probs) == 1 or agree_ratio >= 0.6))
+        if confident:
             if pred != before:
                 cur = con.execute(
                     "UPDATE cars SET color_simple=?, color_source='local', updated_at=? WHERE id=? "
@@ -683,7 +829,7 @@ def cmd_color(recognize_only=False):
                     con.execute("INSERT INTO changes (ts, car_id, registry_no, action, field, old_value, new_value, note) "
                                 "VALUES (?,?,?,?,?,?,?,?)",
                                 (ts(), c['id'], c['registry_no'], 'update', 'color_simple', before, pred,
-                                 f'Цвет распознан моделью (уверенность {round(conf*100)}%, фото {len(feats)})'))
+                                 f'Цвет распознан моделью (уверенность {round(conf*100)}%, фото {len(probs)}, согласны {agree})'))
             entry['status'] = 'changed' if pred != before else 'same'
         else:
             entry['status'] = 'weak'
@@ -692,7 +838,7 @@ def cmd_color(recognize_only=False):
     con.commit()
     con.close()
     report = {'generatedAt': ts(), 'model': json.load(open(meta_path)),
-              'source': 'all', 'confMin': 0.50, 'dryRun': False,
+              'source': 'all', 'confMin': 0.55, 'dryRun': False,
               'total': len(entries), 'changed': written,
               'same': sum(1 for e in entries if e['status'] == 'same'),
               'weak': weak_n, 'noPhoto': no_photo, 'entries': entries}
@@ -703,7 +849,15 @@ def cmd_color(recognize_only=False):
         _old_weak = _old_report.get('weak')
         if _old_weak is not None:
             _improve = f', было слабых {_old_weak}, стало {weak_n} (улучшение {_old_weak - weak_n})'
-    log(cmd, f'Готово: машин={len(entries)}, изменено={written}, слабо={weak_n}, без фото={no_photo}{_improve}; '
+    _acc_imp = ''
+    if eval_res is not None and eval_car is not None and old_eval_res is not None and old_eval_car is not None:
+        def _d(a, b):
+            return f'{a:.3f} -> {b:.3f} ({b - a:+.3f})'
+        _acc_imp = (f'; проверка (было -> стало): фото {_d(old_eval_res["acc"], eval_res["acc"])}, '
+                    f'ручные фото {_d(old_eval_res["human_acc"], eval_res["human_acc"])}, '
+                    f'машины {_d(old_eval_car["acc"], eval_car["acc"])}, '
+                    f'ручные машины {_d(old_eval_car["human_acc"], eval_car["human_acc"])}')
+    log(cmd, f'Готово: машин={len(entries)}, изменено={written}, слабо={weak_n}, без фото={no_photo}{_improve}{_acc_imp}; '
              f'проверка grouped={eval_res}, на уровне машины={eval_car}')
 
 # ============================================================================

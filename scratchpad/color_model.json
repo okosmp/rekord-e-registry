@@ -1,7 +1,7 @@
 {
- "examples": 5048,
- "cars": 2609,
- "human_cars": 810,
+ "examples": 6402,
+ "cars": 2700,
+ "human_cars": 814,
  "classes": [
   "бежевый",
   "белый",
@@ -19,19 +19,57 @@
   "фиолетовый",
   "чёрный"
  ],
- "features": 550,
+ "features": 740,
  "eval_grouped": {
-  "n": 5048,
-  "acc": 0.5155,
-  "human_n": 1604,
-  "human_acc": 0.5349
+  "n": 6402,
+  "acc": 0.4647,
+  "human_n": 2928,
+  "human_acc": 0.4385
  },
  "eval_car_level": {
-  "cars": 2609,
-  "acc": 0.5565,
-  "human_cars": 810,
-  "human_acc": 0.6012
+  "cars": 2700,
+  "acc": 0.5307,
+  "human_cars": 814,
+  "human_acc": 0.5725
  },
- "trained_at": "2026-12-28T20:41:15Z",
- "model": "color22 + CLIP ViT-B/32 + текстовые подсказки CLIP (zero-shot) + softmax + kNN(cosine,7); ручные метки вес 6"
+ "prev_eval_grouped": {
+  "n": 6402,
+  "acc": 0.4605,
+  "human_n": 2928,
+  "human_acc": 0.429
+ },
+ "prev_eval_car_level": {
+  "cars": 2700,
+  "acc": 0.5344,
+  "human_cars": 814,
+  "human_acc": 0.5713
+ },
+ "calibration": {
+  "x": [
+   0.0,
+   0.1658,
+   0.2033,
+   0.2364,
+   0.2863,
+   0.3337,
+   0.4258,
+   0.5734,
+   0.7665,
+   1.0
+  ],
+  "y": [
+   0.0,
+   0.209,
+   0.2647,
+   0.2794,
+   0.4779,
+   0.5,
+   0.665,
+   0.7941,
+   0.9338,
+   1.0
+  ]
+ },
+ "trained_at": "2026-12-31T02:31:04+03:00",
+ "model": "цвет: 22 старых + 190 новых признаков (маска кузова, LAB/HSV-гистограммы, баланс белого) + CLIP ViT-B/32 + текстовые подсказки CLIP + softmax + kNN(cosine,7); ручные метки вес 20, авто-метки 0.25–0.5"
 }

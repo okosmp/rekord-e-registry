@@ -2,7 +2,9 @@
 """Обучаемый классификатор цвета кузова (numpy + OpenCV, без torch).
 
 Идея: цвет кузова — это доминирующий цвет средних пикселей кадра.
-Признаки: гистограмма тона «окрашенных» пикселей + доля светлых/серых/тёмных.
+Признаки: 212-мерный дескриптор — 22 старых признака (k-means/HSV/LAB)
++ 190 новых (grabCut-маска кузова, взвешенная статистика LAB/HSV, 2D-гистограммы
+цвета, нормализация белого баланса).
 Модель: мультиномиальная логистическая регрессия (softmax) + kNN по косинусу.
 Переобучение на правках человека — единственный способ, которым ответы
 в scratchpad/reviews.json влияют на предсказания.
@@ -77,8 +79,8 @@ def body_mask(img):
         mask = cv2.resize(mask.astype(np.uint8), (w, h), interpolation=cv2.INTER_NEAREST).astype(bool)
     return mask
 
-def featurize_img(img):
-    """18-мерный вектор: 3 главных k-means кластера цвета + доли и насыщенность.
+def featurize_legacy_img(img):
+    """22-мерный вектор: 3 главных k-means кластера цвета + доли и насыщенность.
 
     Представление то же, на котором работает правило scripts/recognize-color.py,
     но отображение «цвет → название» не зашито в палитру, а выучивается на разметке.
@@ -131,6 +133,130 @@ def featurize_img(img):
     feats += [float(lab_pix[:,1].mean())/255.0, float(lab_pix[:,2].mean())/255.0,
               float(lab_pix[:,1].std())/255.0, float(lab_pix[:,2].std())/255.0]
     return np.array(feats, np.float32)
+
+def featurize_legacy(path):
+    img = cv2.imread(path)
+    if img is None:
+        return None
+    return featurize_legacy_img(img)
+
+
+# ---------- новые признаки цвета кузова ----------
+FEATURE_LEGACY_DIM = 22
+FEATURE_PROTO_DIM = 190
+FEATURE_DIM = FEATURE_LEGACY_DIM + FEATURE_PROTO_DIM
+
+
+def featurize_v2_img(img):
+    """190-мерный дескриптор кузова: маска grabCut + LAB/HSV-статистика и
+    гистограммы цвета, в исходном и в нормализованном по белому балансу виде.
+    Кузов выделяется маской, зелень/небо/тёмные пиксели отбрасываются; центр
+    кадра получает больший вес, чем периферия.
+    """
+    img = trim_letterbox(img)
+    h, w = img.shape[:2]
+    if h < 20 or w < 20:
+        return None
+    sc = min(1.0, 180.0 / max(h, w))
+    small = cv2.resize(img, (int(w * sc), int(h * sc)), interpolation=cv2.INTER_AREA) if sc < 1 else img
+    sh, sw = small.shape[:2]
+    rect = (max(1, int(0.10 * sw)), max(1, int(0.16 * sh)),
+            int(0.80 * sw), int(0.68 * sh))
+    m = np.zeros((sh, sw), np.uint8)
+    bgd, fgd = np.zeros((1, 65), np.float64), np.zeros((1, 65), np.float64)
+    try:
+        cv2.grabCut(small, m, rect, bgd, fgd, 2, cv2.GC_INIT_WITH_RECT)
+        gm = np.isin(m, [cv2.GC_FGD, cv2.GC_PR_FGD])
+    except Exception:
+        gm = np.ones((sh, sw), bool)
+    yy, xx = np.mgrid[0:sh, 0:sw]
+    cy, cx = sh * 0.52, sw * 0.5
+    ell = (((xx - cx) / (sw * 0.42)) ** 2 + ((yy - cy) / (sh * 0.40)) ** 2) <= 1.0
+    hsv = cv2.cvtColor(small, cv2.COLOR_BGR2HSV)
+    H = hsv[:, :, 0].astype(np.int32)
+    S = hsv[:, :, 1].astype(np.int32)
+    V = hsv[:, :, 2].astype(np.int32)
+    veg = (H >= 35) & (H <= 88) & (S > 80)
+    sky = (H >= 85) & (H <= 135) & (V > 130) & (S > 25)
+    dark = V < 35
+    mask = gm & ~veg & ~sky & ~dark
+    if mask.sum() < 100 or mask.mean() > 0.9:
+        mask = ~veg & ~sky & ~dark
+    if mask.sum() < 100:
+        mask = ell
+    wts = np.where(ell, 1.0, 0.55).astype(np.float32)
+    if wts[mask].sum() < 1.0:
+        wts = np.ones_like(wts)
+    lab = cv2.cvtColor(small, cv2.COLOR_BGR2LAB).astype(np.float32)
+    f1 = _color_stats_v2_weighted(hsv, lab, mask, wts)
+    if f1 is None:
+        return None
+    sel = (S < 40) & (V > 60)
+    if sel.sum() > 50:
+        means = small[sel].reshape(-1, 3).astype(np.float32).mean(0)
+        g = means.mean()
+        wb = small.astype(np.float32) * np.clip(g / np.maximum(means, 1), 0.75, 1.35)
+        wb = np.clip(wb, 0, 255).astype(np.uint8)
+        hsv2 = cv2.cvtColor(wb, cv2.COLOR_BGR2HSV)
+        lab2 = cv2.cvtColor(wb, cv2.COLOR_BGR2LAB).astype(np.float32)
+        f2 = _color_stats_v2_weighted(hsv2, lab2, mask, wts)
+    else:
+        f2 = f1
+    if f2 is None:
+        f2 = f1
+    return np.concatenate([f1, f2]).astype(np.float32)
+
+
+def _color_stats_v2_weighted(hsv, lab, mask, wts):
+    """Взвешенная версия статистики цвета (вес пикселя — близость к центру)."""
+    if mask.sum() < 80:
+        return None
+    L = lab[:, :, 0] / 255.0
+    A = (lab[:, :, 1] - 128.0) / 128.0
+    B = (lab[:, :, 2] - 128.0) / 128.0
+    H = hsv[:, :, 0].astype(np.float32)
+    S = hsv[:, :, 1].astype(np.float32) / 255.0
+    V = hsv[:, :, 2].astype(np.float32) / 255.0
+    w = wts[mask].astype(np.float64) + 1e-6
+    out = []
+    for arr in (L, A, B, S, V):
+        v = arr[mask].astype(np.float64)
+        mu = float(np.average(v, weights=w))
+        sd = float(np.sqrt(np.average((v - mu) ** 2, weights=w) + 1e-6))
+        out += [mu, sd]
+        for q in (10, 25, 50, 75, 90):
+            out.append(float(np.percentile(v, q)))
+    ab = np.stack([A[mask], B[mask]], 1).astype(np.float64)
+    hh, _, _ = np.histogram2d(ab[:, 0], ab[:, 1], bins=6,
+                              range=[[-0.5, 0.5], [-0.5, 0.5]], weights=w)
+    out += list((hh / max(hh.sum(), 1e-9)).ravel())
+    sat = S[mask] > 0.18
+    if sat.sum() > 20:
+        hh = np.histogram(H[mask][sat], bins=12, range=(0, 180),
+                          weights=(w[sat] * S[mask][sat] * V[mask][sat]))[0]
+        out += list(hh / (hh.sum() + 1e-9))
+    else:
+        out += [0.0] * 12
+    low = ~sat
+    if low.sum() > 20:
+        hh = np.histogram(V[mask][low], bins=8, range=(0, 1), weights=w[low])[0]
+        out += list(hh / (hh.sum() + 1e-9))
+    else:
+        out += [0.0] * 8
+    sw = float(w.sum())
+    out += [float((w[sat]).sum() / sw), float((w[S[mask] > 0.35]).sum() / sw),
+            float((w[V[mask] < 0.25]).sum() / sw), float((w[V[mask] > 0.8]).sum() / sw)]
+    return np.array(out, np.float32)
+
+
+def featurize_img(img):
+    """212 признаков цвета: 22 старых + 190 новых (маска кузова, гистограммы, баланс белого)."""
+    a = featurize_legacy_img(img)
+    b = featurize_v2_img(img)
+    if a is None or b is None:
+        return None
+    return np.concatenate([np.asarray(a, np.float32), np.asarray(b, np.float32)]).astype(np.float32)
+
 
 def featurize(path):
     img = cv2.imread(path)

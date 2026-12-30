@@ -777,11 +777,17 @@ app.get('/api/color/weak', (_req, res) => {
   let report = null;
   try { report = JSON.parse(readFileSync(join(ROOT, 'data', 'recolor-report.json'), 'utf8')); } catch { /* нет отчёта */ }
   const entries = Array.isArray(report?.entries) ? report.entries : [];
+  const meta = report?.model && typeof report.model === 'object' ? report.model : null;
   const weak = entries
     .filter((e) => e.status === 'weak')
     .map((e) => ({ registryNo: e.registryNo, before: e.before, pred: e.pred, conf: e.conf }));
   return ok(res, { weak, generatedAt: report?.generatedAt || null, summary: {
-    generatedAt: report?.generatedAt || null, model: report?.model || null,
+    generatedAt: report?.generatedAt || null,
+    model: meta?.model || (typeof report?.model === 'string' ? report.model : null),
+    evalAcc: meta?.eval_car_level?.acc ?? null,
+    prevEvalAcc: meta?.prev_eval_car_level?.acc ?? null,
+    evalHumanAcc: meta?.eval_car_level?.human_acc ?? null,
+    prevEvalHumanAcc: meta?.prev_eval_car_level?.human_acc ?? null,
     total: report?.total ?? entries.length, changed: report?.changed ?? null,
     same: report?.same ?? null, weak: report?.weak ?? weak.length, noPhoto: report?.noPhoto ?? null,
   } });

@@ -1,0 +1,17 @@
+{
+  "batch": "photo-duplicate-hide",
+  "createdAt": "2026-12-30T12:05:00.000Z",
+  "description": "Hide exact visual duplicate images found in cross-car pHash groups.",
+  "hides": [
+    {"photo_id":5249,"duplicate_of":7847,"reason":"Exact visual duplicate of photo #7847 in RE-1982-1088; image is silver sedan on grass, while RE-1978-109 is green","evidence":"Visual comparison: identical silver sedan on grass; target RE-1982-1088 is grey/silver sedan"},
+    {"photo_id":31255,"duplicate_of":6841,"reason":"Exact visual duplicate of photo #6841 in RE-1982-421; engine bay of red car, while RE-1986-493 is blue","evidence":"Visual comparison: identical engine bay; target RE-1982-421 is red sedan"},
+    {"photo_id":7919,"duplicate_of":532,"reason":"Exact visual duplicate of photo #532 in RE-1985-124; same plate image, while RE-1985-134 has no matching plate","evidence":"Visual comparison: identical plate photo K 734 MM 05"},
+    {"photo_id":5278,"duplicate_of":5329,"reason":"Exact visual duplicate of photo #5329 in RE-1984-162; same beige sedan plate 35 971 TI, while RE-1985-177 is silver caravan","evidence":"Visual comparison: identical front beige sedan plate 35 971 TI"},
+    {"photo_id":5389,"duplicate_of":7851,"reason":"Exact visual duplicate of photo #7851 in RE-1983-190; same maroon sedan, while RE-1978-109 is green","evidence":"Visual comparison: identical maroon sedan; target RE-1983-190 is red/maroon"},
+    {"photo_id":5393,"duplicate_of":5305,"reason":"Exact visual duplicate of photo #5305 in RE-1982-1067; same green sedan plate VA 6827 VN, while RE-1978-109 plate is E6906XK","evidence":"Visual comparison: identical green sedan plate VA 6827 VN"},
+    {"photo_id":7915,"duplicate_of":7831,"reason":"Exact visual duplicate of photo #7831 in RE-1984-200; same lavender caravan, while RE-1986-257 is silver sedan","evidence":"Visual comparison: identical lavender caravan; target RE-1984-200 is caravan"},
+    {"photo_id":5171,"duplicate_of":5299,"reason":"Exact visual duplicate of photo #5299 in RE-1982-1066; same gold sedan, while RE-1982-1065 is green caravan","evidence":"Visual comparison: identical gold sedan on wet asphalt"},
+    {"photo_id":5279,"duplicate_of":5310,"reason":"Exact visual duplicate of photo #5310 in RE-1985-171; same brown sedan, while RE-1985-177 is silver caravan","evidence":"Visual comparison: identical brown sedan with auto.ria watermark"},
+    {"photo_id":7766,"duplicate_of":49154,"reason":"Exact visual duplicate of photo #49154 in RE-1985-324; same gold sedan plate A 481 CM 35, while RE-1982-949 plate is AX 2938 BB","evidence":"Visual comparison: identical gold sedan plate A 481 CM 35"}
+  ]
+}

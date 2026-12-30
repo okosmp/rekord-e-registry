@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "batch": "photo-attribution-fixes",
+  "createdAt": "2026-12-30T11:24:11.706Z",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-attribution-fixes-20261230112411411-c581a02a.db",
+  "backupMd5": "dea05243236f482a6cef7fe0aa33c838",
+  "photosBefore": 14314,
+  "stateFingerprintBefore": "f97b0eeb276d4daedf2e2c05e5fce05db18171d6dc3f65835fc9cf81fb037fea",
+  "fixesPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-attribution-fixes-crosscar.json",
+  "originals": [
+    {
+      "photo_id": 42216,
+      "url": "/images/remote/42216.webp",
+      "old_car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+      "target_car_id": "ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc",
+      "original": {
+        "car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    }
+  ],
+  "inserts": []
+}

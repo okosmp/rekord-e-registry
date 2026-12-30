@@ -1,0 +1,163 @@
+{
+  "version": 2,
+  "batch": "photo-duplicate-hide",
+  "createdAt": "2026-12-30T11:25:05.302Z",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-duplicate-hide-20261230112505084-8a6e542a.db",
+  "backupMd5": "254f3d795ca5019fb85ca87f68ebd2ba",
+  "photosBefore": 14314,
+  "stateFingerprintBefore": "d33f22445327bda6410d0dacf1dc66ef424034fe8f571284bdca6d2a62289bd1",
+  "fixesPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-duplicate-hide-crosscar.json",
+  "originals": [
+    {
+      "photo_id": 5249,
+      "url": "/images/autoria/35256952-5.jpg",
+      "car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01",
+      "duplicate_of": 7847,
+      "reason": "Exact visual duplicate of photo #7847 in RE-1982-1088; image is silver sedan on grass, while RE-1978-109 is green",
+      "original": {
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null,
+        "car_id": "5c9cbe73-4b44-4c49-b209-e0377e498c01"
+      }
+    },
+    {
+      "photo_id": 31255,
+      "url": "/images/drive2/1006715-blog-2.jpg",
+      "car_id": "2e1a2dda-b86e-4061-92fe-e3aebc780074",
+      "duplicate_of": 6841,
+      "reason": "Exact visual duplicate of photo #6841 in RE-1982-421; engine bay of red car, while RE-1986-493 is blue",
+      "original": {
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null,
+        "car_id": "2e1a2dda-b86e-4061-92fe-e3aebc780074"
+      }
+    },
+    {
+      "photo_id": 7919,
+      "url": "/images/forum/f-ef2260fe-0.png",
+      "car_id": "3516cab1-4503-4905-8a15-58faee7c9811",
+      "duplicate_of": 532,
+      "reason": "Exact visual duplicate of photo #532 in RE-1985-124; same plate image, while RE-1985-134 has no matching plate",
+      "original": {
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null,
+        "car_id": "3516cab1-4503-4905-8a15-58faee7c9811"
+      }
+    },
+    {
+      "photo_id": 5278,
+      "url": "/images/autoria/36373783-4.jpg",
+      "car_id": "3e8604e2-6e14-4e05-b080-b5d1943408d7",
+      "duplicate_of": 5329,
+      "reason": "Exact visual duplicate of photo #5329 in RE-1984-162; same beige sedan plate 35 971 TI, while RE-1985-177 is silver caravan",
+      "original": {
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null,
+        "car_id": "3e8604e2-6e14-4e05-b080-b5d1943408d7"
+      }
+    },
+    {
+      "photo_id": 5389,
+      "url": "/images/autoria/34634469-1.jpg",
+      "car_id": "da7a6446-434b-496c-bd84-dc1c98e1bc9a",
+      "duplicate_of": 7851,
+      "reason": "Exact visual duplicate of photo #7851 in RE-1983-190; same maroon sedan, while RE-1978-109 is green",
+      "original": {
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null,
+        "car_id": "da7a6446-434b-496c-bd84-dc1c98e1bc9a"
+      }
+    },
+    {
+      "photo_id": 5393,
+      "url": "/images/autoria/34634469-5.jpg",
+      "car_id": "e704ea90-6488-4362-a59e-6a3a38f1cf1d",
+      "duplicate_of": 5305,
+      "reason": "Exact visual duplicate of photo #5305 in RE-1982-1067; same green sedan plate VA 6827 VN, while RE-1978-109 plate is E6906XK",
+      "original": {
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null,
+        "car_id": "e704ea90-6488-4362-a59e-6a3a38f1cf1d"
+      }
+    },
+    {
+      "photo_id": 7915,
+      "url": "/images/drom/drom-7e1dac86-2.jpg",
+      "car_id": "6617a3a8-3651-4f73-b482-06a860e37d62",
+      "duplicate_of": 7831,
+      "reason": "Exact visual duplicate of photo #7831 in RE-1984-200; same lavender caravan, while RE-1986-257 is silver sedan",
+      "original": {
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null,
+        "car_id": "6617a3a8-3651-4f73-b482-06a860e37d62"
+      }
+    },
+    {
+      "photo_id": 5171,
+      "url": "/images/autoria/40081775-5.jpg",
+      "car_id": "bd673f21-b0f6-4481-8e5b-66b05db8228b",
+      "duplicate_of": 5299,
+      "reason": "Exact visual duplicate of photo #5299 in RE-1982-1066; same gold sedan, while RE-1982-1065 is green caravan",
+      "original": {
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null,
+        "car_id": "bd673f21-b0f6-4481-8e5b-66b05db8228b"
+      }
+    },
+    {
+      "photo_id": 5279,
+      "url": "/images/autoria/36373783-5.jpg",
+      "car_id": "bd8d23be-0ba2-43bc-b08d-4e7d246a3e09",
+      "duplicate_of": 5310,
+      "reason": "Exact visual duplicate of photo #5310 in RE-1985-171; same brown sedan, while RE-1985-177 is silver caravan",
+      "original": {
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null,
+        "car_id": "bd8d23be-0ba2-43bc-b08d-4e7d246a3e09"
+      }
+    },
+    {
+      "photo_id": 7766,
+      "url": "/images/platesmania/pm-c0791897.jpg",
+      "car_id": "fcaf36db-cb37-49c8-931f-021d72d07357",
+      "duplicate_of": 49154,
+      "reason": "Exact visual duplicate of photo #49154 in RE-1985-324; same gold sedan plate A 481 CM 35, while RE-1982-949 plate is AX 2938 BB",
+      "original": {
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null,
+        "car_id": "fcaf36db-cb37-49c8-931f-021d72d07357"
+      }
+    }
+  ]
+}

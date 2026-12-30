@@ -1,0 +1,15 @@
+{
+  "batch": "photo-attribution-fixes",
+  "createdAt": "2026-12-30T12:00:00.000Z",
+  "description": "Move visually confirmed misattributed photo from RE-1985-376 to RE-1981-067 (plate E 716 KA 60 visible in image).",
+  "moves": [
+    {
+      "photo_id": 42216,
+      "from_car": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+      "to_car": "ef7ac577-6ca4-4711-9a2a-8e8c5ac160cc",
+      "reason": "Photo shows brown station wagon with plate E 716 KA 60, which belongs to RE-1981-067; it was attached to RE-1985-376 (plate A 789 RT 31, red sedan) by mistake",
+      "evidence": "Visual: plate E 716 KA 60 visible in /images/remote/42216.webp; target car RE-1981-067 plate E 716 KA 60; source car RE-1985-376 plate A 789 RT 31",
+      "unhide": false
+    }
+  ]
+}

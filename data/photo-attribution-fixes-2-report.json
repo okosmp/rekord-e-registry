@@ -1,0 +1,376 @@
+{
+  "batch": "photo-attribution-fixes",
+  "appliedAt": "2026-12-30T06:02:28.612Z",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "fixesPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-attribution-fixes-2.json",
+  "manifestFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-attribution-fixes-20261230060228212-a655b9a7-manifest.json",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-attribution-fixes-20261230060228212-a655b9a7.db",
+  "backupMd5": "77a9088674cf015405f4dc5b8990ac1c",
+  "fingerprintBefore": "793d37c93e7d562a606321b9dae8b428861642528fe061ba526c4c0ed9820623",
+  "fingerprintAfter": "cbd517eabbbb81b7fffd8c6368762996d323bba9b66d95517a90a8008606cb52",
+  "summary": {
+    "photosBefore": 14310,
+    "photosAfter": 14310,
+    "moved": 17,
+    "alreadyApplied": 0
+  },
+  "operations": [
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 3104,
+      "url": "/images/platesmania/pm-3104.jpg",
+      "from_car_id": "26d2b3da-59a4-403a-8c3e-2f437c28b48d",
+      "from_registry_no": "RE-1982-262",
+      "to_car_id": "54651750-d0f7-4313-a360-3f21e70e5453",
+      "to_registry_no": "RE-1980-146",
+      "reason": "на фото pm-3104.jpg читаемый номер Е 705 ВА 37; карточка RE-1980-146 имеет номер Е 705 ВА 37, текущая RE-1982-262 — А 658 ТЕ 08",
+      "evidence": "на фото pm-3104.jpg читаемый номер Е 705 ВА 37; карточка RE-1980-146 имеет номер Е 705 ВА 37, текущая RE-1982-262 — А 658 ТЕ 08; визуальная проверка фото /images/platesmania/pm-3104.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "26d2b3da-59a4-403a-8c3e-2f437c28b48d",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1980-146",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 3116,
+      "url": "/images/platesmania/pm-3116.jpg",
+      "from_car_id": "462cd513-af45-4957-ade8-5c2a5cfe600e",
+      "from_registry_no": "RE-1982-271",
+      "to_car_id": "955617df-caa6-4a0d-8b2a-5b3077323245",
+      "to_registry_no": "RE-1979-183",
+      "reason": "на фото pm-3116.jpg читаемый номер В 199 ОК 51; карточка RE-1979-183 имеет номер В 199 ОК 51, текущая RE-1982-271 — Н 826 ВЕ 39",
+      "evidence": "на фото pm-3116.jpg читаемый номер В 199 ОК 51; карточка RE-1979-183 имеет номер В 199 ОК 51, текущая RE-1982-271 — Н 826 ВЕ 39; визуальная проверка фото /images/platesmania/pm-3116.jpg",
+      "unhide": true,
+      "original": {
+        "car_id": "462cd513-af45-4957-ade8-5c2a5cfe600e",
+        "hidden": 1,
+        "hidden_reason": "похожий кадр в карточке (pHash), оставлен #49133",
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1979-183",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 3702,
+      "url": "/images/platesmania/pm-3702.jpg",
+      "from_car_id": "22fe6e7a-6c7d-4aec-9d50-984ce1127093",
+      "from_registry_no": "RE-1982-658",
+      "to_car_id": "e3a3d7dd-00af-4c0c-9cdf-5d540cf19d21",
+      "to_registry_no": "RE-1977-469",
+      "reason": "на фото pm-3702.jpg читаемый номер Т 338 СН 35; карточка RE-1977-469 имеет номер Т 338 СН 35, текущая RE-1982-658 — 5586 ЕІ-7",
+      "evidence": "на фото pm-3702.jpg читаемый номер Т 338 СН 35; карточка RE-1977-469 имеет номер Т 338 СН 35, текущая RE-1982-658 — 5586 ЕІ-7; визуальная проверка фото /images/platesmania/pm-3702.jpg",
+      "unhide": true,
+      "original": {
+        "car_id": "22fe6e7a-6c7d-4aec-9d50-984ce1127093",
+        "hidden": 1,
+        "hidden_reason": "похожий кадр в карточке (pHash), оставлен #49139",
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1977-469",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 3717,
+      "url": "/images/platesmania/pm-3717.jpg",
+      "from_car_id": "65d2e8c1-55e3-4ebf-b411-44d769a39627",
+      "from_registry_no": "RE-1982-667",
+      "to_car_id": "7d7abbdd-daa7-4717-935d-591456e6472d",
+      "to_registry_no": "RE-1977-312",
+      "reason": "на фото pm-3717.jpg читаемый номер А 945 АУ 92; карточка RE-1977-312 имеет номер А 945 АУ 92, текущая RE-1982-667 — 0842 ЕН-7",
+      "evidence": "на фото pm-3717.jpg читаемый номер А 945 АУ 92; карточка RE-1977-312 имеет номер А 945 АУ 92, текущая RE-1982-667 — 0842 ЕН-7; визуальная проверка фото /images/platesmania/pm-3717.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "65d2e8c1-55e3-4ebf-b411-44d769a39627",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 3938,
+      "url": "/images/platesmania/pm-3938.jpg",
+      "from_car_id": "158940ec-f6ac-4947-962c-fbb84f935625",
+      "from_registry_no": "RE-1986-183",
+      "to_car_id": "18a4ec2c-d496-4509-851b-d77071f68100",
+      "to_registry_no": "RE-1986-442",
+      "reason": "на фото pm-3938.jpg читаемый номер 458-84 ЕА = 45 884 ЕА; карточка RE-1986-442 имеет номер 45 884 ЕА, текущая RE-1986-183 — 05 458 84ЕА",
+      "evidence": "на фото pm-3938.jpg читаемый номер 458-84 ЕА = 45 884 ЕА; карточка RE-1986-442 имеет номер 45 884 ЕА, текущая RE-1986-183 — 05 458 84ЕА; визуальная проверка фото /images/platesmania/pm-3938.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "158940ec-f6ac-4947-962c-fbb84f935625",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 4005,
+      "url": "/images/platesmania/pm-4005.jpg",
+      "from_car_id": "6833a61d-e63d-42ef-9e78-30017a02e5fd",
+      "from_registry_no": "RE-1982-805",
+      "to_car_id": "522bb850-8d13-4f41-a64a-874125d0e6d0",
+      "to_registry_no": "RE-1977-407",
+      "reason": "на фото pm-4005.jpg читаемый номер К 723 ВУ 78; карточка RE-1977-407 имеет номер К 723 ВУ 78, текущая RE-1982-805 — АР 5937 АС",
+      "evidence": "на фото pm-4005.jpg читаемый номер К 723 ВУ 78; карточка RE-1977-407 имеет номер К 723 ВУ 78, текущая RE-1982-805 — АР 5937 АС; визуальная проверка фото /images/platesmania/pm-4005.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "6833a61d-e63d-42ef-9e78-30017a02e5fd",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1977-407",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 4034,
+      "url": "/images/platesmania/pm-4034.jpg",
+      "from_car_id": "6514a520-89ae-4409-bef4-628144bce54b",
+      "from_registry_no": "RE-1982-829",
+      "to_car_id": "4d06124d-2fe3-48ac-b1d4-1e98e3ad07ca",
+      "to_registry_no": "RE-1982-1262",
+      "reason": "на фото pm-4034.jpg читаемый номер К 908 АК 32; карточка RE-1982-1262 имеет номер К 908 АК 32, текущая RE-1982-829 — АС 6825 АР",
+      "evidence": "на фото pm-4034.jpg читаемый номер К 908 АК 32; карточка RE-1982-1262 имеет номер К 908 АК 32, текущая RE-1982-829 — АС 6825 АР; визуальная проверка фото /images/platesmania/pm-4034.jpg",
+      "unhide": true,
+      "original": {
+        "car_id": "6514a520-89ae-4409-bef4-628144bce54b",
+        "hidden": 1,
+        "hidden_reason": "похожий кадр в карточке (pHash), оставлен #49146",
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1982-1262",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 4080,
+      "url": "/images/platesmania/pm-4080.jpg",
+      "from_car_id": "0f9ee0a8-0297-46e9-a8fd-a85382b6e593",
+      "from_registry_no": "RE-1982-867",
+      "to_car_id": "367667ba-3d8a-45a2-8a55-0c90248e93f8",
+      "to_registry_no": "RE-1977-473",
+      "reason": "на фото pm-4080.jpg читаемый номер А 237 УТ 55; карточка RE-1977-473 имеет номер А 237 УТ 55, текущая RE-1982-867 — СВ 1348 АІ",
+      "evidence": "на фото pm-4080.jpg читаемый номер А 237 УТ 55; карточка RE-1977-473 имеет номер А 237 УТ 55, текущая RE-1982-867 — СВ 1348 АІ; визуальная проверка фото /images/platesmania/pm-4080.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "0f9ee0a8-0297-46e9-a8fd-a85382b6e593",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1977-473",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 4317,
+      "url": "/images/platesmania/pm-4317.jpg",
+      "from_car_id": "1f7e52ac-d656-427c-8e25-f5526940a0bd",
+      "from_registry_no": "RE-1977-163",
+      "to_car_id": "b5e99a32-aaff-4a62-987e-ef808ccff3c2",
+      "to_registry_no": "RE-1978-182",
+      "reason": "на фото pm-4317.jpg читаемый номер 932-35 АН = 93 235 АН; карточка RE-1978-182 имеет номер 93 235 АН, текущая RE-1977-163 — 04 932 35АН",
+      "evidence": "на фото pm-4317.jpg читаемый номер 932-35 АН = 93 235 АН; карточка RE-1978-182 имеет номер 93 235 АН, текущая RE-1977-163 — 04 932 35АН; визуальная проверка фото /images/platesmania/pm-4317.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "1f7e52ac-d656-427c-8e25-f5526940a0bd",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1978-182",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 4378,
+      "url": "/images/platesmania/pm-4378.jpg",
+      "from_car_id": "cf790515-7980-4cb7-aafd-71927b91dbb7",
+      "from_registry_no": "RE-1977-204",
+      "to_car_id": "8406b4e2-86e5-4ceb-a4c6-4ee61c60c9c2",
+      "to_registry_no": "RE-1982-1217",
+      "reason": "на фото pm-4378.jpg читаемый номер К 2825 ХК; карточка RE-1982-1217 имеет номер К2825ХК, текущая RE-1977-204 — АР 4778 АО",
+      "evidence": "на фото pm-4378.jpg читаемый номер К 2825 ХК; карточка RE-1982-1217 имеет номер К2825ХК, текущая RE-1977-204 — АР 4778 АО; визуальная проверка фото /images/platesmania/pm-4378.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "cf790515-7980-4cb7-aafd-71927b91dbb7",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "одинаковое фото есть в другой карточке (MD5 a88f9463a2)",
+        "disputed_at": "2026-12-29T10:34:51.798Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 4387,
+      "url": "/images/platesmania/pm-4387.jpg",
+      "from_car_id": "9d96b47a-a6d8-4cf2-b5e4-161f4603431b",
+      "from_registry_no": "RE-1977-211",
+      "to_car_id": "6dbb6eb5-ca3f-42be-9258-218dccbd0154",
+      "to_registry_no": "RE-1980-149",
+      "reason": "на фото pm-4387.jpg читаемый номер С 002 КМ 51; карточка RE-1980-149 имеет номер С 002 КМ 51, текущая RE-1977-211 — 21 344 30ХА",
+      "evidence": "на фото pm-4387.jpg читаемый номер С 002 КМ 51; карточка RE-1980-149 имеет номер С 002 КМ 51, текущая RE-1977-211 — 21 344 30ХА; визуальная проверка фото /images/platesmania/pm-4387.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "9d96b47a-a6d8-4cf2-b5e4-161f4603431b",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1980-149",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 4435,
+      "url": "/images/platesmania/pm-4435.jpg",
+      "from_car_id": "9694e36a-a6c3-405f-bedf-5ce4b14565ab",
+      "from_registry_no": "RE-1977-251",
+      "to_car_id": "bde15bf2-0588-447b-8c98-6d38ce14fd81",
+      "to_registry_no": "RE-1982-1349",
+      "reason": "на фото pm-4435.jpg читаемый номер 465-35 КЕ = 46 535 КЕ; карточка RE-1982-1349 имеет номер 46 535 КЕ, текущая RE-1977-251 — 11 465 35КЕ",
+      "evidence": "на фото pm-4435.jpg читаемый номер 465-35 КЕ = 46 535 КЕ; карточка RE-1982-1349 имеет номер 46 535 КЕ, текущая RE-1977-251 — 11 465 35КЕ; визуальная проверка фото /images/platesmania/pm-4435.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "9694e36a-a6c3-405f-bedf-5ce4b14565ab",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1982-1349",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 4436,
+      "url": "/images/platesmania/pm-4436.jpg",
+      "from_car_id": "7f8d441e-9fe7-423d-9edb-ac4414154cdd",
+      "from_registry_no": "RE-1977-252",
+      "to_car_id": "e44c714b-f72d-4c95-9502-40ae5d56b3bc",
+      "to_registry_no": "RE-1978-179",
+      "reason": "на фото pm-4436.jpg читаемый номер 666-35 КВ = 66 635 КВ; карточка RE-1978-179 имеет номер 66 635 КВ, текущая RE-1977-252 — 11 666 35КВ",
+      "evidence": "на фото pm-4436.jpg читаемый номер 666-35 КВ = 66 635 КВ; карточка RE-1978-179 имеет номер 66 635 КВ, текущая RE-1977-252 — 11 666 35КВ; визуальная проверка фото /images/platesmania/pm-4436.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "7f8d441e-9fe7-423d-9edb-ac4414154cdd",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1978-179",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 6925,
+      "url": "/images/platesmania/pm-6925.jpg",
+      "from_car_id": "559f010e-42d7-41ec-92f8-54204abdae7f",
+      "from_registry_no": "RE-1982-1150",
+      "to_car_id": "94d03d64-7387-4205-96c0-17499d570ef6",
+      "to_registry_no": "RE-1982-1282",
+      "reason": "на фото pm-6925.jpg читаемый номер В 203 АА 39; карточка RE-1982-1282 имеет номер В 203 АА 39, текущая RE-1982-1150 — А6030ХІ",
+      "evidence": "на фото pm-6925.jpg читаемый номер В 203 АА 39; карточка RE-1982-1282 имеет номер В 203 АА 39, текущая RE-1982-1150 — А6030ХІ; визуальная проверка фото /images/platesmania/pm-6925.jpg",
+      "unhide": true,
+      "original": {
+        "car_id": "559f010e-42d7-41ec-92f8-54204abdae7f",
+        "hidden": 1,
+        "hidden_reason": "похожий кадр в карточке (pHash), оставлен #49169",
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1982-1282",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 7105,
+      "url": "/images/platesmania/pm-7105.jpg",
+      "from_car_id": "cbca97be-4601-4371-8b99-92bc69b6969d",
+      "from_registry_no": "RE-1977-555",
+      "to_car_id": "86aed199-05f8-4f62-9fc0-2fc21ab23d30",
+      "to_registry_no": "RE-1977-335",
+      "reason": "на фото pm-7105.jpg читаемый номер Е 197 КХ 39; карточка RE-1977-335 имеет номер Е 197 КХ 39, текущая RE-1977-555 — Т7310МН; также точный MD5-дубликат фото 4610 этой карточки",
+      "evidence": "на фото pm-7105.jpg читаемый номер Е 197 КХ 39; карточка RE-1977-335 имеет номер Е 197 КХ 39, текущая RE-1977-555 — Т7310МН; также точный MD5-дубликат фото 4610 этой карточки; визуальная проверка фото /images/platesmania/pm-7105.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "cbca97be-4601-4371-8b99-92bc69b6969d",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 7543,
+      "url": "/images/platesmania/pm-f711a25a.jpg",
+      "from_car_id": "f711a25a-ff59-474e-b29c-b0738982ab00",
+      "from_registry_no": "RE-1977-130",
+      "to_car_id": "b2363474-e457-46d8-a229-9da786fa7a04",
+      "to_registry_no": "RE-1980-083",
+      "reason": "на фото pm-f711a25a.jpg читаемый номер К 542 ВК 33; карточка RE-1980-083 имеет номер К 542 ВК 33, текущая RE-1977-130 — 4343 АВ-7",
+      "evidence": "на фото pm-f711a25a.jpg читаемый номер К 542 ВК 33; карточка RE-1980-083 имеет номер К 542 ВК 33, текущая RE-1977-130 — 4343 АВ-7; визуальная проверка фото /images/platesmania/pm-f711a25a.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "f711a25a-ff59-474e-b29c-b0738982ab00",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 1,
+        "disputed_reason": "фото оставлено/возвращено в карточку, чтобы она не была пустой; вероятно, относится к RE-1980-083",
+        "disputed_at": "2026-12-28T23:38:21.931Z"
+      }
+    },
+    {
+      "type": "move_photo",
+      "status": "pending",
+      "photo_id": 7562,
+      "url": "/images/platesmania/pm-d90d4cb6.jpg",
+      "from_car_id": "d90d4cb6-6444-4cad-8778-0b0ef8d529e1",
+      "from_registry_no": "RE-1977-228",
+      "to_car_id": "0c7c236b-13e6-437a-8012-836440321652",
+      "to_registry_no": "RE-1977-717",
+      "reason": "на фото pm-d90d4cb6.jpg читаемый номер К 4953 ВТ; карточка RE-1977-717 имеет номер К4953ВТ, текущая RE-1977-228 — 05 491 26ЕК",
+      "evidence": "на фото pm-d90d4cb6.jpg читаемый номер К 4953 ВТ; карточка RE-1977-717 имеет номер К4953ВТ, текущая RE-1977-228 — 05 491 26ЕК; визуальная проверка фото /images/platesmania/pm-d90d4cb6.jpg",
+      "unhide": false,
+      "original": {
+        "car_id": "d90d4cb6-6444-4cad-8778-0b0ef8d529e1",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    }
+  ]
+}

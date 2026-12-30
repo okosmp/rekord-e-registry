@@ -57,8 +57,8 @@ if (ROLLBACK) {
       const cur = db.prepare('SELECT id, car_id FROM photos WHERE id = ?').get(o.photo_id);
       if (!cur) throw new Error('photo not found during rollback: ' + o.photo_id);
       const res = db.prepare(
-        'UPDATE photos SET car_id = ?, disputed = ?, disputed_reason = ?, disputed_at = ? WHERE id = ?'
-      ).run(o.original.car_id, o.original.disputed, o.original.disputed_reason, o.original.disputed_at, o.photo_id);
+        'UPDATE photos SET car_id = ?, hidden = ?, hidden_reason = ?, disputed = ?, disputed_reason = ?, disputed_at = ? WHERE id = ?'
+      ).run(o.original.car_id, o.original.hidden ?? 0, o.original.hidden_reason ?? null, o.original.disputed, o.original.disputed_reason, o.original.disputed_at, o.photo_id);
       if (res.changes !== 1) throw new Error('rollback update failed for photo ' + o.photo_id);
       restored.push({ photo_id: o.photo_id, car_id: o.original.car_id });
     }
@@ -113,7 +113,7 @@ for (const m of moves) {
     type: 'move_photo', status: 'pending', photo_id: p.id, url: p.url,
     from_car_id: fromCar.id, from_registry_no: fromCar.registry_no,
     to_car_id: toCar.id, to_registry_no: toCar.registry_no,
-    reason: m.reason, evidence: m.evidence,
+    reason: m.reason, evidence: m.evidence, unhide: !!m.unhide,
     original: {
       car_id: p.car_id, hidden: p.hidden ?? 0, hidden_reason: p.hidden_reason ?? null,
       disputed: p.disputed ?? 0, disputed_reason: p.disputed_reason ?? null, disputed_at: p.disputed_at ?? null,
@@ -149,10 +149,14 @@ const mf = {
 writeFileSync(manifestFile, JSON.stringify(mf, null, 2), { flag: 'wx' });
 db.exec('BEGIN IMMEDIATE');
 try {
-  const stmt = db.prepare(
+  const stmtKeep = db.prepare(
     "UPDATE photos SET car_id = ?, disputed = 0, disputed_reason = NULL, disputed_at = NULL WHERE id = ? AND car_id = ?"
   );
+  const stmtUnhide = db.prepare(
+    "UPDATE photos SET car_id = ?, hidden = 0, hidden_reason = NULL, disputed = 0, disputed_reason = NULL, disputed_at = NULL WHERE id = ? AND car_id = ?"
+  );
   for (const o of pending) {
+    const stmt = o.unhide ? stmtUnhide : stmtKeep;
     const res = stmt.run(o.to_car_id, o.photo_id, o.from_car_id);
     if (res.changes !== 1) throw new Error('update failed for photo ' + o.photo_id);
   }
@@ -167,7 +171,7 @@ const now = new Date().toISOString();
 for (const o of pending) {
   appendFileSync(LOG_PATH, JSON.stringify({
     action: 'move_photo', at: now, batch: BATCH, photo_id: o.photo_id, url: o.url,
-    from_car_id: o.from_car_id, to_car_id: o.to_car_id, reason: o.reason, evidence: o.evidence,
+    from_car_id: o.from_car_id, to_car_id: o.to_car_id, reason: o.reason, evidence: o.evidence, unhide: o.unhide,
   }) + '\n');
 }
 appendFileSync(LOG_PATH, JSON.stringify({ action: 'apply_fixes', at: now, batch: BATCH, moved: pending.length, manifestFile, backupMd5 }) + '\n');

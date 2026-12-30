@@ -8,9 +8,9 @@ Prod DB MD5 (unchanged): a8fa96e6171b9c522b27e4bdaf45057f
 ✔ applyRecord creates a car without SQL column mismatch (10.126041ms)
 ✔ applyRecord does not merge by weak signals (owner/year/engine/city) (21.660914ms)
 ✔ cleanup (5.251171ms)
-ℹ tests 34
+ℹ tests 36
 ℹ suites 0
-ℹ pass 34
+ℹ pass 36
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
@@ -28,3 +28,8 @@ dist/index.html                   0.95 kB │ gzip:   0.62 kB
 dist/assets/index-CFXvq_et.css   37.44 kB │ gzip:   7.75 kB
 dist/assets/index-CHquDR_K.js   415.49 kB │ gzip: 119.10 kB
 ✓ built in 21.02s
+
+=== 2026-12-30 batch (17 moves, 3 inserts, 7 unhides) ===
+node --test tests/*.test.mjs: tests 36, pass 36, fail 0
+npm run build: success (tsc --noEmit + vite build)
+patched rollback chain: true (restores production state exactly, 14274 photos)

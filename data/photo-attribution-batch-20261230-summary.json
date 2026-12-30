@@ -1,0 +1,182 @@
+{
+  "generatedAt": "2026-12-30T06:20:31.528Z",
+  "db": "data/rekord-working.db",
+  "productionDbUntouched": {
+    "path": "data/rekord.db",
+    "md5": "a8fa96e6171b9c522b27e4bdaf45057f"
+  },
+  "workingDbMd5": "aa5960617bab9554051917f72afcc4b1",
+  "statsBefore": {
+    "photos": 14310,
+    "hidden": 1163,
+    "disputed": 180,
+    "carsWithoutVisible": 296,
+    "carsWithoutRows": 295
+  },
+  "statsAfter": {
+    "photos": 14313,
+    "hidden": 1152,
+    "disputed": 167,
+    "carsWithoutVisible": 302,
+    "carsWithoutRows": 299,
+    "dupCarUrlGroups": 51,
+    "crossCardPHashGroups": 29,
+    "integrity": "ok"
+  },
+  "changed": {
+    "movedFromEmptyCardsToOriginal": [
+      3104,
+      3116,
+      3702,
+      3717,
+      3938,
+      4005,
+      4034,
+      4080,
+      4317,
+      4378,
+      4387,
+      4435,
+      4436,
+      6925,
+      7105,
+      7543,
+      7562
+    ],
+    "movedDetails": [
+      {
+        "photo_id": 3104,
+        "to_registry_no": "RE-1980-146",
+        "unhide": false
+      },
+      {
+        "photo_id": 3116,
+        "to_registry_no": "RE-1979-183",
+        "unhide": true
+      },
+      {
+        "photo_id": 3702,
+        "to_registry_no": "RE-1977-469",
+        "unhide": true
+      },
+      {
+        "photo_id": 3717,
+        "to_registry_no": "RE-1977-312",
+        "unhide": false
+      },
+      {
+        "photo_id": 3938,
+        "to_registry_no": "RE-1986-442",
+        "unhide": false
+      },
+      {
+        "photo_id": 4005,
+        "to_registry_no": "RE-1977-407",
+        "unhide": false
+      },
+      {
+        "photo_id": 4034,
+        "to_registry_no": "RE-1982-1262",
+        "unhide": true
+      },
+      {
+        "photo_id": 4080,
+        "to_registry_no": "RE-1977-473",
+        "unhide": false
+      },
+      {
+        "photo_id": 4317,
+        "to_registry_no": "RE-1978-182",
+        "unhide": false
+      },
+      {
+        "photo_id": 4378,
+        "to_registry_no": "RE-1982-1217",
+        "unhide": false
+      },
+      {
+        "photo_id": 4387,
+        "to_registry_no": "RE-1980-149",
+        "unhide": false
+      },
+      {
+        "photo_id": 4435,
+        "to_registry_no": "RE-1982-1349",
+        "unhide": false
+      },
+      {
+        "photo_id": 4436,
+        "to_registry_no": "RE-1978-179",
+        "unhide": false
+      },
+      {
+        "photo_id": 6925,
+        "to_registry_no": "RE-1982-1282",
+        "unhide": true
+      },
+      {
+        "photo_id": 7105,
+        "to_registry_no": "RE-1977-335",
+        "unhide": false
+      },
+      {
+        "photo_id": 7543,
+        "to_registry_no": "RE-1980-083",
+        "unhide": false
+      },
+      {
+        "photo_id": 7562,
+        "to_registry_no": "RE-1977-717",
+        "unhide": false
+      }
+    ],
+    "insertedDrive2": [
+      {
+        "photo_id": 49270,
+        "registry_no": "RE-1985-388",
+        "url": "/images/drive2/532201012312670575-2.jpg"
+      },
+      {
+        "photo_id": 49271,
+        "registry_no": "RE-1983-382",
+        "url": "/images/drive2/660210-blog-1.jpg"
+      },
+      {
+        "photo_id": 49272,
+        "registry_no": "RE-1986-189",
+        "url": "/images/drive2/942690-blog-2.jpg"
+      }
+    ],
+    "unhiddenConfirmed": [
+      49132,
+      49140,
+      49144,
+      49163,
+      49172,
+      49143,
+      49165
+    ]
+  },
+  "rollback": {
+    "fixesBatchVerifiedExactOnCopy": true,
+    "insertsBatchVerifiedExactOnCopy": true,
+    "visibilityBatchVerifiedExactOnCopy": true,
+    "fullChainProductionsStateRestored": true,
+    "fullChainPhotoCountAfterRollback": 14274
+  },
+  "reviewRemaining": {
+    "unresolved": 64,
+    "confirmed_correct": 39,
+    "confirmed_wrong": 6
+  },
+  "unresolvedNotes": [
+    "18 межкарточных pHash-групп (до новых переносов) проверены визуально: оставшиеся пары либо обе верны по своим номерам/источникам, либо спорные/общие кадры; переносов по pHash без читаемого доказательства не выполнялось.",
+    "73 отложенных Drive2: 3 probable_correct промотированы и вставлены; 64 unresolved и 6 confirmed_wrong оставлены как есть (не скрывались).",
+    "29 пропущенных Drive2: 22 точных MD5-дубликата уже есть в photos; 7 файлов без карточки/без доказательства не привязаны.",
+    "5 PlatesMania-сирот: 4 посторонних авто, pm-3292 — Москвич, не Rekord; не привязаны.",
+    "61 Commons: модельный архив archive_photos (лицензии/авторы), не имеет карточек; MD5-дубликатов с photos нет.",
+    "RE-1985-134: единственное найденное в теме фото — чужой номер K734MM05 (карточка RE-1985-124); карточка оставлена без фото.",
+    "7793: на фото номер X 212 BT 93, не совпадает с исходной RE-1982-1342 (Х 242 ВТ 93); оставлено спорным.",
+    "51 группа дублей car_id+url и MD5-дубликаты внутри карточек не удалялись и не скрывались."
+  ]
+}

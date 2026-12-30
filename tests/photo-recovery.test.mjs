@@ -415,3 +415,70 @@ test('apply-photo-attribution-fixes: move, repeat, rollback restores exact state
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('apply-photo-attribution-fixes: unhide move and rollback restores hidden flag', () => {
+  const { dir, dbPath } = makeEnv();
+  try {
+    const db = new DatabaseSync(dbPath);
+    db.prepare('UPDATE photos SET hidden = 1, hidden_reason = ? WHERE id = 1').run('old-reason');
+    db.prepare('UPDATE photos SET disputed = 1, disputed_reason = ? WHERE id = 1').run('old-dispute');
+    db.close();
+    const base = photoState(dbPath);
+    const fixesPath = join(dir, 'fixes-unhide.json');
+    writeFileSync(fixesPath, JSON.stringify({ moves: [
+      { photo_id: 1, from_car: RED, to_car: BLUE, unhide: true, reason: 'plate match', evidence: 'visual plate' },
+    ] }));
+    const script = join(ROOT, 'scripts', 'apply-photo-attribution-fixes.mjs');
+    const apply = run(script, '--db', dbPath, '--fixes', fixesPath, '--apply', '--report', join(dir, 'fix-unhide.json'));
+    assert.equal(apply.ok, true, apply.err + apply.out);
+    const check = new DatabaseSync(dbPath, { readOnly: true });
+    const row = check.prepare('SELECT car_id, hidden, hidden_reason, disputed FROM photos WHERE id = 1').get();
+    assert.equal(row.car_id, BLUE);
+    assert.equal(row.hidden, 0);
+    assert.equal(row.hidden_reason, null);
+    assert.equal(row.disputed, 0);
+    check.close();
+    const rep = JSON.parse(readFileSync(join(dir, 'fix-unhide.json'), 'utf8'));
+    const rb = run(script, '--db', dbPath, '--rollback', rep.manifestFile);
+    assert.equal(rb.ok, true, rb.err + rb.out);
+    assert.equal(photoState(dbPath), base);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('unhide-confirmed-photos: apply, refuse disputed, rollback exact', () => {
+  const { dir, dbPath } = makeEnv();
+  try {
+    const db = new DatabaseSync(dbPath);
+    db.prepare('UPDATE photos SET hidden = 1, hidden_reason = ? WHERE id = 1').run('wrongly hidden');
+    db.prepare('UPDATE photos SET hidden = 1, disputed = 1 WHERE id = 2').run();
+    db.close();
+    const base = photoState(dbPath);
+    const good = join(dir, 'unhide-good.json');
+    writeFileSync(good, JSON.stringify({ unhides: [{ photo_id: 1, reason: 'plate matches card', evidence: 'visual' }] }));
+    const bad = join(dir, 'unhide-bad.json');
+    writeFileSync(bad, JSON.stringify({ unhides: [{ photo_id: 2, reason: 'disputed photo', evidence: 'none' }] }));
+    const script = join(ROOT, 'scripts', 'unhide-confirmed-photos.mjs');
+    const refuse = run(script, '--db', dbPath, '--fixes', bad, '--apply');
+    assert.equal(refuse.ok, false);
+    assert.match(refuse.err + refuse.out, /is disputed; refusing to unhide/);
+    const dry = run(script, '--db', dbPath, '--fixes', good);
+    assert.equal(dry.ok, true, dry.err + dry.out);
+    assert.match(dry.out, /DRY RUN: no changes made/);
+    assert.equal(photoState(dbPath), base);
+    const apply = run(script, '--db', dbPath, '--fixes', good, '--apply', '--report', join(dir, 'unhide.json'));
+    assert.equal(apply.ok, true, apply.err + apply.out);
+    assert.match(apply.out, /apply done\. unhidden: 1/);
+    const check = new DatabaseSync(dbPath, { readOnly: true });
+    assert.equal(check.prepare('SELECT hidden FROM photos WHERE id = 1').get().hidden, 0);
+    check.close();
+    const rep = JSON.parse(readFileSync(join(dir, 'unhide.json'), 'utf8'));
+    const rb = run(script, '--db', dbPath, '--rollback', rep.manifestFile);
+    assert.equal(rb.ok, true, rb.err + rb.out);
+    assert.match(rb.out, /restored hidden photos: 1/);
+    assert.equal(photoState(dbPath), base);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});

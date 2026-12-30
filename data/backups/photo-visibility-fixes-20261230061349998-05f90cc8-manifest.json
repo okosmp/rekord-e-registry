@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "batch": "photo-visibility-fixes",
+  "createdAt": "2026-12-30T06:13:50.213Z",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-visibility-fixes-20261230061349998-05f90cc8.db",
+  "backupMd5": "0fd43b8bd9d1b9c6b6a75e2e5b2a898f",
+  "hiddenBefore": 1159,
+  "stateFingerprintBefore": "f15d0b24c558609aa83c33afefcf29dedcfe1bfd7aa3d1e21817245c5b8852da",
+  "fixesPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-visibility-fixes.json",
+  "originals": [
+    {
+      "photo_id": 49132,
+      "url": "/images/platesmania/pm-49132.jpg",
+      "car_id": "26d2b3da-59a4-403a-8c3e-2f437c28b48d",
+      "original": {
+        "hidden": 1,
+        "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12"
+      }
+    },
+    {
+      "photo_id": 49140,
+      "url": "/images/platesmania/pm-49140.jpg",
+      "car_id": "65d2e8c1-55e3-4ebf-b411-44d769a39627",
+      "original": {
+        "hidden": 1,
+        "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12"
+      }
+    },
+    {
+      "photo_id": 49144,
+      "url": "/images/platesmania/pm-49144.jpg",
+      "car_id": "6833a61d-e63d-42ef-9e78-30017a02e5fd",
+      "original": {
+        "hidden": 1,
+        "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12"
+      }
+    },
+    {
+      "photo_id": 49163,
+      "url": "/images/platesmania/pm-49163.jpg",
+      "car_id": "cf790515-7980-4cb7-aafd-71927b91dbb7",
+      "original": {
+        "hidden": 1,
+        "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12"
+      }
+    },
+    {
+      "photo_id": 49172,
+      "url": "/images/platesmania/pm-49172.jpg",
+      "car_id": "cbca97be-4601-4371-8b99-92bc69b6969d",
+      "original": {
+        "hidden": 1,
+        "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12"
+      }
+    },
+    {
+      "photo_id": 49143,
+      "url": "/images/platesmania/pm-49143.jpg",
+      "car_id": "f711a25a-ff59-474e-b29c-b0738982ab00",
+      "original": {
+        "hidden": 1,
+        "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12"
+      }
+    },
+    {
+      "photo_id": 49165,
+      "url": "/images/platesmania/pm-49165.jpg",
+      "car_id": "d90d4cb6-6444-4cad-8778-0b0ef8d529e1",
+      "original": {
+        "hidden": 1,
+        "hidden_reason": "Точный дубль внутри карточки (phash=0)"
+      }
+    }
+  ]
+}

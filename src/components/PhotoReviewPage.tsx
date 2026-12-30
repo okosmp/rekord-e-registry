@@ -243,7 +243,7 @@ export default function PhotoReviewPage({
             {openGroups.map((g) => (
               <div key={g.id} className="card" style={{ padding: 12 }}>
                 <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>
-                  Группа #{g.id}: одинаковое изображение у нескольких карточек
+                  Группа #{g.id}: похожие изображения (pHash {g.phash || '—'}). pHash — только повод сравнить: проверьте файлы глазами.
                 </div>
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', gap: 12 }}>
                   {g.photos.map((p, idx) => (
@@ -251,6 +251,11 @@ export default function PhotoReviewPage({
                       <input type="checkbox" checked={selected.has(p.id)} onChange={(e) => toggle(p.id, e.target.checked)} style={{ marginBottom: 6 }} />
                       <img src={photoSrc(p.url)} alt="" style={{ width: '100%', height: 200, objectFit: 'contain', background: '#222', cursor: 'pointer' }} onClick={() => setLightbox({ photos: g.photos, index: idx })} />
                       <div style={{ marginTop: 6, fontSize: 12, color: '#a00' }}>{attributionReason(p, true)}</div>
+                      <div style={{ marginTop: 4, fontSize: 12, color: '#333', lineHeight: 1.5 }}>
+                        <div><strong>Фото #{p.id}</strong>{p.kind ? ` · ${p.kind}` : ''}</div>
+                        <div style={{ wordBreak: 'break-all' }}>URL: {p.url}</div>
+                        <div>Источник фото: {p.source || '—'}</div>
+                      </div>
                       {renderCarInfo(p)}
                       <div style={{ marginTop: 8, display: 'flex', flexWrap: 'wrap', gap: 6 }}>
                         <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
@@ -262,10 +267,13 @@ export default function PhotoReviewPage({
                         {g.photos.filter((x) => x.id !== p.id).map((orig) => (
                           <button key={orig.id} className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
                             setBusy(true);
-                            try { await hideDuplicate(p.id, orig.id); toast?.('Дубль скрыт'); await load(); reload?.(); }
+                            try {
+                              if (!window.confirm(`Скрыть фото #${p.id} как дубль фото #${orig.id}? Фото исчезнет из карточки, но запись, файл, URL и метаданные сохранятся. Действие можно отменить кнопкой «Отменить последнее».`)) { setBusy(false); return; }
+                              await hideDuplicate(p.id, orig.id); toast?.('Дубль скрыт; запись и файл сохранены'); await load(); reload?.();
+                            }
                             catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
                             setBusy(false);
-                          }}>Это дубль фото #{orig.id}</button>
+                          }}>Удалить выбранные как дубль #{orig.id}</button>
                         ))}
                         <div style={{ display: 'flex', alignItems: 'center', gap: 4, flexWrap: 'wrap', width: '100%' }}>
                           <input list="car-registry-list" placeholder="Реестровый номер правильной машины" value={manualTarget[p.id] || ''} onChange={(e) => setManualTarget((prev) => ({ ...prev, [p.id]: e.target.value }))} style={{ maxWidth: 240, fontSize: 12 }} disabled={busy} />

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:45:46.346097+00:00",
+  "generated_at": "2026-12-30T20:53:53.337387+00:00",
   "database": "data/rekord-working.db",
   "scope": "Suspicious photo-to-car associations across the whole available system",
   "summary": {
@@ -7219,25 +7219,43 @@
         49098
       ],
       "current_car_ids": [
-        "025543b9-060c-4976-896c-c724a99fc8b8",
+        null,
         "618c8f53-a7b3-4677-a9c2-d7b915b34d9c"
       ],
       "current_registry_nos": [
+        null,
+        "RE-1979-371"
+      ],
+      "historical_car_ids": [
+        "025543b9-060c-4976-896c-c724a99fc8b8",
+        "618c8f53-a7b3-4677-a9c2-d7b915b34d9c"
+      ],
+      "historical_registry_nos": [
         "RE-1982-1149",
         "RE-1979-371"
       ],
+      "now_same_card": true,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 1.0,
         "phashDist": 4,
         "url_a": "/images/platesmania/pm-6924.jpg",
-        "url_b": "/images/platesmania/pm-3847.jpg"
+        "url_b": "/images/platesmania/pm-3847.jpg",
+        "historical_car_ids": [
+          "025543b9-060c-4976-896c-c724a99fc8b8",
+          "618c8f53-a7b3-4677-a9c2-d7b915b34d9c"
+        ],
+        "historical_registry_nos": [
+          "RE-1982-1149",
+          "RE-1979-371"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -7280,18 +7298,36 @@
         "RE-1977-715",
         "RE-1977-184"
       ],
+      "historical_car_ids": [
+        "0c6cee01-69bf-4c8d-a911-28342ee52bf5",
+        "cbb53907-2676-4dce-8421-4beae4421ebf"
+      ],
+      "historical_registry_nos": [
+        "RE-1977-715",
+        "RE-1977-184"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 1.0,
         "phashDist": 12,
         "url_a": "/images/platesmania/pm-7392.jpg",
-        "url_b": "/images/platesmania/pm-4349.jpg"
+        "url_b": "/images/platesmania/pm-4349.jpg",
+        "historical_car_ids": [
+          "0c6cee01-69bf-4c8d-a911-28342ee52bf5",
+          "cbb53907-2676-4dce-8421-4beae4421ebf"
+        ],
+        "historical_registry_nos": [
+          "RE-1977-715",
+          "RE-1977-184"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -7341,25 +7377,43 @@
         4033
       ],
       "current_car_ids": [
-        "76885147-b86d-4c30-91c7-2553a06bd0e2",
+        "3c90b797-0989-43c0-984b-081fc61f126f",
         "adff4808-678d-4914-b278-28b266d606cb"
       ],
       "current_registry_nos": [
+        "RE-1982-1210",
+        "RE-1985-338"
+      ],
+      "historical_car_ids": [
+        "76885147-b86d-4c30-91c7-2553a06bd0e2",
+        "adff4808-678d-4914-b278-28b266d606cb"
+      ],
+      "historical_registry_nos": [
         "RE-1986-403",
         "RE-1985-338"
       ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 1.0,
         "phashDist": 12,
         "url_a": "/images/platesmania/pm-7020.jpg",
-        "url_b": "/images/platesmania/pm-4033.jpg"
+        "url_b": "/images/platesmania/pm-4033.jpg",
+        "historical_car_ids": [
+          "76885147-b86d-4c30-91c7-2553a06bd0e2",
+          "adff4808-678d-4914-b278-28b266d606cb"
+        ],
+        "historical_registry_nos": [
+          "RE-1986-403",
+          "RE-1985-338"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -7416,18 +7470,36 @@
         "RE-1980-084",
         "RE-1982-1190"
       ],
+      "historical_car_ids": [
+        "1f7f173a-2cfd-4d43-83ac-0d55d2c060dc",
+        "ca999aba-c9b8-4362-a535-bdf133f69c3b"
+      ],
+      "historical_registry_nos": [
+        "RE-1980-084",
+        "RE-1982-1190"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 1.0,
         "phashDist": 14,
         "url_a": "/images/platesmania/pm-4568.jpg",
-        "url_b": "/images/platesmania/pm-6989.jpg"
+        "url_b": "/images/platesmania/pm-6989.jpg",
+        "historical_car_ids": [
+          "1f7f173a-2cfd-4d43-83ac-0d55d2c060dc",
+          "ca999aba-c9b8-4362-a535-bdf133f69c3b"
+        ],
+        "historical_registry_nos": [
+          "RE-1980-084",
+          "RE-1982-1190"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -7484,18 +7556,36 @@
         "RE-1985-156",
         "RE-1982-1224"
       ],
+      "historical_car_ids": [
+        "99fe1fd3-00d6-44a4-afc5-bbe765ce0679",
+        "de683862-f42a-41de-be97-1df878274ec1"
+      ],
+      "historical_registry_nos": [
+        "RE-1985-156",
+        "RE-1982-1224"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 1.0,
         "phashDist": 14,
         "url_a": "/images/platesmania/pm-3078.jpg",
-        "url_b": "/images/platesmania/pm-7040.jpg"
+        "url_b": "/images/platesmania/pm-7040.jpg",
+        "historical_car_ids": [
+          "99fe1fd3-00d6-44a4-afc5-bbe765ce0679",
+          "de683862-f42a-41de-be97-1df878274ec1"
+        ],
+        "historical_registry_nos": [
+          "RE-1985-156",
+          "RE-1982-1224"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -7545,25 +7635,43 @@
         7187
       ],
       "current_car_ids": [
+        "dd526dfa-58a8-4491-8348-6bde7794d2f2",
+        "dd526dfa-58a8-4491-8348-6bde7794d2f2"
+      ],
+      "current_registry_nos": [
+        "RE-1977-598",
+        "RE-1977-598"
+      ],
+      "historical_car_ids": [
         "2b4c55f9-ef2b-45f1-9be6-1a114ee58172",
         "3eb05726-fd76-4cd0-9485-679158154d86"
       ],
-      "current_registry_nos": [
+      "historical_registry_nos": [
         "RE-1986-428",
         "RE-1977-181"
       ],
+      "now_same_card": true,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 1.0,
         "phashDist": 32,
         "url_a": "/images/platesmania/pm-7185.jpg",
-        "url_b": "/images/platesmania/pm-7187.jpg"
+        "url_b": "/images/platesmania/pm-7187.jpg",
+        "historical_car_ids": [
+          "2b4c55f9-ef2b-45f1-9be6-1a114ee58172",
+          "3eb05726-fd76-4cd0-9485-679158154d86"
+        ],
+        "historical_registry_nos": [
+          "RE-1986-428",
+          "RE-1977-181"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -7620,18 +7728,36 @@
         "RE-1982-438",
         "RE-1980-160"
       ],
+      "historical_car_ids": [
+        "6f04c3bd-44fa-4d1c-8fc5-2e3bced35a8e",
+        "9f86c55d-eef8-4a4b-8ee0-f9b2812bf9ac"
+      ],
+      "historical_registry_nos": [
+        "RE-1982-438",
+        "RE-1980-160"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9982,
         "phashDist": 12,
         "url_a": "/images/platesmania/pm-3332.jpg",
-        "url_b": "/images/platesmania/pm-4666.jpg"
+        "url_b": "/images/platesmania/pm-4666.jpg",
+        "historical_car_ids": [
+          "6f04c3bd-44fa-4d1c-8fc5-2e3bced35a8e",
+          "9f86c55d-eef8-4a4b-8ee0-f9b2812bf9ac"
+        ],
+        "historical_registry_nos": [
+          "RE-1982-438",
+          "RE-1980-160"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -7688,18 +7814,36 @@
         "RE-1977-417",
         "RE-1985-293"
       ],
+      "historical_car_ids": [
+        "390dfd4a-86f0-4019-b65d-a15a40f4bbba",
+        "b2d37978-8b29-43cf-9946-125d397a81db"
+      ],
+      "historical_registry_nos": [
+        "RE-1977-417",
+        "RE-1985-293"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9949,
         "phashDist": 16,
         "url_a": "/images/platesmania/pm-4730.jpg",
-        "url_b": "/images/platesmania/pm-3404.jpg"
+        "url_b": "/images/platesmania/pm-3404.jpg",
+        "historical_car_ids": [
+          "390dfd4a-86f0-4019-b65d-a15a40f4bbba",
+          "b2d37978-8b29-43cf-9946-125d397a81db"
+        ],
+        "historical_registry_nos": [
+          "RE-1977-417",
+          "RE-1985-293"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -7756,18 +7900,36 @@
         "RE-1977-417",
         "RE-1982-537"
       ],
+      "historical_car_ids": [
+        "390dfd4a-86f0-4019-b65d-a15a40f4bbba",
+        "5fe1e7b2-c38a-4f7d-856c-3ffabfd2fda1"
+      ],
+      "historical_registry_nos": [
+        "RE-1977-417",
+        "RE-1982-537"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9945,
         "phashDist": 14,
         "url_a": "/images/platesmania/pm-4731.jpg",
-        "url_b": "/images/platesmania/pm-3444.jpg"
+        "url_b": "/images/platesmania/pm-3444.jpg",
+        "historical_car_ids": [
+          "390dfd4a-86f0-4019-b65d-a15a40f4bbba",
+          "5fe1e7b2-c38a-4f7d-856c-3ffabfd2fda1"
+        ],
+        "historical_registry_nos": [
+          "RE-1977-417",
+          "RE-1982-537"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -7817,25 +7979,43 @@
         4704
       ],
       "current_car_ids": [
-        "26d2b3da-59a4-403a-8c3e-2f437c28b48d",
+        "54651750-d0f7-4313-a360-3f21e70e5453",
         "54651750-d0f7-4313-a360-3f21e70e5453"
       ],
       "current_registry_nos": [
+        "RE-1980-146",
+        "RE-1980-146"
+      ],
+      "historical_car_ids": [
+        "26d2b3da-59a4-403a-8c3e-2f437c28b48d",
+        "54651750-d0f7-4313-a360-3f21e70e5453"
+      ],
+      "historical_registry_nos": [
         "RE-1982-262",
         "RE-1980-146"
       ],
+      "now_same_card": true,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9943,
         "phashDist": 20,
         "url_a": "/images/platesmania/pm-3104.jpg",
-        "url_b": "/images/platesmania/pm-4704.jpg"
+        "url_b": "/images/platesmania/pm-4704.jpg",
+        "historical_car_ids": [
+          "26d2b3da-59a4-403a-8c3e-2f437c28b48d",
+          "54651750-d0f7-4313-a360-3f21e70e5453"
+        ],
+        "historical_registry_nos": [
+          "RE-1982-262",
+          "RE-1980-146"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -7886,24 +8066,42 @@
       ],
       "current_car_ids": [
         "b2363474-e457-46d8-a229-9da786fa7a04",
-        "f711a25a-ff59-474e-b29c-b0738982ab00"
+        "b2363474-e457-46d8-a229-9da786fa7a04"
       ],
       "current_registry_nos": [
         "RE-1980-083",
+        "RE-1980-083"
+      ],
+      "historical_car_ids": [
+        "b2363474-e457-46d8-a229-9da786fa7a04",
+        "f711a25a-ff59-474e-b29c-b0738982ab00"
+      ],
+      "historical_registry_nos": [
+        "RE-1980-083",
         "RE-1977-130"
       ],
+      "now_same_card": true,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9938,
         "phashDist": 10,
         "url_a": "/images/platesmania/pm-4525.jpg",
-        "url_b": "/images/platesmania/pm-f711a25a.jpg"
+        "url_b": "/images/platesmania/pm-f711a25a.jpg",
+        "historical_car_ids": [
+          "b2363474-e457-46d8-a229-9da786fa7a04",
+          "f711a25a-ff59-474e-b29c-b0738982ab00"
+        ],
+        "historical_registry_nos": [
+          "RE-1980-083",
+          "RE-1977-130"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -7960,18 +8158,36 @@
         "RE-1977-523",
         "RE-1982-967"
       ],
+      "historical_car_ids": [
+        "253859af-e645-4e5a-99a1-15c920ca0c0a",
+        "377924d1-a28e-4eb2-b67d-d3cbe286fabf"
+      ],
+      "historical_registry_nos": [
+        "RE-1977-523",
+        "RE-1982-967"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9826,
         "phashDist": 10,
         "url_a": "/images/platesmania/pm-5012.jpg",
-        "url_b": "/images/platesmania/pm-377924d1.jpg"
+        "url_b": "/images/platesmania/pm-377924d1.jpg",
+        "historical_car_ids": [
+          "253859af-e645-4e5a-99a1-15c920ca0c0a",
+          "377924d1-a28e-4eb2-b67d-d3cbe286fabf"
+        ],
+        "historical_registry_nos": [
+          "RE-1977-523",
+          "RE-1982-967"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8028,18 +8244,36 @@
         "RE-1985-401",
         "RE-1986-213"
       ],
+      "historical_car_ids": [
+        "9586c2de-5f98-4d66-bf47-132ebd61e0cc",
+        "b0a9d183-5a98-4eb3-ba57-8760cfc9d89a"
+      ],
+      "historical_registry_nos": [
+        "RE-1985-401",
+        "RE-1986-213"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9775,
         "phashDist": 18,
         "url_a": "/images/drive2/93093-blog-0.jpg",
-        "url_b": "/images/drive2/522760-blog-3.jpg"
+        "url_b": "/images/drive2/522760-blog-3.jpg",
+        "historical_car_ids": [
+          "9586c2de-5f98-4d66-bf47-132ebd61e0cc",
+          "b0a9d183-5a98-4eb3-ba57-8760cfc9d89a"
+        ],
+        "historical_registry_nos": [
+          "RE-1985-401",
+          "RE-1986-213"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8096,18 +8330,36 @@
         "RE-1985-282",
         "RE-1984-359"
       ],
+      "historical_car_ids": [
+        "9b4dda87-4fd1-4560-8974-4e0a5fb1c8b0",
+        "fcaeeaf3-9f34-4c76-984b-08b81a1d0024"
+      ],
+      "historical_registry_nos": [
+        "RE-1985-282",
+        "RE-1984-359"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.967,
         "phashDist": 26,
         "url_a": "/images/remote/42386.webp",
-        "url_b": "/images/remote/41723.webp"
+        "url_b": "/images/remote/41723.webp",
+        "historical_car_ids": [
+          "9b4dda87-4fd1-4560-8974-4e0a5fb1c8b0",
+          "fcaeeaf3-9f34-4c76-984b-08b81a1d0024"
+        ],
+        "historical_registry_nos": [
+          "RE-1985-282",
+          "RE-1984-359"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8164,18 +8416,36 @@
         "RE-1986-388",
         "RE-1986-458"
       ],
+      "historical_car_ids": [
+        "6d421f0f-7162-436c-ad92-edf0f5a02596",
+        "d773d33d-aa21-470a-8ed7-d2cf139fdb76"
+      ],
+      "historical_registry_nos": [
+        "RE-1986-388",
+        "RE-1986-458"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9661,
         "phashDist": 2,
         "url_a": "/images/remote/38488.jpg",
-        "url_b": "/images/drive2/487237583806398688-3.jpg"
+        "url_b": "/images/drive2/487237583806398688-3.jpg",
+        "historical_car_ids": [
+          "6d421f0f-7162-436c-ad92-edf0f5a02596",
+          "d773d33d-aa21-470a-8ed7-d2cf139fdb76"
+        ],
+        "historical_registry_nos": [
+          "RE-1986-388",
+          "RE-1986-458"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8232,18 +8502,36 @@
         "RE-1986-317",
         "RE-1986-175"
       ],
+      "historical_car_ids": [
+        "65fd6ec5-ec34-40cc-be14-0e7154cbc983",
+        "e82ef177-ea09-438e-b4df-41b2a26d46b2"
+      ],
+      "historical_registry_nos": [
+        "RE-1986-317",
+        "RE-1986-175"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9659,
         "phashDist": 32,
         "url_a": "/images/remote/48613.webp",
-        "url_b": "/images/remote/43175.webp"
+        "url_b": "/images/remote/43175.webp",
+        "historical_car_ids": [
+          "65fd6ec5-ec34-40cc-be14-0e7154cbc983",
+          "e82ef177-ea09-438e-b4df-41b2a26d46b2"
+        ],
+        "historical_registry_nos": [
+          "RE-1986-317",
+          "RE-1986-175"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8300,18 +8588,36 @@
         "RE-1986-388",
         "RE-1986-175"
       ],
+      "historical_car_ids": [
+        "6d421f0f-7162-436c-ad92-edf0f5a02596",
+        "e82ef177-ea09-438e-b4df-41b2a26d46b2"
+      ],
+      "historical_registry_nos": [
+        "RE-1986-388",
+        "RE-1986-175"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9658,
         "phashDist": 28,
         "url_a": "/images/remote/38485.jpg",
-        "url_b": "/images/remote/43175.webp"
+        "url_b": "/images/remote/43175.webp",
+        "historical_car_ids": [
+          "6d421f0f-7162-436c-ad92-edf0f5a02596",
+          "e82ef177-ea09-438e-b4df-41b2a26d46b2"
+        ],
+        "historical_registry_nos": [
+          "RE-1986-388",
+          "RE-1986-175"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8368,18 +8674,36 @@
         "RE-1981-115",
         "RE-1986-239"
       ],
+      "historical_car_ids": [
+        "4382478b-13f0-4ef2-8f39-5bea5abdda84",
+        "7bbf421b-23d8-4633-a4f7-6b1dae5571ca"
+      ],
+      "historical_registry_nos": [
+        "RE-1981-115",
+        "RE-1986-239"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9649,
         "phashDist": 34,
         "url_a": "/images/remote/36952.jpg",
-        "url_b": "/images/drive2/476517895191397060-0.jpg"
+        "url_b": "/images/drive2/476517895191397060-0.jpg",
+        "historical_car_ids": [
+          "4382478b-13f0-4ef2-8f39-5bea5abdda84",
+          "7bbf421b-23d8-4633-a4f7-6b1dae5571ca"
+        ],
+        "historical_registry_nos": [
+          "RE-1981-115",
+          "RE-1986-239"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8436,18 +8760,36 @@
         "RE-1986-214",
         "RE-1986-175"
       ],
+      "historical_car_ids": [
+        "d4f3a3eb-c7c5-4508-bec9-cd0d94c3b5a3",
+        "e82ef177-ea09-438e-b4df-41b2a26d46b2"
+      ],
+      "historical_registry_nos": [
+        "RE-1986-214",
+        "RE-1986-175"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9645,
         "phashDist": 26,
         "url_a": "/images/remote/43577.webp",
-        "url_b": "/images/remote/43175.webp"
+        "url_b": "/images/remote/43175.webp",
+        "historical_car_ids": [
+          "d4f3a3eb-c7c5-4508-bec9-cd0d94c3b5a3",
+          "e82ef177-ea09-438e-b4df-41b2a26d46b2"
+        ],
+        "historical_registry_nos": [
+          "RE-1986-214",
+          "RE-1986-175"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8504,18 +8846,36 @@
         "RE-1984-273",
         "RE-1984-129"
       ],
+      "historical_car_ids": [
+        "30072e8e-9b73-4a08-9bc5-faff96e02f31",
+        "c9c813a5-42b9-4550-b536-3289531fb71b"
+      ],
+      "historical_registry_nos": [
+        "RE-1984-273",
+        "RE-1984-129"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9632,
         "phashDist": 28,
         "url_a": "/images/remote/41134.webp",
-        "url_b": "/images/remote/40483.webp"
+        "url_b": "/images/remote/40483.webp",
+        "historical_car_ids": [
+          "30072e8e-9b73-4a08-9bc5-faff96e02f31",
+          "c9c813a5-42b9-4550-b536-3289531fb71b"
+        ],
+        "historical_registry_nos": [
+          "RE-1984-273",
+          "RE-1984-129"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8572,18 +8932,36 @@
         "RE-1986-295",
         "RE-1985-311"
       ],
+      "historical_car_ids": [
+        "30d88561-d911-4c79-820f-324d9f2adfc7",
+        "eb0e5872-326b-46e4-a0a4-4e8d0ef95322"
+      ],
+      "historical_registry_nos": [
+        "RE-1986-295",
+        "RE-1985-311"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9629,
         "phashDist": 26,
         "url_a": "/images/remote/43834.webp",
-        "url_b": "/images/remote/48017.webp"
+        "url_b": "/images/remote/48017.webp",
+        "historical_car_ids": [
+          "30d88561-d911-4c79-820f-324d9f2adfc7",
+          "eb0e5872-326b-46e4-a0a4-4e8d0ef95322"
+        ],
+        "historical_registry_nos": [
+          "RE-1986-295",
+          "RE-1985-311"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8640,18 +9018,36 @@
         "RE-1984-273",
         "RE-1983-245"
       ],
+      "historical_car_ids": [
+        "30072e8e-9b73-4a08-9bc5-faff96e02f31",
+        "363018f0-def4-4955-9a7c-12cd7a40f453"
+      ],
+      "historical_registry_nos": [
+        "RE-1984-273",
+        "RE-1983-245"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9628,
         "phashDist": 32,
         "url_a": "/images/remote/41134.webp",
-        "url_b": "/images/remote/47250.webp"
+        "url_b": "/images/remote/47250.webp",
+        "historical_car_ids": [
+          "30072e8e-9b73-4a08-9bc5-faff96e02f31",
+          "363018f0-def4-4955-9a7c-12cd7a40f453"
+        ],
+        "historical_registry_nos": [
+          "RE-1984-273",
+          "RE-1983-245"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8708,18 +9104,36 @@
         "RE-1981-115",
         "RE-1981-075"
       ],
+      "historical_car_ids": [
+        "4382478b-13f0-4ef2-8f39-5bea5abdda84",
+        "6c9ddae1-d4e0-49a5-8a75-edda5da908e5"
+      ],
+      "historical_registry_nos": [
+        "RE-1981-115",
+        "RE-1981-075"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9618,
         "phashDist": 34,
         "url_a": "/images/remote/36952.jpg",
-        "url_b": "/images/drive2/ext-d68f065e3875c537.jpg"
+        "url_b": "/images/drive2/ext-d68f065e3875c537.jpg",
+        "historical_car_ids": [
+          "4382478b-13f0-4ef2-8f39-5bea5abdda84",
+          "6c9ddae1-d4e0-49a5-8a75-edda5da908e5"
+        ],
+        "historical_registry_nos": [
+          "RE-1981-115",
+          "RE-1981-075"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8776,18 +9190,36 @@
         "RE-1983-348",
         "RE-1979-153"
       ],
+      "historical_car_ids": [
+        "469bc452-3a5c-424d-9f19-c3a7ef131882",
+        "729cc544-1057-4e07-bebf-79f7f1cc2e49"
+      ],
+      "historical_registry_nos": [
+        "RE-1983-348",
+        "RE-1979-153"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9617,
         "phashDist": 22,
         "url_a": "/images/remote/39326.webp",
-        "url_b": "/images/remote/35411.webp"
+        "url_b": "/images/remote/35411.webp",
+        "historical_car_ids": [
+          "469bc452-3a5c-424d-9f19-c3a7ef131882",
+          "729cc544-1057-4e07-bebf-79f7f1cc2e49"
+        ],
+        "historical_registry_nos": [
+          "RE-1983-348",
+          "RE-1979-153"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8844,18 +9276,36 @@
         "RE-1983-113",
         "RE-1984-129"
       ],
+      "historical_car_ids": [
+        "afd0dde8-aebb-4e8b-9b0e-5ca1a7e3de99",
+        "c9c813a5-42b9-4550-b536-3289531fb71b"
+      ],
+      "historical_registry_nos": [
+        "RE-1983-113",
+        "RE-1984-129"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9617,
         "phashDist": 28,
         "url_a": "/images/remote/47028.webp",
-        "url_b": "/images/remote/40483.webp"
+        "url_b": "/images/remote/40483.webp",
+        "historical_car_ids": [
+          "afd0dde8-aebb-4e8b-9b0e-5ca1a7e3de99",
+          "c9c813a5-42b9-4550-b536-3289531fb71b"
+        ],
+        "historical_registry_nos": [
+          "RE-1983-113",
+          "RE-1984-129"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8912,18 +9362,36 @@
         "RE-1983-348",
         "RE-1982-290"
       ],
+      "historical_car_ids": [
+        "469bc452-3a5c-424d-9f19-c3a7ef131882",
+        "5ac2d2d6-f2b9-4da6-9e0c-c3920da9a392"
+      ],
+      "historical_registry_nos": [
+        "RE-1983-348",
+        "RE-1982-290"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9616,
         "phashDist": 36,
         "url_a": "/images/remote/39326.webp",
-        "url_b": "/images/remote/38646.webp"
+        "url_b": "/images/remote/38646.webp",
+        "historical_car_ids": [
+          "469bc452-3a5c-424d-9f19-c3a7ef131882",
+          "5ac2d2d6-f2b9-4da6-9e0c-c3920da9a392"
+        ],
+        "historical_registry_nos": [
+          "RE-1983-348",
+          "RE-1982-290"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -8980,18 +9448,36 @@
         "RE-1983-245",
         "RE-1983-096"
       ],
+      "historical_car_ids": [
+        "363018f0-def4-4955-9a7c-12cd7a40f453",
+        "984775ae-6b2a-4022-a773-83a06f5e40fd"
+      ],
+      "historical_registry_nos": [
+        "RE-1983-245",
+        "RE-1983-096"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9614,
         "phashDist": 26,
         "url_a": "/images/remote/47250.webp",
-        "url_b": "/images/forum/26077-0.jpg"
+        "url_b": "/images/forum/26077-0.jpg",
+        "historical_car_ids": [
+          "363018f0-def4-4955-9a7c-12cd7a40f453",
+          "984775ae-6b2a-4022-a773-83a06f5e40fd"
+        ],
+        "historical_registry_nos": [
+          "RE-1983-245",
+          "RE-1983-096"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -9048,18 +9534,36 @@
         "RE-1986-214",
         "RE-1986-175"
       ],
+      "historical_car_ids": [
+        "d4f3a3eb-c7c5-4508-bec9-cd0d94c3b5a3",
+        "e82ef177-ea09-438e-b4df-41b2a26d46b2"
+      ],
+      "historical_registry_nos": [
+        "RE-1986-214",
+        "RE-1986-175"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9614,
         "phashDist": 26,
         "url_a": "/images/remote/43598.webp",
-        "url_b": "/images/remote/43175.webp"
+        "url_b": "/images/remote/43175.webp",
+        "historical_car_ids": [
+          "d4f3a3eb-c7c5-4508-bec9-cd0d94c3b5a3",
+          "e82ef177-ea09-438e-b4df-41b2a26d46b2"
+        ],
+        "historical_registry_nos": [
+          "RE-1986-214",
+          "RE-1986-175"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -9116,18 +9620,36 @@
         "RE-1986-295",
         "RE-1987-002"
       ],
+      "historical_car_ids": [
+        "30d88561-d911-4c79-820f-324d9f2adfc7",
+        "4d64c82c-9471-4c15-8c59-8d311881c3ad"
+      ],
+      "historical_registry_nos": [
+        "RE-1986-295",
+        "RE-1987-002"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9608,
         "phashDist": 24,
         "url_a": "/images/remote/43834.webp",
-        "url_b": "/images/remote/46971.webp"
+        "url_b": "/images/remote/46971.webp",
+        "historical_car_ids": [
+          "30d88561-d911-4c79-820f-324d9f2adfc7",
+          "4d64c82c-9471-4c15-8c59-8d311881c3ad"
+        ],
+        "historical_registry_nos": [
+          "RE-1986-295",
+          "RE-1987-002"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -9184,18 +9706,36 @@
         "RE-1984-387",
         "RE-1985-401"
       ],
+      "historical_car_ids": [
+        "6d0f8b8b-cc41-4fb9-bd4a-f9d15e115355",
+        "9586c2de-5f98-4d66-bf47-132ebd61e0cc"
+      ],
+      "historical_registry_nos": [
+        "RE-1984-387",
+        "RE-1985-401"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9608,
         "phashDist": 30,
         "url_a": "/images/drive2/433113-5.jpg",
-        "url_b": "/images/drive2/93093-blog-0.jpg"
+        "url_b": "/images/drive2/93093-blog-0.jpg",
+        "historical_car_ids": [
+          "6d0f8b8b-cc41-4fb9-bd4a-f9d15e115355",
+          "9586c2de-5f98-4d66-bf47-132ebd61e0cc"
+        ],
+        "historical_registry_nos": [
+          "RE-1984-387",
+          "RE-1985-401"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -9252,18 +9792,36 @@
         "RE-1985-267",
         "RE-1986-214"
       ],
+      "historical_car_ids": [
+        "688d4626-143b-4281-aa19-2fb2e0d9c313",
+        "d4f3a3eb-c7c5-4508-bec9-cd0d94c3b5a3"
+      ],
+      "historical_registry_nos": [
+        "RE-1985-267",
+        "RE-1986-214"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9608,
         "phashDist": 32,
         "url_a": "/images/remote/42273.webp",
-        "url_b": "/images/remote/43577.webp"
+        "url_b": "/images/remote/43577.webp",
+        "historical_car_ids": [
+          "688d4626-143b-4281-aa19-2fb2e0d9c313",
+          "d4f3a3eb-c7c5-4508-bec9-cd0d94c3b5a3"
+        ],
+        "historical_registry_nos": [
+          "RE-1985-267",
+          "RE-1986-214"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -9320,18 +9878,36 @@
         "RE-1985-364",
         "RE-1986-457"
       ],
+      "historical_car_ids": [
+        "6b969f28-80ca-430d-aa40-5a029164ce03",
+        "bc3c754b-8ca5-46b2-80a8-dd088fc9dad4"
+      ],
+      "historical_registry_nos": [
+        "RE-1985-364",
+        "RE-1986-457"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9607,
         "phashDist": 24,
         "url_a": "/images/drive2/186495-blog-4.jpg",
-        "url_b": "/images/drive2/486727685289017389-blog-4.jpg"
+        "url_b": "/images/drive2/486727685289017389-blog-4.jpg",
+        "historical_car_ids": [
+          "6b969f28-80ca-430d-aa40-5a029164ce03",
+          "bc3c754b-8ca5-46b2-80a8-dd088fc9dad4"
+        ],
+        "historical_registry_nos": [
+          "RE-1985-364",
+          "RE-1986-457"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -9388,18 +9964,36 @@
         "RE-1986-239",
         "RE-1985-401"
       ],
+      "historical_car_ids": [
+        "7bbf421b-23d8-4633-a4f7-6b1dae5571ca",
+        "9586c2de-5f98-4d66-bf47-132ebd61e0cc"
+      ],
+      "historical_registry_nos": [
+        "RE-1986-239",
+        "RE-1985-401"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9606,
         "phashDist": 32,
         "url_a": "/images/drive2/476517895191397060-0.jpg",
-        "url_b": "/images/drive2/93093-blog-0.jpg"
+        "url_b": "/images/drive2/93093-blog-0.jpg",
+        "historical_car_ids": [
+          "7bbf421b-23d8-4633-a4f7-6b1dae5571ca",
+          "9586c2de-5f98-4d66-bf47-132ebd61e0cc"
+        ],
+        "historical_registry_nos": [
+          "RE-1986-239",
+          "RE-1985-401"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {
@@ -9456,18 +10050,36 @@
         "RE-1983-245",
         "RE-1983-312"
       ],
+      "historical_car_ids": [
+        "363018f0-def4-4955-9a7c-12cd7a40f453",
+        "c7e805d6-ba10-4bad-9536-3bade973c186"
+      ],
+      "historical_registry_nos": [
+        "RE-1983-245",
+        "RE-1983-312"
+      ],
+      "now_same_card": false,
       "suspected_correct_car": null,
-      "reason": "Фотографии в разных карточках имеют высокое сходство (CLIP/pHash); не доказывает один автомобиль.",
+      "reason": "Фотографии имели высокое сходство (CLIP/pHash) в историческом отчёте photo-duplicates.json; текущая принадлежность фото сверена с БД. Сходство не доказывает один автомобиль.",
       "evidence": {
         "sim": 0.9604,
         "phashDist": 28,
         "url_a": "/images/remote/47250.webp",
-        "url_b": "/images/remote/40284.webp"
+        "url_b": "/images/remote/40284.webp",
+        "historical_car_ids": [
+          "363018f0-def4-4955-9a7c-12cd7a40f453",
+          "c7e805d6-ba10-4bad-9536-3bade973c186"
+        ],
+        "historical_registry_nos": [
+          "RE-1983-245",
+          "RE-1983-312"
+        ]
       },
       "required_to_confirm": [
         "Визуальное сравнение",
         "Номер на фото",
-        "Источники и даты"
+        "Источники и даты",
+        "Текущая принадлежность фото в БД"
       ],
       "photos": [
         {

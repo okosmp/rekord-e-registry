@@ -340,10 +340,22 @@ app.get('/api/photos/hidden', (_req, res) => {
 });
 
 app.post('/api/photos/hidden/restore', (req, res) => {
-  const ids = Array.isArray(req.body?.ids) ? req.body.ids : [];
+  const ids = Array.isArray(req.body?.ids) ? req.body.ids : (req.body?.photo_id ? [req.body.photo_id] : []);
   if (!ids.length) return fail(res, 400, 'Нужен список ids');
   try {
-    return ok(res, restoreHidden(ids));
+    assertWritable();
+    return ok(res, restoreHiddenPhotosWithHistory(ids));
+  } catch (err) {
+    return fail(res, 500, err.message);
+  }
+});
+
+app.post('/api/photo-review/restore-hidden', (req, res) => {
+  const ids = Array.isArray(req.body?.ids) ? req.body.ids : (req.body?.photo_id ? [req.body.photo_id] : []);
+  if (!ids.length) return fail(res, 400, 'Нужен photo_id или ids');
+  try {
+    assertWritable();
+    return ok(res, restoreHiddenPhotosWithHistory(ids));
   } catch (err) {
     return fail(res, 500, err.message);
   }
@@ -1540,7 +1552,7 @@ app.post('/api/repair/move', (req, res) => {
     assertWritable();
     const pid = Number(photo_id);
     if (!Number.isFinite(pid)) return fail(res, 400, 'Некорректный photo_id');
-    const photo = get('SELECT id, car_id, hidden, disputed FROM photos WHERE id = ?', [pid]);
+    const photo = get('SELECT id, car_id, hidden, hidden_reason, disputed, disputed_reason FROM photos WHERE id = ?', [pid]);
     if (!photo) return fail(res, 404, 'Фото не найдено');
     if (Number(photo.hidden) === 1 || Number(photo.disputed) === 1) {
       return fail(res, 409, 'Нельзя переносить скрытое или спорное фото без восстановления');
@@ -1552,13 +1564,15 @@ app.post('/api/repair/move', (req, res) => {
     run('UPDATE photos SET car_id = ? WHERE id = ?', [to_car, pid]);
     logChange({ car_id: to_car, action: 'photo_move', field: 'car_id', old_value: photo.car_id, new_value: to_car, note: `Ручной перенос фото #${pid}` });
     run('COMMIT');
+    const reviewedIds = new Set(readReviewedPhotoIds().map(Number));
+    const prevReviewed = reviewedIds.has(pid);
     appendFileSync(join(ROOT, 'data', 'reassign-log.jsonl'), JSON.stringify({ photo_id: pid, from_car: photo.car_id, to_car, method: 'manual-review', ts: new Date().toISOString() }) + '\n');
     const rp = join(ROOT, 'data', 'reviewed-photos.json');
     let reviewed = [];
     try { reviewed = JSON.parse(readFileSync(rp, 'utf8')); } catch {}
     if (!reviewed.includes(pid)) reviewed.push(pid);
     writeFileSync(rp, JSON.stringify(reviewed));
-    appendPhotoReviewDecision({ id: Date.now(), ts: new Date().toISOString(), action: 'move', photo_id: pid, from_car: photo.car_id, to_car, undo: { type: 'move', photo_id: pid, from_car: photo.car_id, to_car } });
+    appendPhotoReviewDecision({ id: Date.now(), ts: new Date().toISOString(), action: 'move', photo_id: pid, from_car: photo.car_id, to_car, target_car: to_car, undo: { type: 'move', photo_id: pid, from_car: photo.car_id, to_car, prev: { reviewed: prevReviewed, hidden: Number(photo.hidden || 0) === 1, hidden_reason: photo.hidden_reason || null, disputed: Number(photo.disputed || 0) === 1, disputed_reason: photo.disputed_reason || null, car_id: photo.car_id || null } } });
     return ok(res, { ok: true, photo_id: pid, from_car: photo.car_id, to_car, target_registry_no: target.registry_no });
   } catch (err) {
     try { run('ROLLBACK'); } catch {}
@@ -1587,6 +1601,46 @@ app.post('/api/repair/dismiss', (req, res) => {
 
 function readReviewedPhotoIds() {
   try { return JSON.parse(readFileSync(join(ROOT, 'data', 'reviewed-photos.json'), 'utf8')); } catch { return []; }
+}
+function lastActionablePhotoReviewDecision(decisions) {
+  for (let i = decisions.length - 1; i >= 0; i--) {
+    const d = decisions[i];
+    if (!d || d.action === 'undo' || d.reverted) continue;
+    return d;
+  }
+  return null;
+}
+function restoreHiddenPhotosWithHistory(ids) {
+  assertWritable();
+  const list = [...new Set((Array.isArray(ids) ? ids : [ids]).map((v) => Number(v)).filter((v) => Number.isInteger(v) && v > 0))];
+  const reviewedIds = new Set(readReviewedPhotoIds().map(Number));
+  let restored = 0;
+  let skipped = 0;
+  const restoredIds = [];
+  for (const id of list) {
+    const photo = get('SELECT id, car_id, hidden, hidden_reason, disputed, disputed_reason FROM photos WHERE id = ?', [id]);
+    if (!photo || Number(photo.hidden) !== 1) { skipped += 1; continue; }
+    const prev = {
+      reviewed: reviewedIds.has(id),
+      hidden: true,
+      hidden_reason: photo.hidden_reason || null,
+      disputed: Number(photo.disputed || 0) === 1,
+      disputed_reason: photo.disputed_reason || null,
+      car_id: photo.car_id || null,
+    };
+    run('UPDATE photos SET hidden = 0, hidden_reason = NULL WHERE id = ?', [id]);
+    appendPhotoReviewDecision({
+      id: Date.now() + restored,
+      ts: new Date().toISOString(),
+      action: 'restore_hidden',
+      photo_id: id,
+      undo: { type: 'restore_hidden', photo_id: id, prev },
+    });
+    logChange({ action: 'photo_review_restore_hidden', note: `Фото #${id}: восстановлено из скрытых (было: ${prev.hidden_reason || '—'})` });
+    restored += 1;
+    restoredIds.push(id);
+  }
+  return { restored, skipped, ids: restoredIds };
 }
 function readPhotoReviewDecisions() {
   try {
@@ -1675,7 +1729,7 @@ app.get('/api/photo-review', (_req, res) => {
     // disputed photos
     const disputedRows = all(`SELECT p.id, p.car_id, p.url, p.caption, p.kind, p.hidden, p.disputed, p.disputed_reason,
       c.registry_no, c.plate, c.year, c.series, c.body, c.color_name, c.color_simple, c.source, c.source_id, c.source_url as car_source_url
-      FROM photos p LEFT JOIN cars c ON c.id = p.car_id WHERE p.disputed = 1 ORDER BY p.id DESC LIMIT 500`);
+      FROM photos p LEFT JOIN cars c ON c.id = p.car_id WHERE p.disputed = 1 ORDER BY p.id DESC`);
     const disputedItems = disputedRows.map((r) => ({
       id: Number(r.id), type: 'disputed', url: r.url, car_id: r.car_id, registry_no: r.registry_no, plate: r.plate,
       reason: r.disputed_reason, source_url: r.source_url || r.car_source_url, caption: r.caption, kind: r.kind,
@@ -1685,7 +1739,7 @@ app.get('/api/photo-review', (_req, res) => {
     // hidden photos
     const hiddenRows = all(`SELECT p.id, p.car_id, p.url, p.caption, p.kind, p.hidden_reason, p.disputed,
       c.registry_no, c.plate, c.year, c.series, c.body, c.color_name, c.color_simple, c.source, c.source_id, c.source_url as car_source_url
-      FROM photos p LEFT JOIN cars c ON c.id = p.car_id WHERE p.hidden = 1 ORDER BY p.id DESC LIMIT 500`);
+      FROM photos p LEFT JOIN cars c ON c.id = p.car_id WHERE p.hidden = 1 ORDER BY p.id DESC`);
     const hiddenItems = hiddenRows.map((r) => ({
       id: Number(r.id), type: 'hidden', url: r.url, car_id: r.car_id, registry_no: r.registry_no, plate: r.plate,
       reason: r.hidden_reason, source_url: r.source_url || r.car_source_url, caption: r.caption, kind: r.kind,
@@ -1693,16 +1747,61 @@ app.get('/api/photo-review', (_req, res) => {
       hidden: true, disputed: Number(r.disputed || 0) === 1, reviewed: reviewedIds.has(Number(r.id)),
     }));
     const openCross = crossGroups.filter((g) => g.status === 'open');
-    const checkedCount = reviewedIds.size + hiddenItems.length + disputedItems.length;
+    const queueIds = new Set();
+    const unresolvedPendingIds = new Set();
+    for (const g of openCross) for (const p of (g.photos || [])) {
+      if (!p.hidden && !p.reviewed) {
+        queueIds.add(Number(p.id));
+        unresolvedPendingIds.add(Number(p.id));
+      }
+    }
+    for (const x of ocrItems) {
+      if (!x.hidden && !x.reviewed) {
+        queueIds.add(Number(x.id));
+        unresolvedPendingIds.add(Number(x.id));
+      }
+    }
+    for (const x of disputedItems) if (!x.reviewed) queueIds.add(Number(x.id));
+    for (const x of hiddenItems) if (!x.reviewed) queueIds.add(Number(x.id));
+    const allDecisions = readPhotoReviewDecisions();
+    const activeDecisions = allDecisions.filter((d) => !d.reverted && d.action !== 'undo');
+    const statusCounts = {};
+    for (const d of activeDecisions) statusCounts[d.action] = (statusCounts[d.action] || 0) + 1;
+    const checkedCount = reviewedIds.size;
+    const photoCount = (get('SELECT COUNT(*) AS n FROM photos')?.n || 0);
+    const crossPhotoCount = crossGroups.reduce((n, g) => n + (g.photos || []).length, 0);
     const summary = {
-      totalInQueue: openCross.reduce((n, g) => n + g.photos.filter((p) => !p.hidden && !p.reviewed).length, 0) + ocrItems.filter((x) => !x.reviewed && !x.hidden).length + disputedItems.filter((x) => !x.reviewed).length + hiddenItems.filter((x) => !x.reviewed).length,
+      totalInQueue: queueIds.size,
+      uniquePhotosInQueue: queueIds.size,
       problemGroups: openCross.length,
-      confirmedWrong: 0,
-      unresolved: openCross.reduce((n, g) => n + g.photos.filter((p) => !p.hidden && !p.reviewed).length, 0) + ocrItems.filter((x) => !x.reviewed && !x.hidden).length,
+      openGroups: openCross.length,
+      closedGroups: crossGroups.length - openCross.length,
+      totalGroups: crossGroups.length,
+      groups: crossGroups.length,
+      confirmedWrong: statusCounts.confirmed_wrong_unknown || 0,
+      unresolved: unresolvedPendingIds.size,
+      unresolvedPending: unresolvedPendingIds.size,
       checked: checkedCount,
-      photosTotal: (get('SELECT COUNT(*) AS n FROM photos')?.n || 0),
+      reviewedCount: reviewedIds.size,
+      statusCounts,
+      photosTotal: photoCount,
+      loaded: {
+        crossGroups: crossGroups.length,
+        crossPhotos: crossPhotoCount,
+        ocr: ocrItems.length,
+        disputed: disputedItems.length,
+        hidden: hiddenItems.length,
+      },
+      totals: {
+        crossGroups: crossGroups.length,
+        crossPhotos: crossPhotoCount,
+        ocr: ocrItems.length,
+        disputed: disputedItems.length,
+        hidden: hiddenItems.length,
+        photos: photoCount,
+      },
     };
-    const decisions = readPhotoReviewDecisions().slice(-50).reverse();
+    const decisions = allDecisions.slice(-50).reverse();
     return ok(res, {
       summary,
       crossGroups,
@@ -1721,14 +1820,16 @@ app.post('/api/photo-review/verify', (req, res) => {
     assertWritable();
     const pid = Number(photo_id);
     if (!Number.isFinite(pid)) return fail(res, 400, 'Некорректный photo_id');
-    const photo = get('SELECT id FROM photos WHERE id = ?', [pid]);
+    const photo = get('SELECT id, car_id, hidden, hidden_reason, disputed, disputed_reason FROM photos WHERE id = ?', [pid]);
     if (!photo) return fail(res, 404, 'Фото не найдено');
+    const reviewedIds = new Set(readReviewedPhotoIds().map(Number));
+    const prevReviewed = reviewedIds.has(pid);
     const rp = join(ROOT, 'data', 'reviewed-photos.json');
     let reviewed = [];
     try { reviewed = JSON.parse(readFileSync(rp, 'utf8')); } catch {}
     if (!reviewed.includes(pid)) reviewed.push(pid);
     writeFileSync(rp, JSON.stringify(reviewed));
-    const entry = { id: Date.now(), ts: new Date().toISOString(), action: 'verify_correct', photo_id: pid, undo: { type: 'verify', photo_id: pid } };
+    const entry = { id: Date.now(), ts: new Date().toISOString(), action: 'verify_correct', photo_id: pid, undo: { type: 'verify', photo_id: pid, prev: { reviewed: prevReviewed, hidden: Number(photo.hidden || 0) === 1, hidden_reason: photo.hidden_reason || null, disputed: Number(photo.disputed || 0) === 1, disputed_reason: photo.disputed_reason || null, car_id: photo.car_id || null } } };
     appendPhotoReviewDecision(entry);
     logChange({ action: 'photo_review_verify', note: `Фото #${pid}: привязка подтверждена` });
     return ok(res, { ok: true, photo_id: pid });
@@ -1741,10 +1842,11 @@ app.post('/api/photo-review/hide-duplicate', (req, res) => {
     assertWritable();
     const pid = Number(photo_id);
     if (!Number.isFinite(pid)) return fail(res, 400, 'Некорректный photo_id');
-    const photo = get('SELECT id, hidden, disputed, hidden_reason, disputed_reason FROM photos WHERE id = ?', [pid]);
+    const photo = get('SELECT id, car_id, hidden, disputed, hidden_reason, disputed_reason FROM photos WHERE id = ?', [pid]);
     if (!photo) return fail(res, 404, 'Фото не найдено');
     if (Number(photo.disputed) === 1) return fail(res, 409, 'Фото уже спорное');
-    const prev = { hidden: Number(photo.hidden || 0), hidden_reason: photo.hidden_reason || null, disputed: Number(photo.disputed || 0), disputed_reason: photo.disputed_reason || null };
+    const reviewedIds = new Set(readReviewedPhotoIds().map(Number));
+    const prev = { reviewed: reviewedIds.has(pid), hidden: Number(photo.hidden || 0), hidden_reason: photo.hidden_reason || null, disputed: Number(photo.disputed || 0), disputed_reason: photo.disputed_reason || null, car_id: photo.car_id || null };
     run('BEGIN IMMEDIATE');
     run('UPDATE photos SET hidden = 1, hidden_reason = ? WHERE id = ?', [reason || `duplicate of photo #${original_photo_id || 'unknown'}`, pid]);
     run('COMMIT');
@@ -1770,9 +1872,11 @@ app.post('/api/photo-review/decision', (req, res) => {
     assertWritable();
     const pid = Number(photo_id);
     if (!Number.isFinite(pid)) return fail(res, 400, 'Некорректный photo_id');
-    const photo = get('SELECT id, car_id FROM photos WHERE id = ?', [pid]);
+    const photo = get('SELECT id, car_id, hidden, hidden_reason, disputed, disputed_reason FROM photos WHERE id = ?', [pid]);
     if (!photo) return fail(res, 404, 'Фото не найдено');
-    const entry = { id: Date.now(), ts: new Date().toISOString(), action: String(action || 'note'), photo_id: pid, from_car: photo.car_id, target_car: target_car || null, note: note || null, undo: null };
+    const reviewedIds = new Set(readReviewedPhotoIds().map(Number));
+    const prev = { reviewed: reviewedIds.has(pid), hidden: Number(photo.hidden || 0) === 1, hidden_reason: photo.hidden_reason || null, disputed: Number(photo.disputed || 0) === 1, disputed_reason: photo.disputed_reason || null, car_id: photo.car_id || null };
+    const entry = { id: Date.now(), ts: new Date().toISOString(), action: String(action || 'note'), photo_id: pid, from_car: photo.car_id, target_car: target_car || null, note: note || null, undo: { type: 'decision', photo_id: pid, action: String(action || 'note'), prev } };
     // For move decisions, do not move here; move uses /api/repair/move. This endpoint records unresolved/junk/confirmed.
     if (action === 'possible_junk' || action === 'confirmed_wrong_unknown') {
       // mark reviewed for possible junk; keep unresolved items unreviewed
@@ -1794,47 +1898,76 @@ app.post('/api/photo-review/undo', (req, res) => {
   try {
     assertWritable();
     const decisions = readPhotoReviewDecisions();
-    if (!decisions.length) return fail(res, 404, 'Нет действий для отмены');
-    const last = decisions[decisions.length - 1];
-    const rest = decisions.slice(0, -1);
-    // reverse
-    if (last.undo?.type === 'verify') {
-      const pid = Number(last.undo.photo_id);
-      const rp = join(ROOT, 'data', 'reviewed-photos.json');
-      let reviewed = [];
-      try { reviewed = JSON.parse(readFileSync(rp, 'utf8')); } catch {}
-      writeFileSync(rp, JSON.stringify(reviewed.filter((x) => Number(x) !== pid)));
-    } else if (last.undo?.type === 'move') {
-      const pid = Number(last.undo.photo_id);
-      const fromCar = last.undo.from_car;
-      const toCar = last.undo.to_car;
-      const photo = get('SELECT car_id FROM photos WHERE id = ?', [pid]);
-      if (!photo) return fail(res, 404, 'Фото не найдено');
-      if (String(photo.car_id) !== String(toCar)) return fail(res, 409, 'Фото уже перемещено повторно, отмена невозможна');
-      run('BEGIN IMMEDIATE');
-      run('UPDATE photos SET car_id = ? WHERE id = ?', [fromCar, pid]);
-      run('COMMIT');
-      const rp = join(ROOT, 'data', 'reviewed-photos.json');
-      let reviewed = [];
-      try { reviewed = JSON.parse(readFileSync(rp, 'utf8')); } catch {}
-      writeFileSync(rp, JSON.stringify(reviewed.filter((x) => Number(x) !== pid)));
-    } else if (last.undo?.type === 'hide') {
-      const pid = Number(last.undo.photo_id);
-      const prev = last.undo.prev || {};
-      run('BEGIN IMMEDIATE');
-      run('UPDATE photos SET hidden = ?, hidden_reason = ?, disputed = ?, disputed_reason = ? WHERE id = ?',
-        [prev.hidden ? 1 : 0, prev.hidden_reason, prev.disputed ? 1 : 0, prev.disputed_reason, pid]);
-      run('COMMIT');
-      const rp = join(ROOT, 'data', 'reviewed-photos.json');
-      let reviewed = [];
-      try { reviewed = JSON.parse(readFileSync(rp, 'utf8')); } catch {}
-      writeFileSync(rp, JSON.stringify(reviewed.filter((x) => Number(x) !== pid)));
-    } else if (last.action === 'move' || last.action === 'move_photo') {
-      // not recorded with undo here; move undo handled by manual? skip
+    const last = lastActionablePhotoReviewDecision(decisions);
+    if (!last) return fail(res, 404, 'Нет действий для отмены');
+    const pid = Number(last.photo_id);
+    if (!Number.isFinite(pid)) return fail(res, 400, 'Некорректный photo_id');
+    const photo = get('SELECT id, car_id, hidden, hidden_reason, disputed, disputed_reason FROM photos WHERE id = ?', [pid]);
+    if (!photo) return fail(res, 404, 'Фото не найдено');
+    const undo = last.undo || {};
+    let type = undo.type;
+    if (!type) {
+      if (last.action === 'verify_correct' || last.action === 'verify') type = 'verify';
+      else if (last.action === 'hide_duplicate') type = 'hide';
+      else if (last.action === 'move' || last.action === 'move_photo') type = 'move';
+      else if (last.action === 'restore_hidden' || last.action === 'unhide') type = 'restore_hidden';
+      else type = 'decision';
     }
-    // rewrite decisions file without last
-    writeFileSync(join(ROOT, 'data', 'photo-review-decisions.jsonl'), rest.map((x) => JSON.stringify(x)).join('\n') + (rest.length ? '\n' : ''));
-    logChange({ action: 'photo_review_undo', note: `Отменено действие: ${last.action} #${last.photo_id}` });
+    const prev = undo.prev || {};
+    const prevReviewed = prev.reviewed === true || prev.reviewed === 1 || prev.reviewed === 'true';
+    const ts = new Date().toISOString();
+    // Validate before changing anything.
+    if (type === 'move') {
+      const fromCar = undo.from_car ?? prev.car_id ?? null;
+      const toCar = undo.to_car ?? last.target_car ?? last.to_car ?? null;
+      if (!fromCar || !toCar) return fail(res, 400, 'Недостаточно данных для отмены переноса');
+      if (String(photo.car_id) !== String(toCar)) return fail(res, 409, 'Фото уже перемещено повторно, отмена невозможна');
+    } else if (type === 'hide') {
+      if (Number(photo.hidden) !== 1) return fail(res, 409, 'Фото уже восстановлено, отмена невозможна');
+    } else if (type === 'restore_hidden') {
+      if (Number(photo.hidden) !== 0) return fail(res, 409, 'Фото уже скрыто, отмена невозможна');
+    }
+    try {
+      run('BEGIN IMMEDIATE');
+      if (type === 'move') {
+        const fromCar = undo.from_car ?? prev.car_id ?? null;
+        const toCar = undo.to_car ?? last.target_car ?? last.to_car ?? null;
+        run('UPDATE photos SET car_id = ? WHERE id = ?', [fromCar, pid]);
+      } else if (type === 'hide') {
+        run('UPDATE photos SET hidden = ?, hidden_reason = ?, disputed = ?, disputed_reason = ? WHERE id = ?',
+          [prev.hidden ? 1 : 0, prev.hidden_reason ?? null, prev.disputed ? 1 : 0, prev.disputed_reason ?? null, pid]);
+      } else if (type === 'restore_hidden') {
+        run('UPDATE photos SET hidden = ?, hidden_reason = ?, disputed = ?, disputed_reason = ? WHERE id = ?',
+          [prev.hidden ? 1 : 0, prev.hidden_reason ?? null, prev.disputed ? 1 : 0, prev.disputed_reason ?? null, pid]);
+      }
+      run('COMMIT');
+    } catch (err) {
+      try { run('ROLLBACK'); } catch {}
+      throw err;
+    }
+    // Restore reviewed state only according to the saved previous state.
+    const rp = join(ROOT, 'data', 'reviewed-photos.json');
+    let reviewed = [];
+    try { reviewed = JSON.parse(readFileSync(rp, 'utf8')); } catch {}
+    if (prevReviewed) {
+      if (!reviewed.map(Number).includes(pid)) reviewed.push(pid);
+    } else {
+      reviewed = reviewed.filter((x) => Number(x) !== pid);
+    }
+    writeFileSync(rp, JSON.stringify(reviewed));
+    // Preserve the original history entry and mark it reverted; record the undo fact separately.
+    const updatedDecisions = decisions.map((d) => (d.id === last.id ? { ...d, reverted: true, reverted_at: ts } : d));
+    updatedDecisions.push({
+      id: Date.now(),
+      ts,
+      action: 'undo',
+      photo_id: pid,
+      undone_decision_id: last.id,
+      undone_action: last.action,
+      note: `Отменено действие: ${last.action} #${pid}`,
+    });
+    writeFileSync(join(ROOT, 'data', 'photo-review-decisions.jsonl'), updatedDecisions.map((x) => JSON.stringify(x)).join('\n') + (updatedDecisions.length ? '\n' : ''));
+    logChange({ action: 'photo_review_undo', note: `Отменено действие: ${last.action} #${pid}` });
     return ok(res, { ok: true, undone: last });
   } catch (err) {
     try { run('ROLLBACK'); } catch {}

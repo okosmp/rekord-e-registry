@@ -110,6 +110,18 @@ export default function PhotoReviewPage({
     } catch (e: any) { toast?.(e.message || 'Ошибка отмены', 'error'); }
   };
 
+  const restoreHiddenOne = async (photoId: number) => {
+    if (!window.confirm(`Восстановить фото #${photoId} из скрытых?`)) return;
+    setBusy(true);
+    try {
+      await post('/api/photo-review/restore-hidden', { photo_id: photoId });
+      toast?.('Фото восстановлено');
+      await load();
+      reload?.();
+    } catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+    setBusy(false);
+  };
+
   const toggle = (id: number, checked: boolean) => {
     setSelected((prev) => {
       const next = new Set(prev);
@@ -186,6 +198,15 @@ export default function PhotoReviewPage({
         catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
         setBusy(false);
       }}>Привязка верная</button>
+
+      {p.hidden ? (
+        <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
+          setBusy(true);
+          try { await restoreHiddenOne(p.id); }
+          catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+          setBusy(false);
+        }}>Восстановить из скрытых</button>
+      ) : null}
 
       {groupPhotos ? groupPhotos.filter((x) => x.id !== p.id).map((orig) => (
         <button key={orig.id} className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
@@ -266,12 +287,16 @@ export default function PhotoReviewPage({
 
       <div style={{ marginTop: 16, display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(150px,1fr))', gap: 12 }}>
         <div className="card" style={{ padding: 12 }}>
-          <div className="mono muted" style={{ fontSize: 11 }}>ВСЕГО В ОЧЕРЕДИ</div>
-          <div style={{ fontSize: 24, fontWeight: 700 }}>{summary.totalInQueue ?? 0}</div>
+          <div className="mono muted" style={{ fontSize: 11 }}>УНИКАЛЬНЫХ ФОТО В ОЧЕРЕДИ</div>
+          <div style={{ fontSize: 24, fontWeight: 700 }}>{summary.uniquePhotosInQueue ?? summary.totalInQueue ?? 0}</div>
         </div>
         <div className="card" style={{ padding: 12 }}>
-          <div className="mono muted" style={{ fontSize: 11 }}>ПРОБЛЕМНЫХ ГРУПП</div>
+          <div className="mono muted" style={{ fontSize: 11 }}>ОТКРЫТЫХ ГРУПП</div>
           <div style={{ fontSize: 24, fontWeight: 700 }}>{summary.problemGroups ?? 0}</div>
+        </div>
+        <div className="card" style={{ padding: 12 }}>
+          <div className="mono muted" style={{ fontSize: 11 }}>ВСЕГО ГРУПП</div>
+          <div style={{ fontSize: 24, fontWeight: 700 }}>{summary.totalGroups ?? summary.groups ?? 0}</div>
         </div>
         <div className="card" style={{ padding: 12 }}>
           <div className="mono muted" style={{ fontSize: 11 }}>ПОДТВЕРЖДЁННЫХ ОШИБОК</div>
@@ -286,6 +311,14 @@ export default function PhotoReviewPage({
           <div style={{ fontSize: 24, fontWeight: 700 }}>{summary.checked ?? 0}</div>
         </div>
       </div>
+
+      {summary.statusCounts ? (
+        <div className="card" style={{ marginTop: 16, padding: 12, fontSize: 12, color: '#444' }}>
+          Решения по статусам:{' '}
+          {Object.entries(summary.statusCounts).map(([k, v]) => `${k}: ${v}`).join(' · ')}
+          {summary.loaded ? ` · загружено групп/фото: ${summary.loaded.crossGroups}/${summary.loaded.crossPhotos}, OCR ${summary.loaded.ocr}, спорных ${summary.loaded.disputed}, скрытых ${summary.loaded.hidden}` : ''}
+        </div>
+      ) : null}
 
       <div className="card" style={{ marginTop: 16, padding: 12, display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
         <strong>Фильтр:</strong>
@@ -341,27 +374,40 @@ export default function PhotoReviewPage({
 
         {filteredOcr.length > 0 ? (
           <div className="card" style={{ padding: 12 }}>
-            <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Несовпадения OCR и номера карточки</div>
+            <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Несовпадения OCR и номера карточки (загружено {ocrItems.length} из {summary?.totals?.ocr ?? ocrItems.length})</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
               {filteredOcr.map((p) => (
                 <div key={p.id} style={{ border: '1px solid var(--line)', padding: 8, borderRadius: 4, display: 'grid', gridTemplateColumns: '120px 1fr', gap: 12 }}>
                   <img src={photoSrc(p.url)} alt="" style={{ width: 120, height: 90, objectFit: 'cover', background: '#222', cursor: 'pointer' }} onClick={() => setLightbox({ photos: [p], index: 0 })} />
                   <div>
                     {renderMeta(p)}
-                    {p.candidates && p.candidates.length > 0 ? (
-                      <div style={{ marginTop: 6, display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-                        {p.candidates.map((c) => (
-                          <button key={c.id} className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy || p.hidden || p.disputed} onClick={async () => {
-                            setBusy(true);
-                            try {
-                              await moveOne(p.id, c.id, `${p.registry_no} · ${p.plate || '—'}`, `${c.registry_no} · ${c.plate || '—'}`);
-                              toast?.('Фото перенесено');
-                              await load();
-                              reload?.();
-                            } catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
-                            setBusy(false);
-                          }}>→ {c.registry_no} {c.plate || ''}</button>
-                        ))}
+                   {p.candidates && p.candidates.length > 0 ? (
+                      <div style={{ marginTop: 6, display: 'flex', flexDirection: 'column', gap: 8 }}>
+                        <div style={{ fontSize: 12, color: '#555' }}>Кандидаты для переноса (сравните фото):</div>
+                        {p.candidates.map((c) => {
+                          const candCar = carById.get(String(c.id));
+                          const candPhoto = candCar?.photos?.[0]?.url;
+                          return (
+                            <div key={c.id} style={{ display: 'grid', gridTemplateColumns: '84px 1fr', gap: 8, border: '1px solid var(--line)', padding: 6, borderRadius: 4 }}>
+                              <img src={photoSrc(candPhoto || '')} alt="" style={{ width: 84, height: 63, objectFit: 'cover', background: '#222' }} />
+                              <div>
+                                <div style={{ fontSize: 12 }}><strong>{c.registry_no}</strong> · {c.plate || '—'} · расстояние {c.dist}</div>
+                                {candCar ? <div style={{ fontSize: 11, color: '#666' }}>{candCar.year} · {candCar.series} · {candCar.body} · {candCar.color_name || candCar.color_simple || '—'}</div> : null}
+                                <button className="btn btn-ghost" style={{ fontSize: 12, marginTop: 4 }} disabled={busy || p.hidden || p.disputed} onClick={async () => {
+                                  if (!window.confirm(`Перенести фото #${p.id}?\n${p.registry_no} · ${p.plate || '—'} → ${c.registry_no} · ${c.plate || '—'}`)) return;
+                                  setBusy(true);
+                                  try {
+                                    await moveOne(p.id, c.id, `${p.registry_no} · ${p.plate || '—'}`, `${c.registry_no} · ${c.plate || '—'}`);
+                                    toast?.('Фото перенесено');
+                                    await load();
+                                    reload?.();
+                                  } catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                                  setBusy(false);
+                                }}>Перенести в эту карточку</button>
+                              </div>
+                            </div>
+                          );
+                        })}
                       </div>
                     ) : null}
                     {renderActions(p)}
@@ -374,7 +420,7 @@ export default function PhotoReviewPage({
 
         {filteredDisputed.length > 0 ? (
           <div className="card" style={{ padding: 12 }}>
-            <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Спорные фотографии</div>
+            <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Спорные фотографии (загружено {disputedItems.length} из {summary?.totals?.disputed ?? disputedItems.length})</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
               {filteredDisputed.map((p) => (
                 <div key={p.id} style={{ border: '1px solid var(--line)', padding: 8, display: 'grid', gridTemplateColumns: '120px 1fr', gap: 12 }}>
@@ -391,7 +437,7 @@ export default function PhotoReviewPage({
 
         {filteredHidden.length > 0 ? (
           <div className="card" style={{ padding: 12 }}>
-            <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Скрытые фотографии, требующие проверки</div>
+            <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Скрытые фотографии, требующие проверки (загружено {hiddenItems.length} из {summary?.totals?.hidden ?? hiddenItems.length})</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
               {filteredHidden.map((p) => (
                 <div key={p.id} style={{ border: '1px solid var(--line)', padding: 8, display: 'grid', gridTemplateColumns: '120px 1fr', gap: 12 }}>

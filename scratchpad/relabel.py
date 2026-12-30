@@ -893,6 +893,12 @@ def cmd_body(recognize_only=False):
 def cmd_series(recognize_only=False):
     cmd = 'series'
     log(cmd, 'Старт: серия')
+    _old_report = None
+    try:
+        with open(os.path.join(DATA, 'series-report.json'), encoding='utf-8') as _f:
+            _old_report = json.load(_f)
+    except Exception:
+        _old_report = None
     con = sqlite3.connect(DB); con.row_factory = sqlite3.Row
     rows = photo_rows(con)
     clip_res = load_clip()
@@ -909,7 +915,9 @@ def cmd_series(recognize_only=False):
         ps.sort(key=lambda p: (0 if p['angle'] in ('front', 'front34') else
                                (1 if p['angle'] in ('rear34', 'rear', 'side') else 2),
                                p['position'] or 0, p['id']))
-        picked[cid] = [p for p in ps[:4] if p['url'] in clip_res and np.any(clip_res[p['url']])]
+        src = (ps[0].get('series_source') or 'import') if ps else 'import'
+        selected = ps if src in HUMAN_SRC else ps[:4]
+        picked[cid] = [p for p in selected if p['url'] in clip_res and np.any(clip_res[p['url']])]
     Xc, Zs, Xaux, y, g, w = [], [], [], [], [], []
     for cid, ps in picked.items():
         if not ps:
@@ -918,7 +926,7 @@ def cmd_series(recognize_only=False):
         if p['series'] not in ('E1', 'E2'):
             continue
         src = p['series_source'] or 'import'
-        wt = 6.0 if src in HUMAN_SRC else (0.2 if (p['year_confidence'] or 'high') == 'low' else 0.8)
+        wt = 10.0 if src in HUMAN_SRC else (0.2 if (p['year_confidence'] or 'high') == 'low' else 0.8)
         for ph in ps:
             v = np.asarray(clip_res[ph['url']], np.float32)
             Xc.append(v)
@@ -981,7 +989,7 @@ def cmd_series(recognize_only=False):
         margin = conf - float(mean_pr[order[1]]) if len(order) > 1 else conf
         agree = int(sum(1 for row in pr if classes[int(row.argmax())] == pred)) / len(ps)
         before = c['series']
-        if conf >= 0.70 and margin >= 0.20 and agree >= 0.75:
+        if len(ps) >= 2 and conf >= 0.80 and margin >= 0.25 and agree >= 0.80:
             if pred != before:
                 cur = con.execute("UPDATE cars SET series=?, series_source='ai', updated_at=? WHERE id=? "
                                   "AND COALESCE(series_source,'') NOT IN ('manual','human')",
@@ -1003,7 +1011,12 @@ def cmd_series(recognize_only=False):
               'updated': written, 'weak': weak_n, 'noPhoto': no_photo, 'entries': entries}
     with open(os.path.join(DATA, 'series-report.json'), 'w', encoding='utf-8') as f:
         json.dump(report, f, ensure_ascii=False, indent=1)
-    log(cmd, f'Готово: weak={weak_n}, записано={written}, без фото={no_photo}')
+    _improve = ''
+    if _old_report is not None:
+        _old_weak = _old_report.get('weak')
+        if _old_weak is not None:
+            _improve = f', было слабых {_old_weak}, стало {weak_n} (улучшение {_old_weak - weak_n})'
+    log(cmd, f'Готово: weak={weak_n}, записано={written}, без фото={no_photo}{_improve}; проверка grouped={eval_res}')
 
 # ============================================================================
 # 5. МУСОРНЫЕ ФОТО

@@ -22,8 +22,7 @@ export default function SeriesReviewPage({
   const [summary, setSummary] = useState<any>(null);
   const wasRunningRef = useRef(false);
   const [retrainStatus, setRetrainStatus] = useState<{ running: boolean; startedAt: string | null; pid: number | null; log: string } | null>(null);
-  const [recognizeStatus, setRecognizeStatus] = useState<{ running: boolean; startedAt: string | null; pid: number | null; log: string } | null>(null);
-  const running = !!retrainStatus?.running || !!recognizeStatus?.running;
+  const running = !!retrainStatus?.running;
 
   useEffect(() => {
     let timer: any = null;
@@ -31,10 +30,6 @@ export default function SeriesReviewPage({
       try {
         const s = await api.seriesRetrainStatus();
         setRetrainStatus({ running: s.running, startedAt: s.startedAt, pid: s.pid ?? null, log: s.log });
-      } catch { /* ignore */ }
-      try {
-        const s = await api.seriesRecognizeStatus();
-        setRecognizeStatus({ running: s.running, startedAt: s.startedAt, pid: s.pid ?? null, log: s.log });
       } catch { /* ignore */ }
     };
     poll();
@@ -150,10 +145,7 @@ export default function SeriesReviewPage({
           Все автоматические
         </button>
         <button className="btn btn--sm btn--ghost" onClick={retrain} disabled={busy || running}>
-          Переобучить модель
-        </button>
-        <button className="btn btn--sm btn--ghost" onClick={async () => { setBusy(true); try { await api.seriesRecognize(); toast?.('Распознавание серий запущено'); } catch (e:any){ toast?.(e.message||'Ошибка','error'); } finally { setBusy(false); } }} disabled={busy || running}>
-          {recognizeStatus?.running ? 'Распознавание идёт…' : 'Перезапустить распознавание'}
+          Переобучить модель и просканировать заново
         </button>
       </div>
 
@@ -187,17 +179,6 @@ export default function SeriesReviewPage({
           <div className="panel-body">
             <pre className="mono" style={{ fontSize: 11, whiteSpace: 'pre-wrap', maxHeight: 200, overflow: 'auto' }}>
               {retrainStatus.log || 'Запуск…'}
-            </pre>
-          </div>
-        </div>
-      ) : null}
-
-      {recognizeStatus?.running ? (
-        <div className="panel" style={{ marginBottom: 16 }}>
-          <div className="panel-head"><h3>Идёт распознавание серий…</h3></div>
-          <div className="panel-body">
-            <pre className="mono" style={{ fontSize: 11, whiteSpace: 'pre-wrap', maxHeight: 200, overflow: 'auto' }}>
-              {recognizeStatus.log || 'Запуск…'}
             </pre>
           </div>
         </div>

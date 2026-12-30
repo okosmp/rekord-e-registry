@@ -1078,14 +1078,20 @@ def cmd_junk(recognize_only=False):
         valid = (oof > 0)
         if valid.any():
             auc = auc_score(y[valid], oof[valid])
-            pred = (oof[valid] >= 0.5).astype(int)
+            METRIC_THRESHOLD = 0.70
+            pred = (oof[valid] >= METRIC_THRESHOLD).astype(int)
             tp = int(((pred == 1) & (y[valid] == 1)).sum())
             fp = int(((pred == 1) & (y[valid] == 0)).sum())
             fn = int(((pred == 0) & (y[valid] == 1)).sum())
-            eval_res = {'n': int(valid.sum()), 'auc': round(auc, 4),
+            tn = int(((pred == 0) & (y[valid] == 0)).sum())
+            eval_res = {'threshold': METRIC_THRESHOLD, 'n': int(valid.sum()),
+                        'nCars': int(len(ids)), 'folds': 5,
+                        'auc': round(auc, 4),
                         'precisionJunk': round(tp / max(tp + fp, 1), 4),
                         'recallJunk': round(tp / max(tp + fn, 1), 4),
-                        'accuracy': round(float((pred == y[valid]).mean()), 4)}
+                        'accuracy': round(float((pred == y[valid]).mean()), 4),
+                        'confusionMatrix': {'tp': tp, 'fp': fp, 'fn': fn, 'tn': tn},
+                        'falsePositiveKeep': fp}
             log(cmd, f'проверка по машинам: {eval_res}')
     if not recognize_only:
         w_, b_ = fit_logistic(X, y, C=10.0)

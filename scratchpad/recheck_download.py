@@ -9,9 +9,18 @@ import sqlite3, hashlib, urllib.request, urllib.parse, os, sys, time, json
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DB = os.path.join(ROOT, 'data', 'rekord.db')
-CACHE = '/tmp/rekord-imgs'
-LOG = os.path.join(ROOT, 'data', 'recheck-download.log')
+DATA_DIR = os.environ.get('REKORD_DATA_DIR') or os.path.join(ROOT, 'data')
+if not os.path.isabs(DATA_DIR):
+    DATA_DIR = os.path.join(ROOT, DATA_DIR)
+DB = os.environ.get('REKORD_DB_PATH') or os.path.join(DATA_DIR, 'rekord-working.db')
+if not os.path.isabs(DB):
+    DB = os.path.join(ROOT, DB)
+CACHE = os.environ.get('REKORD_IMG_CACHE') or os.path.join(DATA_DIR, 'img-cache')
+LOG = os.path.join(DATA_DIR, 'recheck-download.log')
+# Защита production-БД
+PRODUCTION_DB = os.path.join(ROOT, 'data', 'rekord.db')
+if os.path.realpath(DB) == os.path.realpath(PRODUCTION_DB) and os.environ.get('REKORD_ALLOW_WRITES') != '1':
+    raise SystemExit('ОТКАЗ: recheck_download.py не должен работать с production data/rekord.db.')
 os.makedirs(CACHE, exist_ok=True)
 
 WORKERS = next((int(a.split('=')[1]) for a in sys.argv[1:] if a.startswith('--workers=')), 16)

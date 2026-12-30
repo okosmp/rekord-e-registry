@@ -101,11 +101,11 @@ function disputedRow(id) {
   );
 }
 
-/** Пользователь подтвердил: мусор. Записать метку и удалить фото навсегда. */
+/** Пользователь подтвердил: мусор. Записать метку и скрыть фото (обратимо). */
 export function confirmJunk(ids, note = 'Пользователь подтвердил: мусор') {
   assertWritable();
   const list = normalizeIds(ids);
-  let deleted = 0;
+  let hidden = 0;
   let skipped = 0;
   for (const id of list) {
     const row = disputedRow(id);
@@ -118,9 +118,10 @@ export function confirmJunk(ids, note = 'Пользователь подтвер
       'UPDATE photos SET hidden = 1, hidden_reason = ?, disputed = 0, disputed_reason = NULL, disputed_at = NULL WHERE id = ?',
       [String(note || 'Пользователь подтвердил: мусор'), id],
     );
-    deleted += 1;
+    hidden += 1;
   }
-  return { deleted, skipped };
+  // deleted сохранён для обратной совместимости; новым кодом не использовать.
+  return { hidden, skipped, deleted: hidden };
 }
 
 /** Пользователь подтвердил: нужное фото. Записать метку и вернуть в реестр. */

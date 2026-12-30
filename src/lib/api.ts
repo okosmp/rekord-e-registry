@@ -62,7 +62,7 @@ export const api = {
       body: JSON.stringify({ ids, reason }),
     }),
   deleteDisputed: (ids: number[]) =>
-    request<{ deleted: number; skipped: number }>('/photos/disputed/delete', {
+    request<{ hidden: number; skipped: number; deleted?: number }>('/photos/disputed/delete', {
       method: 'POST',
       body: JSON.stringify({ ids }),
     }),

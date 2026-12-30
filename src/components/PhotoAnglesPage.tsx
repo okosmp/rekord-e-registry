@@ -192,7 +192,7 @@ export default function PhotoAnglesPage({
     try {
       await api.disputePhotos(ids, 'Мусорное фото (страница ракурсов)');
       const r = await api.deleteDisputed(ids);
-      toast?.(`Удалено как мусор: ${r.deleted ?? ids.length}`);
+      toast?.(`Скрыто как мусор: ${r.hidden ?? r.deleted ?? ids.length}`);
       clearSelection();
       reload?.();
     } catch (e: any) {
@@ -297,7 +297,7 @@ export default function PhotoAnglesPage({
             Применить
           </button>
           <button className="btn btn--sm btn--danger" onClick={() => markJunk([...selected])} disabled={busy}>
-            Удалить выбранное как мусор
+            Скрыть выбранное как мусор
           </button>
         </div>
       ) : null}

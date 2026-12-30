@@ -9,10 +9,18 @@ import numpy as np, cv2, torch
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DB = os.path.join(ROOT, 'data', 'rekord.db')
-EMB = os.path.join(ROOT, 'data', 'junk-emb.npz')
-CACHE = '/tmp/rekord-imgs'
-LOG = os.path.join(ROOT, 'data', 'recheck-clip.log')
+DATA_DIR = os.environ.get('REKORD_DATA_DIR') or os.path.join(ROOT, 'data')
+if not os.path.isabs(DATA_DIR):
+    DATA_DIR = os.path.join(ROOT, DATA_DIR)
+DB = os.environ.get('REKORD_DB_PATH') or os.path.join(DATA_DIR, 'rekord-working.db')
+if not os.path.isabs(DB):
+    DB = os.path.join(ROOT, DB)
+EMB = os.path.join(DATA_DIR, 'junk-emb.npz')
+CACHE = os.environ.get('REKORD_IMG_CACHE') or os.path.join(DATA_DIR, 'img-cache')
+LOG = os.path.join(DATA_DIR, 'recheck-clip.log')
+PRODUCTION_DB = os.path.join(ROOT, 'data', 'rekord.db')
+if os.path.realpath(DB) == os.path.realpath(PRODUCTION_DB) and os.environ.get('REKORD_ALLOW_WRITES') != '1':
+    raise SystemExit('ОТКАЗ: recheck_clip.py не должен работать с production data/rekord.db.')
 torch.set_num_threads(4)
 
 

@@ -139,14 +139,14 @@ export default function DisputedPhotosPage({
   const removeSelected = async () => {
     if (!selectedIds.length || busy) return;
     const ok = window.confirm(
-      `Удалить окончательно ${selectedIds.length} фото? Они исчезнут из базы. ` +
+      `Скрыть как мусор ${selectedIds.length} фото? Они будут скрыты из реестра, но запись сохранится. ` +
       'Ваш ответ «это мусор» сохранится. Чтобы модель переобучилась и просканировала фото, нажмите «Переобучить и просканировать».',
     );
     if (!ok) return;
     setBusy(true);
     try {
       const r = await api.deleteDisputed(selectedIds);
-      toast?.(`Удалено фото: ${r.deleted}. Ответ сохранён.`);
+      toast?.(`Скрыто фото: ${r.hidden ?? r.deleted}. Ответ сохранён.`);
       setSelected(new Set());
       setLightbox(null);
       await load();

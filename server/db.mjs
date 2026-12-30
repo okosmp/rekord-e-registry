@@ -10,7 +10,7 @@ mkdirSync(DATA_DIR, { recursive: true });
 
 const DB_PATH = process.env.REKORD_DB_PATH
   ? (process.env.REKORD_DB_PATH.startsWith('/') ? process.env.REKORD_DB_PATH : join(ROOT, process.env.REKORD_DB_PATH))
-  : join(DATA_DIR, 'rekord.db');
+  : join(DATA_DIR, 'rekord-working.db');
 export const PRODUCTION_DB_PATH = join(ROOT, 'data', 'rekord.db');
 export const isProductionDb = DB_PATH === PRODUCTION_DB_PATH;
 export function assertWritable() {

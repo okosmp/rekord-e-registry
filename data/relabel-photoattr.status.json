@@ -1,1 +1,1 @@
-{"cmd": "photoattr", "message": "Готово: обновлено 12785, слабых 819, проверка {}, kNN {'threshold': 0.9, 'angle': {'n': 5, 'acc': 0.6}, 'type': {'n': 5, 'acc': 1.0}}", "at": "2026-12-29T12:23:55Z"}
+{"cmd": "photoattr", "message": "Готово: обновлено 12775, слабых 767, проверка {'angle': {'n': 13108, 'acc': 0.9638, 'human_n': 333, 'human_acc': 0.7177}, 'type': {'n': 13098, 'acc': 0.9905, 'human_n': 323, 'human_acc': 0.904}}, kNN {'threshold': 0.9, 'angle': {'n': 5, 'acc': 0.6}, 'type': {'n': 5, 'acc': 1.0}}", "at": "2026-12-30T13:51:18Z"}

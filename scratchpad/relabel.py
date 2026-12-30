@@ -29,11 +29,31 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'scratchpad'))
-DATA = os.path.join(ROOT, 'data')
-DB = os.path.join(DATA, 'rekord.db')
-RES = '/tmp/rekord-resnet.npz'
-IMGCACHE = '/tmp/rekord-imgs'
-COLOR_CACHE = '/tmp/color-feats.npz'
+def _resolve_dir(env_name, default_rel):
+    v = os.environ.get(env_name)
+    if v:
+        return v if os.path.isabs(v) else os.path.join(ROOT, v)
+    return os.path.join(ROOT, default_rel)
+DATA_DIR = _resolve_dir('REKORD_DATA_DIR', 'data')
+os.makedirs(DATA_DIR, exist_ok=True)
+def _resolve_db():
+    v = os.environ.get('REKORD_DB_PATH')
+    if v:
+        return v if os.path.isabs(v) else os.path.join(ROOT, v)
+    return os.path.join(DATA_DIR, 'rekord-working.db')
+DB = _resolve_db()
+PRODUCTION_DB = os.path.join(ROOT, 'data', 'rekord.db')
+# Защита от случайной записи в production-БД.
+if os.path.abspath(DB) == os.path.abspath(PRODUCTION_DB) and os.environ.get('REKORD_ALLOW_WRITES') != '1':
+    raise SystemExit('ОТКАЗ: relabel.py не должен писать в production data/rekord.db. '
+                    'Установите REKORD_DB_PATH=data/rekord-working.db (или REKORD_ALLOW_WRITES=1).')
+RES = os.environ.get('REKORD_RESNET_CACHE') or '/tmp/rekord-resnet.npz'
+IMGCACHE = os.environ.get('REKORD_IMG_CACHE') or '/tmp/rekord-imgs'
+COLOR_CACHE = os.environ.get('REKORD_COLOR_CACHE') or os.path.join(DATA_DIR, 'color-feats.npz')
+# Совместимость: старый код использует DATA.
+DATA = DATA_DIR
+CACHE_DIR = os.environ.get('REKORD_CACHE_DIR') or '/tmp'
+os.makedirs(IMGCACHE, exist_ok=True)
 HUMAN_SRC = ('manual', 'human')
 TRUSTED_PLATE = ('manual', 'human', 'platesmania')
 
@@ -59,6 +79,31 @@ def log(cmd, msg):
 
 def ts():
     return time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
+
+def write_diagnostics(cmd=None):
+    """Диагностический отчёт с абсолютными путями используемых файлов/БД."""
+    try:
+        import json as _j
+        paths = {
+            'cmd': cmd,
+            'ROOT': os.path.abspath(ROOT),
+            'DATA_DIR': os.path.abspath(DATA_DIR),
+            'DB': os.path.abspath(DB),
+            'PRODUCTION_DB': os.path.abspath(PRODUCTION_DB),
+            'IMGCACHE': os.path.abspath(IMGCACHE) if os.path.isabs(IMGCACHE) else IMGCACHE,
+            'COLOR_CACHE': os.path.abspath(COLOR_CACHE) if os.path.isabs(COLOR_CACHE) else COLOR_CACHE,
+            'RES': os.path.abspath(RES) if os.path.isabs(RES) else RES,
+            'junk_model': os.path.abspath(os.path.join(DATA_DIR, 'junk-model-clip.npz')),
+            'junk_model_meta': os.path.abspath(os.path.join(DATA_DIR, 'junk-model.json')),
+            'clip_emb': os.path.abspath(os.path.join(DATA_DIR, 'junk-emb.npz')),
+            'photo_labels_table': 'photo_labels (в выбранной БД)',
+        }
+        out = os.path.join(DATA_DIR, 'path-diagnostics.json')
+        with open(out, 'w', encoding='utf-8') as f:
+            _j.dump({'generatedAt': ts(), 'paths': paths}, f, ensure_ascii=False, indent=1)
+        print('PATHS:', _j.dumps(paths, ensure_ascii=False))
+    except Exception as e:
+        print('diag error:', e)
 
 
 def norm_color(c):
@@ -1048,13 +1093,18 @@ def cmd_junk(recognize_only=False):
         json.dump({'trainedAt': ts(), 'labels': len(labels), 'used': int(len(y)),
                    'junk': int((y == 1).sum()), 'keep': int((y == 0).sum()),
                    'features': 'CLIP ViT-B/32 (512)', 'folds': 5, 'oofAuc': eval_res['auc'] if eval_res else None,
-                   'threshold': 0.35, 'eval': eval_res, 'model': 'логистическая регрессия (numpy)'},
+                   'threshold': 0.70, 'recommendationOnly': True, 'eval': eval_res, 'model': 'логистическая регрессия (numpy)'},
                   open(os.path.join(DATA, 'junk-model.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     md = np.load(os.path.join(DATA, 'junk-model-clip.npz'))
     w, b = md['w'], float(md['b'][0])
     keep_urls = {u for u, r in latest.items() if r['label'] == 'keep'}
     now = ts()
-    added = restored = skipped_keep = 0
+    # Модель НЕ скрывает фото автоматически. Она только формирует рекомендации
+    # (junk-candidates.json, junk-scores.jsonl) и диагностическую информацию.
+    # Решение принимает человек.
+    added = 0
+    restored = 0
+    skipped_keep = 0
     scores = []
     for r in rows:
         v = clip_res.get(r['url'])
@@ -1065,43 +1115,32 @@ def cmd_junk(recognize_only=False):
         scores.append({'id': r['id'], 'car_id': r['car_id'], 'registry_no': r['registry_no'],
                        'url': r['url'], 'prob': round(prob, 4), 'disputed': bool(r['disputed']),
                        'attr_source': r['attr_source']})
-        if r['attr_source'] == 'human':
-            continue
-        if r['disputed']:
-            if (r['disputed_reason'] or '').startswith('Модель') and prob < 0.35:
-                con.execute('UPDATE photos SET disputed=0, disputed_reason=NULL, disputed_at=NULL WHERE id=?', (r['id'],))
-                restored += 1
-            elif (r['disputed_reason'] or '').startswith('Модель'):
-                cat = junk_category(r['url'])
-                new_reason = f'Модель: похоже на мусор — {cat} (уверенность {round(prob*100)}%)'
-                if new_reason != (r['disputed_reason'] or ''):
-                    con.execute('UPDATE photos SET disputed_reason=? WHERE id=?', (new_reason, r['id']))
-        elif prob >= 0.35:
-            if r['url'] in keep_urls:
-                skipped_keep += 1
-                continue
-            cat = junk_category(r['url'])
-            con.execute('UPDATE photos SET disputed=1, disputed_reason=?, disputed_at=? WHERE id=?',
-                        (f'Модель: похоже на мусор — {cat} (уверенность {round(prob*100)}%)', now, r['id']))
-            added += 1
+        # Ручные метки keep/junk не перезаписываются и не теряются.
+        if r['url'] in keep_urls and r['attr_source'] != 'human':
+            skipped_keep += 1
     con.commit()
     with open(os.path.join(DATA, 'junk-scores.jsonl'), 'w', encoding='utf-8') as f:
         for s in scores:
             f.write(json.dumps(s, ensure_ascii=False) + '\n')
-    uncertain = [s for s in scores if 0.20 <= s['prob'] < 0.35 and not s['disputed']]
-    candidates = sorted([s for s in scores if s['prob'] >= 0.35], key=lambda s: -s['prob'])
+    # Рекомендации: только с высокой уверенностью; порог для рекомендации, не для действия.
+    REC_THRESHOLD = 0.70
+    candidates = sorted([s for s in scores if s['prob'] >= REC_THRESHOLD], key=lambda s: -s['prob'])
+    uncertain = sorted([s for s in scores if 0.35 <= s['prob'] < REC_THRESHOLD], key=lambda s: -s['prob'])
     with open(os.path.join(DATA, 'junk-candidates.json'), 'w', encoding='utf-8') as f:
-        json.dump({'generatedAt': now, 'threshold': 0.35, 'candidates': candidates[:2000],
-                   'uncertain': sorted(uncertain, key=lambda s: -s['prob'])[:2000]}, f, ensure_ascii=False, indent=1)
+        json.dump({'generatedAt': now, 'recommendationThreshold': REC_THRESHOLD,
+                   'note': 'Модель только рекомендует. Решение принимает человек. Фото не скрыты автоматически.',
+                   'candidates': candidates[:2000],
+                   'uncertain': uncertain[:2000]}, f, ensure_ascii=False, indent=1)
     scan = {'total': len(rows), 'scored': len(scores), 'missing': len(rows) - len(scores),
-                               'threshold': 0.35, 'autoThreshold': 0.35, 'candidates': len(candidates),
-            'added': added, 'restored': restored, 'skippedKeep': skipped_keep}
+            'recommendationThreshold': REC_THRESHOLD, 'candidates': len(candidates),
+            'uncertain': len(uncertain), 'added': 0, 'restored': 0, 'skippedKeep': skipped_keep,
+            'autoRemovalDisabled': True}
     with open(os.path.join(DATA, 'junk-job.json'), 'w', encoding='utf-8') as f:
-        json.dump({'running': False, 'phase': 'done', 'label': 'Готово: модель обучена, фото просканированы',
+        json.dump({'running': False, 'phase': 'done', 'label': 'Готово: модель обучена, рекомендации сформированы (без автоскрытия)',
                    'done': 1, 'total': 1, 'percent': 100, 'scan': scan, 'error': None,
                    'startedAt': now, 'finishedAt': now, 'updatedAt': now}, f, ensure_ascii=False, indent=1)
     con.close()
-    log(cmd, f'Готово: оценено {len(scores)}, кандидатов {len(candidates)}, добавлено {added}, возвращено {restored}, keep пропущено {skipped_keep}')
+    log(cmd, f'Готово: оценено {len(scores)}, рекомендаций {len(candidates)}, сомнительных {len(uncertain)}, keep пропущено {skipped_keep}. Автоскрытие отключено.')
 
 
 COMMANDS = {'photoattr': cmd_photoattr, 'color': cmd_color, 'body': cmd_body,
@@ -1110,6 +1149,7 @@ COMMANDS = {'photoattr': cmd_photoattr, 'color': cmd_color, 'body': cmd_body,
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'all'
+    write_diagnostics(cmd)
     ro = '--recognize-only' in sys.argv
     # очищаем лог
     if cmd != 'all':

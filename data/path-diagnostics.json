@@ -1,0 +1,17 @@
+{
+ "generatedAt": "2026-12-30T13:52:19Z",
+ "paths": {
+  "cmd": "junk",
+  "ROOT": "/workspace/chats/1c58288e6b6a5237754e0972",
+  "DATA_DIR": "/workspace/chats/1c58288e6b6a5237754e0972/data",
+  "DB": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "PRODUCTION_DB": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord.db",
+  "IMGCACHE": "/tmp/rekord-imgs",
+  "COLOR_CACHE": "/workspace/chats/1c58288e6b6a5237754e0972/data/color-feats.npz",
+  "RES": "/tmp/rekord-resnet.npz",
+  "junk_model": "/workspace/chats/1c58288e6b6a5237754e0972/data/junk-model-clip.npz",
+  "junk_model_meta": "/workspace/chats/1c58288e6b6a5237754e0972/data/junk-model.json",
+  "clip_emb": "/workspace/chats/1c58288e6b6a5237754e0972/data/junk-emb.npz",
+  "photo_labels_table": "photo_labels (в выбранной БД)"
+ }
+}

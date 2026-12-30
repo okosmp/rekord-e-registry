@@ -28,6 +28,7 @@ type PhotoItem = {
   disputed_reason?: string | null;
   reviewed?: boolean;
   reason?: string | null;
+  phash?: string | null;
 };
 
 type CrossGroup = { id: number; phash: string; status: string; photos: PhotoItem[] };
@@ -44,11 +45,12 @@ export default function PhotoReviewPage({
   const [data, setData] = useState<any>(null);
   const [loading, setLoading] = useState(true);
   const [err, setErr] = useState('');
-  const [filter, setFilter] = useState('all');
+  const [tab, setTab] = useState<'attribution' | 'junk'>('attribution');
   const [selected, setSelected] = useState<Set<number>>(new Set());
   const [manualTarget, setManualTarget] = useState<Record<number, string>>({});
   const [busy, setBusy] = useState(false);
   const [lightbox, setLightbox] = useState<{ photos: PhotoItem[]; index: number } | null>(null);
+  const [showTech, setShowTech] = useState<Record<number, boolean>>({});
 
   const carById = useMemo(() => new Map(cars.map((c) => [c.id, c])), [cars]);
   const carByRegistry = useMemo(() => new Map(cars.map((c) => [c.registry_no, c])), [cars]);
@@ -85,43 +87,6 @@ export default function PhotoReviewPage({
     return j;
   };
 
-  const verifyOne = async (photoId: number) => {
-    await post('/api/photo-review/verify', { photo_id: photoId });
-  };
-  const hideDuplicate = async (photoId: number, originalId?: number) => {
-    const reason = window.prompt('Причина скрытия дубля (оригинал #' + (originalId || '?') + '):', `duplicate of photo #${originalId || ''}`) || '';
-    if (!reason.trim()) return;
-    await post('/api/photo-review/hide-duplicate', { photo_id: photoId, original_photo_id: originalId, reason });
-  };
-  const moveOne = async (photoId: number, toCar: string, fromLabel: string, toLabel: string) => {
-    if (!window.confirm(`Перенести фото #${photoId}?\n${fromLabel} → ${toLabel}`)) return;
-    await post('/api/repair/move', { photo_id: photoId, to_car: toCar });
-  };
-  const recordDecision = async (photoId: number, action: string, note?: string) => {
-    await post('/api/photo-review/decision', { photo_id: photoId, action, note });
-  };
-  const undoLast = async () => {
-    if (!window.confirm('Отменить последнее действие?')) return;
-    try {
-      await post('/api/photo-review/undo', {});
-      toast?.('Последнее действие отменено');
-      await load();
-      reload?.();
-    } catch (e: any) { toast?.(e.message || 'Ошибка отмены', 'error'); }
-  };
-
-  const restoreHiddenOne = async (photoId: number) => {
-    if (!window.confirm(`Восстановить фото #${photoId} из скрытых?`)) return;
-    setBusy(true);
-    try {
-      await post('/api/photo-review/restore-hidden', { photo_id: photoId });
-      toast?.('Фото восстановлено');
-      await load();
-      reload?.();
-    } catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
-    setBusy(false);
-  };
-
   const toggle = (id: number, checked: boolean) => {
     setSelected((prev) => {
       const next = new Set(prev);
@@ -135,29 +100,45 @@ export default function PhotoReviewPage({
   const disputedItems: PhotoItem[] = data?.disputedItems || [];
   const hiddenItems: PhotoItem[] = data?.hiddenItems || [];
   const decisions: any[] = data?.decisions || [];
+  const summary = data?.summary || {};
 
   const openGroups = crossGroups.filter((g) => g.status === 'open');
-  const closedGroups = crossGroups.filter((g) => g.status === 'closed');
+  const ocrUnreviewed = ocrItems.filter((x) => !x.reviewed && !x.hidden);
+  const disputedUnreviewed = disputedItems.filter((x) => !x.reviewed);
 
-  const showCross = filter === 'all' || filter === 'cross' || filter === 'checked';
-  const showOcr = filter === 'all' || filter === 'ocr' || filter === 'checked';
-  const showDisputed = filter === 'all' || filter === 'disputed' || filter === 'checked';
-  const showHidden = filter === 'all' || filter === 'hidden' || filter === 'checked';
+  const attributionCount = openGroups.reduce((a, g) => a + g.photos.length, 0) + ocrUnreviewed.length;
+  const junkCount = disputedUnreviewed.length;
 
-  const filteredCross = showCross
-    ? (filter === 'checked' ? closedGroups : openGroups)
-    : [];
-  const filteredOcr = showOcr
-    ? (filter === 'checked' ? ocrItems.filter((x) => x.reviewed) : ocrItems.filter((x) => !x.reviewed && !x.hidden))
-    : [];
-  const filteredDisputed = showDisputed
-    ? (filter === 'checked' ? disputedItems.filter((x) => x.reviewed) : disputedItems.filter((x) => !x.reviewed))
-    : [];
-  const filteredHidden = showHidden
-    ? (filter === 'checked' ? hiddenItems.filter((x) => x.reviewed) : hiddenItems.filter((x) => !x.reviewed))
-    : [];
+  const verifyOne = async (photoId: number) => {
+    await post('/api/photo-review/verify', { photo_id: photoId });
+  };
 
-  const summary = data?.summary || {};
+  const moveOne = async (photoId: number, toCar: string) => {
+    await post('/api/repair/move', { photo_id: photoId, to_car: toCar });
+  };
+
+  const recordDecision = async (photoId: number, action: string, note?: string) => {
+    await post('/api/photo-review/decision', { photo_id: photoId, action, note });
+  };
+
+  const hideDuplicate = async (photoId: number, originalId?: number) => {
+    const reason = `duplicate of photo #${originalId || ''}`;
+    await post('/api/photo-review/hide-duplicate', { photo_id: photoId, original_photo_id: originalId, reason });
+  };
+
+  const restoreHiddenOne = async (photoId: number) => {
+    await post('/api/photo-review/restore-hidden', { photo_id: photoId });
+  };
+
+  const undoLast = async () => {
+    if (!window.confirm('Отменить последнее действие?')) return;
+    try {
+      await post('/api/photo-review/undo', {});
+      toast?.('Последнее действие отменено');
+      await load();
+      reload?.();
+    } catch (e: any) { toast?.(e.message || 'Ошибка отмены', 'error'); }
+  };
 
   const bulkVerify = async () => {
     if (selected.size === 0) return;
@@ -173,109 +154,45 @@ export default function PhotoReviewPage({
     setBusy(false);
   };
 
-  const renderMeta = (p: PhotoItem) => (
-    <div style={{ fontSize: 12, color: '#444', lineHeight: 1.5, marginTop: 6 }}>
-      <div><strong>Фото #{p.id}</strong> · карточка <a href={`#/car/${p.car_id}`}>{p.registry_no}</a></div>
-      <div>Номер авто в карточке: {p.plate || '—'}</div>
-      {p.ocr_plate ? <div>Распознанный номер: {p.ocr_plate}</div> : <div>Распознанный номер: —</div>}
-      <div>Серия/кузов/цвет: {p.series || '—'} · {p.body || '—'} · {p.color || '—'}</div>
-      <div>Год: {p.year || '—'}</div>
-      <div>Источник: {p.source || '—'} · source_id: {p.source_id || '—'}</div>
-      {p.source_url ? <div>URL публикации: <a href={p.source_url} target="_blank" rel="noreferrer">{p.source_url}</a></div> : null}
-      <div>Подпись: {p.caption || '—'}</div>
-      <div>Имя файла: {p.url ? p.url.split('/').pop() : '—'}</div>
-      {p.hidden ? <div style={{ color: '#a00' }}>Скрыто: {p.hidden_reason || '—'}</div> : null}
-      {p.disputed ? <div style={{ color: '#a00' }}>Спорное: {p.disputed_reason || '—'}</div> : null}
-      {p.reviewed ? <div style={{ color: '#070' }}>Проверено</div> : null}
-    </div>
-  );
-
-  const renderActions = (p: PhotoItem, groupPhotos?: PhotoItem[]) => (
-    <div style={{ marginTop: 8, display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-      <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
-        setBusy(true);
-        try { await verifyOne(p.id); toast?.('Привязка подтверждена'); await load(); reload?.(); }
-        catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
-        setBusy(false);
-      }}>Привязка верная</button>
-
-      {p.hidden ? (
-        <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
-          setBusy(true);
-          try { await restoreHiddenOne(p.id); }
-          catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
-          setBusy(false);
-        }}>Восстановить из скрытых</button>
-      ) : null}
-
-      {groupPhotos ? groupPhotos.filter((x) => x.id !== p.id).map((orig) => (
-        <button key={orig.id} className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
-          setBusy(true);
-          try { await hideDuplicate(p.id, orig.id); toast?.('Дубль скрыт'); await load(); reload?.(); }
-          catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
-          setBusy(false);
-        }}>Дубль оригинала #{orig.id}</button>
-      )) : (
-        <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
-          setBusy(true);
-          try { await hideDuplicate(p.id); toast?.('Дубль скрыт'); await load(); reload?.(); }
-          catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
-          setBusy(false);
-        }}>Подтверждённый дубль</button>
-      )}
-
-      <div style={{ display: 'flex', alignItems: 'center', gap: 4, flexWrap: 'wrap' }}>
-        <input
-          list="car-registry-list"
-          placeholder="Реестровый номер или номер авто"
-          value={manualTarget[p.id] || ''}
-          onChange={(e) => setManualTarget((prev) => ({ ...prev, [p.id]: e.target.value }))}
-          style={{ maxWidth: 220, fontSize: 12 }}
-          disabled={busy || p.hidden || p.disputed}
-        />
-        <button className="btn" style={{ fontSize: 12 }} disabled={busy || p.hidden || p.disputed || !(manualTarget[p.id] || '').trim()} onClick={async () => {
-          const car = resolveCar(manualTarget[p.id] || '');
-          if (!car) { toast?.('Карточка не найдена', 'error'); return; }
-          setBusy(true);
-          try {
-            await moveOne(p.id, car.id, `${p.registry_no} · ${p.plate || '—'}`, `${car.registry_no} · ${car.plate || '—'}`);
-            toast?.('Фото перенесено');
-            await load();
-            reload?.();
-          } catch (e: any) { toast?.(e.message || 'Ошибка переноса', 'error'); }
-          setBusy(false);
-        }}>Перенести</button>
+  const renderCarInfo = (p: PhotoItem) => {
+    const car = carById.get(String(p.car_id));
+    return (
+      <div style={{ fontSize: 13, color: '#333', lineHeight: 1.5, marginTop: 6 }}>
+        <div><strong>Сейчас фото привязано к карточке {p.registry_no}</strong></div>
+        <div>Номер авто в карточке: {p.plate || '—'}</div>
+        <div>Год · серия · кузов · цвет: {p.year || '—'} · {p.series || '—'} · {p.body || '—'} · {p.color || '—'}</div>
+        <div>Источник: {p.source || '—'}</div>
+        {p.caption ? <div>Подпись: {p.caption}</div> : null}
       </div>
+    );
+  };
 
-      <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
-        setBusy(true);
-        try { await recordDecision(p.id, 'unresolved', 'Оставлено нерешённым'); toast?.('Оставлено нерешённым'); await load(); }
-        catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
-        setBusy(false);
-      }}>Оставить нерешённым</button>
-
-      <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
-        setBusy(true);
-        try { await recordDecision(p.id, 'possible_junk', 'Возможный мусор'); toast?.('Отмечено как возможный мусор'); await load(); reload?.(); }
-        catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
-        setBusy(false);
-      }}>Возможный мусор</button>
-
-      <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
-        setBusy(true);
-        try { await recordDecision(p.id, 'confirmed_wrong_unknown', 'Ошибка подтверждена, цель неизвестна'); toast?.('Сохранено как нерешённая проблема'); await load(); }
-        catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
-        setBusy(false);
-      }}>Ошибка подтверждена, цель неизвестна</button>
-    </div>
+  const renderTech = (p: PhotoItem) => (
+    <details style={{ marginTop: 6, fontSize: 11, color: '#666' }} open={!!showTech[p.id]}>
+      <summary style={{ cursor: 'pointer' }} onClick={() => setShowTech((s) => ({ ...s, [p.id]: !s[p.id] }))}>Технические подробности</summary>
+      <div>Фото #{p.id} · source_id: {p.source_id || '—'}</div>
+      <div>URL: {p.url}</div>
+      {p.phash ? <div>pHash: {p.phash}</div> : null}
+      {p.ocr_plate ? <div>Распознанный номер: {p.ocr_plate}</div> : null}
+      {p.hidden ? <div>Скрыто: {p.hidden_reason || '—'}</div> : null}
+      {p.disputed ? <div>Спорное: {p.disputed_reason || '—'}</div> : null}
+    </details>
   );
+
+  const attributionReason = (p: PhotoItem, inCross: boolean) => {
+    if (inCross) return 'Это же изображение встречается у нескольких карточек автомобилей. Нужно решить, какой карточке оно принадлежит.';
+    if (p.ocr_plate && p.plate && p.ocr_plate !== p.plate) {
+      return `На фотографии распознан номер «${p.ocr_plate}», а в карточке указан номер «${p.plate}». Возможно, фото привязано не к той машине.`;
+    }
+    return 'Есть сомнение в правильности привязки фотографии к карточке.';
+  };
 
   return (
     <div className="wrap" style={{ padding: '40px 32px 72px' }}>
       <div className="page-head">
         <div className="eyebrow">Проверка фотографий</div>
         <h1>Проверка фотографий</h1>
-        <p>Единая страница визуальной проверки привязки фотографий к карточкам автомобилей.</p>
+        <p>Две независимые задачи: проверить, правильно ли фото привязано к машине, и проверить, не является ли фото посторонним (мусором).</p>
       </div>
 
       {err ? <div className="form-error" style={{ marginTop: 16 }}>{err}</div> : null}
@@ -287,53 +204,30 @@ export default function PhotoReviewPage({
 
       <div style={{ marginTop: 16, display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(150px,1fr))', gap: 12 }}>
         <div className="card" style={{ padding: 12 }}>
-          <div className="mono muted" style={{ fontSize: 11 }}>УНИКАЛЬНЫХ ФОТО В ОЧЕРЕДИ</div>
-          <div style={{ fontSize: 24, fontWeight: 700 }}>{summary.uniquePhotosInQueue ?? summary.totalInQueue ?? 0}</div>
+          <div className="mono muted" style={{ fontSize: 11 }}>К ПРОВЕРКЕ ПРИВЯЗКИ</div>
+          <div style={{ fontSize: 24, fontWeight: 700 }}>{attributionCount}</div>
         </div>
         <div className="card" style={{ padding: 12 }}>
-          <div className="mono muted" style={{ fontSize: 11 }}>ОТКРЫТЫХ ГРУПП</div>
-          <div style={{ fontSize: 24, fontWeight: 700 }}>{summary.problemGroups ?? 0}</div>
-        </div>
-        <div className="card" style={{ padding: 12 }}>
-          <div className="mono muted" style={{ fontSize: 11 }}>ВСЕГО ГРУПП</div>
-          <div style={{ fontSize: 24, fontWeight: 700 }}>{summary.totalGroups ?? summary.groups ?? 0}</div>
-        </div>
-        <div className="card" style={{ padding: 12 }}>
-          <div className="mono muted" style={{ fontSize: 11 }}>ПОДТВЕРЖДЁННЫХ ОШИБОК</div>
-          <div style={{ fontSize: 24, fontWeight: 700 }}>{summary.confirmedWrong ?? 0}</div>
-        </div>
-        <div className="card" style={{ padding: 12 }}>
-          <div className="mono muted" style={{ fontSize: 11 }}>НЕРАЗРЕШЁННЫХ</div>
-          <div style={{ fontSize: 24, fontWeight: 700 }}>{summary.unresolved ?? 0}</div>
+          <div className="mono muted" style={{ fontSize: 11 }}>К ПРОВЕРКЕ НА МУСОР</div>
+          <div style={{ fontSize: 24, fontWeight: 700 }}>{junkCount}</div>
         </div>
         <div className="card" style={{ padding: 12 }}>
           <div className="mono muted" style={{ fontSize: 11 }}>ПРОВЕРЕНО</div>
           <div style={{ fontSize: 24, fontWeight: 700 }}>{summary.checked ?? 0}</div>
         </div>
+        <div className="card" style={{ padding: 12 }}>
+          <div className="mono muted" style={{ fontSize: 11 }}>НЕРАЗРЕШЁННЫХ</div>
+          <div style={{ fontSize: 24, fontWeight: 700 }}>{summary.unresolved ?? 0}</div>
+        </div>
       </div>
 
-      {summary.statusCounts ? (
-        <div className="card" style={{ marginTop: 16, padding: 12, fontSize: 12, color: '#444' }}>
-          Решения по статусам:{' '}
-          {Object.entries(summary.statusCounts).map(([k, v]) => `${k}: ${v}`).join(' · ')}
-          {summary.loaded ? ` · загружено групп/фото: ${summary.loaded.crossGroups}/${summary.loaded.crossPhotos}, OCR ${summary.loaded.ocr}, спорных ${summary.loaded.disputed}, скрытых ${summary.loaded.hidden}` : ''}
-        </div>
-      ) : null}
-
       <div className="card" style={{ marginTop: 16, padding: 12, display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
-        <strong>Фильтр:</strong>
-        {[
-          { key: 'all', label: 'Все проблемы' },
-          { key: 'cross', label: 'Межкарточные pHash' },
-          { key: 'ocr', label: 'Несовпадения OCR' },
-          { key: 'disputed', label: 'Спорные фото' },
-          { key: 'hidden', label: 'Скрытые на проверку' },
-          { key: 'checked', label: 'Уже проверенные' },
-        ].map((f) => (
-          <button key={f.key} className={`btn btn--sm ${filter === f.key ? 'btn--primary' : 'btn--ghost'}`} onClick={() => setFilter(f.key)}>
-            {f.label}
-          </button>
-        ))}
+        <button className={`btn btn--sm ${tab === 'attribution' ? 'btn--primary' : 'btn--ghost'}`} onClick={() => setTab('attribution')}>
+          Привязка к машине ({attributionCount})
+        </button>
+        <button className={`btn btn--sm ${tab === 'junk' ? 'btn--primary' : 'btn--ghost'}`} onClick={() => setTab('junk')}>
+          Проверка на мусор ({junkCount})
+        </button>
         <div style={{ marginLeft: 'auto', display: 'flex', gap: 8, flexWrap: 'wrap' }}>
           <button className="btn btn-ghost" style={{ fontSize: 12 }} onClick={bulkVerify} disabled={selected.size === 0 || busy}>
             Подтвердить выбранные ({selected.size})
@@ -344,119 +238,229 @@ export default function PhotoReviewPage({
       </div>
 
       <div style={{ marginTop: 20, display: 'flex', flexDirection: 'column', gap: 20 }}>
-        {filteredCross.map((g) => (
-          <div key={g.id} className="card" style={{ padding: 12 }}>
-            <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>
-              Группа #{g.id} · pHash {g.phash} · {g.status === 'open' ? 'открыта' : 'закрыта'}
-            </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', gap: 12 }}>
-              {g.photos.map((p, idx) => (
-                <div key={p.id} style={{ border: '1px solid var(--line)', padding: 8, borderRadius: 4 }}>
-                  <input
-                    type="checkbox"
-                    checked={selected.has(p.id)}
-                    onChange={(e) => toggle(p.id, e.target.checked)}
-                    style={{ marginBottom: 6 }}
-                  />
-                  <img
-                    src={photoSrc(p.url)}
-                    alt=""
-                    style={{ width: '100%', height: 180, objectFit: 'cover', background: '#222', cursor: 'pointer' }}
-                    onClick={() => setLightbox({ photos: g.photos, index: idx })}
-                  />
-                  {renderMeta(p)}
-                  {renderActions(p, g.photos)}
+        {tab === 'attribution' ? (
+          <>
+            {openGroups.map((g) => (
+              <div key={g.id} className="card" style={{ padding: 12 }}>
+                <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>
+                  Группа #{g.id}: одинаковое изображение у нескольких карточек
                 </div>
-              ))}
-            </div>
-          </div>
-        ))}
-
-        {filteredOcr.length > 0 ? (
-          <div className="card" style={{ padding: 12 }}>
-            <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Несовпадения OCR и номера карточки (загружено {ocrItems.length} из {summary?.totals?.ocr ?? ocrItems.length})</div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-              {filteredOcr.map((p) => (
-                <div key={p.id} style={{ border: '1px solid var(--line)', padding: 8, borderRadius: 4, display: 'grid', gridTemplateColumns: '120px 1fr', gap: 12 }}>
-                  <img src={photoSrc(p.url)} alt="" style={{ width: 120, height: 90, objectFit: 'cover', background: '#222', cursor: 'pointer' }} onClick={() => setLightbox({ photos: [p], index: 0 })} />
-                  <div>
-                    {renderMeta(p)}
-                   {p.candidates && p.candidates.length > 0 ? (
-                      <div style={{ marginTop: 6, display: 'flex', flexDirection: 'column', gap: 8 }}>
-                        <div style={{ fontSize: 12, color: '#555' }}>Кандидаты для переноса (сравните фото):</div>
-                        {p.candidates.map((c) => {
-                          const candCar = carById.get(String(c.id));
-                          const candPhoto = candCar?.photos?.[0]?.url;
-                          return (
-                            <div key={c.id} style={{ display: 'grid', gridTemplateColumns: '84px 1fr', gap: 8, border: '1px solid var(--line)', padding: 6, borderRadius: 4 }}>
-                              <img src={photoSrc(candPhoto || '')} alt="" style={{ width: 84, height: 63, objectFit: 'cover', background: '#222' }} />
-                              <div>
-                                <div style={{ fontSize: 12 }}><strong>{c.registry_no}</strong> · {c.plate || '—'} · расстояние {c.dist}</div>
-                                {candCar ? <div style={{ fontSize: 11, color: '#666' }}>{candCar.year} · {candCar.series} · {candCar.body} · {candCar.color_name || candCar.color_simple || '—'}</div> : null}
-                                <button className="btn btn-ghost" style={{ fontSize: 12, marginTop: 4 }} disabled={busy || p.hidden || p.disputed} onClick={async () => {
-                                  if (!window.confirm(`Перенести фото #${p.id}?\n${p.registry_no} · ${p.plate || '—'} → ${c.registry_no} · ${c.plate || '—'}`)) return;
-                                  setBusy(true);
-                                  try {
-                                    await moveOne(p.id, c.id, `${p.registry_no} · ${p.plate || '—'}`, `${c.registry_no} · ${c.plate || '—'}`);
-                                    toast?.('Фото перенесено');
-                                    await load();
-                                    reload?.();
-                                  } catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
-                                  setBusy(false);
-                                }}>Перенести в эту карточку</button>
-                              </div>
-                            </div>
-                          );
-                        })}
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', gap: 12 }}>
+                  {g.photos.map((p, idx) => (
+                    <div key={p.id} style={{ border: '1px solid var(--line)', padding: 8, borderRadius: 4 }}>
+                      <input type="checkbox" checked={selected.has(p.id)} onChange={(e) => toggle(p.id, e.target.checked)} style={{ marginBottom: 6 }} />
+                      <img src={photoSrc(p.url)} alt="" style={{ width: '100%', height: 200, objectFit: 'contain', background: '#222', cursor: 'pointer' }} onClick={() => setLightbox({ photos: g.photos, index: idx })} />
+                      <div style={{ marginTop: 6, fontSize: 12, color: '#a00' }}>{attributionReason(p, true)}</div>
+                      {renderCarInfo(p)}
+                      <div style={{ marginTop: 8, display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                        <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
+                          setBusy(true);
+                          try { await verifyOne(p.id); toast?.('Привязка подтверждена'); await load(); reload?.(); }
+                          catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                          setBusy(false);
+                        }}>Это фото действительно этой машины</button>
+                        {g.photos.filter((x) => x.id !== p.id).map((orig) => (
+                          <button key={orig.id} className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
+                            setBusy(true);
+                            try { await hideDuplicate(p.id, orig.id); toast?.('Дубль скрыт'); await load(); reload?.(); }
+                            catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                            setBusy(false);
+                          }}>Это дубль фото #{orig.id}</button>
+                        ))}
+                        <div style={{ display: 'flex', alignItems: 'center', gap: 4, flexWrap: 'wrap', width: '100%' }}>
+                          <input list="car-registry-list" placeholder="Реестровый номер правильной машины" value={manualTarget[p.id] || ''} onChange={(e) => setManualTarget((prev) => ({ ...prev, [p.id]: e.target.value }))} style={{ maxWidth: 240, fontSize: 12 }} disabled={busy} />
+                          <button className="btn" style={{ fontSize: 12 }} disabled={busy || !(manualTarget[p.id] || '').trim()} onClick={async () => {
+                            const car = resolveCar(manualTarget[p.id] || '');
+                            if (!car) { toast?.('Карточка не найдена', 'error'); return; }
+                            if (!window.confirm(`Перенести фото #${p.id} в карточку ${car.registry_no}?`)) return;
+                            setBusy(true);
+                            try { await moveOne(p.id, car.id); toast?.('Фото перенесено'); await load(); reload?.(); }
+                            catch (e: any) { toast?.(e.message || 'Ошибка переноса', 'error'); }
+                            setBusy(false);
+                          }}>Фото от другой машины → перенести</button>
+                        </div>
+                        <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
+                          setBusy(true);
+                          try { await recordDecision(p.id, 'unresolved', 'Несколько машин / неясно'); toast?.('Оставлено нерешённым'); await load(); }
+                          catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                          setBusy(false);
+                        }}>На фото несколько машин / неясно</button>
+                        <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
+                          setBusy(true);
+                          try { await recordDecision(p.id, 'unresolved', 'Не могу определить'); toast?.('Оставлено нерешённым'); await load(); }
+                          catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                          setBusy(false);
+                        }}>Не могу определить</button>
                       </div>
-                    ) : null}
-                    {renderActions(p)}
-                  </div>
+                      {renderTech(p)}
+                    </div>
+                  ))}
                 </div>
-              ))}
-            </div>
-          </div>
-        ) : null}
+              </div>
+            ))}
 
-        {filteredDisputed.length > 0 ? (
-          <div className="card" style={{ padding: 12 }}>
-            <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Спорные фотографии (загружено {disputedItems.length} из {summary?.totals?.disputed ?? disputedItems.length})</div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-              {filteredDisputed.map((p) => (
-                <div key={p.id} style={{ border: '1px solid var(--line)', padding: 8, display: 'grid', gridTemplateColumns: '120px 1fr', gap: 12 }}>
-                  <img src={photoSrc(p.url)} alt="" style={{ width: 120, height: 90, objectFit: 'cover', background: '#222', cursor: 'pointer' }} onClick={() => setLightbox({ photos: [p], index: 0 })} />
-                  <div>
-                    {renderMeta(p)}
-                    {renderActions(p)}
-                  </div>
+            {ocrUnreviewed.length > 0 ? (
+              <div className="card" style={{ padding: 12 }}>
+                <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Номер на фото не совпадает с номером в карточке</div>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+                  {ocrUnreviewed.map((p) => (
+                    <div key={p.id} style={{ border: '1px solid var(--line)', padding: 8, display: 'grid', gridTemplateColumns: '160px 1fr', gap: 12 }}>
+                      <img src={photoSrc(p.url)} alt="" style={{ width: 160, height: 120, objectFit: 'contain', background: '#222', cursor: 'pointer' }} onClick={() => setLightbox({ photos: [p], index: 0 })} />
+                      <div>
+                        <div style={{ fontSize: 12, color: '#a00', marginBottom: 4 }}>{attributionReason(p, false)}</div>
+                        {renderCarInfo(p)}
+                        {p.candidates && p.candidates.length > 0 ? (
+                          <div style={{ marginTop: 8, display: 'flex', flexDirection: 'column', gap: 6 }}>
+                            <div style={{ fontSize: 12, color: '#555' }}>Возможные правильные карточки (сравните фото):</div>
+                            {p.candidates.map((c) => {
+                              const candCar = carById.get(String(c.id));
+                              const candPhoto = candCar?.photos?.[0]?.url;
+                              return (
+                                <div key={c.id} style={{ display: 'grid', gridTemplateColumns: '64px 1fr', gap: 8, border: '1px solid var(--line)', padding: 6, borderRadius: 4 }}>
+                                  <img src={photoSrc(candPhoto || '')} alt="" style={{ width: 64, height: 48, objectFit: 'cover', background: '#222' }} />
+                                  <div>
+                                    <div style={{ fontSize: 12 }}><strong>{c.registry_no}</strong> · номер {c.plate || '—'}</div>
+                                    {candCar ? <div style={{ fontSize: 11, color: '#666' }}>{candCar.year} · {candCar.series} · {candCar.body} · {candCar.color_name || candCar.color_simple || '—'}</div> : null}
+                                    <button className="btn btn-ghost" style={{ fontSize: 12, marginTop: 4 }} disabled={busy} onClick={async () => {
+                                      if (!window.confirm(`Перенести фото #${p.id} в карточку ${c.registry_no}?`)) return;
+                                      setBusy(true);
+                                      try { await moveOne(p.id, c.id); toast?.('Фото перенесено'); await load(); reload?.(); }
+                                      catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                                      setBusy(false);
+                                    }}>Фото от другой машины → перенести сюда</button>
+                                  </div>
+                                </div>
+                              );
+                            })}
+                          </div>
+                        ) : null}
+                        <div style={{ marginTop: 8, display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                          <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
+                            setBusy(true);
+                            try { await verifyOne(p.id); toast?.('Привязка подтверждена'); await load(); reload?.(); }
+                            catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                            setBusy(false);
+                          }}>Это фото действительно этой машины</button>
+                          <div style={{ display: 'flex', alignItems: 'center', gap: 4, flexWrap: 'wrap' }}>
+                            <input list="car-registry-list" placeholder="Реестровый номер правильной машины" value={manualTarget[p.id] || ''} onChange={(e) => setManualTarget((prev) => ({ ...prev, [p.id]: e.target.value }))} style={{ maxWidth: 240, fontSize: 12 }} disabled={busy} />
+                            <button className="btn" style={{ fontSize: 12 }} disabled={busy || !(manualTarget[p.id] || '').trim()} onClick={async () => {
+                              const car = resolveCar(manualTarget[p.id] || '');
+                              if (!car) { toast?.('Карточка не найдена', 'error'); return; }
+                              if (!window.confirm(`Перенести фото #${p.id} в карточку ${car.registry_no}?`)) return;
+                              setBusy(true);
+                              try { await moveOne(p.id, car.id); toast?.('Фото перенесено'); await load(); reload?.(); }
+                              catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                              setBusy(false);
+                            }}>Перенести</button>
+                          </div>
+                          <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
+                            setBusy(true);
+                            try { await recordDecision(p.id, 'unresolved', 'Несколько машин / неясно'); toast?.('Оставлено нерешённым'); await load(); }
+                            catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                            setBusy(false);
+                          }}>На фото несколько машин / неясно</button>
+                          <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
+                            setBusy(true);
+                            try { await recordDecision(p.id, 'unresolved', 'Не могу определить'); toast?.('Оставлено нерешённым'); await load(); }
+                            catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                            setBusy(false);
+                          }}>Не могу определить</button>
+                        </div>
+                        {renderTech(p)}
+                      </div>
+                    </div>
+                  ))}
                 </div>
-              ))}
-            </div>
-          </div>
-        ) : null}
+              </div>
+            ) : null}
 
-        {filteredHidden.length > 0 ? (
+            {openGroups.length === 0 && ocrUnreviewed.length === 0 ? (
+              <div className="empty-state" style={{ marginTop: 20 }}>
+                <h3>Нет задач по привязке</h3>
+                <p>В выбранном фильтре фотографий не найдено.</p>
+              </div>
+            ) : null}
+          </>
+        ) : (
+          <>
+            {disputedUnreviewed.length > 0 ? (
+              <div className="card" style={{ padding: 12 }}>
+                <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Фотографии, которые модель считает посторонними (только рекомендация, не факт)</div>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+                  {disputedUnreviewed.map((p) => (
+                    <div key={p.id} style={{ border: '1px solid var(--line)', padding: 8, display: 'grid', gridTemplateColumns: '160px 1fr', gap: 12 }}>
+                      <img src={photoSrc(p.url)} alt="" style={{ width: 160, height: 120, objectFit: 'contain', background: '#222', cursor: 'pointer' }} onClick={() => setLightbox({ photos: [p], index: 0 })} />
+                      <div>
+                        <div style={{ fontSize: 12, color: '#a00', marginBottom: 4 }}>
+                          {p.disputed_reason || 'Модель предполагает, что это не Opel Rekord. Это не установленный факт.'}
+                        </div>
+                        {renderCarInfo(p)}
+                        <div style={{ marginTop: 8, display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                          <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
+                            setBusy(true);
+                            try {
+                              await post('/api/photos/disputed/restore', { ids: [p.id] });
+                              await post('/api/photo-review/decision', { photo_id: p.id, action: 'keep', note: 'Это Opel Rekord — оставить' });
+                              toast?.('Фото оставлено в реестре');
+                              await load(); reload?.();
+                            } catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                            setBusy(false);
+                          }}>Это Opel Rekord — оставить</button>
+                          <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
+                            if (!window.confirm(`Отметить фото #${p.id} как мусор и удалить из реестра?`)) return;
+                            setBusy(true);
+                            try {
+                              await post('/api/photos/disputed/delete', { ids: [p.id] });
+                              toast?.('Фото отмечено как мусор');
+                              await load(); reload?.();
+                            } catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                            setBusy(false);
+                          }}>Это не Opel Rekord — отметить как мусор</button>
+                          <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
+                            setBusy(true);
+                            try { await recordDecision(p.id, 'unresolved', 'Не уверен'); toast?.('Оставлено нерешённым'); await load(); }
+                            catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                            setBusy(false);
+                          }}>Не уверен</button>
+                        </div>
+                        {renderTech(p)}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ) : (
+              <div className="empty-state" style={{ marginTop: 20 }}>
+                <h3>Нет фотографий на проверку мусора</h3>
+                <p>Модель не сформировала рекомендаций или все они уже проверены.</p>
+              </div>
+            )}
+          </>
+        )}
+
+        {hiddenItems.length > 0 ? (
           <div className="card" style={{ padding: 12 }}>
-            <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Скрытые фотографии, требующие проверки (загружено {hiddenItems.length} из {summary?.totals?.hidden ?? hiddenItems.length})</div>
+            <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Скрытые фотографии, требующие проверки</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-              {filteredHidden.map((p) => (
+              {hiddenItems.filter((x) => !x.reviewed).map((p) => (
                 <div key={p.id} style={{ border: '1px solid var(--line)', padding: 8, display: 'grid', gridTemplateColumns: '120px 1fr', gap: 12 }}>
-                  <img src={photoSrc(p.url)} alt="" style={{ width: 120, height: 90, objectFit: 'cover', background: '#222', cursor: 'pointer' }} onClick={() => setLightbox({ photos: [p], index: 0 })} />
+                  <img src={photoSrc(p.url)} alt="" style={{ width: 120, height: 90, objectFit: 'contain', background: '#222', cursor: 'pointer' }} onClick={() => setLightbox({ photos: [p], index: 0 })} />
                   <div>
-                    {renderMeta(p)}
+                    {renderCarInfo(p)}
                     <div style={{ fontSize: 12, color: '#666', marginTop: 6 }}>Скрытые фото не переносятся до восстановления.</div>
-                    {renderActions(p)}
+                    <div style={{ marginTop: 8, display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                      <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
+                        setBusy(true);
+                        try { await restoreHiddenOne(p.id); toast?.('Фото восстановлено'); await load(); reload?.(); }
+                        catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
+                        setBusy(false);
+                      }}>Восстановить из скрытых</button>
+                    </div>
+                    {renderTech(p)}
                   </div>
                 </div>
               ))}
             </div>
-          </div>
-        ) : null}
-
-        {!loading && filteredCross.length === 0 && filteredOcr.length === 0 && filteredDisputed.length === 0 && filteredHidden.length === 0 ? (
-          <div className="empty-state" style={{ marginTop: 20 }}>
-            <h3>Нет фотографий для проверки</h3>
-            <p>В выбранном фильтре фотографий не найдено.</p>
           </div>
         ) : null}
       </div>
@@ -475,11 +479,7 @@ export default function PhotoReviewPage({
       ) : null}
 
       {lightbox ? (
-        <Lightbox
-          photos={lightbox.photos.map((p) => ({ url: photoSrc(p.url), caption: p.caption || p.registry_no }))}
-          startIndex={lightbox.index}
-          onClose={() => setLightbox(null)}
-        />
+        <Lightbox photos={lightbox.photos.map((p) => ({ url: photoSrc(p.url), caption: p.caption || p.registry_no }))} startIndex={lightbox.index} onClose={() => setLightbox(null)} />
       ) : null}
     </div>
   );

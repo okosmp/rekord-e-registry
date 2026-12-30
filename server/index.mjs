@@ -366,6 +366,8 @@ app.get('/api/photos/disputed/train', (_req, res) => ok(res, junkRetrainStatus()
 app.post('/api/photos/disputed/train', (_req, res) => {
   try {
     const result = startJunkRetrain();
+    // Если задача поставлена в очередь во время уже идущего прогона — это не ошибка.
+    if (result.queued) return ok(res, result);
     if (!result.started) return fail(res, 409, 'Обучение модели уже идёт');
     return ok(res, result);
   } catch (err) {

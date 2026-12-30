@@ -1,19 +1,19 @@
 {
- "trainedAt": "2026-12-29T10:35:42Z",
- "labels": 3695,
- "used": 3674,
+ "trainedAt": "2026-12-30T13:30:46Z",
+ "labels": 3707,
+ "used": 3686,
  "junk": 1649,
- "keep": 2025,
+ "keep": 2037,
  "features": "CLIP ViT-B/32 (512)",
  "folds": 5,
- "oofAuc": 0.841,
+ "oofAuc": 0.8332,
  "threshold": 0.35,
  "eval": {
-  "n": 3674,
-  "auc": 0.841,
-  "precisionJunk": 0.7338,
-  "recallJunk": 0.7271,
-  "accuracy": 0.7591
+  "n": 3686,
+  "auc": 0.8332,
+  "precisionJunk": 0.725,
+  "recallJunk": 0.7113,
+  "accuracy": 0.7501
  },
  "model": "логистическая регрессия (numpy)"
 }

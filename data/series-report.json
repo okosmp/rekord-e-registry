@@ -1,13 +1,18 @@
 {
- "generatedAt": "2026-12-29T12:22:56Z",
+ "generatedAt": "2026-12-30T13:17:13Z",
  "model": {
   "model": "CLIP ViT-B/32 + текстовые подсказки CLIP + год/кузов машины + softmax; ручные метки вес 6",
-  "eval_grouped": null,
-  "trained_at": "2026-12-29T12:22:56Z"
+  "eval_grouped": {
+   "n": 6041,
+   "acc": 0.883,
+   "human_n": 989,
+   "human_acc": 0.8756
+  },
+  "trained_at": "2026-12-30T13:17:13Z"
  },
- "updated": 4,
- "weak": 683,
- "noPhoto": 344,
+ "updated": 60,
+ "weak": 626,
+ "noPhoto": 341,
  "entries": [
   {
    "registryNo": "RE-1977-033",
@@ -66,6 +71,16 @@
    "status": "weak"
   },
   {
+   "registryNo": "RE-1977-238",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.556,
+   "margin": 0.113,
+   "photos": 1,
+   "reason": "неуверенно: E1 56%",
+   "status": "weak"
+  },
+  {
    "registryNo": "RE-1977-252",
    "before": "E1",
    "pred": "неизвестно",
@@ -74,13 +89,23 @@
    "status": "weak"
   },
   {
+   "registryNo": "RE-1977-383",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.515,
+   "margin": 0.031,
+   "photos": 2,
+   "reason": "неуверенно: E1 52%",
+   "status": "weak"
+  },
+  {
    "registryNo": "RE-1977-420",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.758,
-   "margin": 0.517,
+   "conf": 0.724,
+   "margin": 0.449,
    "photos": 3,
-   "reason": "неуверенно: E1 76%",
+   "reason": "неуверенно: E1 72%",
    "status": "weak"
   },
   {
@@ -124,11 +149,23 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1977-555",
+   "registryNo": "RE-1977-549",
    "before": "E1",
-   "pred": "неизвестно",
-   "conf": null,
-   "reason": "нет фото",
+   "pred": "E1",
+   "conf": 0.755,
+   "margin": 0.509,
+   "photos": 3,
+   "reason": "неуверенно: E1 75%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-573",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.532,
+   "margin": 0.064,
+   "photos": 2,
+   "reason": "неуверенно: E1 53%",
    "status": "weak"
   },
   {
@@ -196,13 +233,13 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1977-703",
+   "registryNo": "RE-1977-698",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.653,
-   "margin": 0.307,
-   "photos": 2,
-   "reason": "неуверенно: E1 65%",
+   "conf": 0.638,
+   "margin": 0.275,
+   "photos": 1,
+   "reason": "неуверенно: E1 64%",
    "status": "weak"
   },
   {
@@ -219,6 +256,16 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1977-752",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.631,
+   "margin": 0.262,
+   "photos": 1,
+   "reason": "неуверенно: E2 63%",
    "status": "weak"
   },
   {
@@ -374,6 +421,26 @@
    "status": "weak"
   },
   {
+   "registryNo": "RE-1978-166",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.535,
+   "margin": 0.069,
+   "photos": 2,
+   "reason": "неуверенно: E2 53%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1978-175",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.68,
+   "margin": 0.361,
+   "photos": 1,
+   "reason": "неуверенно: E2 68%",
+   "status": "weak"
+  },
+  {
    "registryNo": "RE-1979-080",
    "before": "E1",
    "pred": "неизвестно",
@@ -395,6 +462,16 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1979-097",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.624,
+   "margin": 0.249,
+   "photos": 4,
+   "reason": "неуверенно: E1 62%",
    "status": "weak"
   },
   {
@@ -430,23 +507,13 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1979-104",
+   "registryNo": "RE-1979-110",
    "before": "E1",
-   "pred": "E2",
-   "conf": 0.662,
-   "margin": 0.325,
-   "photos": 3,
-   "reason": "неуверенно: E2 66%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1979-106",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.587,
-   "margin": 0.174,
-   "photos": 1,
-   "reason": "неуверенно: E2 59%",
+   "pred": "E1",
+   "conf": 0.542,
+   "margin": 0.083,
+   "photos": 4,
+   "reason": "неуверенно: E1 54%",
    "status": "weak"
   },
   {
@@ -570,23 +637,33 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1979-179",
+   "registryNo": "RE-1979-156",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.665,
-   "margin": 0.331,
-   "photos": 4,
-   "reason": "неуверенно: E1 67%",
+   "conf": 0.729,
+   "margin": 0.458,
+   "photos": 2,
+   "reason": "неуверенно: E1 73%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1979-229",
+   "registryNo": "RE-1979-158",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.703,
-   "margin": 0.406,
-   "photos": 2,
-   "reason": "неуверенно: E1 70%",
+   "conf": 0.513,
+   "margin": 0.025,
+   "photos": 1,
+   "reason": "неуверенно: E1 51%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1979-231",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.675,
+   "margin": 0.351,
+   "photos": 4,
+   "reason": "неуверенно: E1 68%",
    "status": "weak"
   },
   {
@@ -654,13 +731,33 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1980-104",
+   "registryNo": "RE-1980-080",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.662,
+   "margin": 0.324,
+   "photos": 1,
+   "reason": "неуверенно: E2 66%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-082",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.617,
-   "margin": 0.234,
+   "conf": 0.677,
+   "margin": 0.353,
    "photos": 4,
-   "reason": "неуверенно: E1 62%",
+   "reason": "неуверенно: E1 68%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-085",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.513,
+   "margin": 0.025,
+   "photos": 2,
+   "reason": "неуверенно: E1 51%",
    "status": "weak"
   },
   {
@@ -677,16 +774,6 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1980-111",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.542,
-   "margin": 0.083,
-   "photos": 2,
-   "reason": "неуверенно: E1 54%",
    "status": "weak"
   },
   {
@@ -778,13 +865,43 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1980-133",
+   "registryNo": "RE-1980-127",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.556,
+   "margin": 0.113,
+   "photos": 2,
+   "reason": "неуверенно: E1 56%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-130",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.573,
+   "margin": 0.146,
+   "photos": 3,
+   "reason": "неуверенно: E1 57%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-132",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.562,
-   "margin": 0.124,
-   "photos": 1,
-   "reason": "неуверенно: E2 56%",
+   "conf": 0.631,
+   "margin": 0.261,
+   "photos": 2,
+   "reason": "неуверенно: E2 63%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-148",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.579,
+   "margin": 0.158,
+   "photos": 2,
+   "reason": "неуверенно: E1 58%",
    "status": "weak"
   },
   {
@@ -796,13 +913,43 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1980-196",
+   "registryNo": "RE-1980-160",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.68,
-   "margin": 0.36,
-   "photos": 4,
+   "conf": 0.522,
+   "margin": 0.044,
+   "photos": 2,
+   "reason": "неуверенно: E1 52%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-162",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.682,
+   "margin": 0.364,
+   "photos": 2,
    "reason": "неуверенно: E1 68%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-165",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.538,
+   "margin": 0.077,
+   "photos": 1,
+   "reason": "неуверенно: E1 54%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1980-184",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.655,
+   "margin": 0.31,
+   "photos": 1,
+   "reason": "неуверенно: E2 65%",
    "status": "weak"
   },
   {
@@ -814,11 +961,41 @@
    "status": "weak"
   },
   {
+   "registryNo": "RE-1981-045",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.68,
+   "margin": 0.361,
+   "photos": 4,
+   "reason": "неуверенно: E1 68%",
+   "status": "weak"
+  },
+  {
    "registryNo": "RE-1981-047",
    "before": "E1",
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-051",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.631,
+   "margin": 0.262,
+   "photos": 4,
+   "reason": "неуверенно: E1 63%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-062",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.719,
+   "margin": 0.439,
+   "photos": 2,
+   "reason": "неуверенно: E1 72%",
    "status": "weak"
   },
   {
@@ -942,123 +1119,153 @@
    "status": "weak"
   },
   {
+   "registryNo": "RE-1981-105",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.667,
+   "margin": 0.334,
+   "photos": 1,
+   "reason": "неуверенно: E1 67%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-106",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.588,
+   "margin": 0.176,
+   "photos": 2,
+   "reason": "неуверенно: E2 59%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-108",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.711,
+   "margin": 0.423,
+   "photos": 3,
+   "reason": "неуверенно: E1 71%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-112",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.565,
+   "margin": 0.13,
+   "photos": 2,
+   "reason": "неуверенно: E2 56%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-114",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.607,
+   "margin": 0.214,
+   "photos": 1,
+   "reason": "неуверенно: E2 61%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-116",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.589,
+   "margin": 0.178,
+   "photos": 1,
+   "reason": "неуверенно: E1 59%",
+   "status": "weak"
+  },
+  {
    "registryNo": "RE-1981-123",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.635,
-   "margin": 0.271,
+   "conf": 0.602,
+   "margin": 0.204,
    "photos": 3,
-   "reason": "неуверенно: E1 64%",
+   "reason": "неуверенно: E1 60%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1981-126",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.564,
-   "margin": 0.128,
+   "conf": 0.656,
+   "margin": 0.312,
    "photos": 2,
+   "reason": "неуверенно: E1 66%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-127",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.652,
+   "margin": 0.303,
+   "photos": 2,
+   "reason": "неуверенно: E2 65%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-129",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.63,
+   "margin": 0.261,
+   "photos": 3,
+   "reason": "неуверенно: E1 63%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-130",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.56,
+   "margin": 0.119,
+   "photos": 1,
    "reason": "неуверенно: E1 56%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1981-142",
-   "before": "E2",
+   "registryNo": "RE-1981-133",
+   "before": "E1",
    "pred": "E1",
-   "conf": 0.506,
-   "margin": 0.012,
+   "conf": 0.539,
+   "margin": 0.078,
    "photos": 2,
-   "reason": "неуверенно: E1 51%",
+   "reason": "неуверенно: E1 54%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1981-134",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.653,
+   "margin": 0.306,
+   "photos": 4,
+   "reason": "неуверенно: E1 65%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1981-147",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.681,
-   "margin": 0.362,
+   "conf": 0.623,
+   "margin": 0.246,
    "photos": 1,
-   "reason": "неуверенно: E1 68%",
+   "reason": "неуверенно: E1 62%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1981-154",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.574,
-   "margin": 0.148,
-   "photos": 4,
-   "reason": "неуверенно: E1 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1981-155",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.528,
-   "margin": 0.057,
-   "photos": 4,
-   "reason": "неуверенно: E1 53%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1981-157",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.586,
-   "margin": 0.171,
-   "photos": 4,
-   "reason": "неуверенно: E1 59%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1981-158",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.609,
-   "margin": 0.218,
-   "photos": 2,
-   "reason": "неуверенно: E1 61%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1981-162",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.52,
-   "margin": 0.041,
-   "photos": 4,
-   "reason": "неуверенно: E1 52%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1981-164",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.567,
-   "margin": 0.135,
-   "photos": 2,
-   "reason": "неуверенно: E1 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1981-168",
+   "registryNo": "RE-1982-060",
    "before": "E1",
    "pred": "E1",
    "conf": 0.674,
-   "margin": 0.348,
-   "photos": 2,
-   "reason": "неуверенно: E1 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1981-169",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.575,
-   "margin": 0.149,
+   "margin": 0.347,
    "photos": 4,
-   "reason": "неуверенно: E1 57%",
+   "reason": "неуверенно: E1 67%",
    "status": "weak"
   },
   {
@@ -1070,23 +1277,23 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-072",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.677,
-   "margin": 0.353,
-   "photos": 3,
-   "reason": "неуверенно: E1 68%",
+   "registryNo": "RE-1982-066",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.504,
+   "margin": 0.008,
+   "photos": 4,
+   "reason": "неуверенно: E2 50%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-077",
+   "registryNo": "RE-1982-074",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.513,
-   "margin": 0.027,
-   "photos": 2,
-   "reason": "неуверенно: E1 51%",
+   "pred": "E2",
+   "conf": 0.51,
+   "margin": 0.02,
+   "photos": 4,
+   "reason": "неуверенно: E2 51%",
    "status": "weak"
   },
   {
@@ -1103,16 +1310,6 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-081",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.715,
-   "margin": 0.429,
-   "photos": 3,
-   "reason": "неуверенно: E1 71%",
    "status": "weak"
   },
   {
@@ -1156,6 +1353,16 @@
    "status": "weak"
   },
   {
+   "registryNo": "RE-1982-1004",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.575,
+   "margin": 0.15,
+   "photos": 2,
+   "reason": "неуверенно: E2 58%",
+   "status": "weak"
+  },
+  {
    "registryNo": "RE-1982-1005",
    "before": "E1",
    "pred": "неизвестно",
@@ -1164,203 +1371,113 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1010",
+   "registryNo": "RE-1982-1020",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.633,
-   "margin": 0.266,
-   "photos": 1,
-   "reason": "неуверенно: E1 63%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1017",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.629,
-   "margin": 0.258,
-   "photos": 1,
-   "reason": "неуверенно: E1 63%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1018",
-   "before": "E2",
    "pred": "E2",
-   "conf": 0.637,
-   "margin": 0.274,
+   "conf": 0.662,
+   "margin": 0.323,
    "photos": 1,
-   "reason": "неуверенно: E2 64%",
+   "reason": "неуверенно: E2 66%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1022",
-   "before": "E1",
+   "registryNo": "RE-1982-1023",
+   "before": "E2",
    "pred": "E1",
-   "conf": 0.56,
-   "margin": 0.12,
+   "conf": 0.637,
+   "margin": 0.275,
    "photos": 1,
-   "reason": "неуверенно: E1 56%",
+   "reason": "неуверенно: E1 64%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-1024",
    "before": "E2",
-   "pred": "E1",
-   "conf": 0.685,
-   "margin": 0.369,
+   "pred": "E2",
+   "conf": 0.553,
+   "margin": 0.106,
    "photos": 1,
-   "reason": "неуверенно: E1 68%",
+   "reason": "неуверенно: E2 55%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1025",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.576,
+   "margin": 0.152,
+   "photos": 1,
+   "reason": "неуверенно: E1 58%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-1027",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.682,
-   "margin": 0.364,
+   "conf": 0.527,
+   "margin": 0.054,
    "photos": 1,
-   "reason": "неуверенно: E1 68%",
+   "reason": "неуверенно: E1 53%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1036",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.634,
-   "margin": 0.268,
-   "photos": 2,
-   "reason": "неуверенно: E2 63%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1038",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.533,
-   "margin": 0.065,
-   "photos": 2,
-   "reason": "неуверенно: E2 53%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1041",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.551,
-   "margin": 0.102,
-   "photos": 1,
-   "reason": "неуверенно: E2 55%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1050",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.616,
-   "margin": 0.231,
-   "photos": 1,
-   "reason": "неуверенно: E2 62%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1052",
+   "registryNo": "RE-1982-1031",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.647,
-   "margin": 0.294,
+   "conf": 0.635,
+   "margin": 0.27,
+   "photos": 2,
+   "reason": "неуверенно: E1 63%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1042",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.699,
+   "margin": 0.397,
    "photos": 1,
+   "reason": "неуверенно: E2 70%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1074",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.652,
+   "margin": 0.305,
+   "photos": 4,
    "reason": "неуверенно: E1 65%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1055",
+   "registryNo": "RE-1982-1078",
    "before": "E2",
    "pred": "E1",
-   "conf": 0.681,
-   "margin": 0.362,
-   "photos": 1,
-   "reason": "неуверенно: E1 68%",
+   "conf": 0.607,
+   "margin": 0.214,
+   "photos": 4,
+   "reason": "неуверенно: E1 61%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1060",
+   "registryNo": "RE-1982-1079",
    "before": "E2",
-   "pred": "E2",
-   "conf": 0.5,
-   "margin": 0.001,
-   "photos": 2,
-   "reason": "неуверенно: E2 50%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1061",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.652,
-   "margin": 0.305,
-   "photos": 1,
-   "reason": "неуверенно: E2 65%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1066",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.653,
-   "margin": 0.305,
+   "pred": "E1",
+   "conf": 0.521,
+   "margin": 0.041,
    "photos": 4,
-   "reason": "неуверенно: E2 65%",
+   "reason": "неуверенно: E1 52%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1073",
+   "registryNo": "RE-1982-1082",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.502,
-   "margin": 0.004,
+   "conf": 0.699,
+   "margin": 0.398,
    "photos": 4,
-   "reason": "неуверенно: E1 50%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1075",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.54,
-   "margin": 0.079,
-   "photos": 4,
-   "reason": "неуверенно: E1 54%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1076",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.57,
-   "margin": 0.14,
-   "photos": 4,
-   "reason": "неуверенно: E1 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1083",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.571,
-   "margin": 0.141,
-   "photos": 4,
-   "reason": "неуверенно: E1 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1086",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.655,
-   "margin": 0.311,
-   "photos": 4,
-   "reason": "неуверенно: E1 66%",
+   "reason": "неуверенно: E1 70%",
    "status": "weak"
   },
   {
@@ -1388,26 +1505,6 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1092",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.699,
-   "margin": 0.398,
-   "photos": 1,
-   "reason": "неуверенно: E2 70%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1101",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.507,
-   "margin": 0.014,
-   "photos": 2,
-   "reason": "неуверенно: E2 51%",
-   "status": "weak"
-  },
-  {
    "registryNo": "RE-1982-1102",
    "before": "E1",
    "pred": "неизвестно",
@@ -1424,13 +1521,13 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1105",
+   "registryNo": "RE-1982-1106",
    "before": "E1",
-   "pred": "E2",
-   "conf": 0.716,
-   "margin": 0.433,
+   "pred": "E1",
+   "conf": 0.681,
+   "margin": 0.361,
    "photos": 3,
-   "reason": "неуверенно: E2 72%",
+   "reason": "неуверенно: E1 68%",
    "status": "weak"
   },
   {
@@ -1522,46 +1619,6 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1119",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.638,
-   "margin": 0.277,
-   "photos": 2,
-   "reason": "неуверенно: E1 64%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1121",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.548,
-   "margin": 0.097,
-   "photos": 2,
-   "reason": "неуверенно: E2 55%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1123",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.532,
-   "margin": 0.064,
-   "photos": 2,
-   "reason": "неуверенно: E2 53%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1128",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.593,
-   "margin": 0.187,
-   "photos": 2,
-   "reason": "неуверенно: E2 59%",
-   "status": "weak"
-  },
-  {
    "registryNo": "RE-1982-1131",
    "before": "E2",
    "pred": "неизвестно",
@@ -1570,43 +1627,13 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1135",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.622,
-   "margin": 0.244,
-   "photos": 2,
-   "reason": "неуверенно: E1 62%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1137",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.502,
-   "margin": 0.005,
-   "photos": 3,
-   "reason": "неуверенно: E2 50%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1141",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.691,
-   "margin": 0.382,
-   "photos": 1,
-   "reason": "неуверенно: E2 69%",
-   "status": "weak"
-  },
-  {
    "registryNo": "RE-1982-1147",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.505,
-   "margin": 0.009,
+   "conf": 0.594,
+   "margin": 0.187,
    "photos": 1,
-   "reason": "неуверенно: E2 50%",
+   "reason": "неуверенно: E2 59%",
    "status": "weak"
   },
   {
@@ -1626,103 +1653,43 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1165",
+   "registryNo": "RE-1982-1164",
    "before": "E2",
    "pred": "E1",
-   "conf": 0.602,
-   "margin": 0.205,
+   "conf": 0.536,
+   "margin": 0.072,
    "photos": 1,
-   "reason": "неуверенно: E1 60%",
+   "reason": "неуверенно: E1 54%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1169",
-   "before": "E2",
+   "registryNo": "RE-1982-1170",
+   "before": "E1",
    "pred": "E1",
-   "conf": 0.608,
-   "margin": 0.216,
+   "conf": 0.616,
+   "margin": 0.232,
    "photos": 1,
-   "reason": "неуверенно: E1 61%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1173",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.624,
-   "margin": 0.249,
-   "photos": 2,
    "reason": "неуверенно: E1 62%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1174",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.636,
-   "margin": 0.272,
-   "photos": 3,
-   "reason": "неуверенно: E2 64%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-1175",
    "before": "E1",
-   "pred": "E2",
-   "conf": 0.605,
-   "margin": 0.21,
+   "pred": "E1",
+   "conf": 0.506,
+   "margin": 0.012,
    "photos": 2,
-   "reason": "неуверенно: E2 61%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1176",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.554,
-   "margin": 0.108,
-   "photos": 1,
-   "reason": "неуверенно: E2 55%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1178",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.67,
-   "margin": 0.34,
-   "photos": 1,
-   "reason": "неуверенно: E2 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1179",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.572,
-   "margin": 0.145,
-   "photos": 1,
-   "reason": "неуверенно: E2 57%",
+   "reason": "неуверенно: E1 51%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-1180",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.673,
-   "margin": 0.346,
+   "conf": 0.539,
+   "margin": 0.078,
    "photos": 1,
-   "reason": "неуверенно: E1 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1182",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.559,
-   "margin": 0.118,
-   "photos": 1,
-   "reason": "неуверенно: E2 56%",
+   "reason": "неуверенно: E1 54%",
    "status": "weak"
   },
   {
@@ -1734,83 +1701,43 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1184",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.545,
-   "margin": 0.089,
-   "photos": 1,
-   "reason": "неуверенно: E1 54%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1194",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.529,
-   "margin": 0.057,
-   "photos": 2,
-   "reason": "неуверенно: E2 53%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1195",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.698,
-   "margin": 0.397,
-   "photos": 2,
-   "reason": "неуверенно: E2 70%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1197",
+   "registryNo": "RE-1982-1191",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.72,
-   "margin": 0.439,
-   "photos": 2,
-   "reason": "неуверенно: E1 72%",
+   "pred": "E2",
+   "conf": 0.604,
+   "margin": 0.208,
+   "photos": 1,
+   "reason": "неуверенно: E2 60%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1196",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.606,
+   "margin": 0.213,
+   "photos": 1,
+   "reason": "неуверенно: E2 61%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-1200",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.523,
-   "margin": 0.046,
+   "conf": 0.744,
+   "margin": 0.488,
    "photos": 2,
-   "reason": "неуверенно: E2 52%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1202",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.591,
-   "margin": 0.182,
-   "photos": 2,
-   "reason": "неуверенно: E1 59%",
+   "reason": "неуверенно: E2 74%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-1205",
    "before": "E2",
-   "pred": "E1",
-   "conf": 0.682,
-   "margin": 0.365,
-   "photos": 1,
-   "reason": "неуверенно: E1 68%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1208",
-   "before": "E2",
    "pred": "E2",
-   "conf": 0.502,
-   "margin": 0.004,
+   "conf": 0.635,
+   "margin": 0.269,
    "photos": 1,
-   "reason": "неуверенно: E2 50%",
+   "reason": "неуверенно: E2 63%",
    "status": "weak"
   },
   {
@@ -1838,13 +1765,13 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1220",
-   "before": "E2",
+   "registryNo": "RE-1982-1223",
+   "before": "E1",
    "pred": "E2",
-   "conf": 0.65,
-   "margin": 0.299,
-   "photos": 1,
-   "reason": "неуверенно: E2 65%",
+   "conf": 0.622,
+   "margin": 0.245,
+   "photos": 2,
+   "reason": "неуверенно: E2 62%",
    "status": "weak"
   },
   {
@@ -1856,142 +1783,192 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1226",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.573,
-   "margin": 0.145,
-   "photos": 1,
-   "reason": "неуверенно: E1 57%",
-   "status": "weak"
-  },
-  {
    "registryNo": "RE-1982-1230",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.683,
-   "margin": 0.365,
+   "conf": 0.676,
+   "margin": 0.353,
    "photos": 2,
    "reason": "неуверенно: E2 68%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1231",
-   "before": "E2",
+   "registryNo": "RE-1982-1237",
+   "before": "E1",
    "pred": "E1",
-   "conf": 0.586,
-   "margin": 0.171,
-   "photos": 2,
-   "reason": "неуверенно: E1 59%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1233",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.681,
-   "margin": 0.361,
+   "conf": 0.555,
+   "margin": 0.109,
    "photos": 1,
-   "reason": "неуверенно: E2 68%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1236",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.682,
-   "margin": 0.363,
-   "photos": 2,
-   "reason": "неуверенно: E2 68%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1238",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.588,
-   "margin": 0.175,
-   "photos": 1,
-   "reason": "неуверенно: E2 59%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1248",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.681,
-   "margin": 0.362,
-   "photos": 1,
-   "reason": "неуверенно: E1 68%",
+   "reason": "неуверенно: E1 55%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-1251",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.675,
-   "margin": 0.349,
-   "photos": 3,
-   "reason": "неуверенно: E1 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1261",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.58,
-   "margin": 0.159,
-   "photos": 2,
-   "reason": "неуверенно: E1 58%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1267",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.604,
-   "margin": 0.208,
-   "photos": 1,
-   "reason": "неуверенно: E1 60%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1270",
-   "before": "E2",
    "pred": "E2",
-   "conf": 0.661,
-   "margin": 0.322,
+   "conf": 0.635,
+   "margin": 0.271,
+   "photos": 3,
+   "reason": "неуверенно: E2 64%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1253",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.621,
+   "margin": 0.242,
+   "photos": 2,
+   "reason": "неуверенно: E2 62%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1260",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.534,
+   "margin": 0.069,
+   "photos": 2,
+   "reason": "неуверенно: E1 53%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1263",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.646,
+   "margin": 0.292,
+   "photos": 4,
+   "reason": "неуверенно: E1 65%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1265",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.655,
+   "margin": 0.311,
    "photos": 1,
    "reason": "неуверенно: E2 66%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1276",
+   "registryNo": "RE-1982-1266",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.551,
+   "margin": 0.102,
+   "photos": 2,
+   "reason": "неуверенно: E2 55%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1268",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.644,
-   "margin": 0.288,
+   "conf": 0.635,
+   "margin": 0.27,
+   "photos": 2,
+   "reason": "неуверенно: E1 63%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1272",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.699,
+   "margin": 0.398,
    "photos": 1,
-   "reason": "неуверенно: E1 64%",
+   "reason": "неуверенно: E1 70%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1275",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.693,
+   "margin": 0.386,
+   "photos": 4,
+   "reason": "неуверенно: E1 69%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1277",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.53,
+   "margin": 0.06,
+   "photos": 1,
+   "reason": "неуверенно: E2 53%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1278",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.55,
+   "margin": 0.101,
+   "photos": 2,
+   "reason": "неуверенно: E1 55%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-1282",
    "before": "E2",
-   "pred": "E1",
-   "conf": 0.748,
-   "margin": 0.495,
+   "pred": "E2",
+   "conf": 0.651,
+   "margin": 0.302,
    "photos": 3,
-   "reason": "неуверенно: E1 75%",
+   "reason": "неуверенно: E2 65%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1311",
+   "registryNo": "RE-1982-1285",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.524,
-   "margin": 0.048,
+   "conf": 0.597,
+   "margin": 0.194,
+   "photos": 1,
+   "reason": "неуверенно: E1 60%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1286",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.701,
+   "margin": 0.403,
    "photos": 4,
+   "reason": "неуверенно: E1 70%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1289",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.606,
+   "margin": 0.213,
+   "photos": 2,
+   "reason": "неуверенно: E2 61%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1290",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.54,
+   "margin": 0.079,
+   "photos": 3,
+   "reason": "неуверенно: E2 54%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-1294",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.521,
+   "margin": 0.042,
+   "photos": 3,
    "reason": "неуверенно: E1 52%",
    "status": "weak"
   },
@@ -1999,250 +1976,120 @@
    "registryNo": "RE-1982-1312",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.669,
-   "margin": 0.337,
+   "conf": 0.691,
+   "margin": 0.382,
    "photos": 4,
-   "reason": "неуверенно: E1 67%",
+   "reason": "неуверенно: E1 69%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1317",
-   "before": "E1",
+   "registryNo": "RE-1982-1316",
+   "before": "E2",
    "pred": "E2",
-   "conf": 0.588,
-   "margin": 0.176,
-   "photos": 4,
-   "reason": "неуверенно: E2 59%",
+   "conf": 0.516,
+   "margin": 0.031,
+   "photos": 2,
+   "reason": "неуверенно: E2 52%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-132",
    "before": "E2",
-   "pred": "E2",
-   "conf": 0.642,
-   "margin": 0.285,
+   "pred": "E1",
+   "conf": 0.697,
+   "margin": 0.395,
    "photos": 2,
-   "reason": "неуверенно: E2 64%",
+   "reason": "неуверенно: E1 70%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1320",
+   "registryNo": "RE-1982-1321",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.537,
-   "margin": 0.073,
+   "conf": 0.645,
+   "margin": 0.289,
    "photos": 4,
-   "reason": "неуверенно: E1 54%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1322",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.548,
-   "margin": 0.097,
-   "photos": 4,
-   "reason": "неуверенно: E1 55%",
+   "reason": "неуверенно: E1 64%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-1325",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.542,
-   "margin": 0.085,
+   "conf": 0.624,
+   "margin": 0.248,
    "photos": 4,
-   "reason": "неуверенно: E1 54%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1328",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.535,
-   "margin": 0.071,
-   "photos": 4,
-   "reason": "неуверенно: E1 54%",
+   "reason": "неуверенно: E1 62%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-1332",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.641,
-   "margin": 0.283,
+   "conf": 0.649,
+   "margin": 0.299,
    "photos": 4,
-   "reason": "неуверенно: E2 64%",
+   "reason": "неуверенно: E2 65%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1333",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.551,
-   "margin": 0.102,
-   "photos": 2,
-   "reason": "неуверенно: E1 55%",
+   "registryNo": "RE-1982-1338",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.502,
+   "margin": 0.004,
+   "photos": 4,
+   "reason": "неуверенно: E2 50%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1334",
-   "before": "E1",
+   "registryNo": "RE-1982-1347",
+   "before": "E2",
    "pred": "E1",
-   "conf": 0.619,
-   "margin": 0.238,
+   "conf": 0.615,
+   "margin": 0.231,
    "photos": 4,
    "reason": "неуверенно: E1 62%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-1335",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.55,
-   "margin": 0.099,
-   "photos": 4,
-   "reason": "неуверенно: E2 55%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1337",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.628,
-   "margin": 0.256,
-   "photos": 4,
-   "reason": "неуверенно: E1 63%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1339",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.628,
-   "margin": 0.256,
-   "photos": 4,
-   "reason": "неуверенно: E2 63%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1340",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.538,
-   "margin": 0.076,
-   "photos": 4,
-   "reason": "неуверенно: E2 54%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-1345",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.57,
-   "margin": 0.14,
-   "photos": 4,
-   "reason": "неуверенно: E1 57%",
-   "status": "weak"
-  },
-  {
    "registryNo": "RE-1982-137",
    "before": "E2",
-   "pred": "E2",
-   "conf": 0.72,
-   "margin": 0.44,
-   "photos": 3,
-   "reason": "неуверенно: E2 72%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-173",
-   "before": "E2",
    "pred": "E1",
-   "conf": 0.507,
-   "margin": 0.013,
+   "conf": 0.682,
+   "margin": 0.364,
    "photos": 3,
-   "reason": "неуверенно: E1 51%",
+   "reason": "неуверенно: E1 68%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-196",
+   "registryNo": "RE-1982-149",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.661,
-   "margin": 0.321,
-   "photos": 1,
-   "reason": "неуверенно: E2 66%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-198",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.578,
-   "margin": 0.156,
+   "conf": 0.673,
+   "margin": 0.346,
    "photos": 2,
-   "reason": "неуверенно: E1 58%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-206",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.529,
-   "margin": 0.058,
-   "photos": 1,
-   "reason": "неуверенно: E1 53%",
+   "reason": "неуверенно: E2 67%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-208",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.504,
-   "margin": 0.007,
+   "conf": 0.524,
+   "margin": 0.048,
    "photos": 4,
-   "reason": "неуверенно: E2 50%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-213",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.577,
-   "margin": 0.155,
-   "photos": 4,
-   "reason": "неуверенно: E2 58%",
+   "reason": "неуверенно: E2 52%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-234",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.669,
-   "margin": 0.338,
+   "conf": 0.572,
+   "margin": 0.145,
    "photos": 1,
-   "reason": "неуверенно: E1 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-245",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.513,
-   "margin": 0.025,
-   "photos": 1,
-   "reason": "неуверенно: E1 51%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-252",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.517,
-   "margin": 0.035,
-   "photos": 2,
-   "reason": "неуверенно: E2 52%",
+   "reason": "неуверенно: E1 57%",
    "status": "weak"
   },
   {
@@ -2254,6 +2101,26 @@
    "status": "weak"
   },
   {
+   "registryNo": "RE-1982-271",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.687,
+   "margin": 0.374,
+   "photos": 1,
+   "reason": "неуверенно: E2 69%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-284",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.584,
+   "margin": 0.167,
+   "photos": 1,
+   "reason": "неуверенно: E1 58%",
+   "status": "weak"
+  },
+  {
    "registryNo": "RE-1982-285",
    "before": "E2",
    "pred": "неизвестно",
@@ -2262,241 +2129,91 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-301",
+   "registryNo": "RE-1982-290",
    "before": "E2",
    "pred": "E1",
-   "conf": 0.585,
-   "margin": 0.171,
+   "conf": 0.621,
+   "margin": 0.242,
+   "photos": 4,
+   "reason": "неуверенно: E1 62%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1982-335",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.662,
+   "margin": 0.323,
    "photos": 1,
-   "reason": "неуверенно: E1 59%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-313",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.618,
-   "margin": 0.236,
-   "photos": 2,
-   "reason": "неуверенно: E2 62%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-317",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.732,
-   "margin": 0.464,
-   "photos": 3,
-   "reason": "неуверенно: E2 73%",
+   "reason": "неуверенно: E2 66%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-353",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.526,
-   "margin": 0.052,
+   "conf": 0.559,
+   "margin": 0.118,
    "photos": 4,
-   "reason": "неуверенно: E2 53%",
+   "reason": "неуверенно: E2 56%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-361",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.673,
-   "margin": 0.345,
+   "conf": 0.614,
+   "margin": 0.229,
    "photos": 3,
-   "reason": "неуверенно: E1 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-379",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.686,
-   "margin": 0.372,
-   "photos": 4,
-   "reason": "неуверенно: E2 69%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-380",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.677,
-   "margin": 0.354,
-   "photos": 1,
-   "reason": "неуверенно: E2 68%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-384",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.652,
-   "margin": 0.305,
-   "photos": 1,
-   "reason": "неуверенно: E2 65%",
+   "reason": "неуверенно: E1 61%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-402",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.529,
-   "margin": 0.059,
+   "pred": "E2",
+   "conf": 0.558,
+   "margin": 0.115,
    "photos": 2,
-   "reason": "неуверенно: E1 53%",
+   "reason": "неуверенно: E2 56%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-408",
+   "registryNo": "RE-1982-421",
    "before": "E2",
-   "pred": "E1",
-   "conf": 0.537,
-   "margin": 0.074,
-   "photos": 2,
-   "reason": "неуверенно: E1 54%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-410",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.525,
-   "margin": 0.051,
-   "photos": 1,
-   "reason": "неуверенно: E1 53%",
+   "pred": "E2",
+   "conf": 0.541,
+   "margin": 0.081,
+   "photos": 4,
+   "reason": "неуверенно: E2 54%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-422",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.506,
-   "margin": 0.012,
+   "conf": 0.509,
+   "margin": 0.017,
    "photos": 2,
    "reason": "неуверенно: E2 51%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-432",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.69,
-   "margin": 0.381,
+   "registryNo": "RE-1982-477",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.576,
+   "margin": 0.152,
    "photos": 2,
-   "reason": "неуверенно: E1 69%",
+   "reason": "неуверенно: E2 58%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-443",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.672,
-   "margin": 0.344,
-   "photos": 4,
-   "reason": "неуверенно: E1 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-450",
+   "registryNo": "RE-1982-537",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.632,
-   "margin": 0.263,
-   "photos": 1,
-   "reason": "неуверенно: E1 63%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-455",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.621,
-   "margin": 0.243,
-   "photos": 2,
-   "reason": "неуверенно: E1 62%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-464",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.645,
-   "margin": 0.29,
-   "photos": 4,
-   "reason": "неуверенно: E1 64%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-465",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.673,
-   "margin": 0.346,
-   "photos": 2,
-   "reason": "неуверенно: E2 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-506",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.571,
-   "margin": 0.142,
-   "photos": 1,
-   "reason": "неуверенно: E1 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-538",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.527,
-   "margin": 0.054,
-   "photos": 2,
-   "reason": "неуверенно: E1 53%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-544",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.706,
-   "margin": 0.411,
-   "photos": 3,
-   "reason": "неуверенно: E2 71%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-545",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.758,
-   "margin": 0.517,
-   "photos": 3,
-   "reason": "неуверенно: E2 76%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-561",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.513,
-   "margin": 0.026,
-   "photos": 4,
-   "reason": "неуверенно: E1 51%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-563",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.648,
-   "margin": 0.296,
+   "conf": 0.65,
+   "margin": 0.301,
    "photos": 1,
    "reason": "неуверенно: E1 65%",
    "status": "weak"
@@ -2504,371 +2221,81 @@
   {
    "registryNo": "RE-1982-588",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.687,
-   "margin": 0.374,
+   "pred": "E2",
+   "conf": 0.512,
+   "margin": 0.023,
    "photos": 2,
-   "reason": "неуверенно: E1 69%",
+   "reason": "неуверенно: E2 51%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-617",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.646,
-   "margin": 0.292,
-   "photos": 1,
-   "reason": "неуверенно: E2 65%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-624",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.553,
-   "margin": 0.105,
-   "photos": 2,
-   "reason": "неуверенно: E2 55%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-634",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.686,
-   "margin": 0.373,
-   "photos": 2,
-   "reason": "неуверенно: E2 69%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-637",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.557,
-   "margin": 0.114,
-   "photos": 2,
-   "reason": "неуверенно: E2 56%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-639",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.608,
-   "margin": 0.217,
-   "photos": 2,
-   "reason": "неуверенно: E2 61%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-644",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.551,
-   "margin": 0.103,
-   "photos": 1,
-   "reason": "неуверенно: E2 55%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-647",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.605,
-   "margin": 0.211,
-   "photos": 1,
-   "reason": "неуверенно: E2 61%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-650",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.559,
-   "margin": 0.118,
-   "photos": 2,
-   "reason": "неуверенно: E2 56%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-653",
+   "registryNo": "RE-1982-626",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.501,
-   "margin": 0.002,
+   "conf": 0.525,
+   "margin": 0.05,
    "photos": 1,
-   "reason": "неуверенно: E1 50%",
+   "reason": "неуверенно: E1 52%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-654",
-   "before": "E2",
+   "registryNo": "RE-1982-657",
+   "before": "E1",
    "pred": "E2",
-   "conf": 0.653,
-   "margin": 0.305,
-   "photos": 1,
-   "reason": "неуверенно: E2 65%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-656",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.528,
-   "margin": 0.056,
-   "photos": 1,
-   "reason": "неуверенно: E1 53%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-658",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.576,
-   "margin": 0.152,
-   "photos": 1,
-   "reason": "неуверенно: E1 58%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-660",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.641,
-   "margin": 0.281,
+   "conf": 0.723,
+   "margin": 0.446,
    "photos": 2,
-   "reason": "неуверенно: E2 64%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-661",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.616,
-   "margin": 0.233,
-   "photos": 2,
-   "reason": "неуверенно: E2 62%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-668",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.607,
-   "margin": 0.215,
-   "photos": 2,
-   "reason": "неуверенно: E2 61%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-669",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.689,
-   "margin": 0.377,
-   "photos": 1,
-   "reason": "неуверенно: E2 69%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-678",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.654,
-   "margin": 0.307,
-   "photos": 1,
-   "reason": "неуверенно: E2 65%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-680",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.545,
-   "margin": 0.091,
-   "photos": 1,
-   "reason": "неуверенно: E2 55%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-687",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.565,
-   "margin": 0.129,
-   "photos": 1,
-   "reason": "неуверенно: E2 56%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-689",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.665,
-   "margin": 0.329,
-   "photos": 1,
-   "reason": "неуверенно: E2 66%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-690",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.665,
-   "margin": 0.33,
-   "photos": 1,
-   "reason": "неуверенно: E2 66%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-699",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.674,
-   "margin": 0.349,
-   "photos": 1,
-   "reason": "неуверенно: E2 67%",
+   "reason": "неуверенно: E2 72%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-701",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.697,
-   "margin": 0.394,
+   "conf": 0.684,
+   "margin": 0.368,
    "photos": 1,
-   "reason": "неуверенно: E2 70%",
+   "reason": "неуверенно: E2 68%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-705",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.556,
-   "margin": 0.112,
-   "photos": 1,
-   "reason": "неуверенно: E2 56%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-708",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.564,
-   "margin": 0.128,
-   "photos": 1,
-   "reason": "неуверенно: E2 56%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-712",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.562,
-   "margin": 0.124,
-   "photos": 2,
-   "reason": "неуверенно: E2 56%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-713",
+   "registryNo": "RE-1982-718",
    "before": "E2",
    "pred": "E1",
-   "conf": 0.644,
-   "margin": 0.287,
+   "conf": 0.572,
+   "margin": 0.145,
    "photos": 1,
-   "reason": "неуверенно: E1 64%",
+   "reason": "неуверенно: E1 57%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-724",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.658,
-   "margin": 0.315,
-   "photos": 1,
-   "reason": "неуверенно: E1 66%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-725",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.547,
-   "margin": 0.093,
-   "photos": 1,
-   "reason": "неуверенно: E1 55%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-733",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.589,
-   "margin": 0.178,
-   "photos": 1,
-   "reason": "неуверенно: E2 59%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-751",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.579,
-   "margin": 0.159,
-   "photos": 1,
-   "reason": "неуверенно: E2 58%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-769",
+   "registryNo": "RE-1982-748",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.644,
-   "margin": 0.288,
+   "conf": 0.596,
+   "margin": 0.192,
    "photos": 1,
-   "reason": "неуверенно: E2 64%",
+   "reason": "неуверенно: E2 60%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-772",
+   "registryNo": "RE-1982-756",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.549,
-   "margin": 0.098,
+   "conf": 0.674,
+   "margin": 0.348,
    "photos": 1,
-   "reason": "неуверенно: E2 55%",
+   "reason": "неуверенно: E2 67%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-810",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.695,
-   "margin": 0.39,
-   "photos": 1,
-   "reason": "неуверенно: E2 70%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-821",
-   "before": "E2",
+   "registryNo": "RE-1982-818",
+   "before": "E1",
    "pred": "E1",
-   "conf": 0.512,
-   "margin": 0.024,
+   "conf": 0.601,
+   "margin": 0.203,
    "photos": 1,
-   "reason": "неуверенно: E1 51%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-833",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.614,
-   "margin": 0.228,
-   "photos": 1,
-   "reason": "неуверенно: E2 61%",
+   "reason": "неуверенно: E1 60%",
    "status": "weak"
   },
   {
@@ -2880,193 +2307,43 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-844",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.536,
-   "margin": 0.072,
-   "photos": 1,
-   "reason": "неуверенно: E2 54%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-847",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.651,
-   "margin": 0.302,
-   "photos": 1,
-   "reason": "неуверенно: E2 65%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-868",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.572,
-   "margin": 0.143,
-   "photos": 1,
-   "reason": "неуверенно: E1 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-873",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.6,
-   "margin": 0.2,
-   "photos": 1,
-   "reason": "неуверенно: E1 60%",
-   "status": "weak"
-  },
-  {
    "registryNo": "RE-1982-877",
    "before": "E2",
    "pred": "E1",
-   "conf": 0.679,
-   "margin": 0.358,
+   "conf": 0.538,
+   "margin": 0.076,
    "photos": 1,
-   "reason": "неуверенно: E1 68%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-883",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.669,
-   "margin": 0.338,
-   "photos": 2,
-   "reason": "неуверенно: E2 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-888",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.513,
-   "margin": 0.025,
-   "photos": 1,
-   "reason": "неуверенно: E2 51%",
+   "reason": "неуверенно: E1 54%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-889",
    "before": "E2",
    "pred": "E1",
-   "conf": 0.565,
-   "margin": 0.13,
+   "conf": 0.526,
+   "margin": 0.053,
    "photos": 1,
-   "reason": "неуверенно: E1 56%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-890",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.647,
-   "margin": 0.294,
-   "photos": 1,
-   "reason": "неуверенно: E1 65%",
+   "reason": "неуверенно: E1 53%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-891",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.682,
-   "margin": 0.365,
+   "conf": 0.672,
+   "margin": 0.345,
    "photos": 1,
-   "reason": "неуверенно: E1 68%",
+   "reason": "неуверенно: E1 67%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-894",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.51,
-   "margin": 0.02,
-   "photos": 1,
-   "reason": "неуверенно: E1 51%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-897",
-   "before": "E2",
+   "registryNo": "RE-1982-893",
+   "before": "E1",
    "pred": "E2",
-   "conf": 0.573,
-   "margin": 0.146,
-   "photos": 1,
-   "reason": "неуверенно: E2 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-909",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.52,
-   "margin": 0.04,
-   "photos": 1,
-   "reason": "неуверенно: E1 52%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-910",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.539,
-   "margin": 0.077,
-   "photos": 1,
-   "reason": "неуверенно: E2 54%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-911",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.534,
-   "margin": 0.068,
-   "photos": 1,
-   "reason": "неуверенно: E1 53%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-920",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.517,
-   "margin": 0.033,
-   "photos": 1,
-   "reason": "неуверенно: E2 52%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-926",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.648,
-   "margin": 0.297,
-   "photos": 1,
-   "reason": "неуверенно: E1 65%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-927",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.681,
-   "margin": 0.361,
+   "conf": 0.685,
+   "margin": 0.37,
    "photos": 1,
    "reason": "неуверенно: E2 68%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-928",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.644,
-   "margin": 0.289,
-   "photos": 1,
-   "reason": "неуверенно: E1 64%",
    "status": "weak"
   },
   {
@@ -3075,16 +2352,6 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-932",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.694,
-   "margin": 0.388,
-   "photos": 1,
-   "reason": "неуверенно: E2 69%",
    "status": "weak"
   },
   {
@@ -3112,56 +2379,6 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-952",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.694,
-   "margin": 0.389,
-   "photos": 1,
-   "reason": "неуверенно: E1 69%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-961",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.696,
-   "margin": 0.393,
-   "photos": 1,
-   "reason": "неуверенно: E2 70%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-967",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.62,
-   "margin": 0.24,
-   "photos": 1,
-   "reason": "неуверенно: E2 62%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-971",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.679,
-   "margin": 0.358,
-   "photos": 1,
-   "reason": "неуверенно: E1 68%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1982-973",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.611,
-   "margin": 0.221,
-   "photos": 1,
-   "reason": "неуверенно: E1 61%",
-   "status": "weak"
-  },
-  {
    "registryNo": "RE-1982-974",
    "before": "E1",
    "pred": "неизвестно",
@@ -3178,23 +2395,23 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1982-987",
+   "registryNo": "RE-1982-978",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.651,
-   "margin": 0.302,
+   "conf": 0.606,
+   "margin": 0.212,
    "photos": 1,
-   "reason": "неуверенно: E2 65%",
+   "reason": "неуверенно: E2 61%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1982-989",
    "before": "E2",
-   "pred": "E2",
-   "conf": 0.669,
-   "margin": 0.338,
+   "pred": "E1",
+   "conf": 0.656,
+   "margin": 0.312,
    "photos": 1,
-   "reason": "неуверенно: E2 67%",
+   "reason": "неуверенно: E1 66%",
    "status": "weak"
   },
   {
@@ -3222,93 +2439,23 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-101",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.663,
-   "margin": 0.327,
-   "photos": 3,
-   "reason": "неуверенно: E2 66%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-102",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.512,
-   "margin": 0.025,
-   "photos": 4,
-   "reason": "неуверенно: E1 51%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-104",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.522,
-   "margin": 0.043,
-   "photos": 2,
-   "reason": "неуверенно: E1 52%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-106",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.665,
-   "margin": 0.33,
-   "photos": 2,
-   "reason": "неуверенно: E1 66%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-107",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.518,
-   "margin": 0.036,
-   "photos": 4,
-   "reason": "неуверенно: E1 52%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-108",
+   "registryNo": "RE-1983-105",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.6,
-   "margin": 0.201,
+   "conf": 0.603,
+   "margin": 0.206,
    "photos": 4,
    "reason": "неуверенно: E2 60%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-113",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.617,
-   "margin": 0.234,
-   "photos": 4,
-   "reason": "неуверенно: E2 62%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-115",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.557,
-   "margin": 0.114,
-   "photos": 4,
-   "reason": "неуверенно: E2 56%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-117",
-   "before": "E2",
+   "registryNo": "RE-1983-116",
+   "before": "E1",
    "pred": "E1",
-   "conf": 0.549,
-   "margin": 0.098,
+   "conf": 0.528,
+   "margin": 0.057,
    "photos": 4,
-   "reason": "неуверенно: E1 55%",
+   "reason": "неуверенно: E1 53%",
    "status": "weak"
   },
   {
@@ -3317,16 +2464,6 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-123",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.653,
-   "margin": 0.306,
-   "photos": 4,
-   "reason": "неуверенно: E1 65%",
    "status": "weak"
   },
   {
@@ -3346,16 +2483,6 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-130",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.522,
-   "margin": 0.044,
-   "photos": 2,
-   "reason": "неуверенно: E2 52%",
-   "status": "weak"
-  },
-  {
    "registryNo": "RE-1983-131",
    "before": "E2",
    "pred": "неизвестно",
@@ -3372,71 +2499,11 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-134",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.59,
-   "margin": 0.179,
-   "photos": 4,
-   "reason": "неуверенно: E2 59%",
-   "status": "weak"
-  },
-  {
    "registryNo": "RE-1983-135",
    "before": "E2",
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-144",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.617,
-   "margin": 0.233,
-   "photos": 4,
-   "reason": "неуверенно: E2 62%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-145",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.61,
-   "margin": 0.22,
-   "photos": 4,
-   "reason": "неуверенно: E2 61%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-146",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.689,
-   "margin": 0.378,
-   "photos": 4,
-   "reason": "неуверенно: E1 69%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-150",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.686,
-   "margin": 0.372,
-   "photos": 4,
-   "reason": "неуверенно: E2 69%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-151",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.695,
-   "margin": 0.39,
-   "photos": 1,
-   "reason": "неуверенно: E1 70%",
    "status": "weak"
   },
   {
@@ -3448,153 +2515,53 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-155",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.575,
-   "margin": 0.15,
-   "photos": 2,
-   "reason": "неуверенно: E1 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-159",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.5,
-   "margin": 0.001,
-   "photos": 2,
-   "reason": "неуверенно: E1 50%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-161",
+   "registryNo": "RE-1983-154",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.642,
-   "margin": 0.283,
-   "photos": 4,
-   "reason": "неуверенно: E2 64%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-164",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.67,
-   "margin": 0.341,
-   "photos": 1,
-   "reason": "неуверенно: E1 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-165",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.533,
-   "margin": 0.065,
-   "photos": 1,
-   "reason": "неуверенно: E1 53%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-166",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.628,
-   "margin": 0.256,
-   "photos": 2,
-   "reason": "неуверенно: E2 63%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-170",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.593,
-   "margin": 0.185,
+   "conf": 0.591,
+   "margin": 0.183,
    "photos": 4,
    "reason": "неуверенно: E2 59%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-175",
+   "registryNo": "RE-1983-158",
    "before": "E2",
-   "pred": "E2",
-   "conf": 0.631,
-   "margin": 0.263,
+   "pred": "E1",
+   "conf": 0.598,
+   "margin": 0.196,
    "photos": 4,
-   "reason": "неуверенно: E2 63%",
+   "reason": "неуверенно: E1 60%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-176",
+   "registryNo": "RE-1983-167",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.549,
-   "margin": 0.098,
-   "photos": 4,
-   "reason": "неуверенно: E1 55%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-177",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.512,
-   "margin": 0.025,
-   "photos": 4,
-   "reason": "неуверенно: E1 51%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-181",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.585,
-   "margin": 0.17,
-   "photos": 4,
-   "reason": "неуверенно: E2 59%",
+   "conf": 0.684,
+   "margin": 0.367,
+   "photos": 2,
+   "reason": "неуверенно: E1 68%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1983-187",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.672,
-   "margin": 0.344,
+   "conf": 0.691,
+   "margin": 0.382,
    "photos": 4,
-   "reason": "неуверенно: E2 67%",
+   "reason": "неуверенно: E2 69%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1983-188",
    "before": "E1",
-   "pred": "E2",
-   "conf": 0.586,
-   "margin": 0.171,
+   "pred": "E1",
+   "conf": 0.658,
+   "margin": 0.317,
    "photos": 4,
-   "reason": "неуверенно: E2 59%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-189",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.674,
-   "margin": 0.348,
-   "photos": 3,
-   "reason": "неуверенно: E2 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-190",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.663,
-   "margin": 0.326,
-   "photos": 1,
-   "reason": "неуверенно: E2 66%",
+   "reason": "неуверенно: E1 66%",
    "status": "weak"
   },
   {
@@ -3646,11 +2613,51 @@
    "status": "weak"
   },
   {
+   "registryNo": "RE-1983-197",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.665,
+   "margin": 0.331,
+   "photos": 3,
+   "reason": "неуверенно: E2 67%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-198",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.609,
+   "margin": 0.219,
+   "photos": 1,
+   "reason": "неуверенно: E1 61%",
+   "status": "weak"
+  },
+  {
    "registryNo": "RE-1983-199",
    "before": "E2",
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-205",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.727,
+   "margin": 0.455,
+   "photos": 3,
+   "reason": "неуверенно: E1 73%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-206",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.639,
+   "margin": 0.278,
+   "photos": 3,
+   "reason": "неуверенно: E2 64%",
    "status": "weak"
   },
   {
@@ -3761,110 +2768,40 @@
    "registryNo": "RE-1983-234",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.566,
-   "margin": 0.131,
+   "conf": 0.59,
+   "margin": 0.18,
    "photos": 2,
-   "reason": "неуверенно: E2 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-235",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.513,
-   "margin": 0.025,
-   "photos": 4,
-   "reason": "неуверенно: E1 51%",
+   "reason": "неуверенно: E2 59%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1983-243",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.501,
-   "margin": 0.003,
+   "pred": "E2",
+   "conf": 0.564,
+   "margin": 0.128,
    "photos": 4,
-   "reason": "неуверенно: E1 50%",
+   "reason": "неуверенно: E2 56%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-249",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.507,
-   "margin": 0.014,
-   "photos": 4,
-   "reason": "неуверенно: E1 51%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-252",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.501,
-   "margin": 0.002,
-   "photos": 1,
-   "reason": "неуверенно: E1 50%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-255",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.6,
-   "margin": 0.201,
-   "photos": 3,
-   "reason": "неуверенно: E2 60%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-264",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.606,
-   "margin": 0.212,
-   "photos": 1,
-   "reason": "неуверенно: E2 61%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-265",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.581,
-   "margin": 0.162,
-   "photos": 2,
-   "reason": "неуверенно: E2 58%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-266",
+   "registryNo": "RE-1983-269",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.556,
-   "margin": 0.113,
-   "photos": 2,
-   "reason": "неуверенно: E1 56%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-267",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.574,
-   "margin": 0.148,
-   "photos": 2,
-   "reason": "неуверенно: E2 57%",
+   "conf": 0.62,
+   "margin": 0.239,
+   "photos": 4,
+   "reason": "неуверенно: E1 62%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1983-276",
    "before": "E2",
-   "pred": "E2",
-   "conf": 0.675,
-   "margin": 0.349,
+   "pred": "E1",
+   "conf": 0.514,
+   "margin": 0.028,
    "photos": 4,
-   "reason": "неуверенно: E2 67%",
+   "reason": "неуверенно: E1 51%",
    "status": "weak"
   },
   {
@@ -3879,270 +2816,240 @@
    "registryNo": "RE-1983-279",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.613,
-   "margin": 0.227,
+   "conf": 0.598,
+   "margin": 0.196,
+   "photos": 4,
+   "reason": "неуверенно: E1 60%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-292",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.536,
+   "margin": 0.071,
+   "photos": 4,
+   "reason": "неуверенно: E1 54%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-300",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.606,
+   "margin": 0.211,
    "photos": 4,
    "reason": "неуверенно: E1 61%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-283",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.673,
-   "margin": 0.346,
-   "photos": 1,
-   "reason": "неуверенно: E2 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-284",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.692,
-   "margin": 0.384,
-   "photos": 3,
-   "reason": "неуверенно: E2 69%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-285",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.682,
-   "margin": 0.364,
-   "photos": 1,
-   "reason": "неуверенно: E2 68%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-287",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.697,
-   "margin": 0.393,
-   "photos": 4,
-   "reason": "неуверенно: E2 70%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-289",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.574,
-   "margin": 0.147,
-   "photos": 1,
-   "reason": "неуверенно: E2 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-293",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.72,
-   "margin": 0.441,
-   "photos": 3,
-   "reason": "неуверенно: E2 72%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-301",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.545,
-   "margin": 0.089,
-   "photos": 1,
-   "reason": "неуверенно: E2 54%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-302",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.615,
-   "margin": 0.23,
-   "photos": 1,
-   "reason": "неуверенно: E2 62%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1983-303",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.572,
-   "margin": 0.144,
+   "conf": 0.615,
+   "margin": 0.229,
    "photos": 4,
-   "reason": "неуверенно: E1 57%",
+   "reason": "неуверенно: E1 61%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1983-312",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.563,
-   "margin": 0.126,
-   "photos": 4,
-   "reason": "неуверенно: E1 56%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-320",
-   "before": "E2",
    "pred": "E2",
-   "conf": 0.59,
-   "margin": 0.181,
-   "photos": 1,
+   "conf": 0.586,
+   "margin": 0.172,
+   "photos": 4,
    "reason": "неуверенно: E2 59%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-323",
+   "registryNo": "RE-1983-321",
    "before": "E2",
    "pred": "E1",
-   "conf": 0.514,
-   "margin": 0.029,
-   "photos": 2,
+   "conf": 0.506,
+   "margin": 0.012,
+   "photos": 4,
    "reason": "неуверенно: E1 51%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-326",
+   "registryNo": "RE-1983-327",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.596,
+   "margin": 0.193,
+   "photos": 1,
+   "reason": "неуверенно: E1 60%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-329",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.64,
-   "margin": 0.279,
-   "photos": 4,
-   "reason": "неуверенно: E2 64%",
+   "conf": 0.657,
+   "margin": 0.314,
+   "photos": 3,
+   "reason": "неуверенно: E2 66%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1983-330",
    "before": "E1",
-   "pred": "E2",
-   "conf": 0.681,
-   "margin": 0.363,
+   "pred": "E1",
+   "conf": 0.542,
+   "margin": 0.084,
    "photos": 3,
-   "reason": "неуверенно: E2 68%",
+   "reason": "неуверенно: E1 54%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-331",
-   "before": "E2",
+   "registryNo": "RE-1983-333",
+   "before": "E1",
    "pred": "E2",
-   "conf": 0.623,
-   "margin": 0.245,
+   "conf": 0.617,
+   "margin": 0.234,
    "photos": 2,
    "reason": "неуверенно: E2 62%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-334",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.6,
-   "margin": 0.2,
-   "photos": 1,
-   "reason": "неуверенно: E2 60%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-341",
-   "before": "E2",
+   "registryNo": "RE-1983-340",
+   "before": "E1",
    "pred": "E1",
-   "conf": 0.553,
-   "margin": 0.105,
+   "conf": 0.505,
+   "margin": 0.009,
    "photos": 1,
-   "reason": "неуверенно: E1 55%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-342",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.545,
-   "margin": 0.09,
-   "photos": 1,
-   "reason": "неуверенно: E2 54%",
+   "reason": "неуверенно: E1 50%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1983-348",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.522,
-   "margin": 0.044,
+   "pred": "E2",
+   "conf": 0.555,
+   "margin": 0.109,
    "photos": 4,
-   "reason": "неуверенно: E1 52%",
+   "reason": "неуверенно: E2 55%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-349",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.515,
+   "margin": 0.03,
+   "photos": 4,
+   "reason": "неуверенно: E2 52%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-350",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.655,
+   "margin": 0.31,
+   "photos": 2,
+   "reason": "неуверенно: E1 65%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-352",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.506,
+   "margin": 0.011,
+   "photos": 4,
+   "reason": "неуверенно: E2 51%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1983-354",
    "before": "E1",
-   "pred": "E2",
-   "conf": 0.631,
-   "margin": 0.262,
-   "photos": 4,
-   "reason": "неуверенно: E2 63%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-356",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.519,
-   "margin": 0.039,
-   "photos": 2,
-   "reason": "неуверенно: E2 52%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-358",
-   "before": "E1",
    "pred": "E1",
-   "conf": 0.655,
-   "margin": 0.31,
+   "conf": 0.622,
+   "margin": 0.243,
    "photos": 4,
-   "reason": "неуверенно: E1 65%",
+   "reason": "неуверенно: E1 62%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-357",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.65,
+   "margin": 0.299,
+   "photos": 4,
+   "reason": "неуверенно: E2 65%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1983-364",
    "before": "E2",
-   "pred": "E2",
-   "conf": 0.567,
-   "margin": 0.134,
-   "photos": 4,
-   "reason": "неуверенно: E2 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1983-371",
-   "before": "E1",
    "pred": "E1",
-   "conf": 0.578,
-   "margin": 0.155,
+   "conf": 0.537,
+   "margin": 0.075,
    "photos": 4,
-   "reason": "неуверенно: E1 58%",
+   "reason": "неуверенно: E1 54%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-376",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.521,
-   "margin": 0.042,
+   "registryNo": "RE-1983-365",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.52,
+   "margin": 0.04,
    "photos": 4,
-   "reason": "неуверенно: E2 52%",
+   "reason": "неуверенно: E1 52%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1983-380",
+   "registryNo": "RE-1983-368",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.668,
-   "margin": 0.335,
+   "conf": 0.677,
+   "margin": 0.355,
    "photos": 4,
-   "reason": "неуверенно: E2 67%",
+   "reason": "неуверенно: E2 68%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-369",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.617,
+   "margin": 0.235,
+   "photos": 2,
+   "reason": "неуверенно: E1 62%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-374",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.656,
+   "margin": 0.311,
+   "photos": 4,
+   "reason": "неуверенно: E2 66%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-377",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.6,
+   "margin": 0.199,
+   "photos": 4,
+   "reason": "неуверенно: E1 60%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1983-382",
+   "before": "E1",
+   "pred": "E2",
+   "conf": 0.529,
+   "margin": 0.058,
+   "photos": 4,
+   "reason": "неуверенно: E2 53%",
    "status": "weak"
   },
   {
@@ -4159,6 +3066,16 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-090",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.503,
+   "margin": 0.005,
+   "photos": 2,
+   "reason": "неуверенно: E1 50%",
    "status": "weak"
   },
   {
@@ -4183,26 +3100,6 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-099",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.599,
-   "margin": 0.199,
-   "photos": 4,
-   "reason": "неуверенно: E1 60%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-101",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.699,
-   "margin": 0.399,
-   "photos": 4,
-   "reason": "неуверенно: E2 70%",
    "status": "weak"
   },
   {
@@ -4262,23 +3159,13 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1984-117",
-   "before": "E1",
+   "registryNo": "RE-1984-118",
+   "before": "E2",
    "pred": "E2",
-   "conf": 0.684,
-   "margin": 0.367,
+   "conf": 0.622,
+   "margin": 0.243,
    "photos": 4,
-   "reason": "неуверенно: E2 68%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-120",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.669,
-   "margin": 0.338,
-   "photos": 4,
-   "reason": "неуверенно: E1 67%",
+   "reason": "неуверенно: E2 62%",
    "status": "weak"
   },
   {
@@ -4298,83 +3185,123 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1984-132",
+   "registryNo": "RE-1984-125",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.624,
+   "margin": 0.248,
+   "photos": 4,
+   "reason": "неуверенно: E1 62%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-133",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.676,
-   "margin": 0.351,
-   "photos": 1,
+   "conf": 0.666,
+   "margin": 0.332,
+   "photos": 3,
+   "reason": "неуверенно: E2 67%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-135",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.679,
+   "margin": 0.358,
+   "photos": 4,
    "reason": "неуверенно: E2 68%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1984-136",
-   "before": "E2",
+   "registryNo": "RE-1984-137",
+   "before": "E1",
    "pred": "E1",
-   "conf": 0.552,
-   "margin": 0.104,
+   "conf": 0.642,
+   "margin": 0.284,
    "photos": 2,
-   "reason": "неуверенно: E1 55%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-154",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.734,
-   "margin": 0.467,
-   "photos": 2,
-   "reason": "неуверенно: E2 73%",
+   "reason": "неуверенно: E1 64%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1984-155",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.553,
-   "margin": 0.107,
+   "conf": 0.55,
+   "margin": 0.101,
    "photos": 1,
    "reason": "неуверенно: E2 55%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1984-166",
+   "registryNo": "RE-1984-161",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.644,
-   "margin": 0.289,
-   "photos": 3,
-   "reason": "неуверенно: E2 64%",
+   "conf": 0.589,
+   "margin": 0.177,
+   "photos": 4,
+   "reason": "неуверенно: E2 59%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1984-168",
+   "registryNo": "RE-1984-162",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.634,
-   "margin": 0.267,
-   "photos": 1,
-   "reason": "неуверенно: E2 63%",
+   "conf": 0.54,
+   "margin": 0.08,
+   "photos": 4,
+   "reason": "неуверенно: E2 54%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-163",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.523,
+   "margin": 0.047,
+   "photos": 4,
+   "reason": "неуверенно: E2 52%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-172",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.677,
+   "margin": 0.354,
+   "photos": 4,
+   "reason": "неуверенно: E1 68%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1984-173",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.587,
-   "margin": 0.175,
+   "conf": 0.667,
+   "margin": 0.335,
    "photos": 4,
-   "reason": "неуверенно: E2 59%",
+   "reason": "неуверенно: E2 67%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1984-176",
    "before": "E1",
-   "pred": "E2",
-   "conf": 0.607,
-   "margin": 0.213,
+   "pred": "E1",
+   "conf": 0.542,
+   "margin": 0.083,
    "photos": 4,
-   "reason": "неуверенно: E2 61%",
+   "reason": "неуверенно: E1 54%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-178",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.585,
+   "margin": 0.17,
+   "photos": 4,
+   "reason": "неуверенно: E2 59%",
    "status": "weak"
   },
   {
@@ -4418,43 +3345,13 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1984-186",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.712,
-   "margin": 0.424,
-   "photos": 3,
-   "reason": "неуверенно: E2 71%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-187",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.625,
-   "margin": 0.25,
-   "photos": 1,
-   "reason": "неуверенно: E2 63%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-189",
+   "registryNo": "RE-1984-188",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.522,
-   "margin": 0.043,
+   "conf": 0.653,
+   "margin": 0.306,
    "photos": 1,
-   "reason": "неуверенно: E2 52%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-190",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.577,
-   "margin": 0.155,
-   "photos": 4,
-   "reason": "неуверенно: E2 58%",
+   "reason": "неуверенно: E2 65%",
    "status": "weak"
   },
   {
@@ -4471,6 +3368,16 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-200",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.513,
+   "margin": 0.026,
+   "photos": 1,
+   "reason": "неуверенно: E2 51%",
    "status": "weak"
   },
   {
@@ -4511,6 +3418,16 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-209",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.575,
+   "margin": 0.15,
+   "photos": 3,
+   "reason": "неуверенно: E2 57%",
    "status": "weak"
   },
   {
@@ -4772,18 +3689,10 @@
   {
    "registryNo": "RE-1984-252",
    "before": "E1",
-   "pred": "неизвестно",
-   "conf": null,
-   "reason": "нет фото",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-255",
-   "before": "E1",
    "pred": "E2",
-   "conf": 0.509,
-   "margin": 0.017,
-   "photos": 2,
+   "conf": 0.507,
+   "margin": 0.014,
+   "photos": 1,
    "reason": "неуверенно: E2 51%",
    "status": "weak"
   },
@@ -4791,110 +3700,70 @@
    "registryNo": "RE-1984-257",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.519,
-   "margin": 0.038,
+   "conf": 0.607,
+   "margin": 0.215,
    "photos": 4,
-   "reason": "неуверенно: E2 52%",
+   "reason": "неуверенно: E2 61%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1984-277",
+   "registryNo": "RE-1984-274",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.557,
-   "margin": 0.113,
-   "photos": 3,
-   "reason": "неуверенно: E2 56%",
+   "conf": 0.579,
+   "margin": 0.157,
+   "photos": 4,
+   "reason": "неуверенно: E2 58%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1984-292",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.537,
-   "margin": 0.074,
-   "photos": 2,
-   "reason": "неуверенно: E1 54%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-294",
+   "registryNo": "RE-1984-275",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.531,
-   "margin": 0.062,
-   "photos": 1,
-   "reason": "неуверенно: E2 53%",
+   "conf": 0.6,
+   "margin": 0.199,
+   "photos": 4,
+   "reason": "неуверенно: E2 60%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1984-297",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.582,
-   "margin": 0.163,
-   "photos": 1,
-   "reason": "неуверенно: E1 58%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-301",
-   "before": "E2",
    "pred": "E2",
-   "conf": 0.584,
-   "margin": 0.168,
+   "conf": 0.534,
+   "margin": 0.069,
    "photos": 1,
-   "reason": "неуверенно: E2 58%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-303",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.526,
-   "margin": 0.052,
-   "photos": 2,
-   "reason": "неуверенно: E1 53%",
+   "reason": "неуверенно: E2 53%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1984-310",
    "before": "E1",
-   "pred": "E2",
-   "conf": 0.691,
-   "margin": 0.382,
-   "photos": 1,
-   "reason": "неуверенно: E2 69%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-311",
-   "before": "E2",
    "pred": "E1",
-   "conf": 0.517,
-   "margin": 0.034,
+   "conf": 0.659,
+   "margin": 0.319,
    "photos": 1,
-   "reason": "неуверенно: E1 52%",
+   "reason": "неуверенно: E1 66%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1984-318",
+   "registryNo": "RE-1984-325",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.665,
-   "margin": 0.331,
-   "photos": 3,
-   "reason": "неуверенно: E1 67%",
+   "conf": 0.501,
+   "margin": 0.002,
+   "photos": 2,
+   "reason": "неуверенно: E1 50%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1984-329",
+   "registryNo": "RE-1984-331",
    "before": "E2",
-   "pred": "E1",
-   "conf": 0.55,
-   "margin": 0.101,
-   "photos": 2,
-   "reason": "неуверенно: E1 55%",
+   "pred": "E2",
+   "conf": 0.667,
+   "margin": 0.334,
+   "photos": 3,
+   "reason": "неуверенно: E2 67%",
    "status": "weak"
   },
   {
@@ -4909,10 +3778,10 @@
    "registryNo": "RE-1984-341",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.716,
-   "margin": 0.432,
+   "conf": 0.554,
+   "margin": 0.107,
    "photos": 2,
-   "reason": "неуверенно: E2 72%",
+   "reason": "неуверенно: E2 55%",
    "status": "weak"
   },
   {
@@ -4926,96 +3795,26 @@
   {
    "registryNo": "RE-1984-351",
    "before": "E1",
-   "pred": "E2",
-   "conf": 0.656,
-   "margin": 0.312,
+   "pred": "E1",
+   "conf": 0.536,
+   "margin": 0.072,
    "photos": 4,
-   "reason": "неуверенно: E2 66%",
+   "reason": "неуверенно: E1 54%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1984-353",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.661,
-   "margin": 0.322,
-   "photos": 2,
-   "reason": "неуверенно: E1 66%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-356",
-   "before": "E1",
    "pred": "E2",
-   "conf": 0.609,
-   "margin": 0.217,
+   "conf": 0.598,
+   "margin": 0.195,
    "photos": 2,
-   "reason": "неуверенно: E2 61%",
+   "reason": "неуверенно: E2 60%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1984-363",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.672,
-   "margin": 0.345,
-   "photos": 4,
-   "reason": "неуверенно: E1 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-364",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.67,
-   "margin": 0.339,
-   "photos": 1,
-   "reason": "неуверенно: E2 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-370",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.565,
-   "margin": 0.129,
-   "photos": 4,
-   "reason": "неуверенно: E2 56%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-374",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.603,
-   "margin": 0.206,
-   "photos": 4,
-   "reason": "неуверенно: E2 60%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-382",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.575,
-   "margin": 0.15,
-   "photos": 4,
-   "reason": "неуверенно: E2 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-396",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.674,
-   "margin": 0.349,
-   "photos": 4,
-   "reason": "неуверенно: E1 67%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1984-397",
-   "before": "E2",
    "pred": "E2",
    "conf": 0.659,
    "margin": 0.318,
@@ -5024,33 +3823,143 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1984-401",
-   "before": "E1",
+   "registryNo": "RE-1984-370",
+   "before": "E2",
    "pred": "E2",
-   "conf": 0.604,
-   "margin": 0.207,
+   "conf": 0.681,
+   "margin": 0.361,
+   "photos": 4,
+   "reason": "неуверенно: E2 68%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-373",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.565,
+   "margin": 0.13,
+   "photos": 4,
+   "reason": "неуверенно: E1 57%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-374",
+   "before": "E1",
+   "pred": "E1",
+   "conf": 0.523,
+   "margin": 0.045,
+   "photos": 4,
+   "reason": "неуверенно: E1 52%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-375",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.529,
+   "margin": 0.057,
+   "photos": 4,
+   "reason": "неуверенно: E2 53%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-382",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.571,
+   "margin": 0.142,
+   "photos": 4,
+   "reason": "неуверенно: E2 57%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-383",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.7,
+   "margin": 0.399,
+   "photos": 4,
+   "reason": "неуверенно: E2 70%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-384",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.582,
+   "margin": 0.163,
+   "photos": 4,
+   "reason": "неуверенно: E2 58%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-388",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.598,
+   "margin": 0.197,
+   "photos": 4,
+   "reason": "неуверенно: E1 60%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-391",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.559,
+   "margin": 0.119,
+   "photos": 4,
+   "reason": "неуверенно: E1 56%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-392",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.545,
+   "margin": 0.09,
+   "photos": 4,
+   "reason": "неуверенно: E2 54%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-398",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.605,
+   "margin": 0.209,
    "photos": 4,
    "reason": "неуверенно: E2 60%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1984-404",
-   "before": "E1",
+   "registryNo": "RE-1984-400",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.511,
+   "margin": 0.022,
+   "photos": 4,
+   "reason": "неуверенно: E2 51%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1984-406",
+   "before": "E2",
    "pred": "E1",
-   "conf": 0.614,
-   "margin": 0.228,
+   "conf": 0.576,
+   "margin": 0.152,
    "photos": 2,
-   "reason": "неуверенно: E1 61%",
+   "reason": "неуверенно: E1 58%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1984-408",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.513,
-   "margin": 0.027,
+   "pred": "E2",
+   "conf": 0.51,
+   "margin": 0.02,
    "photos": 2,
-   "reason": "неуверенно: E1 51%",
+   "reason": "неуверенно: E2 51%",
    "status": "weak"
   },
   {
@@ -5073,10 +3982,20 @@
    "registryNo": "RE-1985-095",
    "before": "E1",
    "pred": "E1",
-   "conf": 0.574,
-   "margin": 0.149,
+   "conf": 0.672,
+   "margin": 0.345,
    "photos": 4,
-   "reason": "неуверенно: E1 57%",
+   "reason": "неуверенно: E1 67%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-096",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.659,
+   "margin": 0.318,
+   "photos": 3,
+   "reason": "неуверенно: E2 66%",
    "status": "weak"
   },
   {
@@ -5085,6 +4004,16 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-108",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.621,
+   "margin": 0.242,
+   "photos": 4,
+   "reason": "неуверенно: E1 62%",
    "status": "weak"
   },
   {
@@ -5144,6 +4073,26 @@
    "status": "weak"
   },
   {
+   "registryNo": "RE-1985-124",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.632,
+   "margin": 0.263,
+   "photos": 3,
+   "reason": "неуверенно: E1 63%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-126",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.585,
+   "margin": 0.169,
+   "photos": 4,
+   "reason": "неуверенно: E2 58%",
+   "status": "weak"
+  },
+  {
    "registryNo": "RE-1985-127",
    "before": "E2",
    "pred": "неизвестно",
@@ -5200,13 +4149,13 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1985-135",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.553,
-   "margin": 0.105,
+   "registryNo": "RE-1985-136",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.501,
+   "margin": 0.002,
    "photos": 4,
-   "reason": "неуверенно: E2 55%",
+   "reason": "неуверенно: E1 50%",
    "status": "weak"
   },
   {
@@ -5242,21 +4191,43 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1985-167",
+   "registryNo": "RE-1985-161",
    "before": "E2",
-   "pred": "E2",
-   "conf": 0.636,
-   "margin": 0.272,
-   "photos": 1,
-   "reason": "неуверенно: E2 64%",
+   "pred": "E1",
+   "conf": 0.578,
+   "margin": 0.155,
+   "photos": 4,
+   "reason": "неуверенно: E1 58%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1985-168",
+   "registryNo": "RE-1985-172",
    "before": "E2",
-   "pred": "неизвестно",
-   "conf": null,
-   "reason": "нет фото",
+   "pred": "E2",
+   "conf": 0.564,
+   "margin": 0.128,
+   "photos": 4,
+   "reason": "неуверенно: E2 56%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-174",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.532,
+   "margin": 0.065,
+   "photos": 4,
+   "reason": "неуверенно: E2 53%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-176",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.675,
+   "margin": 0.35,
+   "photos": 4,
+   "reason": "неуверенно: E2 68%",
    "status": "weak"
   },
   {
@@ -5271,10 +4242,30 @@
    "registryNo": "RE-1985-184",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.593,
-   "margin": 0.185,
+   "conf": 0.69,
+   "margin": 0.38,
    "photos": 4,
-   "reason": "неуверенно: E2 59%",
+   "reason": "неуверенно: E2 69%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-186",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.554,
+   "margin": 0.107,
+   "photos": 4,
+   "reason": "неуверенно: E1 55%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-187",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.547,
+   "margin": 0.093,
+   "photos": 4,
+   "reason": "неуверенно: E1 55%",
    "status": "weak"
   },
   {
@@ -5342,13 +4333,13 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1985-204",
-   "before": "E1",
-   "pred": "E2",
-   "conf": 0.578,
-   "margin": 0.156,
-   "photos": 4,
-   "reason": "неуверенно: E2 58%",
+   "registryNo": "RE-1985-208",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.608,
+   "margin": 0.215,
+   "photos": 3,
+   "reason": "неуверенно: E1 61%",
    "status": "weak"
   },
   {
@@ -5411,10 +4402,20 @@
    "registryNo": "RE-1985-221",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.665,
-   "margin": 0.331,
+   "conf": 0.765,
+   "margin": 0.531,
    "photos": 3,
-   "reason": "неуверенно: E2 67%",
+   "reason": "неуверенно: E2 77%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-222",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.586,
+   "margin": 0.173,
+   "photos": 3,
+   "reason": "неуверенно: E1 59%",
    "status": "weak"
   },
   {
@@ -5522,133 +4523,173 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1985-259",
+   "registryNo": "RE-1985-271",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.575,
-   "margin": 0.149,
+   "conf": 0.659,
+   "margin": 0.318,
    "photos": 4,
-   "reason": "неуверенно: E2 57%",
+   "reason": "неуверенно: E2 66%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1985-264",
+   "registryNo": "RE-1985-273",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.582,
-   "margin": 0.163,
-   "photos": 1,
-   "reason": "неуверенно: E2 58%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1985-281",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.736,
-   "margin": 0.471,
-   "photos": 2,
-   "reason": "неуверенно: E2 74%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1985-289",
-   "before": "E2",
-   "pred": "E2",
-   "conf": 0.643,
-   "margin": 0.286,
-   "photos": 2,
-   "reason": "неуверенно: E2 64%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1985-295",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.567,
-   "margin": 0.134,
-   "photos": 1,
-   "reason": "неуверенно: E1 57%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1985-305",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.585,
-   "margin": 0.171,
-   "photos": 1,
-   "reason": "неуверенно: E1 59%",
+   "conf": 0.546,
+   "margin": 0.092,
+   "photos": 4,
+   "reason": "неуверенно: E2 55%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1985-313",
    "before": "E2",
-   "pred": "E1",
-   "conf": 0.552,
-   "margin": 0.104,
+   "pred": "E2",
+   "conf": 0.628,
+   "margin": 0.256,
    "photos": 2,
-   "reason": "неуверенно: E1 55%",
+   "reason": "неуверенно: E2 63%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1985-320",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.629,
-   "margin": 0.258,
-   "photos": 2,
-   "reason": "неуверенно: E1 63%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1985-324",
+   "registryNo": "RE-1985-350",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.819,
-   "margin": 0.638,
-   "photos": 3,
-   "reason": "неуверенно: E2 82%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1985-370",
-   "before": "E1",
-   "pred": "E1",
-   "conf": 0.661,
-   "margin": 0.322,
+   "conf": 0.512,
+   "margin": 0.024,
    "photos": 4,
-   "reason": "неуверенно: E1 66%",
+   "reason": "неуверенно: E2 51%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1985-375",
-   "before": "E1",
+   "registryNo": "RE-1985-352",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.558,
+   "margin": 0.116,
+   "photos": 4,
+   "reason": "неуверенно: E1 56%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-354",
+   "before": "E2",
    "pred": "E2",
-   "conf": 0.527,
-   "margin": 0.054,
+   "conf": 0.511,
+   "margin": 0.023,
+   "photos": 4,
+   "reason": "неуверенно: E2 51%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-356",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.662,
+   "margin": 0.324,
+   "photos": 4,
+   "reason": "неуверенно: E2 66%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-357",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.566,
+   "margin": 0.132,
+   "photos": 4,
+   "reason": "неуверенно: E1 57%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-358",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.619,
+   "margin": 0.238,
+   "photos": 4,
+   "reason": "неуверенно: E2 62%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-363",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.529,
+   "margin": 0.058,
    "photos": 4,
    "reason": "неуверенно: E2 53%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1985-376",
+   "registryNo": "RE-1985-369",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.523,
+   "margin": 0.047,
+   "photos": 4,
+   "reason": "неуверенно: E1 52%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-377",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.523,
+   "margin": 0.046,
+   "photos": 4,
+   "reason": "неуверенно: E1 52%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-378",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.519,
+   "margin": 0.038,
+   "photos": 4,
+   "reason": "неуверенно: E1 52%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-387",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.69,
+   "margin": 0.381,
+   "photos": 4,
+   "reason": "неуверенно: E1 69%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-392",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.654,
-   "margin": 0.309,
+   "conf": 0.501,
+   "margin": 0.002,
+   "photos": 4,
+   "reason": "неуверенно: E2 50%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1985-393",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.652,
+   "margin": 0.305,
    "photos": 4,
    "reason": "неуверенно: E2 65%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1985-381",
-   "before": "E1",
+   "registryNo": "RE-1985-394",
+   "before": "E2",
    "pred": "E2",
-   "conf": 0.532,
-   "margin": 0.064,
+   "conf": 0.696,
+   "margin": 0.392,
    "photos": 4,
-   "reason": "неуверенно: E2 53%",
+   "reason": "неуверенно: E2 70%",
    "status": "weak"
   },
   {
@@ -5665,6 +4706,16 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-106",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.619,
+   "margin": 0.238,
+   "photos": 3,
+   "reason": "неуверенно: E2 62%",
    "status": "weak"
   },
   {
@@ -5748,11 +4799,31 @@
    "status": "weak"
   },
   {
+   "registryNo": "RE-1986-145",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.502,
+   "margin": 0.003,
+   "photos": 4,
+   "reason": "неуверенно: E2 50%",
+   "status": "weak"
+  },
+  {
    "registryNo": "RE-1986-148",
    "before": "E2",
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-150",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.51,
+   "margin": 0.02,
+   "photos": 2,
+   "reason": "неуверенно: E2 51%",
    "status": "weak"
   },
   {
@@ -5812,13 +4883,63 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1986-208",
-   "before": "E1",
+   "registryNo": "RE-1986-182",
+   "before": "E2",
    "pred": "E1",
-   "conf": 0.581,
-   "margin": 0.163,
+   "conf": 0.652,
+   "margin": 0.305,
+   "photos": 3,
+   "reason": "неуверенно: E1 65%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-191",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.667,
+   "margin": 0.334,
    "photos": 4,
-   "reason": "неуверенно: E1 58%",
+   "reason": "неуверенно: E2 67%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-194",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.532,
+   "margin": 0.063,
+   "photos": 2,
+   "reason": "неуверенно: E1 53%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-201",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.55,
+   "margin": 0.101,
+   "photos": 4,
+   "reason": "неуверенно: E2 55%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-209",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.673,
+   "margin": 0.347,
+   "photos": 4,
+   "reason": "неуверенно: E2 67%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-213",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.5,
+   "margin": 0.001,
+   "photos": 4,
+   "reason": "неуверенно: E1 50%",
    "status": "weak"
   },
   {
@@ -5907,6 +5028,36 @@
    "pred": "неизвестно",
    "conf": null,
    "reason": "нет фото",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-234",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.639,
+   "margin": 0.277,
+   "photos": 4,
+   "reason": "неуверенно: E1 64%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-239",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.594,
+   "margin": 0.188,
+   "photos": 4,
+   "reason": "неуверенно: E1 59%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-244",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.675,
+   "margin": 0.351,
+   "photos": 4,
+   "reason": "неуверенно: E1 68%",
    "status": "weak"
   },
   {
@@ -6094,43 +5245,63 @@
    "status": "weak"
   },
   {
-   "registryNo": "RE-1986-302",
+   "registryNo": "RE-1986-321",
    "before": "E2",
-   "pred": "E2",
-   "conf": 0.61,
-   "margin": 0.219,
-   "photos": 2,
-   "reason": "неуверенно: E2 61%",
+   "pred": "E1",
+   "conf": 0.586,
+   "margin": 0.172,
+   "photos": 4,
+   "reason": "неуверенно: E1 59%",
    "status": "weak"
   },
   {
    "registryNo": "RE-1986-324",
    "before": "E1",
-   "pred": "E1",
-   "conf": 0.67,
-   "margin": 0.341,
+   "pred": "E2",
+   "conf": 0.717,
+   "margin": 0.435,
    "photos": 4,
-   "reason": "неуверенно: E1 67%",
+   "reason": "неуверенно: E2 72%",
    "status": "weak"
   },
   {
-   "registryNo": "RE-1986-396",
-   "before": "E2",
-   "pred": "E1",
-   "conf": 0.583,
-   "margin": 0.166,
-   "photos": 1,
-   "reason": "неуверенно: E1 58%",
-   "status": "weak"
-  },
-  {
-   "registryNo": "RE-1986-398",
+   "registryNo": "RE-1986-326",
    "before": "E2",
    "pred": "E2",
-   "conf": 0.608,
-   "margin": 0.215,
+   "conf": 0.672,
+   "margin": 0.344,
+   "photos": 3,
+   "reason": "неуверенно: E2 67%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-343",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.632,
+   "margin": 0.264,
    "photos": 1,
-   "reason": "неуверенно: E2 61%",
+   "reason": "неуверенно: E2 63%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-377",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.668,
+   "margin": 0.335,
+   "photos": 3,
+   "reason": "неуверенно: E2 67%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-379",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.629,
+   "margin": 0.258,
+   "photos": 4,
+   "reason": "неуверенно: E2 63%",
    "status": "weak"
   },
   {
@@ -6142,13 +5313,283 @@
    "status": "weak"
   },
   {
+   "registryNo": "RE-1986-416",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.532,
+   "margin": 0.064,
+   "photos": 4,
+   "reason": "неуверенно: E1 53%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-425",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.661,
+   "margin": 0.322,
+   "photos": 4,
+   "reason": "неуверенно: E2 66%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-430",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.688,
+   "margin": 0.377,
+   "photos": 3,
+   "reason": "неуверенно: E2 69%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-432",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.675,
+   "margin": 0.349,
+   "photos": 4,
+   "reason": "неуверенно: E2 67%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-434",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.525,
+   "margin": 0.051,
+   "photos": 4,
+   "reason": "неуверенно: E2 53%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-435",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.667,
+   "margin": 0.335,
+   "photos": 4,
+   "reason": "неуверенно: E2 67%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-441",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.634,
+   "margin": 0.268,
+   "photos": 4,
+   "reason": "неуверенно: E2 63%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-442",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.643,
+   "margin": 0.287,
+   "photos": 4,
+   "reason": "неуверенно: E2 64%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-446",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.694,
+   "margin": 0.387,
+   "photos": 2,
+   "reason": "неуверенно: E1 69%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-447",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.693,
+   "margin": 0.386,
+   "photos": 4,
+   "reason": "неуверенно: E2 69%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-449",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.618,
+   "margin": 0.237,
+   "photos": 4,
+   "reason": "неуверенно: E2 62%",
+   "status": "weak"
+  },
+  {
    "registryNo": "RE-1986-450",
    "before": "E1",
    "pred": "E2",
-   "conf": 0.717,
-   "margin": 0.435,
+   "conf": 0.626,
+   "margin": 0.252,
    "photos": 4,
-   "reason": "неуверенно: E2 72%",
+   "reason": "неуверенно: E2 63%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-452",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.5,
+   "margin": 0.0,
+   "photos": 2,
+   "reason": "неуверенно: E2 50%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-455",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.513,
+   "margin": 0.026,
+   "photos": 2,
+   "reason": "неуверенно: E2 51%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-458",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.679,
+   "margin": 0.358,
+   "photos": 4,
+   "reason": "неуверенно: E2 68%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-459",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.51,
+   "margin": 0.02,
+   "photos": 2,
+   "reason": "неуверенно: E2 51%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-465",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.502,
+   "margin": 0.003,
+   "photos": 2,
+   "reason": "неуверенно: E2 50%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-467",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.511,
+   "margin": 0.022,
+   "photos": 4,
+   "reason": "неуверенно: E2 51%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-468",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.666,
+   "margin": 0.333,
+   "photos": 3,
+   "reason": "неуверенно: E1 67%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-471",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.503,
+   "margin": 0.006,
+   "photos": 4,
+   "reason": "неуверенно: E2 50%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-472",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.662,
+   "margin": 0.324,
+   "photos": 4,
+   "reason": "неуверенно: E2 66%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-478",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.5,
+   "margin": 0.001,
+   "photos": 4,
+   "reason": "неуверенно: E2 50%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-479",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.609,
+   "margin": 0.218,
+   "photos": 4,
+   "reason": "неуверенно: E1 61%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-484",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.745,
+   "margin": 0.49,
+   "photos": 2,
+   "reason": "неуверенно: E2 75%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-486",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.592,
+   "margin": 0.184,
+   "photos": 2,
+   "reason": "неуверенно: E2 59%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-488",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.677,
+   "margin": 0.355,
+   "photos": 1,
+   "reason": "неуверенно: E2 68%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-495",
+   "before": "E2",
+   "pred": "E2",
+   "conf": 0.639,
+   "margin": 0.278,
+   "photos": 4,
+   "reason": "неуверенно: E2 64%",
+   "status": "weak"
+  },
+  {
+   "registryNo": "RE-1986-503",
+   "before": "E2",
+   "pred": "E1",
+   "conf": 0.588,
+   "margin": 0.175,
+   "photos": 4,
+   "reason": "неуверенно: E1 59%",
    "status": "weak"
   }
  ]

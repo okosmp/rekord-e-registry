@@ -18,3 +18,6 @@
 {"action":"unhide_photo","at":"2026-12-30T13:03:19.778Z","batch":"photo-visibility-fixes","photo_id":1,"url":"/images/remote/1.webp","car_id":"c1ba98c4-1bf0-468b-8a32-93cee6da8cf2","reason":"plate matches card","evidence":"visual"}
 {"action":"apply_visibility_fixes","at":"2026-12-30T13:03:19.778Z","batch":"photo-visibility-fixes","unhidden":1,"manifestFile":"/tmp/photo-recovery-NoXQZa/backups/photo-visibility-fixes-20261230130319769-a34553b3-manifest.json","backupMd5":"de9b92114540c3ce4b3ad2a8b434bfb8"}
 {"action":"rollback_visibility","at":"2026-12-30T13:03:19.862Z","restored":1}
+{"action":"unhide_photo","at":"2026-12-30T13:51:33.431Z","batch":"photo-visibility-fixes","photo_id":1,"url":"/images/remote/1.webp","car_id":"c1ba98c4-1bf0-468b-8a32-93cee6da8cf2","reason":"plate matches card","evidence":"visual"}
+{"action":"apply_visibility_fixes","at":"2026-12-30T13:51:33.431Z","batch":"photo-visibility-fixes","unhidden":1,"manifestFile":"/tmp/photo-recovery-Esmq9R/backups/photo-visibility-fixes-20261230135133425-e90bc66b-manifest.json","backupMd5":"de9b92114540c3ce4b3ad2a8b434bfb8"}
+{"action":"rollback_visibility","at":"2026-12-30T13:51:33.506Z","restored":1}

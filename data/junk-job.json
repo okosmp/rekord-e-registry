@@ -1,23 +1,24 @@
 {
  "running": false,
  "phase": "done",
- "label": "Готово: модель обучена, фото просканированы",
+ "label": "Готово: модель обучена, рекомендации сформированы (без автоскрытия)",
  "done": 1,
  "total": 1,
  "percent": 100,
  "scan": {
-  "total": 13111,
-  "scored": 13101,
-  "missing": 10,
-  "threshold": 0.35,
-  "autoThreshold": 0.35,
-  "candidates": 485,
-  "added": 42,
+  "total": 13150,
+  "scored": 13109,
+  "missing": 41,
+  "recommendationThreshold": 0.7,
+  "candidates": 59,
+  "uncertain": 429,
+  "added": 0,
   "restored": 0,
-  "skippedKeep": 435
+  "skippedKeep": 1016,
+  "autoRemovalDisabled": true
  },
  "error": null,
- "startedAt": "2026-12-29T12:16:48Z",
- "finishedAt": "2026-12-29T12:16:48Z",
- "updatedAt": "2026-12-29T12:16:48Z"
+ "startedAt": "2026-12-30T13:52:56Z",
+ "finishedAt": "2026-12-30T13:52:56Z",
+ "updatedAt": "2026-12-30T13:52:56Z"
 }

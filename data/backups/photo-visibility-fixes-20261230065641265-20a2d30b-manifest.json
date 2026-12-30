@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "batch": "photo-visibility-fixes",
+  "createdAt": "2026-12-30T06:56:41.565Z",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-visibility-fixes-20261230065641265-20a2d30b.db",
+  "backupMd5": "9d9fc4631eaf0b5509fa12ffc1242615",
+  "hiddenBefore": 1152,
+  "stateFingerprintBefore": "96b4f79b1e30a95da6d874294ff494f74d468554dedfbfac64f4a985ef423ef0",
+  "fixesPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-visibility-fixes-2.json",
+  "originals": [
+    {
+      "photo_id": 49149,
+      "url": "/images/platesmania/pm-49149.jpg",
+      "car_id": "0f9ee0a8-0297-46e9-a8fd-a85382b6e593",
+      "original": {
+        "hidden": 1,
+        "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "batch": "photo-visibility-fixes",
+  "appliedAt": "2026-12-30T06:56:41.926Z",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "fixesPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-visibility-fixes-2.json",
+  "manifestFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-visibility-fixes-20261230065641265-20a2d30b-manifest.json",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-visibility-fixes-20261230065641265-20a2d30b.db",
+  "backupMd5": "9d9fc4631eaf0b5509fa12ffc1242615",
+  "fingerprintBefore": "96b4f79b1e30a95da6d874294ff494f74d468554dedfbfac64f4a985ef423ef0",
+  "fingerprintAfter": "b1f3ed4b2990abafe96be9b6988472d936e09d211be2e323e06d07a57285b33f",
+  "summary": {
+    "hiddenBefore": 1152,
+    "hiddenAfter": 1151,
+    "unhidden": 1,
+    "alreadyApplied": 0
+  },
+  "operations": [
+    {
+      "type": "unhide_photo",
+      "status": "pending",
+      "photo_id": 49149,
+      "url": "/images/platesmania/pm-49149.jpg",
+      "car_id": "0f9ee0a8-0297-46e9-a8fd-a85382b6e593",
+      "registry_no": "RE-1982-867",
+      "reason": "на фото pm-49149.jpg читаемый номер CB 1348 AI (UA); совпадает с карточкой RE-1982-867 (СВ 1348 АІ); скрыто как «добавлено 27–28.12 во время сбоя» ошибочно, других фото у карточки нет",
+      "evidence": "визуальная проверка изображения: на фото pm-49149.jpg читаемый передний номер CB 1348 AI; карточка RE-1982-867 имеет номер СВ 1348 АІ; фото является единственным фото карточки и не помечено disputed",
+      "original": {
+        "hidden": 1,
+        "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12"
+      }
+    }
+  ]
+}

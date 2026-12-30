@@ -1903,9 +1903,9 @@ app.post('/api/photo-review/decision', (req, res) => {
     const prev = { reviewed: reviewedIds.has(pid), hidden: Number(photo.hidden || 0) === 1, hidden_reason: photo.hidden_reason || null, disputed: Number(photo.disputed || 0) === 1, disputed_reason: photo.disputed_reason || null, car_id: photo.car_id || null };
     const entry = { id: Date.now(), ts: new Date().toISOString(), action: String(action || 'note'), photo_id: pid, from_car: photo.car_id, target_car: target_car || null, note: note || null, undo: { type: 'decision', photo_id: pid, action: String(action || 'note'), prev } };
     // For move decisions, do not move here; move uses /api/repair/move. This endpoint records unresolved/junk/confirmed.
-    if (action === 'possible_junk' || action === 'confirmed_wrong_unknown') {
-      // mark reviewed for possible junk; keep unresolved items unreviewed
-      if (action === 'possible_junk') {
+    if (action === 'possible_junk' || action === 'keep' || action === 'confirmed_wrong_unknown') {
+      // mark reviewed when the disputed photo has been resolved either way
+      if (action === 'possible_junk' || action === 'keep') {
         const rp = join(ROOT, 'data', 'reviewed-photos.json');
         let reviewed = [];
         try { reviewed = JSON.parse(readFileSync(rp, 'utf8')); } catch {}

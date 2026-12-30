@@ -240,16 +240,19 @@ export default function PhotoReviewPage({
       <div style={{ marginTop: 20, display: 'flex', flexDirection: 'column', gap: 20 }}>
         {tab === 'attribution' ? (
           <>
-            {openGroups.map((g) => (
+            {openGroups.map((g) => {
+              const visiblePhotos = (g.photos || []).filter((p) => !p.reviewed && !p.hidden && !p.disputed);
+              if (visiblePhotos.length === 0) return null;
+              return (
               <div key={g.id} className="card" style={{ padding: 12 }}>
                 <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>
                   Группа #{g.id}: похожие изображения (pHash {g.phash || '—'}). pHash — только повод сравнить: проверьте файлы глазами.
                 </div>
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', gap: 12 }}>
-                  {g.photos.map((p, idx) => (
+                  {visiblePhotos.map((p, idx) => (
                     <div key={p.id} style={{ border: '1px solid var(--line)', padding: 8, borderRadius: 4 }}>
                       <input type="checkbox" checked={selected.has(p.id)} onChange={(e) => toggle(p.id, e.target.checked)} style={{ marginBottom: 6 }} />
-                      <img src={photoSrc(p.url)} alt="" style={{ width: '100%', height: 200, objectFit: 'contain', background: '#222', cursor: 'pointer' }} onClick={() => setLightbox({ photos: g.photos, index: idx })} />
+                      <img src={photoSrc(p.url)} alt="" style={{ width: '100%', height: 200, objectFit: 'contain', background: '#222', cursor: 'pointer' }} onClick={() => setLightbox({ photos: visiblePhotos, index: idx })} />
                       <div style={{ marginTop: 6, fontSize: 12, color: '#a00' }}>{attributionReason(p, true)}</div>
                       <div style={{ marginTop: 4, fontSize: 12, color: '#333', lineHeight: 1.5 }}>
                         <div><strong>Фото #{p.id}</strong>{p.kind ? ` · ${p.kind}` : ''}</div>
@@ -305,8 +308,8 @@ export default function PhotoReviewPage({
                   ))}
                 </div>
               </div>
-            ))}
-
+              );
+            })}
             {ocrUnreviewed.length > 0 ? (
               <div className="card" style={{ padding: 12 }}>
                 <div className="mono" style={{ fontSize: 12, marginBottom: 8 }}>Номер на фото не совпадает с номером в карточке</div>

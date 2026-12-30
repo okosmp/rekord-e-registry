@@ -1084,6 +1084,12 @@ def fit_logistic(X, y, C=10.0, epochs=1500, lr=5.0):
 def cmd_junk(recognize_only=False):
     cmd = 'junk'
     log(cmd, 'Старт: мусорные фото')
+    _old_report = None
+    try:
+        with open(os.path.join(DATA, 'junk-model.json'), encoding='utf-8') as _f:
+            _old_report = json.load(_f)
+    except Exception:
+        _old_report = None
     con = sqlite3.connect(DB); con.row_factory = sqlite3.Row
     rows = photo_rows(con)
     clip_res = load_clip()
@@ -1107,6 +1113,7 @@ def cmd_junk(recognize_only=False):
             return 'не похоже на Rekord'
     # Признаки — эмбеддинги CLIP ViT-B/32: они дают заметно лучшую
     # AUC, чем ResNet18 (проверено групповой проверкой по машинам).
+    import junklab
     X, y, g = [], [], []
     miss = 0
     for r in labels:
@@ -1115,7 +1122,12 @@ def cmd_junk(recognize_only=False):
             miss += 1
             continue
         v = clip_unit(v)
-        X.append(v); y.append(1 if r['label'] == 'junk' else 0); g.append(r['car_id'] or ('url:' + r['url']))
+        zs = junklab.zeroshot(np.asarray(v, dtype=np.float32)[None, :])[0]
+        dbf = junklab.car_db_features(r['car_id'])
+        x = np.concatenate([np.asarray(v, dtype=np.float32),
+                            np.asarray(zs, dtype=np.float32),
+                            np.asarray(dbf, dtype=np.float32)]).astype(np.float32)
+        X.append(x); y.append(1 if r['label'] == 'junk' else 0); g.append(r['car_id'] or ('url:' + r['url']))
     X = np.stack(X).astype(np.float32) if X else np.zeros((0, 512), np.float32)
     y = np.array(y, np.int64); g = np.array(g)
     log(cmd, f'меток={len(labels)}, использовано={len(y)} (мусор={int((y==1).sum())}, нужные={int((y==0).sum())}), без эмбеддинга={miss}')
@@ -1135,7 +1147,7 @@ def cmd_junk(recognize_only=False):
         valid = (oof > 0)
         if valid.any():
             auc = auc_score(y[valid], oof[valid])
-            METRIC_THRESHOLD = 0.70
+            METRIC_THRESHOLD = 0.80
             pred = (oof[valid] >= METRIC_THRESHOLD).astype(int)
             tp = int(((pred == 1) & (y[valid] == 1)).sum())
             fp = int(((pred == 1) & (y[valid] == 0)).sum())
@@ -1156,7 +1168,7 @@ def cmd_junk(recognize_only=False):
                  b=b_.astype(np.float32), thr=np.array([0.5], np.float32))
         json.dump({'trainedAt': ts(), 'labels': len(labels), 'used': int(len(y)),
                    'junk': int((y == 1).sum()), 'keep': int((y == 0).sum()),
-                   'features': 'CLIP ViT-B/32 (512)', 'folds': 5,
+                   'features': 'CLIP ViT-B/32 + zero-shot + данные машины', 'folds': 5,
                    'oofAuc': eval_res['auc'] if eval_res else None,
                    'oofAccuracy': eval_res['accuracy'] if eval_res else None,
                    'oofPrecisionJunk': eval_res['precisionJunk'] if eval_res else None,
@@ -1182,8 +1194,13 @@ def cmd_junk(recognize_only=False):
         v = clip_res.get(r['url'])
         if v is None or not np.any(v):
             continue
-        v = clip_unit(v)
-        prob = float(1.0 / (1.0 + np.exp(-(float(v @ w) + b))))
+        vv = clip_unit(v)
+        zs = junklab.zeroshot(np.asarray(vv, dtype=np.float32)[None, :])[0]
+        dbf = junklab.car_db_features(r['car_id'])
+        x = np.concatenate([np.asarray(vv, dtype=np.float32),
+                            np.asarray(zs, dtype=np.float32),
+                            np.asarray(dbf, dtype=np.float32)]).astype(np.float32)
+        prob = float(1.0 / (1.0 + np.exp(-(float(x @ w) + b))))
         already_labeled = int(r['id']) in labeled_photo_ids or r['url'] in legacy_labeled_urls
         scores.append({'id': r['id'], 'car_id': r['car_id'], 'registry_no': r['registry_no'],
                        'url': r['url'], 'prob': round(prob, 4), 'disputed': bool(r['disputed']),
@@ -1195,7 +1212,7 @@ def cmd_junk(recognize_only=False):
         for s in scores:
             f.write(json.dumps(s, ensure_ascii=False) + '\n')
     # Рекомендации: только с высокой уверенностью; порог для рекомендации, не для действия.
-    REC_THRESHOLD = 0.70
+    REC_THRESHOLD = 0.80
     # В очередь рекомендаций идут только неразмеченные и ещё не спорные фото.
     reviewable = [s for s in scores if not s['alreadyLabeled'] and not s['disputed']]
     candidates = sorted([s for s in reviewable if s['prob'] >= REC_THRESHOLD], key=lambda s: -s['prob'])
@@ -1212,6 +1229,13 @@ def cmd_junk(recognize_only=False):
             'added': len(candidates) + len(uncertain), 'restored': 0,
             'skippedKeep': skipped_labeled, 'skippedHidden': hidden_total, 'skippedDisputed': disputed_total,
             'newEmbed': None, 'seconds': None, 'autoRemovalDisabled': True}
+    _improve = ''
+    if _old_report is not None:
+        _old_eval = _old_report.get('eval') or {}
+        _new_eval = eval_res or {}
+        if _old_eval.get('falsePositiveKeep') is not None and _new_eval.get('falsePositiveKeep') is not None:
+            _improve = f', было ложных срабатываний {_old_eval["falsePositiveKeep"]}, стало {_new_eval["falsePositiveKeep"]} (улучшение {_old_eval["falsePositiveKeep"] - _new_eval["falsePositiveKeep"]})'
+    log(cmd, f'Готово: кандидатов={len(candidates)}, неуверенных={len(uncertain)}, порог={REC_THRESHOLD}{_improve}; проверка {eval_res}')
     with open(os.path.join(DATA, 'junk-job.json'), 'w', encoding='utf-8') as f:
         json.dump({'running': False, 'phase': 'done', 'label': 'Готово: модель обучена, рекомендации сформированы (без автоскрытия)',
                    'done': 1, 'total': 1, 'percent': 100, 'scan': scan, 'error': None,

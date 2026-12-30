@@ -1,0 +1,33 @@
+{
+  "batch": "photo-visibility-fixes",
+  "appliedAt": "2026-12-30T12:59:36.246Z",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "fixesPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-visibility-fixes-3.json",
+  "manifestFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-visibility-fixes-20261230125935709-fc12eaa3-manifest.json",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-visibility-fixes-20261230125935709-fc12eaa3.db",
+  "backupMd5": "3d84c591a7441bbea37fd2262407000f",
+  "fingerprintBefore": "8455c240f2de0061c16729b7c936f5123c8245c1c9f5c257d9827af6e4f884fc",
+  "fingerprintAfter": "48f32f894d179e62c1c8ccafc657df54d1b108b6ee5deef95883750e0ae92eeb",
+  "summary": {
+    "hiddenBefore": 1163,
+    "hiddenAfter": 1162,
+    "unhidden": 1,
+    "alreadyApplied": 0
+  },
+  "operations": [
+    {
+      "type": "unhide_photo",
+      "status": "pending",
+      "photo_id": 49192,
+      "url": "/images/remote/42238.webp",
+      "car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+      "registry_no": "RE-1985-376",
+      "reason": "Hidden photo shows Opel Rekord with plate A 789 PT 31, matching RE-1985-376 plate A 789 RT 31; image is a legitimate Rekord photo, not foreign interior",
+      "evidence": "Visual plate A 789 PT 31 in /images/remote/42238.webp; target car RE-1985-376 plate A 789 RT 31; hidden_reason was added during 27-28.12 recovery",
+      "original": {
+        "hidden": 1,
+        "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12"
+      }
+    }
+  ]
+}

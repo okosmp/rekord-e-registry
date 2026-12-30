@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "batch": "photo-visibility-fixes",
+  "createdAt": "2026-12-30T12:59:35.963Z",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-visibility-fixes-20261230125935709-fc12eaa3.db",
+  "backupMd5": "3d84c591a7441bbea37fd2262407000f",
+  "hiddenBefore": 1163,
+  "stateFingerprintBefore": "8455c240f2de0061c16729b7c936f5123c8245c1c9f5c257d9827af6e4f884fc",
+  "fixesPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-visibility-fixes-3.json",
+  "originals": [
+    {
+      "photo_id": 49192,
+      "url": "/images/remote/42238.webp",
+      "car_id": "82a3ef78-661b-4390-bfff-47ea30c93a4f",
+      "original": {
+        "hidden": 1,
+        "hidden_reason": "добавлено 27–28.12 во время сбоя; реестр восстановлен на 24.12"
+      }
+    }
+  ]
+}

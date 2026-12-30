@@ -1,0 +1,9 @@
+{
+  "unhides": [
+    {
+      "photo_id": 49192,
+      "reason": "Hidden photo shows Opel Rekord with plate A 789 PT 31, matching RE-1985-376 plate A 789 RT 31; image is a legitimate Rekord photo, not foreign interior",
+      "evidence": "Visual plate A 789 PT 31 in /images/remote/42238.webp; target car RE-1985-376 plate A 789 RT 31; hidden_reason was added during 27-28.12 recovery"
+    }
+  ]
+}

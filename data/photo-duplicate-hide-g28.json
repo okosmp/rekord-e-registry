@@ -1,0 +1,10 @@
+{
+  "hides": [
+    {
+      "photo_id": 35256,
+      "duplicate_of": 41878,
+      "reason": "Exact MD5 duplicate of photo 41878 on RE-1985-393; image shows RE-1985-393 plate B 161 HX 790 in background, not RE-1979-233",
+      "evidence": "Visual: parking-lot photo contains Rekord with plate B 161 HX 790 (RE-1985-393); RE-1979-233 plate O 489 BH 790 is not visible; MD5 identical to photo 41878"
+    }
+  ]
+}

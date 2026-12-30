@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "batch": "photo-duplicate-hide",
+  "createdAt": "2026-12-30T12:59:41.065Z",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-duplicate-hide-20261230125940779-4f76e2f5.db",
+  "backupMd5": "3d79f82a9ca17bfc70f1af3a86dea07c",
+  "photosBefore": 14314,
+  "stateFingerprintBefore": "48f32f894d179e62c1c8ccafc657df54d1b108b6ee5deef95883750e0ae92eeb",
+  "fixesPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-duplicate-hide-g28.json",
+  "originals": [
+    {
+      "photo_id": 35256,
+      "url": "/images/remote/35256.webp",
+      "car_id": "f61654ef-5973-4fcd-85a5-a9e31451110b",
+      "duplicate_of": 41878,
+      "reason": "Exact MD5 duplicate of photo 41878 on RE-1985-393; image shows RE-1985-393 plate B 161 HX 790 in background, not RE-1979-233",
+      "original": {
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null,
+        "car_id": "f61654ef-5973-4fcd-85a5-a9e31451110b"
+      }
+    }
+  ]
+}

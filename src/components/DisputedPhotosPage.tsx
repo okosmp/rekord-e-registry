@@ -139,8 +139,8 @@ export default function DisputedPhotosPage({
   const removeSelected = async () => {
     if (!selectedIds.length || busy) return;
     const ok = window.confirm(
-      `Скрыть как мусор ${selectedIds.length} фото? Они будут скрыты из реестра, но запись сохранится. ` +
-      'Ваш ответ «это мусор» сохранится. Чтобы модель переобучилась и просканировала фото, нажмите «Переобучить и просканировать».',
+      `Подтвердить мусор для ${selectedIds.length} фото? Они будут скрыты из реестра, но запись и файлы сохранятся. ` +
+      'Это будет вашей ручной оценкой для следующего обучения модели.',
     );
     if (!ok) return;
     setBusy(true);
@@ -163,7 +163,7 @@ export default function DisputedPhotosPage({
     setBusy(true);
     try {
       const r = await api.restoreDisputed(selectedIds);
-      toast?.(`Возвращено в реестр: ${r.restored}. Ответ сохранён.`);
+      toast?.(`Нужными отмечено: ${r.restored}. Ответ сохранён.`);
       setSelected(new Set());
       setLightbox(null);
       await load();

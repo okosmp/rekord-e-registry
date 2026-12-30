@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opel Rekord — полный аудит фото и карточек</title>
+<style>
+:root { --bg:#1a1a1a; --panel:#262626; --card:#2f2f2f; --border:#3a3a3a; --text:#e8e8e8; --muted:#9a9a9a; --accent:#4a9eff; --ok:#3fb950; --warn:#d29922; --bad:#f85149; }
+* { box-sizing:border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); display:flex; height:100vh; overflow:hidden; }
+aside { width:420px; background:var(--panel); border-right:1px solid var(--border); display:flex; flex-direction:column; }
+aside header { padding:12px; border-bottom:1px solid var(--border); }
+aside h2 { margin:0 0 8px; font-size:15px; }
+.filters { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px; }
+.filters select, .filters input { background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:4px; padding:4px 6px; font-size:12px; }
+.group-list { overflow:auto; flex:1; }
+.group-item { padding:8px 12px; border-bottom:1px solid var(--border); cursor:pointer; font-size:12px; }
+.group-item:hover { background:var(--card); }
+.group-item.active { background:var(--accent); color:#fff; }
+.group-item .gid { font-weight:600; }
+.group-item .meta { color:var(--muted); font-size:11px; margin-top:2px; }
+.group-item.active .meta { color:#dde; }
+.dot { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:4px; vertical-align:middle; }
+main { flex:1; display:flex; flex-direction:column; overflow:hidden; }
+.toolbar { padding:10px 14px; border-bottom:1px solid var(--border); display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+.toolbar button { background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:4px; padding:6px 10px; font-size:12px; cursor:pointer; }
+.toolbar button:hover { background:var(--border); }
+.toolbar button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+.content { flex:1; overflow:auto; padding:14px; }
+.panel { background:var(--panel); border:1px solid var(--border); border-radius:6px; padding:12px; margin-bottom:12px; }
+.panel h3 { margin:0 0 6px; font-size:16px; }
+.kv { display:grid; grid-template-columns:220px 1fr; gap:4px 10px; font-size:13px; }
+.kv dt { color:var(--muted); }
+.members { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap:12px; }
+.member { background:var(--panel); border:1px solid var(--border); border-radius:6px; overflow:hidden; }
+.member img { width:100%; height:240px; object-fit:contain; background:#000; cursor:zoom-in; display:block; }
+.member .info { padding:8px 10px; font-size:12px; }
+.member .info div { margin:2px 0; word-break:break-word; }
+.label { color:var(--muted); }
+.verdict { background:var(--panel); border:1px solid var(--border); border-radius:6px; padding:12px; margin-top:12px; }
+.verdict h4 { margin:0 0 8px; }
+.btns { display:flex; flex-wrap:wrap; gap:6px; }
+.btns button { background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:4px; padding:6px 10px; font-size:12px; cursor:pointer; }
+.btns button.active { background:var(--accent); border-color:var(--accent); color:#fff; }
+.verdict textarea, .verdict input[type=text] { width:100%; background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:4px; padding:6px; font-size:12px; margin-top:6px; }
+.lightbox { position:fixed; inset:0; background:rgba(0,0,0,0.92); display:none; align-items:center; justify-content:center; z-index:100; }
+.lightbox.show { display:flex; }
+.lightbox img { max-width:96vw; max-height:92vh; }
+.lightbox .close { position:absolute; top:10px; right:16px; color:#fff; font-size:28px; cursor:pointer; }
+.lightbox .cap { position:absolute; bottom:10px; left:10px; color:#fff; background:rgba(0,0,0,0.7); padding:6px 10px; border-radius:4px; font-size:12px; max-width:90vw; }
+.empty { padding:40px; text-align:center; color:var(--muted); }
+a { color:var(--accent); }
+.warnbox { background:#3a2f10; border:1px solid #7a5a10; color:#f0d080; padding:8px 10px; border-radius:4px; font-size:12px; margin-bottom:10px; }
+.small { font-size:11px; color:var(--muted); }
+.section-title { padding:6px 12px; background:#202020; font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.5px; border-bottom:1px solid var(--border); position:sticky; top:0; }
+</style>
+</head>
+<body>
+<aside>
+  <header>
+    <h2>Полный аудит фото и карточек</h2>
+    <div class="filters">
+      <select id="filterCategory">
+        <option value="">Все категории</option>
+        <option value="cross_card_photo_group">Межкарточные группы фото</option>
+        <option value="inter_card_duplicate_candidate">Пары между карточками</option>
+        <option value="hidden_cross_card_visual_duplicate">Скрытые визуальные дубли</option>
+        <option value="historical_merge_recipient_photos">Фото исторических объединений</option>
+      </select>
+      <select id="filterConfidence">
+        <option value="">Любая уверенность</option>
+        <option value="confirmed">confirmed</option>
+        <option value="high">high</option>
+        <option value="medium">medium</option>
+        <option value="low">low</option>
+        <option value="unresolved">unresolved</option>
+      </select>
+      <input id="searchBox" placeholder="поиск: id, registry, car_id, photo_id" style="flex:1; min-width:140px;">
+    </div>
+    <div class="small" id="listInfo">—</div>
+    <div class="small" style="margin-top:6px;">Другие реестры: <a href="intra-card-duplicates-audit.json">дубликаты внутри карточек</a>, <a href="junk-classification-audit.json">классификация мусора</a>, <a href="card-identity-audit.json">карточки и объединения</a>.</div>
+  </header>
+  <div class="group-list" id="groupList"></div>
+</aside>
+<main>
+  <div class="toolbar">
+    <button id="btnLoad">Загрузить JSON</button>
+    <input type="file" id="fileInput" accept=".json" style="display:none;">
+    <button id="btnImport">Импорт вердиктов</button>
+    <input type="file" id="verdictInput" accept=".json" style="display:none;">
+    <button id="btnExport" class="primary">Экспорт вердиктов JSON</button>
+    <button id="btnPrev">‹ Назад</button>
+    <span id="pagerInfo" class="small"></span>
+    <button id="btnNext">Вперёд ›</button>
+    <span id="saveInfo" class="small" style="margin-left:auto;"></span>
+  </div>
+  <div class="content" id="content">
+    <div class="empty">Загрузка данных… Если не загрузилось автоматически, нажмите «Загрузить JSON» и выберите docs/photo-association-audit.json.</div>
+  </div>
+</main>
+<div class="lightbox" id="lightbox">
+  <span class="close" id="lbClose">✕</span>
+  <img id="lbImg" src="" alt="">
+  <div class="cap" id="lbCap"></div>
+</div>
+<script>
+let data = null;
+let items = [];
+let filtered = [];
+let currentIdx = 0;
+let verdicts = {};
+const STORAGE_KEY = 'full-photo-system-audit-v1';
+
+function loadVerdicts() {
+  try { verdicts = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') || {}; } catch { verdicts = {}; }
+}
+function persist() { localStorage.setItem(STORAGE_KEY, JSON.stringify(verdicts)); }
+
+function esc(s) {
+  if (s === null || s === undefined) return '—';
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function fmtBytes(b) { if (b==null) return '—'; if (b<1024) return b+' B'; if (b<1048576) return (b/1024).toFixed(1)+' KB'; return (b/1048576).toFixed(2)+' MB'; }
+function channelLabel(c) {
+  const map = { remote:'Nomerogram (агрегатор)', drive2:'Drive2', platesmania:'PlatesMania', forum:'Форум', disputed:'Спорные', autoria:'AutoRia', oldcarfoto:'OldCarFoto', kufar:'Kufar', uploads:'Загрузки', unknown:'неизвестно' };
+  return map[c] || c || '—';
+}
+function verdictColor(v) {
+  const m = {same_car:'#3fb950', different_cars:'#f85149', likely_same_car:'#7ee787', likely_different_cars:'#ff7b72', unresolved:'#9a9a9a', needs_more_sources:'#d29922'};
+  return m[v] || '#555';
+}
+function categoryLabel(c) {
+  const m = {
+    cross_card_photo_group:'Межкарточная группа фото',
+    inter_card_duplicate_candidate:'Пара между карточками',
+    hidden_cross_card_visual_duplicate:'Скрытый визуальный дубль',
+    historical_merge_recipient_photos:'Фото исторического объединения'
+  };
+  return m[c] || c;
+}
+
+function buildItems() {
+  items = [];
+  (data.cases || []).forEach(c => {
+    const regs = (c.current_registry_nos || []).join(', ');
+    const photos = c.photos || [];
+    items.push({
+      section: c.category,
+      id: c.id,
+      title: c.id + ' — ' + regs,
+      subtitle: categoryLabel(c.category) + ' · ' + (c.confidence || '—') + ' · ' + photos.length + ' фото',
+      search: [c.id, c.category, c.confidence, ...(c.current_registry_nos||[]), ...(c.current_car_ids||[]), ...(c.photo_ids||[])].join(' '),
+      raw: c
+    });
+  });
+}
+
+function applyFilters() {
+  const cat = document.getElementById('filterCategory').value;
+  const cf = document.getElementById('filterConfidence').value;
+  const q = document.getElementById('searchBox').value.trim().toLowerCase();
+  filtered = items.filter(it => {
+    if (cat && it.section !== cat) return false;
+    if (cf && (it.raw.confidence || '') !== cf) return false;
+    if (q && it.search.toLowerCase().indexOf(q) === -1) return false;
+    return true;
+  });
+  const reviewed = items.filter(it => verdicts[it.id] && verdicts[it.id].verdict).length;
+  document.getElementById('listInfo').textContent = 'Показано ' + filtered.length + ' из ' + items.length + ' · проверено ' + reviewed + ' / ' + items.length;
+  renderList();
+  if (filtered.length) { currentIdx = 0; showItem(0); }
+  else { document.getElementById('content').innerHTML = '<div class="empty">Нет элементов по фильтру.</div>'; document.getElementById('pagerInfo').textContent=''; }
+}
+
+function renderList() {
+  const el = document.getElementById('groupList');
+  el.innerHTML = '';
+  let lastSection = null;
+  filtered.forEach((it, i) => {
+    if (it.section !== lastSection) {
+      const h = document.createElement('div');
+      h.className = 'section-title';
+      h.textContent = categoryLabel(it.section);
+      el.appendChild(h);
+      lastSection = it.section;
+    }
+    const div = document.createElement('div');
+    div.className = 'group-item' + (i === currentIdx ? ' active' : '');
+    const v = verdicts[it.id] && verdicts[it.id].verdict;
+    const dot = '<span class="dot" style="background:' + (v ? verdictColor(v) : '#555') + '"></span>';
+    div.innerHTML = dot + '<span class="gid">' + esc(it.id) + (v ? ' · ' + esc(v) : '') + '</span>' +
+      '<div class="meta">' + esc(it.subtitle) + '</div>';
+    div.onclick = () => { currentIdx = i; renderList(); showItem(i); };
+    el.appendChild(div);
+  });
+}
+
+function showItem(i) {
+  if (!filtered.length) return;
+  const it = filtered[i];
+  const c = it.raw;
+  const v = verdicts[it.id] || {};
+  const photos = c.photos || [];
+  let html = '<div class="panel"><h3>' + esc(c.id) + '</h3>';
+  html += '<dl class="kv">';
+  html += '<dt>Категория</dt><dd>' + esc(categoryLabel(c.category)) + '</dd>';
+  html += '<dt>Уровень уверенности</dt><dd>' + esc(c.confidence) + '</dd>';
+  html += '<dt>Текущие car_id</dt><dd style="font-size:11px;word-break:break-all;">' + esc((c.current_car_ids||[]).join(', ')) + '</dd>';
+  html += '<dt>Текущие registry_no</dt><dd>' + esc((c.current_registry_nos||[]).join(', ')) + '</dd>';
+  if (c.suspected_correct_car) html += '<dt>Предполагаемая правильная карточка</dt><dd>' + esc(c.suspected_correct_car) + '</dd>';
+  html += '<dt>Причина попадания в аудит</dt><dd>' + esc(c.reason) + '</dd>';
+  html += '<dt>Фото</dt><dd>' + photos.length + '</dd>';
+  html += '</dl>';
+  if (c.evidence) {
+    html += '<details open style="margin-top:8px;"><summary class="small">Доказательства / метаданные</summary><pre style="white-space:pre-wrap;font-size:11px;color:var(--muted);">' + esc(JSON.stringify(c.evidence, null, 2)) + '</pre></details>';
+  }
+  if (c.required_to_confirm) {
+    html += '<div class="warnbox">Для подтверждения нужно: ' + esc((c.required_to_confirm||[]).join('; ')) + '</div>';
+  }
+  html += '</div>';
+
+  html += '<div class="panel"><h3>Фотографии (' + photos.length + ')</h3><div class="members">';
+  photos.forEach(m => {
+    const url = m.url || '';
+    const cap = '#' + (m.photo_id || '') + ' · ' + (m.registry_no || '') + ' · ' + channelLabel(m.channel);
+    html += '<div class="member">';
+    html += '<img src="' + esc(url) + '" alt="photo ' + esc(m.photo_id) + '" loading="lazy" data-url="' + esc(url) + '" data-cap="' + esc(cap) + '" onerror="this.style.opacity=0.25;this.alt=\'файл недоступен\';">';
+    html += '<div class="info">';
+    html += '<div><span class="label">photo_id:</span> ' + esc(m.photo_id) + ' <span class="label">car_id:</span> ' + esc(m.car_id) + '</div>';
+    html += '<div><span class="label">registry_no:</span> ' + esc(m.registry_no) + '</div>';
+    html += '<div><span class="label">канал:</span> ' + esc(channelLabel(m.channel)) + ' <span class="label">position:</span> ' + esc(m.position) + '</div>';
+    html += '<div><span class="label">hidden:</span> ' + esc(m.hidden) + ' <span class="label">disputed:</span> ' + esc(m.disputed) + '</div>';
+    if (m.hidden_reason) html += '<div><span class="label">hidden_reason:</span> ' + esc(m.hidden_reason) + '</div>';
+    if (m.disputed_reason) html += '<div><span class="label">disputed_reason:</span> ' + esc(m.disputed_reason) + '</div>';
+    if (m.caption) html += '<div><span class="label">подпись:</span> ' + esc(m.caption) + '</div>';
+    if (m.phash) html += '<div><span class="label">pHash:</span> ' + esc(m.phash) + ' <span class="label">dHash:</span> ' + esc(m.dhash) + '</div>';
+    if (url) html += '<div><span class="label">url:</span> <a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(url) + '</a></div>';
+    html += '</div></div>';
+  });
+  html += '</div></div>';
+
+  html += renderVerdict(c.id, v);
+  document.getElementById('content').innerHTML = html;
+  wireVerdict(c.id, i);
+  wireImages();
+  document.getElementById('pagerInfo').textContent = (i+1) + ' / ' + filtered.length;
+}
+
+function renderVerdict(id, v) {
+  const opts = [
+    ['confirmed','confirmed — подтверждено'],
+    ['high','high — вероятно'],
+    ['medium','medium — возможно'],
+    ['low','low — слабое подозрение'],
+    ['unresolved','unresolved — недостаточно данных'],
+  ];
+  let h = '<div class="verdict"><h4>Ручной вердикт (localStorage)</h4>';
+  h += '<div class="btns">';
+  opts.forEach(([val,label]) => {
+    const active = v.verdict === val ? ' active' : '';
+    h += '<button class="verdict-btn' + active + '" data-id="' + esc(id) + '" data-val="' + esc(val) + '">' + esc(label) + '</button>';
+  });
+  h += '</div>';
+  h += '<div style="margin-top:8px;font-size:12px;color:var(--muted);">Комментарий</div>';
+  h += '<textarea id="v_comment" rows="3" placeholder="Что видно на фото / что сравнивалось">' + esc(v.comment||'') + '</textarea>';
+  h += '<div style="margin-top:8px;font-size:12px;color:var(--muted);">Основания</div>';
+  h += '<textarea id="v_basis" rows="3" placeholder="Факты, признаки, противоречия">' + esc(v.basis||'') + '</textarea>';
+  h += '<div style="margin-top:8px;font-size:12px;color:var(--muted);">Ссылки / источники</div>';
+  h += '<input type="text" id="v_sources" placeholder="URL или номера фото/карточек" value="' + esc(v.sources||'') + '">';
+  h += '<div style="margin-top:8px; display:flex; gap:8px; align-items:center;">';
+  h += '<button id="v_save" class="primary" style="background:var(--accent);border-color:var(--accent);color:#fff;padding:6px 10px;border-radius:4px;border:1px solid var(--accent);cursor:pointer;">Сохранить</button>';
+  h += '<button id="v_clear" style="background:var(--card);border:1px solid var(--border);color:var(--text);padding:6px 10px;border-radius:4px;cursor:pointer;">Очистить</button>';
+  h += '<span class="small" id="v_status">' + (v.reviewed_at ? 'Сохранено: ' + esc(v.reviewed_at) : 'Не сохранено') + '</span>';
+  h += '</div></div>';
+  return h;
+}
+
+function wireVerdict(id, idx) {
+  document.querySelectorAll('.verdict-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const val = btn.dataset.val;
+      if (!verdicts[id]) verdicts[id] = { verdict:null, comment:'', basis:'', sources:'', reviewed_at:null };
+      verdicts[id].verdict = (verdicts[id].verdict === val) ? null : val;
+      verdicts[id].comment = document.getElementById('v_comment').value;
+      verdicts[id].basis = document.getElementById('v_basis').value;
+      verdicts[id].sources = document.getElementById('v_sources').value;
+      verdicts[id].reviewed_at = new Date().toISOString();
+      persist();
+      showItem(idx);
+      renderList();
+      updateSaveInfo();
+    });
+  });
+  document.getElementById('v_save').addEventListener('click', () => {
+    if (!verdicts[id]) verdicts[id] = { verdict:null, comment:'', basis:'', sources:'', reviewed_at:null };
+    verdicts[id].comment = document.getElementById('v_comment').value;
+    verdicts[id].basis = document.getElementById('v_basis').value;
+    verdicts[id].sources = document.getElementById('v_sources').value;
+    verdicts[id].reviewed_at = new Date().toISOString();
+    const active = document.querySelector('.verdict-btn.active');
+    if (active) verdicts[id].verdict = active.dataset.val;
+    persist();
+    document.getElementById('v_status').textContent = 'Сохранено: ' + verdicts[id].reviewed_at;
+    renderList();
+    updateSaveInfo();
+  });
+  document.getElementById('v_clear').addEventListener('click', () => {
+    if (!confirm('Очистить вердикт для ' + id + '?')) return;
+    delete verdicts[id];
+    persist();
+    showItem(idx);
+    renderList();
+    updateSaveInfo();
+  });
+}
+
+function wireImages() {
+  document.querySelectorAll('.member img').forEach(img => {
+    img.addEventListener('click', () => {
+      const lb = document.getElementById('lightbox');
+      document.getElementById('lbImg').src = img.dataset.url;
+      document.getElementById('lbCap').textContent = img.dataset.cap + ' — ' + img.dataset.url;
+      lb.classList.add('show');
+    });
+  });
+}
+
+function updateSaveInfo() {
+  const n = Object.values(verdicts).filter(v => v && v.verdict).length;
+  document.getElementById('saveInfo').textContent = 'Вердиктов: ' + n + ' / ' + items.length;
+}
+
+function doExport() {
+  const payload = { exported_at: new Date().toISOString(), storage_key: STORAGE_KEY, verdicts: verdicts };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'full-photo-system-audit-verdicts.json';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function doImport(file) {
+  const r = new FileReader();
+  r.onload = () => {
+    try {
+      const obj = JSON.parse(r.result);
+      const incoming = (obj && obj.verdicts) ? obj.verdicts : obj;
+      if (typeof incoming !== 'object' || Array.isArray(incoming)) { alert('Неверный формат JSON.'); return; }
+      const keys = Object.keys(incoming);
+      let added = 0, replaced = 0, skipped = 0;
+      keys.forEach(k => {
+        const nv = incoming[k];
+        if (!nv || typeof nv !== 'object') return;
+        const existing = verdicts[k];
+        if (existing && (existing.verdict || existing.comment || existing.basis || existing.sources)) {
+          if (confirm('Запись ' + k + ' уже существует. Заменить? OK=заменить, Cancel=оставить.')) { verdicts[k] = nv; replaced++; }
+          else { skipped++; }
+        } else { verdicts[k] = nv; added++; }
+      });
+      persist();
+      updateSaveInfo();
+      renderList();
+      if (filtered.length) showItem(currentIdx);
+      alert('Импорт завершён. Добавлено: ' + added + ', заменено: ' + replaced + ', пропущено: ' + skipped + '.');
+    } catch(e) { alert('Ошибка чтения JSON: ' + e.message); }
+  };
+  r.readAsText(file);
+}
+
+async function loadDefault() {
+  try {
+    const res = await fetch('photo-association-audit.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    data = await res.json();
+    buildItems();
+    loadVerdicts();
+    updateSaveInfo();
+    applyFilters();
+  } catch(e) {
+    document.getElementById('content').innerHTML = '<div class="empty">Не удалось загрузить photo-association-audit.json автоматически (' + esc(e.message) + ').<br>Нажмите «Загрузить JSON».</div>';
+  }
+}
+
+document.getElementById('filterCategory').addEventListener('change', applyFilters);
+document.getElementById('filterConfidence').addEventListener('change', applyFilters);
+document.getElementById('searchBox').addEventListener('input', applyFilters);
+document.getElementById('btnPrev').addEventListener('click', () => { if (currentIdx > 0) { currentIdx--; showItem(currentIdx); renderList(); } });
+document.getElementById('btnNext').addEventListener('click', () => { if (currentIdx < filtered.length-1) { currentIdx++; showItem(currentIdx); renderList(); } });
+document.getElementById('btnExport').addEventListener('click', doExport);
+document.getElementById('btnLoad').addEventListener('click', () => document.getElementById('fileInput').click());
+document.getElementById('btnImport').addEventListener('click', () => document.getElementById('verdictInput').click());
+document.getElementById('fileInput').addEventListener('change', e => {
+  const f = e.target.files[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = () => { try { data = JSON.parse(r.result); buildItems(); loadVerdicts(); updateSaveInfo(); applyFilters(); } catch(err){ alert('Ошибка JSON: '+err.message); } };
+  r.readAsText(f);
+});
+document.getElementById('verdictInput').addEventListener('change', e => { const f = e.target.files[0]; if (f) doImport(f); e.target.value=''; });
+document.getElementById('lbClose').addEventListener('click', () => document.getElementById('lightbox').classList.remove('show'));
+document.getElementById('lightbox').addEventListener('click', e => { if (e.target.id === 'lightbox') e.currentTarget.classList.remove('show'); });
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('show');
+  if (e.target.tagName === 'TEXTAREA' || e.target.tagName === 'INPUT') return;
+  if (e.key === 'ArrowLeft') document.getElementById('btnPrev').click();
+  if (e.key === 'ArrowRight') document.getElementById('btnNext').click();
+});
+
+loadDefault();
+</script>
+</body>
+</html>

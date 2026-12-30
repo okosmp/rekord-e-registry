@@ -137,7 +137,10 @@ function reviewRow(id) {
   return get(
     `SELECT p.*, c.registry_no FROM photos p LEFT JOIN cars c ON c.id = p.car_id
      WHERE p.id = ? AND COALESCE(p.hidden, 0) = 0
-       AND (p.disputed = 1 OR ? = 1)`,
+       AND (p.disputed = 1 OR (? = 1 AND NOT EXISTS (
+         SELECT 1 FROM photo_labels l
+         WHERE l.photo_id = p.id OR (l.photo_id IS NULL AND l.url = p.url)
+       )))`,
     [id, candidateIds.has(Number(id)) ? 1 : 0],
   );
 }

@@ -11,6 +11,7 @@ import { ROOT, DATA_DIR, all, get, run, assertWritable } from './db.mjs';
 const MODEL_SCRIPT = join(ROOT, 'scratchpad', 'relabel.py');
 const MODEL_REPORT = join(DATA_DIR, 'junk-model.json');
 const JOB_STATUS = join(DATA_DIR, 'junk-job.json');
+const MODEL_CANDIDATES = join(DATA_DIR, 'junk-candidates.json');
 const RETRAIN_LOG = join(DATA_DIR, 'junk-retrain.log');
 
 let retrainJob = null;
@@ -21,14 +22,52 @@ function normalizeIds(ids) {
   return [...new Set(ids.map((v) => Number(v)).filter((v) => Number.isInteger(v) && v > 0))];
 }
 
+function readModelCandidates() {
+  try {
+    if (!existsSync(MODEL_CANDIDATES)) return [];
+    const data = JSON.parse(readFileSync(MODEL_CANDIDATES, 'utf8'));
+    return [...(Array.isArray(data.candidates) ? data.candidates : []),
+      ...(Array.isArray(data.uncertain) ? data.uncertain : [])]
+      .filter((x) => Number.isInteger(Number(x.id)) && Number(x.id) > 0)
+      .sort((a, b) => Number(b.prob || 0) - Number(a.prob || 0));
+  } catch {
+    return [];
+  }
+}
+
 export function listDisputed() {
-  return all(
+  const manual = all(
     `SELECT p.id, p.car_id, c.registry_no, c.year, c.series, c.plate, c.city, c.country,
-            p.url, p.caption, p.kind, p.phash, p.disputed_reason AS reason, p.disputed_at
+            p.url, p.caption, p.kind, p.phash, p.disputed_reason AS reason, p.disputed_at,
+            0 AS candidate, NULL AS probability
      FROM photos p LEFT JOIN cars c ON c.id = p.car_id
      WHERE p.disputed = 1 AND COALESCE(p.hidden, 0) = 0
      ORDER BY p.disputed_at DESC, p.id DESC`,
   );
+  const model = readModelCandidates();
+  if (!model.length) return manual;
+  const byId = new Map(model.map((x) => [Number(x.id), x]));
+  const ids = [...byId.keys()];
+  const rows = [];
+  for (let i = 0; i < ids.length; i += 400) {
+    const part = ids.slice(i, i + 400);
+    const marks = part.map(() => '?').join(',');
+    rows.push(...all(
+      `SELECT p.id, p.car_id, c.registry_no, c.year, c.series, c.plate, c.city, c.country,
+              p.url, p.caption, p.kind, p.phash, NULL AS disputed_at
+       FROM photos p LEFT JOIN cars c ON c.id = p.car_id
+       WHERE p.id IN (${marks}) AND COALESCE(p.hidden, 0) = 0 AND COALESCE(p.disputed, 0) = 0
+         AND NOT EXISTS (SELECT 1 FROM photo_labels l
+                         WHERE l.photo_id = p.id OR (l.photo_id IS NULL AND l.url = p.url))`,
+      part,
+    ));
+  }
+  const suggestions = rows.map((row) => {
+    const score = byId.get(Number(row.id));
+    return { ...row, candidate: 1, probability: Number(score.prob),
+      reason: `Рекомендация модели: вероятность мусора ${Math.round(Number(score.prob) * 100)}%. Требуется ваша оценка.` };
+  }).sort((a, b) => b.probability - a.probability);
+  return [...manual, ...suggestions];
 }
 
 /** Фото, скрытые автоматически (дубликаты и т. п.) — не в очереди проверки мусора. */
@@ -93,11 +132,13 @@ function addLabel(row, label, source, reason) {
   );
 }
 
-function disputedRow(id) {
+function reviewRow(id) {
+  const candidateIds = new Set(readModelCandidates().map((x) => Number(x.id)));
   return get(
     `SELECT p.*, c.registry_no FROM photos p LEFT JOIN cars c ON c.id = p.car_id
-     WHERE p.id = ? AND p.disputed = 1`,
-    [id],
+     WHERE p.id = ? AND COALESCE(p.hidden, 0) = 0
+       AND (p.disputed = 1 OR ? = 1)`,
+    [id, candidateIds.has(Number(id)) ? 1 : 0],
   );
 }
 
@@ -108,7 +149,7 @@ export function confirmJunk(ids, note = 'Пользователь подтвер
   let hidden = 0;
   let skipped = 0;
   for (const id of list) {
-    const row = disputedRow(id);
+    const row = reviewRow(id);
     if (!row) {
       skipped += 1;
       continue;
@@ -146,11 +187,15 @@ export function restorePhotos(ids, note = 'Пользователь подтве
   return { restored, skipped };
 }
 
-/** Счётчики последних ответов пользователя (по одному последнему на URL). */
+/** Счётчики последних ответов: по фото, а для старых меток без photo_id — по URL. */
 export function labelStats() {
   const rows = all(
     `SELECT l.label FROM photo_labels l
-     JOIN (SELECT url, MAX(id) AS mid FROM photo_labels GROUP BY url) m ON m.mid = l.id`,
+     JOIN (
+       SELECT CASE WHEN photo_id IS NULL THEN 'url:' || url ELSE 'photo:' || photo_id END AS k,
+              MAX(id) AS mid
+       FROM photo_labels GROUP BY k
+     ) m ON m.mid = l.id`,
   );
   let junk = 0;
   let keep = 0;

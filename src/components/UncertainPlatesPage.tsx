@@ -25,7 +25,6 @@ export default function UncertainPlatesPage({
   const [weakLoaded, setWeakLoaded] = useState(false);
   const [weakAt, setWeakAt] = useState<string | null>(null);
   const [retrainStatus, setRetrainStatus] = useState<{ running: boolean; startedAt: string | null; pid: number | null; log: string } | null>(null);
-  const [recognizeStatus, setRecognizeStatus] = useState<{ running: boolean; startedAt: string | null; pid: number | null; log: string } | null>(null);
   const [openPicker, setOpenPicker] = useState<string | null>(null);
   const [customPlate, setCustomPlate] = useState('');
   const [model, setModel] = useState<any>(null);
@@ -34,17 +33,13 @@ export default function UncertainPlatesPage({
     api.plateModel().then(setModel).catch(() => { /* ignore */ });
   }, []);
 
-  const running = !!retrainStatus?.running || !!recognizeStatus?.running;
+  const running = !!retrainStatus?.running;
   useEffect(() => {
     let timer: any = null;
     const poll = async () => {
       try {
         const s = await api.plateRetrainStatus();
         setRetrainStatus({ running: s.running, startedAt: s.startedAt, pid: s.pid ?? null, log: s.log });
-      } catch { /* ignore */ }
-      try {
-        const s = await api.plateRecognizeRunStatus();
-        setRecognizeStatus({ running: s.running, startedAt: s.startedAt, pid: s.pid ?? null, log: s.log });
       } catch { /* ignore */ }
     };
     poll();
@@ -231,10 +226,7 @@ export default function UncertainPlatesPage({
           Все автоматические
         </button>
         <button className="btn btn--sm btn--ghost" onClick={retrain} disabled={busy || running}>
-          Переобучить модель
-        </button>
-        <button className="btn btn--sm btn--ghost" onClick={async () => { setBusy(true); try { await api.plateRecognizeRun(); toast?.('Распознавание номеров запущено'); } catch (e:any){ toast?.(e.message||'Ошибка','error'); } finally { setBusy(false); } }} disabled={busy || running}>
-          {recognizeStatus?.running ? 'Распознавание идёт…' : 'Перезапустить распознавание'}
+          Переобучить модель и просканировать заново
         </button>
         <button className="btn btn--sm btn--ghost" onClick={reloadWeak} disabled={busy}>
           Обновить отчёт
@@ -258,17 +250,6 @@ export default function UncertainPlatesPage({
           </div>
         </div>
       ) : null}
-      {recognizeStatus?.running ? (
-        <div className="panel" style={{ marginBottom: 16 }}>
-          <div className="panel-head"><h3>Идёт распознавание номеров…</h3></div>
-          <div className="panel-body">
-            <pre className="mono" style={{ fontSize: 11, whiteSpace: 'pre-wrap', maxHeight: 200, overflow: 'auto' }}>
-              {recognizeStatus.log || 'Запуск…'}
-            </pre>
-          </div>
-        </div>
-      ) : null}
-
       {items.length === 0 && !(mode === 'weak' && weakMap.size === 0) ? (
         <div className="empty-state">
           <h3>Всё проверено</h3>

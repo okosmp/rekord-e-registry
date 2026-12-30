@@ -103,7 +103,7 @@ export async function recognizePlate(buffer, hints = []) {
         const d = lev(canonicalPlate(h), canon);
         if (d < bestDist) { bestDist = d; bestHint = h; }
       }
-      return bestDist <= 1 && bestHint ? bestHint : p;
+      return bestDist === 0 && bestHint ? bestHint : p;
     });
   }
   return { text: best.text, plates, tried: results.map((r) => ({ psm: r.psm, plates: r.plates })) };

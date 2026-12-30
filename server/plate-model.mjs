@@ -340,17 +340,19 @@ export function recognizeWithModel(model, candidates, { country = null, year = n
   const trusted = Array.isArray(model.trustedPlates) ? model.trustedPlates : [];
   function nearestTrusted(canon) {
     if (!canon || canon.length < 5) return null;
+    // Золотые номера используются только как точное совпадение: близкий номер
+    // не подменяет прочитанный OCR, чтобы не записывать чужой номер.
     let best = null;
-    let bestD = 2;
+    let bestD = 1;
     let bestScore = -Infinity;
     for (const tp of trusted) {
       if (!tp || !tp.canon) continue;
-      if (Math.abs(tp.canon.length - canon.length) > 1) continue;
+      if (Math.abs(tp.canon.length - canon.length) > 0) continue;
       if (country && tp.country && tp.country !== country) continue;
       if (year && tp.year && Math.abs(year - tp.year) > 3) continue;
       const d = lev(canon, tp.canon);
       if (d === 0) return tp.canon;
-      if (d > 1) continue;
+      continue;
       let sc = priorScore(model, tp.canon) * 0.05;
       if (year && tp.year && Math.abs(year - tp.year) <= 5) sc += 0.3;
       if (d < bestD || (d === bestD && sc > bestScore)) { bestD = d; best = tp.canon; bestScore = sc; }
@@ -358,14 +360,7 @@ export function recognizeWithModel(model, candidates, { country = null, year = n
     return best;
   }
   const augmented = [...candidates];
-  for (const cand of candidates) {
-    const canon = canonicalPlate(cand?.canon || cand);
-    if (!canon) continue;
-    const tp = nearestTrusted(canon);
-    if (tp && tp !== canon) {
-      augmented.push({ ...(cand || {}), canon: tp, crops: 1, hits: 1, _prior: true, _original: canon });
-    }
-  }
+  // Золотые номера не подменяют близкие OCR-кандидаты: используем только точные совпадения.
   const tries = [true, false]; // сначала кандидаты с подтверждением, потом остальные
   const workCandidates = augmented;
   // Консенсус: сколько разных кропов/фото подтверждают один и тот же канон.

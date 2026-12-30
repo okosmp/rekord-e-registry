@@ -22,6 +22,18 @@ import { normalizePlate } from './plate.mjs';
 
 const SCORE_MIN = 40;
 
+const STRONG_REASONS = new Set([
+  'одинаковый гос. номер', 'одинаковый VIN / номер кузова',
+  'одна и та же страница объявления',
+  'совпадают фотографии', 'почти одинаковые фотографии',
+  'одинаковые ссылки на фото',
+  'почти одинаковые фотографии (CLIP)', 'очень похожие фотографии (CLIP)',
+  'один владелец и похожие данные',
+]);
+function hasStrongReason(e) {
+  return (e.reasons || []).some((r) => STRONG_REASONS.has(r));
+}
+
 const normPlateKey = (p) => {
   const n = normalizePlate(p);
   if (!n) return '';
@@ -352,10 +364,15 @@ export function findDuplicateCandidates() {
       if (!a || !b) continue;
       // pHash совпадение само по себе часто ложно для однотипных машин
       // (похожий ракурс съёмки). Оставляем только при совпадении контекста.
-      const sameCtx = (a.year && b.year && a.year === b.year)
-        || (cityKey(a.city) && cityKey(a.city) === cityKey(b.city))
-        || (a.color_simple && b.color_simple && normColor(a.color_simple) === normColor(b.color_simple))
-        || (a.color_name && b.color_name && normColor(a.color_name) === normColor(b.color_name));
+      const pa = normPlateKey(a.plate), pb = normPlateKey(b.plate);
+      const bothNoPlate = !pa || !pb;
+      const ctxCount = [
+        !!(a.year && b.year && a.year === b.year),
+        !!(cityKey(a.city) && cityKey(a.city) === cityKey(b.city)),
+        !!(a.color_simple && b.color_simple && normColor(a.color_simple) === normColor(b.color_simple)),
+        !!(a.color_name && b.color_name && normColor(a.color_name) === normColor(b.color_name)),
+      ].filter(Boolean).length;
+      const sameCtx = bothNoPlate ? ctxCount >= 2 : ctxCount >= 1;
       if (!sameCtx) continue;
       if (!plateCompat(a, b)) continue;
       // похожие фото сами по себе: точное совпадение — сильный признак,
@@ -451,7 +468,11 @@ export function findDuplicateCandidates() {
     const ra = find(a), rb = find(b);
     if (ra !== rb) parent.set(rb, ra);
   };
-  const good = [...edges.values()].filter((e) => e.score >= SCORE_MIN);
+  const good = [...edges.values()].filter((e) => {
+    if (e.score < SCORE_MIN) return false;
+    if (hasStrongReason(e)) return true;
+    return e.score >= 70;
+  });
   good.sort((a, b) => b.score - a.score);
   const hardEdges = good.filter((e) => e.reasons.some((r) => HARD.has(r)));
   for (const e of hardEdges) union(e.a.id, e.b.id);

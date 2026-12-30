@@ -212,6 +212,30 @@ export default function DisputedPhotosPage({
     }
   };
 
+  const recognize = async () => {
+    setBusy(true);
+    try {
+      await api.junkRecognize();
+      toast?.('Сканирование спорных фото запущено');
+    } catch (e: any) {
+      toast?.(e.message || 'Ошибка', 'error');
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const model = status?.report || data?.model || null;
+  const labels = data?.labels;
+  const job = status?.job || null;
+
+  const reasonText = (p: any) => p.reason || 'Причина ранее не зафиксирована';
+  const isUnknownReason = (p: any) => {
+    const r = p.reason;
+    if (!r) return true;
+    if (r === 'Причина ранее не зафиксирована' || r === 'Конкретная причина не установлена') return true;
+    if (r.toLowerCase().includes('подозрительные признаки')) return true;
+    return false;
+  };
 
   return (
     <div className="wrap">
@@ -237,12 +261,81 @@ export default function DisputedPhotosPage({
           <div className="stat-label">на проверке</div>
         </div>
         <div className="stat">
-          <div className="stat-value">{data?.manual?.restored ?? 0}</div>
+          <div className="stat-value">{labels ? labels.keep : '—'}</div>
           <div className="stat-label">возвращено в реестр пользователем</div>
         </div>
         <div className="stat">
-          <div className="stat-value">{data?.manual?.hidden ?? 0}</div>
+          <div className="stat-value">{labels ? labels.junk : '—'}</div>
           <div className="stat-label">скрыто пользователем</div>
+        </div>
+      </div>
+
+      <div className="panel" style={{ marginBottom: 20 }}>
+        <div className="panel-head">
+          <h3>Модель распознавания мусора</h3>
+          <button className="btn btn--sm btn--ghost" onClick={retrain} disabled={busy || running}>
+            {running ? 'Идёт обучение и сканирование…' : 'Переобучить и просканировать'}
+          </button>
+          <button className="btn btn--sm btn--ghost" onClick={recognize} disabled={busy || running}>
+            {recognizeStatus?.running ? 'Распознавание идёт…' : 'Перезапустить распознавание'}
+          </button>
+        </div>
+        <div className="panel-body">
+          {model ? (
+            <>
+              <p style={{ margin: '0 0 8px', fontSize: 13 }}>
+                Обучена {fmtDate(model.trainedAt)} на ваших ответах: {labels?.total ?? model.labels} фото
+                (мусор {labels?.junk ?? model.junk}, нужные {labels?.keep ?? model.keep}).
+              </p>
+              <p style={{ margin: 0, fontSize: 13, opacity: 0.8 }}>
+                Проверка по машинам ({model.folds ?? '—'} фолдов): AUC {fmtNum(model.oofAuc ?? model.foldAuc)},
+                точность {fmtPct(model.oofAccuracy)}, порог {model.threshold ?? '—'}. Мусор при этом пороге:
+                точность {fmtPct(model.oofPrecisionJunk)}, полнота {fmtPct(model.oofRecallJunk)}.
+              </p>
+            </>
+          ) : (
+            <p style={{ margin: 0, fontSize: 13, opacity: 0.8 }}>
+              Модель ещё не обучена. Она обучится автоматически после первого ответа.
+            </p>
+          )}
+
+          {job ? (
+            <div className="junk-job">
+              <div className="junk-job-head">
+                <span>{job.label || (running ? 'Работа…' : 'Готово')}</span>
+                {running && typeof job.percent === 'number' ? (
+                  <span className="mono muted" style={{ fontSize: 12 }}>{job.percent}%</span>
+                ) : null}
+              </div>
+              {running && typeof job.percent === 'number' ? (
+                <div className="progress" role="progressbar" aria-valuenow={job.percent} aria-valuemin={0} aria-valuemax={100}>
+                  <div className="progress-bar" style={{ width: `${Math.max(0, Math.min(100, job.percent))}%` }} />
+                </div>
+              ) : null}
+              {job.error ? <p className="junk-job-error">Ошибка: {job.error}</p> : null}
+              {!running && job.scan ? (
+                <p className="junk-job-summary">
+                  Последнее сканирование: оценено {job.scan.scored} фото, новых рекомендаций {job.scan.added},
+                  без эмбеддинга/оценки {job.scan.missing}. Порог высокой рекомендации {fmtNum(job.scan.threshold)},
+                  сомнительные рекомендации — от {fmtNum(job.scan.autoThreshold)}.
+                </p>
+              ) : null}
+              {job.finishedAt ? (
+                <div className="mono muted" style={{ fontSize: 11, marginTop: 4 }}>
+                  обновлено {fmtDate(job.finishedAt)} UTC
+                </div>
+              ) : null}
+            </div>
+          ) : null}
+
+          {running ? (
+            <pre
+              className="mono"
+              style={{ fontSize: 11, whiteSpace: 'pre-wrap', maxHeight: 160, overflow: 'auto', margin: '12px 0 0' }}
+            >
+              {status?.log || recognizeStatus?.log || 'Запуск…'}
+            </pre>
+          ) : null}
         </div>
       </div>
 
@@ -322,8 +415,9 @@ export default function DisputedPhotosPage({
             <div className="disputed-grid">
               {sortedItems.map((p, idx) => {
                 const isSel = selected.has(p.id);
+                const unknown = isUnknownReason(p);
                 return (
-                  <div className={`disputed-card ${isSel ? 'is-selected' : ''}`} key={p.id}>
+                  <div className={`disputed-card ${isSel ? 'is-selected' : ''} ${unknown ? 'disputed-card--unconfirmed' : ''}`} key={p.id}>
                     <label className="disputed-check" title="Выбрать фото (Shift+клик — диапазон)">
                       <input
                         type="checkbox"
@@ -396,8 +490,8 @@ export default function DisputedPhotosPage({
                       </div>
                     </div>
                     <div
-                      className="disputed-reason"
-                      title={p.reason || 'Причина ранее не зафиксирована'}
+                      className={`disputed-reason ${unknown ? 'disputed-reason--unknown' : ''}`}
+                      title={reasonText(p)}
                       onClick={(e) => {
                         if (e.shiftKey) {
                           e.preventDefault();
@@ -408,9 +502,8 @@ export default function DisputedPhotosPage({
                       }}
                     >
                       <div className="disputed-reason-label">
-                        {p.reason || 'Причина ранее не зафиксирована'}
+                        {unknown ? 'Конкретная причина не установлена' : reasonText(p)}
                       </div>
-                      {p.reason || 'Причина ранее не зафиксирована'}
                     </div>
                   </div>
                 );

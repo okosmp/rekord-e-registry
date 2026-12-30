@@ -280,21 +280,37 @@ export function restorePhotos(ids, note = 'Пользователь подтве
   return { restored, skipped, skippedIds, ts };
 }
 
-/** Счётчики последних ответов: по фото, а для старых меток без photo_id — по URL. */
+/** Счётчики последних ответов пользователя: уникальные фотографии по последней метке.
+ *  Одна фотография считается один раз: берётся последняя метка (по id).
+ *  Метки без photo_id пытаются привязаться к фотографии по URL, чтобы не
+ *  дублировать счётчик при наличии и старой (без photo_id), и новой метки. */
 export function labelStats() {
-  const rows = all(
-    `SELECT l.label FROM photo_labels l
-     JOIN (
-       SELECT CASE WHEN photo_id IS NULL THEN 'url:' || url ELSE 'photo:' || photo_id END AS k,
-              MAX(id) AS mid
-       FROM photo_labels GROUP BY k
-     ) m ON m.mid = l.id`,
-  );
+  const labels = all('SELECT id, photo_id, url, label FROM photo_labels');
+  const photoIdsByUrl = new Map();
+  const resolvePhotoIds = (url) => {
+    if (photoIdsByUrl.has(url)) return photoIdsByUrl.get(url);
+    const rows = all('SELECT id FROM photos WHERE url = ?', [url]);
+    const ids = rows.map((r) => r.id);
+    photoIdsByUrl.set(url, ids);
+    return ids;
+  };
+  const canonicalKey = (row) => {
+    if (row.photo_id != null) return `photo:${row.photo_id}`;
+    const ids = resolvePhotoIds(row.url);
+    if (ids.length === 1) return `photo:${ids[0]}`;
+    return `url:${row.url}`;
+  };
+  const latest = new Map();
+  for (const row of labels) {
+    const key = canonicalKey(row);
+    const prev = latest.get(key);
+    if (!prev || row.id > prev.id) latest.set(key, row);
+  }
   let junk = 0;
   let keep = 0;
-  for (const r of rows) {
-    if (r.label === 'junk') junk += 1;
-    else if (r.label === 'keep') keep += 1;
+  for (const row of latest.values()) {
+    if (row.label === 'junk') junk += 1;
+    else if (row.label === 'keep') keep += 1;
   }
   return { junk, keep, total: junk + keep };
 }

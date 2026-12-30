@@ -313,7 +313,7 @@ app.get('/api/photos/disputed', (_req, res) => {
     const items = listDisputed();
     return ok(res, {
       items, total: items.length, labels: labelStats(), model: junkModelReport(),
-      candidates: disputedCandidateStats(), manual: manualActionStats(),
+      manual: manualActionStats(),
     });
   } catch (err) {
     return fail(res, 500, err.message);

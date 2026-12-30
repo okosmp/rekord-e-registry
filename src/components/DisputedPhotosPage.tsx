@@ -196,13 +196,13 @@ export default function DisputedPhotosPage({
         <div className="eyebrow">Чистка фотографий</div>
         <h1>Спорные фото</h1>
         <p>
-          Здесь собраны две категории: спорные фото, временно убранные из реестра, и
-          рекомендации модели, которые пока остаются в карточках. Модель ничего не скрывает
-          сама. Проверьте снимок и только после вашего решения нажмите «Подтвердить мусор»
-          или «Оставить нужным». Каждый ответ сохраняется для следующего обучения.
+          Здесь собраны спорные фотографии: каждая отмечена причиной, по которой она
+          попала в очередь. Модель ничего не скрывает сама. Проверьте снимок и только после
+          вашего решения нажмите «Подтвердить мусор» или «Оставить нужным». Каждый ответ
+          сохраняется для следующего обучения.
         </p>
         <p>
-          У рекомендаций указана оценка модели, но это не окончательный вывод: качество,
+          Причина указана у каждой фотографии, но это не окончательный вывод: качество,
           ракурс и принадлежность фотографии оцениваете вы. Rekord на заднем плане, интерьер
           или деталь не являются автоматическим основанием для отказа. Shift+клик выделяет диапазон.
         </p>
@@ -210,16 +210,8 @@ export default function DisputedPhotosPage({
 
       <div className="statstrip" style={{ marginBottom: 24 }}>
         <div className="stat">
-          <div className="stat-value">{data?.candidates?.formed ?? items.filter((p) => p.candidate).length}</div>
-          <div className="stat-label">сформировано рекомендаций</div>
-        </div>
-        <div className="stat">
-          <div className="stat-value">{data?.candidates?.available ?? items.filter((p) => p.candidate).length}</div>
-          <div className="stat-label">доступно в очереди</div>
-        </div>
-        <div className="stat">
-          <div className="stat-value">{data?.candidates?.excluded?.length ?? 0}</div>
-          <div className="stat-label">исключено из очереди</div>
+          <div className="stat-value">{items.length}</div>
+          <div className="stat-label">на проверке</div>
         </div>
         <div className="stat">
           <div className="stat-value">{data?.manual?.restored ?? 0}</div>
@@ -228,10 +220,6 @@ export default function DisputedPhotosPage({
         <div className="stat">
           <div className="stat-value">{data?.manual?.hidden ?? 0}</div>
           <div className="stat-label">скрыто пользователем</div>
-        </div>
-        <div className="stat">
-          <div className="stat-value">{items.length}</div>
-          <div className="stat-label">на проверке</div>
         </div>
         <div className="stat">
           <div className="stat-value">{labels ? labels.junk : '—'}</div>
@@ -470,7 +458,7 @@ export default function DisputedPhotosPage({
                       }}
                     >
                       <div className="disputed-reason-label">
-                        {p.candidate ? `Рекомендация модели · ${fmtPct(p.probability)}` : 'Ручная проверка'}
+                        {p.reason || 'Спорная фотография'}
                       </div>
                       {p.reason || 'Причина не указана'}
                     </div>

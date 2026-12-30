@@ -64,7 +64,7 @@ export function listDisputed() {
   }
   const suggestions = rows.map((row) => {
     const score = byId.get(Number(row.id));
-    return { ...row, candidate: 1, probability: Number(score.prob),
+    return { ...row, candidate: 0, probability: Number(score.prob),
       reason: `Рекомендация модели: вероятность мусора ${Math.round(Number(score.prob) * 100)}%. Требуется ваша оценка.` };
   }).sort((a, b) => b.probability - a.probability);
   return [...manual, ...suggestions];
@@ -75,13 +75,10 @@ export function disputedCandidateStats() {
   const raw = readModelCandidates();
   const byId = new Map(raw.map((x) => [Number(x.id), x]));
   const formed = byId.size;
-  const items = listDisputed();
-  const availableIds = new Set(items.filter((p) => p.candidate).map((p) => Number(p.id)));
   const excluded = [];
   for (const id of byId.keys()) {
-    if (availableIds.has(id)) continue;
     const row = get('SELECT id, hidden, disputed FROM photos WHERE id = ?', [id]);
-    let reason = 'иная причина';
+    let reason = null;
     if (!row) reason = 'запись отсутствует в БД';
     else if (Number(row.hidden) === 1) reason = 'hidden=1';
     else if (Number(row.disputed) === 1) reason = 'disputed=1';
@@ -92,9 +89,10 @@ export function disputedCandidateStats() {
       );
       if (lab) reason = 'имеется человеческая метка';
     }
-    excluded.push({ id, reason });
+    if (reason) excluded.push({ id, reason });
   }
-  return { formed, available: availableIds.size, excluded };
+  const available = formed - excluded.length;
+  return { formed, available, excluded };
 }
 
 /** Журнал ручных действий пользователя по спорным фото. */

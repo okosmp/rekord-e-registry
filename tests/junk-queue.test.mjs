@@ -55,9 +55,9 @@ test('candidate queue excludes unavailable photos with reasons', async () => {
   assert.equal(byId.get(999), 'запись отсутствует в БД');
 
   const items = junk.listDisputed();
-  const candidateItems = items.filter((p) => p.candidate);
-  assert.equal(candidateItems.length, 1);
-  assert.equal(candidateItems[0].id, 1);
+  assert.ok(items.some((p) => p.id === 1));
+  const item = items.find((p) => p.id === 1);
+  assert.ok(item.reason);
 
   rmSync(dir, { recursive: true, force: true });
 });

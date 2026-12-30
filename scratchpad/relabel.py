@@ -1113,7 +1113,6 @@ def cmd_junk(recognize_only=False):
             return 'не похоже на Rekord'
     # Признаки — эмбеддинги CLIP ViT-B/32: они дают заметно лучшую
     # AUC, чем ResNet18 (проверено групповой проверкой по машинам).
-    import junklab
     X, y, g = [], [], []
     miss = 0
     for r in labels:
@@ -1122,12 +1121,7 @@ def cmd_junk(recognize_only=False):
             miss += 1
             continue
         v = clip_unit(v)
-        zs = junklab.zeroshot(np.asarray(v, dtype=np.float32)[None, :])[0]
-        dbf = junklab.car_db_features(r['car_id'])
-        x = np.concatenate([np.asarray(v, dtype=np.float32),
-                            np.asarray(zs, dtype=np.float32),
-                            np.asarray(dbf, dtype=np.float32)]).astype(np.float32)
-        X.append(x); y.append(1 if r['label'] == 'junk' else 0); g.append(r['car_id'] or ('url:' + r['url']))
+        X.append(v); y.append(1 if r['label'] == 'junk' else 0); g.append(r['car_id'] or ('url:' + r['url']))
     X = np.stack(X).astype(np.float32) if X else np.zeros((0, 512), np.float32)
     y = np.array(y, np.int64); g = np.array(g)
     log(cmd, f'меток={len(labels)}, использовано={len(y)} (мусор={int((y==1).sum())}, нужные={int((y==0).sum())}), без эмбеддинга={miss}')
@@ -1147,7 +1141,7 @@ def cmd_junk(recognize_only=False):
         valid = (oof > 0)
         if valid.any():
             auc = auc_score(y[valid], oof[valid])
-            METRIC_THRESHOLD = 0.80
+            METRIC_THRESHOLD = 0.90
             pred = (oof[valid] >= METRIC_THRESHOLD).astype(int)
             tp = int(((pred == 1) & (y[valid] == 1)).sum())
             fp = int(((pred == 1) & (y[valid] == 0)).sum())
@@ -1168,7 +1162,7 @@ def cmd_junk(recognize_only=False):
                  b=b_.astype(np.float32), thr=np.array([0.5], np.float32))
         json.dump({'trainedAt': ts(), 'labels': len(labels), 'used': int(len(y)),
                    'junk': int((y == 1).sum()), 'keep': int((y == 0).sum()),
-                   'features': 'CLIP ViT-B/32 + zero-shot + данные машины', 'folds': 5,
+                   'features': 'CLIP ViT-B/32 (512)', 'folds': 5,
                    'oofAuc': eval_res['auc'] if eval_res else None,
                    'oofAccuracy': eval_res['accuracy'] if eval_res else None,
                    'oofPrecisionJunk': eval_res['precisionJunk'] if eval_res else None,
@@ -1194,13 +1188,8 @@ def cmd_junk(recognize_only=False):
         v = clip_res.get(r['url'])
         if v is None or not np.any(v):
             continue
-        vv = clip_unit(v)
-        zs = junklab.zeroshot(np.asarray(vv, dtype=np.float32)[None, :])[0]
-        dbf = junklab.car_db_features(r['car_id'])
-        x = np.concatenate([np.asarray(vv, dtype=np.float32),
-                            np.asarray(zs, dtype=np.float32),
-                            np.asarray(dbf, dtype=np.float32)]).astype(np.float32)
-        prob = float(1.0 / (1.0 + np.exp(-(float(x @ w) + b))))
+        v = clip_unit(v)
+        prob = float(1.0 / (1.0 + np.exp(-(float(v @ w) + b))))
         already_labeled = int(r['id']) in labeled_photo_ids or r['url'] in legacy_labeled_urls
         scores.append({'id': r['id'], 'car_id': r['car_id'], 'registry_no': r['registry_no'],
                        'url': r['url'], 'prob': round(prob, 4), 'disputed': bool(r['disputed']),
@@ -1212,7 +1201,7 @@ def cmd_junk(recognize_only=False):
         for s in scores:
             f.write(json.dumps(s, ensure_ascii=False) + '\n')
     # Рекомендации: только с высокой уверенностью; порог для рекомендации, не для действия.
-    REC_THRESHOLD = 0.80
+    REC_THRESHOLD = 0.90
     # В очередь рекомендаций идут только неразмеченные и ещё не спорные фото.
     reviewable = [s for s in scores if not s['alreadyLabeled'] and not s['disputed']]
     candidates = sorted([s for s in reviewable if s['prob'] >= REC_THRESHOLD], key=lambda s: -s['prob'])

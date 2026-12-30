@@ -197,16 +197,15 @@ export default function DisputedPhotosPage({
         <div className="eyebrow">Чистка фотографий</div>
         <h1>Спорные фото</h1>
         <p>
-          Эти фото убраны из реестра, но ещё не удалены. Отметьте нужные и нажмите
-          «Удалить выбранные», если это мусор (другая марка, современная машина, чужая
-          деталь). Нажмите «Вернуть в реестр», если фото относится к Opel Rekord. Каждый
-          ваш ответ сохраняется. Чтобы модель переобучилась и просканировала фото, нажмите
-          «Переобучить и просканировать».
+          Здесь собраны две категории: спорные фото, временно убранные из реестра, и
+          рекомендации модели, которые пока остаются в карточках. Модель ничего не скрывает
+          сама. Проверьте снимок и только после вашего решения нажмите «Подтвердить мусор»
+          или «Оставить нужным». Каждый ответ сохраняется для следующего обучения.
         </p>
         <p>
-          Под каждым фото написано, <strong>почему</strong> я считаю его спорным: другая марка,
-          современная иномарка, салон современной машины, чужая деталь или не документ Rekord.
-          Чтобы выделить несколько фото подряд, щёлкните первое, затем зажмите Shift и щёлкните последнее — как в проводнике.
+          У рекомендаций указана оценка модели, но это не окончательный вывод: качество,
+          ракурс и принадлежность фотографии оцениваете вы. Rekord на заднем плане, интерьер
+          или деталь не являются автоматическим основанием для отказа. Shift+клик выделяет диапазон.
         </p>
       </div>
 
@@ -274,9 +273,9 @@ export default function DisputedPhotosPage({
               {job.error ? <p className="junk-job-error">Ошибка: {job.error}</p> : null}
               {!running && job.scan ? (
                 <p className="junk-job-summary">
-                  Последнее сканирование: проверено {job.scan.scored} фото, новых кандидатов {job.scan.added},
-                  возвращено из очереди {job.scan.restored}, без картинки {job.scan.missing}.
-                  Порог модели {fmtNum(job.scan.threshold)}, в очередь — от {fmtNum(job.scan.autoThreshold)}.
+                  Последнее сканирование: оценено {job.scan.scored} фото, новых рекомендаций {job.scan.added},
+                  без эмбеддинга/оценки {job.scan.missing}. Порог высокой рекомендации {fmtNum(job.scan.threshold)},
+                  сомнительные рекомендации — от {fmtNum(job.scan.autoThreshold)}.
                 </p>
               ) : null}
               {job.finishedAt ? (
@@ -343,24 +342,24 @@ export default function DisputedPhotosPage({
               className="btn btn--sm btn--primary"
               onClick={restoreSelected}
               disabled={busy || !selectedIds.length}
-              title="Фото нужное: вернуть в реестр и научить модель"
+              title="Подтвердить, что выбранные фотографии нужны, и сохранить ваши ответы для обучения"
             >
-              Вернуть в реестр ({selectedIds.length})
+              Оставить нужными ({selectedIds.length})
             </button>
             <button
               className="btn btn--sm btn--danger"
               onClick={removeSelected}
               disabled={busy || !selectedIds.length}
-              title="Фото — мусор: удалить навсегда и научить модель"
+              title="Подтвердить мусор и скрыть выбранные фотографии; решение обратимо через восстановление"
             >
-              Удалить выбранные ({selectedIds.length})
+              Подтвердить мусор ({selectedIds.length})
             </button>
           </div>
 
           {items.length === 0 ? (
             <div className="empty-state">
-              <h3>Спорных фото нет</h3>
-              <p>Все фото проверены. Новые спорные снимки появятся здесь.</p>
+              <h3>Новых рекомендаций нет</h3>
+              <p>После следующего сканирования модели здесь появятся фотографии для вашей оценки.</p>
             </div>
           ) : (
             <div className="disputed-grid">
@@ -451,7 +450,9 @@ export default function DisputedPhotosPage({
                         }
                       }}
                     >
-                      <div className="disputed-reason-label">Почему спорное</div>
+                      <div className="disputed-reason-label">
+                        {p.candidate ? `Рекомендация модели · ${fmtPct(p.probability)}` : 'Ручная проверка'}
+                      </div>
                       {p.reason || 'Причина не указана'}
                     </div>
                   </div>

@@ -510,6 +510,12 @@ def _color_feat_one(path):
 def cmd_color(recognize_only=False):
     cmd = 'color'
     log(cmd, 'Старт: цвет')
+    _old_report = None
+    try:
+        with open(os.path.join(DATA, 'recolor-report.json'), encoding='utf-8') as _f:
+            _old_report = json.load(_f)
+    except Exception:
+        _old_report = None
     import colorlab as C
     from concurrent.futures import ProcessPoolExecutor, as_completed
     con = sqlite3.connect(DB)
@@ -535,7 +541,12 @@ def cmd_color(recognize_only=False):
     picked = []
     for cid, ps in by_car.items():
         ps.sort(key=lambda p: (0 if p['angle'] in EXTERIOR_ANGLES else 1, p['position'] or 0, p['id']))
-        picked.extend(ps[:3])
+        # Золотые примеры (ручной/пользовательский цвет) участвуют в обучении
+        # всеми доступными кадрами, а не только первыми тремя.
+        if (ps and (ps[0].get('color_source') or '') in HUMAN_SRC):
+            picked.extend(ps)
+        else:
+            picked.extend(ps[:3])
     todo = []
     for r in picked:
         if r['url'] in cache:
@@ -583,7 +594,11 @@ def cmd_color(recognize_only=False):
         if ct is not None:
             Z.append(clip_unit(ve) @ ct.T)
         y.append(col); g.append(r['car_id'])
-        w.append(class_weight.get(r['color_source'] or '', 0.5))
+        src = r['color_source'] or ''
+        if src in HUMAN_SRC:
+            w.append(10.0)
+        else:
+            w.append(class_weight.get(src, 0.5))
     Xc = np.stack(Xc).astype(np.float32) if Xc else np.zeros((0, 22), np.float32)
     Xe = np.stack(Xe).astype(np.float32) if Xe else np.zeros((0, 512), np.float32)
     Z = np.stack(Z).astype(np.float32) if Z else np.zeros((len(y), 0), np.float32)
@@ -654,9 +669,11 @@ def cmd_color(recognize_only=False):
         pred = str(mdl['classes'][k]); conf = float(prob[k])
         top2 = float(prob[order[1]]) if len(order) > 1 else 0.0
         margin = conf - top2
+        agree = int(sum(1 for p in probs if str(mdl['classes'][int(p.argmax())]) == pred))
         entry = {'registryNo': c['registry_no'], 'before': before, 'pred': pred,
-                 'conf': round(conf, 3), 'margin': round(margin, 3), 'photos': len(feats)}
-        if conf >= 0.50 and margin >= 0.08:
+                 'conf': round(conf, 3), 'margin': round(margin, 3), 'photos': len(feats),
+                 'agree': agree, 'agreeRatio': round(agree / max(len(feats), 1), 2)}
+        if len(feats) >= 2 and conf >= 0.70 and margin >= 0.15 and agree / len(feats) >= 0.6:
             if pred != before:
                 cur = con.execute(
                     "UPDATE cars SET color_simple=?, color_source='local', updated_at=? WHERE id=? "
@@ -681,7 +698,13 @@ def cmd_color(recognize_only=False):
               'weak': weak_n, 'noPhoto': no_photo, 'entries': entries}
     with open(os.path.join(DATA, 'recolor-report.json'), 'w', encoding='utf-8') as f:
         json.dump(report, f, ensure_ascii=False, indent=1)
-    log(cmd, f'Готово: машин={len(entries)}, изменено={written}, слабо={weak_n}, без фото={no_photo}')
+    _improve = ''
+    if _old_report is not None:
+        _old_weak = _old_report.get('weak')
+        if _old_weak is not None:
+            _improve = f', было слабых {_old_weak}, стало {weak_n} (улучшение {_old_weak - weak_n})'
+    log(cmd, f'Готово: машин={len(entries)}, изменено={written}, слабо={weak_n}, без фото={no_photo}{_improve}; '
+             f'проверка grouped={eval_res}, на уровне машины={eval_car}')
 
 # ============================================================================
 # 3. КУЗОВ

@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "batch": "photo-attribution-fixes",
+  "createdAt": "2026-12-30T10:47:19.091Z",
+  "dbPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/rekord-working.db",
+  "backupFile": "/workspace/chats/1c58288e6b6a5237754e0972/data/backups/photo-attribution-fixes-20261230104718896-bdb608a7.db",
+  "backupMd5": "a5ee4d34355698d3bd269990000766dd",
+  "photosBefore": 14314,
+  "stateFingerprintBefore": "d78c1ae75e82a848d78f761c70dccebb07788533a1a74df3b0677018f1164548",
+  "fixesPath": "/workspace/chats/1c58288e6b6a5237754e0972/data/photo-attribution-fixes-source-id.json",
+  "originals": [
+    {
+      "photo_id": 29898,
+      "url": "/images/drive2/4062246863888190218-0.jpg",
+      "old_car_id": "c3135f20-fb7a-4a92-93b8-4acc1728b03e",
+      "target_car_id": "13dfdb72-6859-48fc-91d6-ac0d3de08580",
+      "original": {
+        "car_id": "c3135f20-fb7a-4a92-93b8-4acc1728b03e",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    },
+    {
+      "photo_id": 31820,
+      "url": "/images/drive2/288230376151811480-blog-0.jpg",
+      "old_car_id": "698f4684-ec2b-43e9-bcfc-1ee0bb230cd7",
+      "target_car_id": "2b775a8b-5d6a-414a-83e1-c8e3a28caedc",
+      "original": {
+        "car_id": "698f4684-ec2b-43e9-bcfc-1ee0bb230cd7",
+        "hidden": 0,
+        "hidden_reason": null,
+        "disputed": 0,
+        "disputed_reason": null,
+        "disputed_at": null
+      }
+    }
+  ],
+  "inserts": []
+}

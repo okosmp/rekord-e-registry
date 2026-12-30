@@ -1,0 +1,23 @@
+{
+  "batch": "photo-attribution-fixes",
+  "createdAt": "2026-12-30T10:47:05.097Z",
+  "description": "Move photos whose drive2 filename prefix equals another car source_id.",
+  "moves": [
+    {
+      "photo_id": 29898,
+      "from_car": "c3135f20-fb7a-4a92-93b8-4acc1728b03e",
+      "to_car": "13dfdb72-6859-48fc-91d6-ac0d3de08580",
+      "reason": "URL filename prefix 4062246863888190218 equals source_id of RE-1983-359; photo was attached to RE-1984-379 (source_id 288230376151923694) by mistake",
+      "evidence": "DB: photo url /images/drive2/4062246863888190218-0.jpg; car RE-1983-359 source_id 4062246863888190218; current car RE-1984-379 source_id 288230376151923694",
+      "unhide": false
+    },
+    {
+      "photo_id": 31820,
+      "from_car": "698f4684-ec2b-43e9-bcfc-1ee0bb230cd7",
+      "to_car": "2b775a8b-5d6a-414a-83e1-c8e3a28caedc",
+      "reason": "URL filename prefix 288230376151811480 equals source_id of RE-1986-202; photo was attached to RE-1986-453 (source_id 459253638489987398) by mistake",
+      "evidence": "DB: photo url /images/drive2/288230376151811480-blog-0.jpg; car RE-1986-202 source_id 288230376151811480; current car RE-1986-453 source_id 459253638489987398",
+      "unhide": false
+    }
+  ]
+}

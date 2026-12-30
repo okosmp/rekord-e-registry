@@ -37,3 +37,6 @@ data/backups/photo-recovery-package-*.db
 data/backups/photo-attribution-fixes-*.db
 data/backups/orphan-drive2-restore-*.db
 data/backups/photo-visibility-fixes-*.db
+
+# локальные бинарные backup скрытия дублей фотографий
+data/backups/photo-duplicate-hide-*.db

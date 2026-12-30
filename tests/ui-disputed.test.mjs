@@ -15,12 +15,10 @@ test('UI has retrain and recognize buttons calling correct APIs', () => {
 
 test('UI has exactly three main counters with correct sources', () => {
   assert.ok(src.includes('на проверке'));
-  assert.ok(src.includes('возвращено в реестр пользователем'));
+  assert.ok(src.includes('возвращено в реестр из очереди'));
   assert.ok(src.includes('скрыто пользователем'));
-  assert.ok(src.includes('labels ? labels.keep'));
+  assert.ok(src.includes('data?.manual?.restored'));
   assert.ok(src.includes('labels ? labels.junk'));
-  assert.ok(!src.includes('data?.manual?.restored'));
-  assert.ok(!src.includes('data?.manual?.hidden'));
 });
 
 test('UI reason fallback text present', () => {

@@ -261,8 +261,8 @@ export default function DisputedPhotosPage({
           <div className="stat-label">на проверке</div>
         </div>
         <div className="stat">
-          <div className="stat-value">{labels ? labels.keep : '—'}</div>
-          <div className="stat-label">возвращено в реестр пользователем</div>
+          <div className="stat-value">{data?.manual?.restored ?? 0}</div>
+          <div className="stat-label">возвращено в реестр из очереди</div>
         </div>
         <div className="stat">
           <div className="stat-value">{labels ? labels.junk : '—'}</div>
@@ -502,7 +502,7 @@ export default function DisputedPhotosPage({
                       }}
                     >
                       <div className="disputed-reason-label">
-                        {unknown ? 'Конкретная причина не установлена' : reasonText(p)}
+                        {reasonText(p)}
                       </div>
                     </div>
                   </div>

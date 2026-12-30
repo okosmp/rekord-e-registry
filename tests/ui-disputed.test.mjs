@@ -4,13 +4,13 @@ import { readFileSync } from 'node:fs';
 
 const src = readFileSync('src/components/DisputedPhotosPage.tsx', 'utf8');
 
-test('UI has retrain and recognize buttons calling correct APIs', () => {
-  assert.ok(src.includes('Переобучить и просканировать'));
+test('UI has a single retrain-and-rescan button calling the correct API', () => {
+  assert.ok(src.includes('Переобучить модель и просканировать заново'));
   assert.ok(src.includes('Идёт обучение и сканирование…'));
-  assert.ok(src.includes('Перезапустить распознавание'));
-  assert.ok(src.includes('Распознавание идёт…'));
+  assert.ok(!src.includes('Перезапустить распознавание'));
+  assert.ok(!src.includes('Распознавание идёт…'));
   assert.ok(src.includes('api.retrainJunk()'));
-  assert.ok(src.includes('api.junkRecognize()'));
+  assert.ok(!src.includes('api.junkRecognize()'));
 });
 
 test('UI shows needed, junk and returned-to-registry counters', () => {

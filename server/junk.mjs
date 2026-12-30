@@ -110,13 +110,27 @@ function readManualActions() {
 
 export function manualActionStats() {
   const actions = readManualActions();
-  let restored = 0;
-  let hidden = 0;
+  const restoredIds = new Set();
+  const hiddenIds = new Set();
+  let legacyRestored = 0;
+  let legacyHidden = 0;
   for (const a of actions) {
-    if (a.action === 'restore') restored += Number(a.restored || 0);
-    if (a.action === 'hide') hidden += Number(a.hidden || 0);
+    if (a.action === 'restore') {
+      if (Array.isArray(a.restoredIds)) {
+        for (const id of a.restoredIds) restoredIds.add(Number(id));
+      } else {
+        legacyRestored += Number(a.restored || 0);
+      }
+    }
+    if (a.action === 'hide') {
+      if (Array.isArray(a.hiddenIds)) {
+        for (const id of a.hiddenIds) hiddenIds.add(Number(id));
+      } else {
+        legacyHidden += Number(a.hidden || 0);
+      }
+    }
   }
-  return { restored, hidden, history: actions.slice(-50) };
+  return { restored: restoredIds.size + legacyRestored, hidden: hiddenIds.size + legacyHidden, history: actions.slice(-50) };
 }
 
 /** Фото, скрытые автоматически (дубликаты и т. п.) — не в очереди проверки мусора. */
@@ -226,6 +240,7 @@ export function confirmJunk(ids, note = 'Пользователь подтвер
   let hidden = 0;
   let skipped = 0;
   const skippedIds = [];
+  const hiddenIds = [];
   for (const id of list) {
     const row = reviewRow(id);
     if (!row) {
@@ -239,10 +254,11 @@ export function confirmJunk(ids, note = 'Пользователь подтвер
       [String(note || 'Пользователь подтвердил: мусор'), id],
     );
     hidden += 1;
+    hiddenIds.push(id);
   }
   try {
     appendFileSync(MANUAL_ACTIONS_LOG, JSON.stringify({
-      ts, action: 'hide', requested: list.length, hidden, skipped, skippedIds, note: String(note || ''),
+      ts, action: 'hide', requested: list.length, hidden, skipped, skippedIds, hiddenIds, note: String(note || ''),
     }) + '\n');
   } catch { /* журнал не должен ломать операцию */ }
   // deleted сохранён для обратной совместимости; новым кодом не использовать.
@@ -258,6 +274,7 @@ export function restorePhotos(ids, note = 'Пользователь подтве
   let restored = 0;
   let skipped = 0;
   const skippedIds = [];
+  const restoredIds = [];
   for (const id of list) {
     const row = reviewRow(id);
     if (!row) {
@@ -271,10 +288,11 @@ export function restorePhotos(ids, note = 'Пользователь подтве
       [id],
     );
     restored += 1;
+    restoredIds.push(id);
   }
   try {
     appendFileSync(MANUAL_ACTIONS_LOG, JSON.stringify({
-      ts, action: 'restore', requested: list.length, restored, skipped, skippedIds, note: String(note || ''),
+      ts, action: 'restore', requested: list.length, restored, skipped, skippedIds, restoredIds, note: String(note || ''),
     }) + '\n');
   } catch { /* журнал не должен ломать операцию */ }
   return { restored, skipped, skippedIds, ts };

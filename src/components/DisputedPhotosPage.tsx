@@ -17,7 +17,6 @@ export default function DisputedPhotosPage({
 }) {
   const [data, setData] = useState<DisputedResponse | null>(null);
   const [status, setStatus] = useState<JunkTrainStatus | null>(null);
-  const [recognizeStatus, setRecognizeStatus] = useState<{ running: boolean; startedAt: string | null; pid: number | null; log: string } | null>(null);
   const [selected, setSelected] = useState<Set<number>>(new Set());
   const [busy, setBusy] = useState(false);
   const [lightbox, setLightbox] = useState<number | null>(null);
@@ -46,10 +45,6 @@ export default function DisputedPhotosPage({
         const s = await api.junkTrainStatus();
         if (alive) setStatus(s);
       } catch { /* модель ещё не обучалась */ }
-      try {
-        const s = await api.junkRecognizeStatus();
-        if (alive) setRecognizeStatus(s);
-      } catch { /* ignore */ }
     };
     poll();
     const timer = setInterval(poll, 1500);
@@ -57,7 +52,7 @@ export default function DisputedPhotosPage({
   }, []);
 
   const items = data?.items || [];
-  const running = !!status?.running || !!recognizeStatus?.running;
+  const running = !!status?.running;
 
   const sortedItems = useMemo(() => {
     const copy = [...items];
@@ -99,7 +94,7 @@ export default function DisputedPhotosPage({
       }
     }
     wasRunningRef.current = running;
-  }, [running, status?.job, recognizeStatus?.log, load, reload, toast]);
+  }, [running, status?.job, load, reload, toast]);
 
   useEffect(() => {
     if (!data) return;
@@ -212,18 +207,6 @@ export default function DisputedPhotosPage({
     }
   };
 
-  const recognize = async () => {
-    setBusy(true);
-    try {
-      await api.junkRecognize();
-      toast?.('Сканирование спорных фото запущено');
-    } catch (e: any) {
-      toast?.(e.message || 'Ошибка', 'error');
-    } finally {
-      setBusy(false);
-    }
-  };
-
   const model = status?.report || data?.model || null;
   const labels = data?.labels;
   const job = status?.job || null;
@@ -278,18 +261,17 @@ export default function DisputedPhotosPage({
         <div className="panel-head">
           <h3>Модель распознавания мусора</h3>
           <button className="btn btn--sm btn--ghost" onClick={retrain} disabled={busy || running}>
-            {running ? 'Идёт обучение и сканирование…' : 'Переобучить и просканировать'}
-          </button>
-          <button className="btn btn--sm btn--ghost" onClick={recognize} disabled={busy || running}>
-            {recognizeStatus?.running ? 'Распознавание идёт…' : 'Перезапустить распознавание'}
+            {running ? 'Идёт обучение и сканирование…' : 'Переобучить модель и просканировать заново'}
           </button>
         </div>
         <div className="panel-body">
           {model ? (
             <>
               <p style={{ margin: '0 0 8px', fontSize: 13 }}>
-                Обучена {fmtDate(model.trainedAt)} на ваших ответах: {labels?.total ?? model.labels} фото
+                Обучена {fmtDate(model.trainedAt)}. Всего ваших ответов: {labels?.total ?? model.labels} фото
                 (мусор {labels?.junk ?? model.junk}, нужные {labels?.keep ?? model.keep}).
+                В обучении использовано: {model.used} фото
+                (мусор {model.junk}, нужные {model.keep}).
               </p>
               <p style={{ margin: 0, fontSize: 13, opacity: 0.8 }}>
                 Проверка по машинам ({model.folds ?? '—'} фолдов): AUC {fmtNum(model.oofAuc ?? model.foldAuc)},
@@ -318,11 +300,16 @@ export default function DisputedPhotosPage({
               ) : null}
               {job.error ? <p className="junk-job-error">Ошибка: {job.error}</p> : null}
               {!running && job.scan ? (
-                <p className="junk-job-summary">
-                  Последнее сканирование: оценено {job.scan.scored} фото, новых рекомендаций {job.scan.added},
-                  без эмбеддинга/оценки {job.scan.missing}. Порог высокой рекомендации {fmtNum(job.scan.threshold)},
-                  сомнительные рекомендации — от {fmtNum(job.scan.autoThreshold)}.
-                </p>
+                <>
+                  <p className="junk-job-summary">
+                    Последнее сканирование: оценено {job.scan.scored} фото, новых рекомендаций {job.scan.added},
+                    без эмбеддинга/оценки {job.scan.missing}. Порог высокой рекомендации {fmtNum(job.scan.threshold)},
+                    сомнительные рекомендации — от {fmtNum(job.scan.autoThreshold)}.
+                  </p>
+                  <p className="junk-job-summary">
+                    Возвращено в реестр из очереди: {data?.manual?.restored ?? 0}.
+                  </p>
+                </>
               ) : null}
               {job.finishedAt ? (
                 <div className="mono muted" style={{ fontSize: 11, marginTop: 4 }}>
@@ -337,7 +324,7 @@ export default function DisputedPhotosPage({
               className="mono"
               style={{ fontSize: 11, whiteSpace: 'pre-wrap', maxHeight: 160, overflow: 'auto', margin: '12px 0 0' }}
             >
-              {status?.log || recognizeStatus?.log || 'Запуск…'}
+              {status?.log || 'Запуск…'}
             </pre>
           ) : null}
         </div>

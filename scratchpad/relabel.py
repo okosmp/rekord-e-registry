@@ -175,7 +175,7 @@ def norm_rows(M):
 
 def photo_rows(con, where=''):
     return [dict(r) for r in con.execute(
-        'SELECT p.id, p.car_id, p.url, p.angle, p.angle_conf, p.photo_type, p.photo_type_conf, '
+        'SELECT p.id, p.car_id, p.url, p.kind, p.caption, p.angle, p.angle_conf, p.photo_type, p.photo_type_conf, '
         'p.attr_source, p.disputed, p.disputed_reason, p.disputed_at, p.position, c.registry_no, c.body, c.body_source, c.series, '
         'c.series_source, c.year, c.year_confidence, c.color_simple, c.color_source, c.plate, '
         'c.plate_source, c.source, c.country, c.notes, c.doors '
@@ -1081,6 +1081,33 @@ def fit_logistic(X, y, C=10.0, epochs=1500, lr=5.0):
     return w, np.array([b], np.float32)
 
 
+JUNK_META_SCALE = 0.1
+
+
+def junk_meta_raw(r):
+    url = str(r.get('url') or '')
+    seg = url.strip('/').split('/')
+    bucket = seg[1] if len(seg) > 1 and seg[0] == 'images' else (seg[0] if seg else '')
+    caption = str(r.get('caption') or '')
+    return (str(r.get('source') or r.get('car_source') or ''), str(r.get('kind') or ''), bucket,
+            1.0 if caption else 0.0, 1.0 if 'nomerogram' in url else 0.0, min(len(caption), 200) / 200.0)
+
+
+def junk_meta_vocab(raws):
+    return {name: sorted({m[j] for m in raws}) for j, name in enumerate(('src', 'kind', 'bucket'))}
+
+
+def junk_meta_features(raw, cats):
+    row = []
+    for j, name in enumerate(('src', 'kind', 'bucket')):
+        vals = cats.get(name, [])
+        row.extend([0.0] * len(vals))
+        if raw[j] in vals:
+            row[-(len(vals) - vals.index(raw[j]))] = 1.0
+    row.extend([float(raw[3]), float(raw[4]), float(raw[5])])
+    return np.asarray(row, dtype=np.float32)
+
+
 def cmd_junk(recognize_only=False):
     cmd = 'junk'
     log(cmd, 'Старт: мусорные фото')
@@ -1111,17 +1138,37 @@ def cmd_junk(recognize_only=False):
             return cat
         except Exception:
             return 'не похоже на Rekord'
-    # Признаки — эмбеддинги CLIP ViT-B/32: они дают заметно лучшую
-    # AUC, чем ResNet18 (проверено групповой проверкой по машинам).
-    X, y, g = [], [], []
+    # Признаки: CLIP ViT-B/32 + метаданные источника/типа/папки.
+    # Метаданные дают заметный прирост AUC при групповой проверке по машинам.
+    meta_rows = {r['id']: dict(r) for r in con.execute(
+        'SELECT p.id, p.url, p.kind, p.caption, p.car_id, c.source AS car_source '
+        'FROM photos p LEFT JOIN cars c ON c.id = p.car_id')}
+    meta_by_url = {}
+    for mr in meta_rows.values():
+        meta_by_url.setdefault(mr['url'], mr)
+    samples, y, g = [], [], []
     miss = 0
     for r in labels:
         v = clip_res.get(r['url'])
         if v is None or not np.any(v):
             miss += 1
             continue
-        v = clip_unit(v)
-        X.append(v); y.append(1 if r['label'] == 'junk' else 0); g.append(r['car_id'] or ('url:' + r['url']))
+        mr = meta_rows.get(r['photo_id']) if r.get('photo_id') is not None else meta_by_url.get(r['url'])
+        samples.append((clip_unit(v), bool(r['label'] == 'junk'), mr or r))
+    cats = junk_meta_vocab([junk_meta_raw(mr) for _, _, mr in samples])
+    X = []
+    for v, is_junk, mr in samples:
+        mv = junk_meta_features(junk_meta_raw(mr), cats) * JUNK_META_SCALE
+        X.append(np.concatenate([v, mv]))
+        y.append(1 if is_junk else 0)
+    # car_id для группировки берём из метки/фото
+    g = []
+    for r in labels:
+        v = clip_res.get(r['url'])
+        if v is None or not np.any(v):
+            continue
+        mr = meta_rows.get(r['photo_id']) if r.get('photo_id') is not None else meta_by_url.get(r['url'])
+        g.append(r.get('car_id') or (mr or {}).get('car_id') or ('url:' + r['url']))
     X = np.stack(X).astype(np.float32) if X else np.zeros((0, 512), np.float32)
     y = np.array(y, np.int64); g = np.array(g)
     log(cmd, f'меток={len(labels)}, использовано={len(y)} (мусор={int((y==1).sum())}, нужные={int((y==0).sum())}), без эмбеддинга={miss}')
@@ -1141,7 +1188,7 @@ def cmd_junk(recognize_only=False):
         valid = (oof > 0)
         if valid.any():
             auc = auc_score(y[valid], oof[valid])
-            METRIC_THRESHOLD = 0.90
+            METRIC_THRESHOLD = 0.75
             pred = (oof[valid] >= METRIC_THRESHOLD).astype(int)
             tp = int(((pred == 1) & (y[valid] == 1)).sum())
             fp = int(((pred == 1) & (y[valid] == 0)).sum())
@@ -1159,10 +1206,14 @@ def cmd_junk(recognize_only=False):
     if not recognize_only:
         w_, b_ = fit_logistic(X, y, C=10.0)
         np.savez(os.path.join(DATA, 'junk-model-clip.npz'), w=w_.astype(np.float32),
-                 b=b_.astype(np.float32), thr=np.array([0.5], np.float32))
+                 b=b_.astype(np.float32), thr=np.array([0.5], np.float32),
+                 meta_scale=np.array([JUNK_META_SCALE], np.float32),
+                 cat_src=np.array(cats['src'], dtype=str),
+                 cat_kind=np.array(cats['kind'], dtype=str),
+                 cat_bucket=np.array(cats['bucket'], dtype=str))
         json.dump({'trainedAt': ts(), 'labels': len(labels), 'used': int(len(y)),
                    'junk': int((y == 1).sum()), 'keep': int((y == 0).sum()),
-                   'features': 'CLIP ViT-B/32 (512)', 'folds': 5,
+                   'features': 'CLIP ViT-B/32 (512) + метаданные источника/типа/папки', 'folds': 5,
                    'oofAuc': eval_res['auc'] if eval_res else None,
                    'oofAccuracy': eval_res['accuracy'] if eval_res else None,
                    'oofPrecisionJunk': eval_res['precisionJunk'] if eval_res else None,
@@ -1171,10 +1222,17 @@ def cmd_junk(recognize_only=False):
                    'foldAccuracy': eval_res['accuracy'] if eval_res else None,
                    'foldPrecisionJunk': eval_res['precisionJunk'] if eval_res else None,
                    'foldRecallJunk': eval_res['recallJunk'] if eval_res else None,
-                   'threshold': 0.70, 'recommendationOnly': True, 'eval': eval_res, 'model': 'логистическая регрессия (numpy)'},
+                   'threshold': 0.75, 'recommendationOnly': True, 'eval': eval_res, 'model': 'логистическая регрессия (numpy)'},
                   open(os.path.join(DATA, 'junk-model.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     md = np.load(os.path.join(DATA, 'junk-model-clip.npz'))
     w, b = md['w'], float(md['b'][0])
+    model_cats = None
+    model_meta_scale = 0.0
+    if 'cat_src' in md.files:
+        model_cats = {'src': [str(x) for x in md['cat_src']],
+                      'kind': [str(x) for x in md['cat_kind']],
+                      'bucket': [str(x) for x in md['cat_bucket']]}
+        model_meta_scale = float(md['meta_scale'][0]) if 'meta_scale' in md.files else JUNK_META_SCALE
     labeled_photo_ids = {int(r['photo_id']) for r in labels if r.get('photo_id') is not None}
     legacy_labeled_urls = {r['url'] for r in labels if r.get('photo_id') is None}
     now = ts()
@@ -1189,6 +1247,9 @@ def cmd_junk(recognize_only=False):
         if v is None or not np.any(v):
             continue
         v = clip_unit(v)
+        if model_cats:
+            mr = meta_rows.get(r['id']) or meta_by_url.get(r['url']) or r
+            v = np.concatenate([v, junk_meta_features(junk_meta_raw(mr), model_cats) * model_meta_scale])
         prob = float(1.0 / (1.0 + np.exp(-(float(v @ w) + b))))
         already_labeled = int(r['id']) in labeled_photo_ids or r['url'] in legacy_labeled_urls
         scores.append({'id': r['id'], 'car_id': r['car_id'], 'registry_no': r['registry_no'],
@@ -1201,11 +1262,11 @@ def cmd_junk(recognize_only=False):
         for s in scores:
             f.write(json.dumps(s, ensure_ascii=False) + '\n')
     # Рекомендации: только с высокой уверенностью; порог для рекомендации, не для действия.
-    REC_THRESHOLD = 0.90
+    REC_THRESHOLD = 0.75
     # В очередь рекомендаций идут только неразмеченные и ещё не спорные фото.
     reviewable = [s for s in scores if not s['alreadyLabeled'] and not s['disputed']]
     candidates = sorted([s for s in reviewable if s['prob'] >= REC_THRESHOLD], key=lambda s: -s['prob'])
-    uncertain = sorted([s for s in reviewable if 0.35 <= s['prob'] < REC_THRESHOLD], key=lambda s: -s['prob'])
+    uncertain = sorted([s for s in reviewable if 0.50 <= s['prob'] < REC_THRESHOLD], key=lambda s: -s['prob'])
     with open(os.path.join(DATA, 'junk-candidates.json'), 'w', encoding='utf-8') as f:
         json.dump({'generatedAt': now, 'recommendationThreshold': REC_THRESHOLD,
                    'note': 'Только рекомендации. Фото не скрываются и не снимаются с карточек автоматически.',
@@ -1213,7 +1274,7 @@ def cmd_junk(recognize_only=False):
                    'uncertain': uncertain[:2000]}, f, ensure_ascii=False, indent=1)
     scan = {'total': len(rows), 'scored': len(scores), 'missing': len(rows) - len(scores),
             'recommendationThreshold': REC_THRESHOLD, 'threshold': REC_THRESHOLD,
-            'autoThreshold': 0.35, 'candidates': len(candidates) + len(uncertain),
+            'autoThreshold': 0.50, 'candidates': len(candidates) + len(uncertain),
             'highConfidence': len(candidates), 'uncertain': len(uncertain),
             'added': len(candidates) + len(uncertain), 'restored': 0,
             'skippedKeep': skipped_labeled, 'skippedHidden': hidden_total, 'skippedDisputed': disputed_total,
@@ -1222,8 +1283,14 @@ def cmd_junk(recognize_only=False):
     if _old_report is not None:
         _old_eval = _old_report.get('eval') or {}
         _new_eval = eval_res or {}
+        parts = []
+        for key, label in (('auc', 'AUC'), ('recallJunk', 'полнота мусора'), ('precisionJunk', 'точность мусора')):
+            if _old_eval.get(key) is not None and _new_eval.get(key) is not None:
+                parts.append(f'{label} {_old_eval[key]} -> {_new_eval[key]} (+{round(_new_eval[key] - _old_eval[key], 4)})')
+        if parts:
+            _improve = ', ' + '; '.join(parts)
         if _old_eval.get('falsePositiveKeep') is not None and _new_eval.get('falsePositiveKeep') is not None:
-            _improve = f', было ложных срабатываний {_old_eval["falsePositiveKeep"]}, стало {_new_eval["falsePositiveKeep"]} (улучшение {_old_eval["falsePositiveKeep"] - _new_eval["falsePositiveKeep"]})'
+            _improve += f', ложных срабатываний {_old_eval["falsePositiveKeep"]} -> {_new_eval["falsePositiveKeep"]}'
     log(cmd, f'Готово: кандидатов={len(candidates)}, неуверенных={len(uncertain)}, порог={REC_THRESHOLD}{_improve}; проверка {eval_res}')
     with open(os.path.join(DATA, 'junk-job.json'), 'w', encoding='utf-8') as f:
         json.dump({'running': False, 'phase': 'done', 'label': 'Готово: модель обучена, рекомендации сформированы (без автоскрытия)',

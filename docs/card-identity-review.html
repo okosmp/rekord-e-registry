@@ -287,8 +287,9 @@ function renderMerge(p, v) {
   h += '<dt>Год (донор / получатель)</dt><dd>' + esc(p.years.donor) + ' / ' + esc(p.years.recipient) + '</dd>';
   h += '<dt>Серия (донор / получатель)</dt><dd>' + esc(p.series.donor) + ' / ' + esc(p.series.recipient) + '</dd>';
   h += '<dt>Регион/город (из задачи)</dt><dd>' + esc(p.region_city) + '</dd>';
-  h += '<dt>Заявлено перенесено фото</dt><dd>' + esc(p.claimed_moved_photos) + ' (не подтверждает идентичность)</dd>';
-  h += '<dt>Фото на карточке-получателе сейчас</dt><dd>' + (p.recipient_photos||[]).length + ' (включая исходные фото получателя; разделить по источнику донора/получателя по текущим данным нельзя без доп. доказательств)</dd>';
+  h += '<dt>Заявленное ранее кол-во перенесённых фото (если подтверждено источником)</dt><dd>' + (p.claimed_moved_photos === null || p.claimed_moved_photos === undefined ? 'не подтверждено (null)' : esc(p.claimed_moved_photos)) + '</dd>';
+  h += '<dt>Текущее кол-во фото на карточке-получателе</dt><dd>' + esc(p.recipient_photo_count) + ' (включая исходные фото получателя; разделить по источнику донора/получателя по текущим данным нельзя без доп. доказательств)</dd>';
+  h += '<dt>Фактически подтверждённое кол-во перенесённых фото</dt><dd>' + (p.confirmed_moved_photos === null || p.confirmed_moved_photos === undefined ? 'не установлено (null)' : esc(p.confirmed_moved_photos)) + ' (нет записей move_photo для этих пар)</dd>';
   h += '</dl>';
   h += '<div class="warnbox">Донорская карточка отсутствует в текущей таблице cars (удалена при объединении). Данные донора восстановлены только из merge_conflicts и notes получателя. Это не полная история исходной карточки. Совпадение номера не доказывает один физический автомобиль.</div>';
   h += '</div>';
@@ -304,6 +305,7 @@ function renderMerge(p, v) {
   } else {
     h += '<div class="small" style="margin-top:6px;">В merge_conflicts нет сохранённых полей донора (кроме возможных записей в notes).</div>';
   }
+  h += '<div class="small" style="margin-top:8px;color:var(--warn);">Наличие color_simple у донора (если восстановлено) не доказывает достоверность цвета: значение взято из merge_conflicts (dropped), источник и происхождение указаны выше. У получателя color_simple/color_source — текущее состояние после объединения.</div>';
   h += '</div>';
 
   h += '<div class="panel"><h3>Конфликты объединения (merge_conflicts)</h3>';

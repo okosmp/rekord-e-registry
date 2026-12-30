@@ -4043,7 +4043,10 @@
       "donor_registry_no": "RE-1977-592",
       "recipient_registry_no": "RE-1986-504",
       "plate": "К2639ОТ",
-      "claimed_moved_photos": 5,
+      "recipient_photo_count": 5,
+      "claimed_moved_photos": null,
+      "confirmed_moved_photos": null,
+      "photo_count_note": "Текущее количество фотографий на карточке-получателе (включает исходные фото получателя и, возможно, перенесённые от донора). Заявленное ранее и фактически подтверждённое количество перенесённых фото установить нельзя: записей move_photo для этих пар нет, донорская карточка удалена из cars.",
       "years": {
         "donor": "1977",
         "recipient": "1986"
@@ -4267,7 +4270,10 @@
       "donor_registry_no": "RE-1984-366",
       "recipient_registry_no": "RE-1984-390",
       "plate": "АВ 7960 СЕ",
-      "claimed_moved_photos": 5,
+      "recipient_photo_count": 5,
+      "claimed_moved_photos": null,
+      "confirmed_moved_photos": null,
+      "photo_count_note": "Текущее количество фотографий на карточке-получателе (включает исходные фото получателя и, возможно, перенесённые от донора). Заявленное ранее и фактически подтверждённое количество перенесённых фото установить нельзя: записей move_photo для этих пар нет, донорская карточка удалена из cars.",
       "years": {
         "donor": "1984",
         "recipient": "1984"
@@ -4467,7 +4473,10 @@
       "donor_registry_no": "RE-1983-386",
       "recipient_registry_no": "RE-1983-224",
       "plate": "E 0125 MB",
-      "claimed_moved_photos": 5,
+      "recipient_photo_count": 5,
+      "claimed_moved_photos": null,
+      "confirmed_moved_photos": null,
+      "photo_count_note": "Текущее количество фотографий на карточке-получателе (включает исходные фото получателя и, возможно, перенесённые от донора). Заявленное ранее и фактически подтверждённое количество перенесённых фото установить нельзя: записей move_photo для этих пар нет, донорская карточка удалена из cars.",
       "years": {
         "donor": "1983",
         "recipient": "1983"
@@ -4659,7 +4668,10 @@
       "donor_registry_no": "RE-1986-286",
       "recipient_registry_no": "RE-1986-462",
       "plate": "Р 840 СН 64",
-      "claimed_moved_photos": 11,
+      "recipient_photo_count": 11,
+      "claimed_moved_photos": null,
+      "confirmed_moved_photos": null,
+      "photo_count_note": "Текущее количество фотографий на карточке-получателе (включает исходные фото получателя и, возможно, перенесённые от донора). Заявленное ранее и фактически подтверждённое количество перенесённых фото установить нельзя: записей move_photo для этих пар нет, донорская карточка удалена из cars.",
       "years": {
         "donor": "1986",
         "recipient": "1986"
@@ -4999,7 +5011,10 @@
       "donor_registry_no": "RE-1984-266",
       "recipient_registry_no": "RE-1985-398",
       "plate": "В 249 МУ 39",
-      "claimed_moved_photos": 9,
+      "recipient_photo_count": 9,
+      "claimed_moved_photos": null,
+      "confirmed_moved_photos": null,
+      "photo_count_note": "Текущее количество фотографий на карточке-получателе (включает исходные фото получателя и, возможно, перенесённые от донора). Заявленное ранее и фактически подтверждённое количество перенесённых фото установить нельзя: записей move_photo для этих пар нет, донорская карточка удалена из cars.",
       "years": {
         "donor": "1984",
         "recipient": "1985"
@@ -5303,7 +5318,10 @@
       "donor_registry_no": "RE-1977-180",
       "recipient_registry_no": "RE-1981-083",
       "plate": "АХ 1352 СА",
-      "claimed_moved_photos": 3,
+      "recipient_photo_count": 3,
+      "claimed_moved_photos": null,
+      "confirmed_moved_photos": null,
+      "photo_count_note": "Текущее количество фотографий на карточке-получателе (включает исходные фото получателя и, возможно, перенесённые от донора). Заявленное ранее и фактически подтверждённое количество перенесённых фото установить нельзя: записей move_photo для этих пар нет, донорская карточка удалена из cars.",
       "years": {
         "donor": "1977",
         "recipient": "1981"
@@ -5491,7 +5509,10 @@
       "donor_registry_no": "RE-1980-188",
       "recipient_registry_no": "RE-1980-192",
       "plate": "ВІ 7544 СВ",
-      "claimed_moved_photos": 16,
+      "recipient_photo_count": 16,
+      "claimed_moved_photos": null,
+      "confirmed_moved_photos": null,
+      "photo_count_note": "Текущее количество фотографий на карточке-получателе (включает исходные фото получателя и, возможно, перенесённые от донора). Заявленное ранее и фактически подтверждённое количество перенесённых фото установить нельзя: записей move_photo для этих пар нет, донорская карточка удалена из cars.",
       "years": {
         "donor": "1980",
         "recipient": "1980"
@@ -5965,7 +5986,10 @@
       "donor_registry_no": "RE-1985-265",
       "recipient_registry_no": "RE-1985-376",
       "plate": "А 789 РТ 31",
-      "claimed_moved_photos": 101,
+      "recipient_photo_count": 101,
+      "claimed_moved_photos": null,
+      "confirmed_moved_photos": null,
+      "photo_count_note": "Текущее количество фотографий на карточке-получателе (включает исходные фото получателя и, возможно, перенесённые от донора). Заявленное ранее и фактически подтверждённое количество перенесённых фото установить нельзя: записей move_photo для этих пар нет, донорская карточка удалена из cars.",
       "years": {
         "donor": "1985",
         "recipient": "1985"

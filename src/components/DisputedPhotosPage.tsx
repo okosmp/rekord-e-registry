@@ -68,8 +68,7 @@ export default function DisputedPhotosPage({
       if (job?.error) toast?.(`Сканирование: ${job.error}`, 'error');
       else if (job?.scan) {
         toast?.(
-          `Фото просканированы: ${job.scan.scored}. Новых кандидатов: ${job.scan.added}. ` +
-          `Возвращено из очереди: ${job.scan.restored}.`,
+          `Фото просканированы: ${job.scan.scored}. Новых кандидатов: ${job.scan.added}.`,
         );
       }
     }
@@ -146,7 +145,7 @@ export default function DisputedPhotosPage({
     setBusy(true);
     try {
       const r = await api.deleteDisputed(selectedIds);
-      toast?.(`Удалено выбранных: ${r.hidden ?? r.deleted}. Ответ сохранён.`);
+      toast?.(`Удалено выбранных: ${r.hidden ?? r.deleted}. Пропущено: ${r.skipped ?? 0}. Ответ сохранён.`);
       setSelected(new Set());
       setLightbox(null);
       await load();
@@ -163,7 +162,7 @@ export default function DisputedPhotosPage({
     setBusy(true);
     try {
       const r = await api.restoreDisputed(selectedIds);
-      toast?.(`Вернуто в реестр: ${r.restored}. Ответ сохранён.`);
+      toast?.(`Вернуто в реестр: ${r.restored}. Пропущено: ${r.skipped ?? 0}. Ответ сохранён.`);
       setSelected(new Set());
       setLightbox(null);
       await load();
@@ -210,6 +209,26 @@ export default function DisputedPhotosPage({
       </div>
 
       <div className="statstrip" style={{ marginBottom: 24 }}>
+        <div className="stat">
+          <div className="stat-value">{data?.candidates?.formed ?? items.filter((p) => p.candidate).length}</div>
+          <div className="stat-label">сформировано рекомендаций</div>
+        </div>
+        <div className="stat">
+          <div className="stat-value">{data?.candidates?.available ?? items.filter((p) => p.candidate).length}</div>
+          <div className="stat-label">доступно в очереди</div>
+        </div>
+        <div className="stat">
+          <div className="stat-value">{data?.candidates?.excluded?.length ?? 0}</div>
+          <div className="stat-label">исключено из очереди</div>
+        </div>
+        <div className="stat">
+          <div className="stat-value">{data?.manual?.restored ?? 0}</div>
+          <div className="stat-label">возвращено в реестр пользователем</div>
+        </div>
+        <div className="stat">
+          <div className="stat-value">{data?.manual?.hidden ?? 0}</div>
+          <div className="stat-label">скрыто пользователем</div>
+        </div>
         <div className="stat">
           <div className="stat-value">{items.length}</div>
           <div className="stat-label">на проверке</div>

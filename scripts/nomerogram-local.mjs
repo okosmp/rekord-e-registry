@@ -59,7 +59,7 @@ const PAGE_TIMEOUT = 30000;
 
 // ---------- утилиты ----------
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const log = (msg) => console.log(`[${new Date().toISOString().slice(11, 19)}] ${msg}`);
+const log = (msg) => console.log(`[${new Date(Date.now() + 3*3600000).toISOString().slice(11, 19)}] ${msg}`);
 const logDetail = (label, value) => {
   if (value === null || value === undefined || value === '') return;
   console.log(`       ${label}: ${String(value).slice(0, 200)}`);

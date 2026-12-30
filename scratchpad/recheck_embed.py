@@ -24,8 +24,12 @@ def net():
         m.fc = torch.nn.Identity(); m.eval(); _net = m
     return _net
 
+
+def _msk_clock():
+    return time.strftime('%H:%M:%S', time.gmtime(time.time() + 3 * 3600))
+
 def log(msg):
-    line = f'[{time.strftime("%H:%M:%S")}] {msg}'
+    line = f'[{_msk_clock()}] {msg}'
     print(line, flush=True)
     try:
         with open(LOG, 'a', encoding='utf-8') as f: f.write(line + '\n')

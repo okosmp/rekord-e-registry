@@ -13,7 +13,7 @@ import { applyRecord, stats } from './store.mjs';
 
 const budget = Number(process.env.REKORD_FORUM_LIMIT || 700);
 const BATCH = Number(process.env.REKORD_FORUM_BATCH || 20);
-const log = (...args) => console.log(new Date().toISOString().slice(11, 19), ...args);
+const log = (...args) => console.log(new Date(Date.now() + 3*3600000).toISOString().slice(11, 19), ...args);
 
 log(`старт обхода форума: всего запросов ${budget}, порция ${BATCH} тем`);
 

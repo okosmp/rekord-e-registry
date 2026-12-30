@@ -1,4 +1,5 @@
 #!/bin/sh
+export TZ=Europe/Moscow
 # Сторож сервера: запускает API и перезапускает его, если процесс упал.
 # Использование: sh scripts/watchdog-server.sh
 # Порт и журнал: PORT (по умолчанию 3000), data/server-watchdog.log

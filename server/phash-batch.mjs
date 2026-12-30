@@ -33,7 +33,7 @@ const dry = flag('dry');
 const TMP = '/tmp/phash';
 const CHUNK = 250;
 
-const log = (msg) => console.log(`[${new Date().toISOString().slice(11, 19)}] ${msg}`);
+const log = (msg) => console.log(`[${new Date(Date.now() + 3*3600000).toISOString().slice(11, 19)}] ${msg}`);
 
 function photoPath(url) {
   if (!url || !url.startsWith('/images/')) return null;

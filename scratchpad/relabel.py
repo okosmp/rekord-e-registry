@@ -63,8 +63,12 @@ TYPE_LABELS = ['exterior', 'interior', 'engine', 'part', 'document', 'repair', '
 EXTERIOR_ANGLES = ('front', 'front34', 'side', 'rear34', 'rear', 'top', 'multi', 'trunk')
 
 
+
+def _msk_clock():
+    return time.strftime('%H:%M:%S', time.gmtime(time.time() + 3 * 3600))
+
 def log(cmd, msg):
-    line = f'[{time.strftime("%H:%M:%S")}] {msg}'
+    line = f'[{_msk_clock()}] {msg}'
     print(line, flush=True)
     try:
         with open(os.path.join(DATA, f'relabel-{cmd}.log'), 'a', encoding='utf-8') as f:
@@ -73,13 +77,13 @@ def log(cmd, msg):
         pass
     try:
         with open(os.path.join(DATA, f'relabel-{cmd}.status.json'), 'w', encoding='utf-8') as f:
-            json.dump({'cmd': cmd, 'message': msg, 'at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}, f, ensure_ascii=False)
+            json.dump({'cmd': cmd, 'message': msg, 'at': time.strftime('%Y-%m-%dT%H:%M:%S', time.gmtime(time.time() + 3 * 3600)) + '+03:00'}, f, ensure_ascii=False)
     except Exception:
         pass
 
 
 def ts():
-    return time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
+    return time.strftime('%Y-%m-%dT%H:%M:%S', time.gmtime(time.time() + 3 * 3600)) + '+03:00'
 
 def write_diagnostics(cmd=None):
     """Диагностический отчёт с абсолютными путями используемых файлов/БД."""
@@ -1121,6 +1125,8 @@ def cmd_junk(recognize_only=False):
     # Только рекомендации: модель не меняет disputed/hidden и не убирает фото
     # из карточек. Человек отдельно подтверждает мусор или оставляет фото нужным.
     skipped_labeled = 0
+    hidden_total = con.execute("SELECT COUNT(*) FROM photos WHERE COALESCE(hidden, 0) = 1").fetchone()[0]
+    disputed_total = con.execute("SELECT COUNT(*) FROM photos WHERE COALESCE(hidden, 0) = 0 AND COALESCE(disputed, 0) = 1").fetchone()[0]
     scores = []
     for r in rows:
         v = clip_res.get(r['url'])
@@ -1154,8 +1160,8 @@ def cmd_junk(recognize_only=False):
             'autoThreshold': 0.35, 'candidates': len(candidates) + len(uncertain),
             'highConfidence': len(candidates), 'uncertain': len(uncertain),
             'added': len(candidates) + len(uncertain), 'restored': 0,
-            'skippedKeep': skipped_labeled, 'newEmbed': None, 'seconds': None,
-            'autoRemovalDisabled': True}
+            'skippedKeep': skipped_labeled, 'skippedHidden': hidden_total, 'skippedDisputed': disputed_total,
+            'newEmbed': None, 'seconds': None, 'autoRemovalDisabled': True}
     with open(os.path.join(DATA, 'junk-job.json'), 'w', encoding='utf-8') as f:
         json.dump({'running': False, 'phase': 'done', 'label': 'Готово: модель обучена, рекомендации сформированы (без автоскрытия)',
                    'done': 1, 'total': 1, 'percent': 100, 'scan': scan, 'error': None,

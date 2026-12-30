@@ -29,8 +29,19 @@ import { seedDemo } from './seed.mjs';
 import {
   listDisputed, markDisputed, confirmJunk, restorePhotos, listHidden, restoreHidden,
   labelStats, junkModelReport, junkRetrainStatus, startJunkRetrain,
+  disputedCandidateStats, manualActionStats,
 } from './junk.mjs';
 import { autoRecognizeStatus, scheduleAutoRecognize, clearAutoPending } from './auto-recognize.mjs';
+
+import { mskTime } from './msk-time.mjs';
+
+// Все логи сервера пишут время по Москве (UTC+3).
+const _log = console.log.bind(console);
+const _err = console.error.bind(console);
+const _warn = console.warn.bind(console);
+console.log = (...a) => _log(`[${mskTime()}]`, ...a);
+console.error = (...a) => _err(`[${mskTime()}]`, ...a);
+console.warn = (...a) => _warn(`[${mskTime()}]`, ...a);
 
 const app = express();
 app.use(express.json({ limit: '8mb' }));
@@ -300,7 +311,10 @@ app.post('/api/photos/:id/attr', (req, res) => {
 app.get('/api/photos/disputed', (_req, res) => {
   try {
     const items = listDisputed();
-    return ok(res, { items, total: items.length, labels: labelStats(), model: junkModelReport() });
+    return ok(res, {
+      items, total: items.length, labels: labelStats(), model: junkModelReport(),
+      candidates: disputedCandidateStats(), manual: manualActionStats(),
+    });
   } catch (err) {
     return fail(res, 500, err.message);
   }

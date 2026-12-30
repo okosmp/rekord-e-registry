@@ -28,7 +28,7 @@ const OUT = join(ROOT, 'data', args.find((a) => a.startsWith('--file='))?.split(
 const PHOTO_RE = /^\/images\/(drive2|forum|kufar|autoria|oldcarfoto|platesmania)\//;
 const MAX_PHOTOS = value('photos', 4);
 
-const log = (msg) => console.log(`[${new Date().toISOString().slice(11, 19)}] ${msg}`);
+const log = (msg) => console.log(`[${new Date(Date.now() + 3*3600000).toISOString().slice(11, 19)}] ${msg}`);
 
 function photoPath(url) {
   if (!url) return null;

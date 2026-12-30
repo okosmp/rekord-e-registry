@@ -1,4 +1,5 @@
 #!/bin/sh
+export TZ=Europe/Moscow
 cd /workspace/chats/1c58288e6b6a5237754e0972 || exit 1
 LOG=data/queued-recognition.log
 echo "[$(date -Is)] waiting for color/junk to finish" >> "$LOG"

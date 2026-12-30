@@ -1,4 +1,5 @@
 #!/bin/sh
+export TZ=Europe/Moscow
 cd "$(dirname "$0")/.." || exit 1
 
 export OMP_NUM_THREADS=2

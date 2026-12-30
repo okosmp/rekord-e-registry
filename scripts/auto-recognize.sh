@@ -1,4 +1,5 @@
 #!/bin/sh
+export TZ=Europe/Moscow
 # Автоматическое распознавание после импорта фотографий.
 # Запускается сервером (server/auto-recognize.mjs) или вручную:
 #   sh scripts/auto-recognize.sh
@@ -84,7 +85,7 @@ done
 show "Шаг 4/4: похожие фото"
 nice -n 10 python3 scripts/photo-dedup.py >> "$LOG" 2>&1 || CODE=$?
 
-DONE_AT="$(date +%Y-%m-%dT%H:%M:%SZ)"
+DONE_AT="$(TZ=Europe/Moscow date +%Y-%m-%dT%H:%M:%S+03:00)"
 python3 - "$CODE" "$DONE_AT" <<'PY'
 import json, sys
 code = int(sys.argv[1]); done = sys.argv[2]

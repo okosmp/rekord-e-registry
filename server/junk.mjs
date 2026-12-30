@@ -1,4 +1,4 @@
-import { mkdirSync, openSync, readFileSync, existsSync, writeFileSync } from 'node:fs';
+import { mkdirSync, openSync, readFileSync, existsSync, writeFileSync, appendFileSync } from 'node:fs';
 import { spawn } from 'node:child_process';
 import { join } from 'node:path';
 import { ROOT, DATA_DIR, all, get, run, assertWritable } from './db.mjs';
@@ -12,6 +12,7 @@ const MODEL_REPORT = join(DATA_DIR, 'junk-model.json');
 const JOB_STATUS = join(DATA_DIR, 'junk-job.json');
 const MODEL_CANDIDATES = join(DATA_DIR, 'junk-candidates.json');
 const RETRAIN_LOG = join(DATA_DIR, 'junk-retrain.log');
+const MANUAL_ACTIONS_LOG = join(DATA_DIR, 'photo-review-actions.jsonl');
 
 let retrainJob = null;
 let retrainPending = false;
@@ -67,6 +68,54 @@ export function listDisputed() {
       reason: `Рекомендация модели: вероятность мусора ${Math.round(Number(score.prob) * 100)}%. Требуется ваша оценка.` };
   }).sort((a, b) => b.probability - a.probability);
   return [...manual, ...suggestions];
+}
+
+/** Счётчики рекомендаций модели и исключённых из очереди фотографий. */
+export function disputedCandidateStats() {
+  const raw = readModelCandidates();
+  const byId = new Map(raw.map((x) => [Number(x.id), x]));
+  const formed = byId.size;
+  const items = listDisputed();
+  const availableIds = new Set(items.filter((p) => p.candidate).map((p) => Number(p.id)));
+  const excluded = [];
+  for (const id of byId.keys()) {
+    if (availableIds.has(id)) continue;
+    const row = get('SELECT id, hidden, disputed FROM photos WHERE id = ?', [id]);
+    let reason = 'иная причина';
+    if (!row) reason = 'запись отсутствует в БД';
+    else if (Number(row.hidden) === 1) reason = 'hidden=1';
+    else if (Number(row.disputed) === 1) reason = 'disputed=1';
+    else {
+      const lab = get(
+        'SELECT 1 AS x FROM photo_labels WHERE photo_id = ? OR (photo_id IS NULL AND url = (SELECT url FROM photos WHERE id = ?))',
+        [id, id],
+      );
+      if (lab) reason = 'имеется человеческая метка';
+    }
+    excluded.push({ id, reason });
+  }
+  return { formed, available: availableIds.size, excluded };
+}
+
+/** Журнал ручных действий пользователя по спорным фото. */
+function readManualActions() {
+  try {
+    return readFileSync(MANUAL_ACTIONS_LOG, 'utf8')
+      .split('\n').filter(Boolean).map((line) => JSON.parse(line));
+  } catch {
+    return [];
+  }
+}
+
+export function manualActionStats() {
+  const actions = readManualActions();
+  let restored = 0;
+  let hidden = 0;
+  for (const a of actions) {
+    if (a.action === 'restore') restored += Number(a.restored || 0);
+    if (a.action === 'hide') hidden += Number(a.hidden || 0);
+  }
+  return { restored, hidden, history: actions.slice(-50) };
 }
 
 /** Фото, скрытые автоматически (дубликаты и т. п.) — не в очереди проверки мусора. */
@@ -152,12 +201,15 @@ function reviewRow(id) {
 export function confirmJunk(ids, note = 'Пользователь подтвердил: мусор') {
   assertWritable();
   const list = normalizeIds(ids);
+  const ts = new Date().toISOString();
   let hidden = 0;
   let skipped = 0;
+  const skippedIds = [];
   for (const id of list) {
     const row = reviewRow(id);
     if (!row) {
       skipped += 1;
+      skippedIds.push(id);
       continue;
     }
     addLabel(row, 'junk', 'user', note);
@@ -167,8 +219,13 @@ export function confirmJunk(ids, note = 'Пользователь подтвер
     );
     hidden += 1;
   }
+  try {
+    appendFileSync(MANUAL_ACTIONS_LOG, JSON.stringify({
+      ts, action: 'hide', requested: list.length, hidden, skipped, skippedIds, note: String(note || ''),
+    }) + '\n');
+  } catch { /* журнал не должен ломать операцию */ }
   // deleted сохранён для обратной совместимости; новым кодом не использовать.
-  return { hidden, skipped, deleted: hidden };
+  return { hidden, skipped, skippedIds, ts, deleted: hidden };
 }
 
 /** Пользователь подтвердил: нужное фото. Записать метку и вернуть в реестр.
@@ -176,12 +233,15 @@ export function confirmJunk(ids, note = 'Пользователь подтвер
 export function restorePhotos(ids, note = 'Пользователь подтвердил: нужное фото') {
   assertWritable();
   const list = normalizeIds(ids);
+  const ts = new Date().toISOString();
   let restored = 0;
   let skipped = 0;
+  const skippedIds = [];
   for (const id of list) {
     const row = reviewRow(id);
     if (!row) {
       skipped += 1;
+      skippedIds.push(id);
       continue;
     }
     addLabel(row, 'keep', 'user', note);
@@ -191,7 +251,12 @@ export function restorePhotos(ids, note = 'Пользователь подтве
     );
     restored += 1;
   }
-  return { restored, skipped };
+  try {
+    appendFileSync(MANUAL_ACTIONS_LOG, JSON.stringify({
+      ts, action: 'restore', requested: list.length, restored, skipped, skippedIds, note: String(note || ''),
+    }) + '\n');
+  } catch { /* журнал не должен ломать операцию */ }
+  return { restored, skipped, skippedIds, ts };
 }
 
 /** Счётчики последних ответов: по фото, а для старых меток без photo_id — по URL. */

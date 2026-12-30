@@ -34,7 +34,7 @@ const REPORT = args.find((a) => a.startsWith('--report='))?.split('=')[1] || joi
 const PROGRESS = args.find((a) => a.startsWith('--progress='))?.split('=')[1] || join(ROOT, 'data', 'plate-progress.jsonl');
 const REAL_LOCAL = /^\/images\/(drive2|forum|kufar|autoria|oldcarfoto|platesmania)\//;
 
-const log = (msg) => console.log(`[${new Date().toISOString().slice(11, 19)}] ${msg}`);
+const log = (msg) => console.log(`[${new Date(Date.now() + 3*3600000).toISOString().slice(11, 19)}] ${msg}`);
 
 function photoPath(url) {
   if (!url) return null;

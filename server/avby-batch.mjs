@@ -18,7 +18,7 @@ const dryRun = args.includes('--dry-run');
 const limitArg = args.find((a) => a.startsWith('--limit='))?.split('=')[1];
 const maxSnapshots = Number(limitArg) || 12;
 
-const log = (...parts) => console.log(new Date().toISOString().slice(11, 19), ...parts);
+const log = (...parts) => console.log(new Date(Date.now() + 3*3600000).toISOString().slice(11, 19), ...parts);
 
 log(`av.by: архив Wayback, снимков не больше ${maxSnapshots}${dryRun ? ' (без записи)' : ''}`);
 

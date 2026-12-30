@@ -308,6 +308,8 @@ export interface DisputedResponse {
   total: number;
   labels: { junk: number; keep: number; total: number };
   model: JunkModelReport | null;
+  candidates?: { formed: number; available: number; excluded: { id: number; reason: string }[] };
+  manual?: { restored: number; hidden: number; history: any[] };
 }
 
 export interface JunkScanResult {

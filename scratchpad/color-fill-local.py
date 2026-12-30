@@ -22,7 +22,7 @@
 """
 
 import os, sys, json, sqlite3, time, subprocess, tempfile, shutil
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'data/rekord.db')
@@ -176,7 +176,7 @@ def main():
             LIMIT 6
         """, (car_id,)).fetchall()
         if not photos:
-            log({'ts': datetime.now(timezone.utc).isoformat(),
+            log({'ts': datetime.now(timezone(timedelta(hours=3))).isoformat(),
                  'car_id': car_id, 'reg': reg, 'n_photos': 0,
                  'decision': 'no-photo', 'source': 'local', 'note': 'нет локальных фото'})
             skipped += 1
@@ -195,7 +195,7 @@ def main():
                 'local': loc, 'local_conf': conf_l,
             })
         if not votes:
-            log({'ts': datetime.now(timezone.utc).isoformat(),
+            log({'ts': datetime.now(timezone(timedelta(hours=3))).isoformat(),
                  'car_id': car_id, 'reg': reg, 'n_photos': len(photos),
                  'decision': 'no-readable-photo', 'source': 'local',
                  'note': 'нет читаемых фото'})
@@ -212,7 +212,7 @@ def main():
                         best = {'color': val, 'conf': v[key+'_conf'],
                                 'from': key, 'url': v['url']}
         if best is None:
-            log({'ts': datetime.now(timezone.utc).isoformat(),
+            log({'ts': datetime.now(timezone(timedelta(hours=3))).isoformat(),
                  'car_id': car_id, 'reg': reg, 'n_photos': len(votes),
                  'decision': 'all-unknown', 'source': 'local',
                  'votes': [v['predict'] or v['local'] for v in votes],
@@ -225,7 +225,7 @@ def main():
         cur.execute("SELECT color_source FROM cars WHERE id=?", (car_id,))
         existing = cur.fetchone()
         if existing and existing[0] == 'human':
-            log({'ts': datetime.now(timezone.utc).isoformat(),
+            log({'ts': datetime.now(timezone(timedelta(hours=3))).isoformat(),
                  'car_id': car_id, 'reg': reg, 'n_photos': len(votes),
                  'decision': 'human-exists', 'source': 'local',
                  'note': f'ручной источник уже есть: {existing[0]}'})
@@ -234,9 +234,9 @@ def main():
 
         # обновляем color_simple, color_source остаётся local
         cur.execute("UPDATE cars SET color_simple=?, updated_at=? WHERE id=?",
-                    (color, datetime.now(timezone.utc).isoformat(), car_id))
+                    (color, datetime.now(timezone(timedelta(hours=3))).isoformat(), car_id))
         conn.commit()
-        log({'ts': datetime.now(timezone.utc).isoformat(),
+        log({'ts': datetime.now(timezone(timedelta(hours=3))).isoformat(),
              'car_id': car_id, 'reg': reg, 'n_photos': len(votes),
              'decision': 'updated', 'source': 'local',
              'color': color, 'conf': best['conf'],
@@ -246,7 +246,7 @@ def main():
         cur.execute("""
             INSERT INTO changes (ts, car_id, registry_no, action, field, old_value, new_value, note)
             VALUES (?,?,?,?,?,?,?,?)
-        """, (datetime.now(timezone.utc).isoformat(), car_id, reg,
+        """, (datetime.now(timezone(timedelta(hours=3))).isoformat(), car_id, reg,
               'update', 'color_simple', None, color, CHANGES_NOTE))
         conn.commit()
         updated += 1

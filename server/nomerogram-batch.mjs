@@ -22,7 +22,7 @@ const value = (name, fallback) => {
 };
 
 const cacheDir = join(DATA_DIR, 'cache');
-const log = (msg) => console.log(`[${new Date().toISOString().slice(11, 19)}] ${msg}`);
+const log = (msg) => console.log(`[${new Date(Date.now() + 3*3600000).toISOString().slice(11, 19)}] ${msg}`);
 
 async function probeDirect() {
   try {

@@ -24,8 +24,12 @@ if os.path.realpath(DB) == os.path.realpath(PRODUCTION_DB) and os.environ.get('R
 torch.set_num_threads(4)
 
 
+
+def _msk_clock():
+    return time.strftime('%H:%M:%S', time.gmtime(time.time() + 3 * 3600))
+
 def log(m):
-    line = f'[{time.strftime("%H:%M:%S")}] {m}'
+    line = f'[{_msk_clock()}] {m}'
     print(line, flush=True)
     try:
         with open(LOG, 'a', encoding='utf-8') as f: f.write(line + '\n')

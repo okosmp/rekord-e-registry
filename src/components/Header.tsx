@@ -16,6 +16,7 @@ export default function Header({
     { id: 'sync', href: '#/sync', label: 'Обновление' },
     { id: 'quality', href: '#/quality', label: 'Качество' },
     { id: 'disputed', href: '#/disputed', label: 'Спорные фото' },
+    { id: 'photo-review', href: '#/photo-review', label: 'Проверка фото' },
     { id: 'photo-angles', href: '#/photo-angles', label: 'Ракурсы и типы' },
     { id: 'annotate', href: '#/annotate', label: 'Разметка' },
     { id: 'stats', href: '#/stats', label: 'Статистика' },

@@ -8,7 +8,17 @@ export const ROOT = join(here, '..');
 export const DATA_DIR = process.env.REKORD_DATA_DIR || join(ROOT, 'data');
 mkdirSync(DATA_DIR, { recursive: true });
 
-const DB_PATH = join(DATA_DIR, 'rekord.db');
+const DB_PATH = process.env.REKORD_DB_PATH
+  ? (process.env.REKORD_DB_PATH.startsWith('/') ? process.env.REKORD_DB_PATH : join(ROOT, process.env.REKORD_DB_PATH))
+  : join(DATA_DIR, 'rekord.db');
+export const PRODUCTION_DB_PATH = join(ROOT, 'data', 'rekord.db');
+export const isProductionDb = DB_PATH === PRODUCTION_DB_PATH;
+export function assertWritable() {
+  if (isProductionDb && process.env.REKORD_ALLOW_WRITES !== '1') {
+    throw new Error('Запись в production-БД (data/rekord.db) заблокирована. Используйте data/rekord-working.db через REKORD_DB_PATH.');
+  }
+}
+export { DB_PATH };
 export const db = new DatabaseSync(DB_PATH);
 
 db.exec('PRAGMA journal_mode = WAL;');

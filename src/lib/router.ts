@@ -23,6 +23,7 @@ export function parseRoute(hash: string): { name: string; id?: string; query: st
   if (!pathPart) return { name: 'registry', query: q };
   const [head, id] = pathPart.split('/');
   if (head === 'car' && id) return { name: 'car', id, query: q };
-  if (['models', 'sync', 'about', 'merge', 'quality', 'annotate', 'stats', 'map', 'timeline', 'plates', 'color-review', 'body-review', 'series-review', 'disputed', 'photo-angles', 'status', 'repair-log', 'repair-queue', 'suspicious-photos'].includes(head)) return { name: head, query: q };
+  if (head === 'repair-log' || head === 'repair-queue' || head === 'suspicious-photos') return { name: 'photo-review', query: q };
+  if (['models', 'sync', 'about', 'merge', 'quality', 'annotate', 'stats', 'map', 'timeline', 'plates', 'color-review', 'body-review', 'series-review', 'disputed', 'photo-angles', 'status', 'photo-review'].includes(head)) return { name: head, query: q };
   return { name: 'registry', query: q };
 }

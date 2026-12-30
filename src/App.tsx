@@ -22,9 +22,7 @@ import SeriesReviewPage from './components/SeriesReviewPage';
 import DisputedPhotosPage from './components/DisputedPhotosPage';
 import PhotoAnglesPage from './components/PhotoAnglesPage';
 import StatusPage from './components/StatusPage';
-import RepairLogPage from './components/RepairLogPage';
-import RepairQueuePage from './components/RepairQueuePage';
-import SuspiciousPhotosPage from './components/SuspiciousPhotosPage';
+import PhotoReviewPage from './components/PhotoReviewPage';
 
 type ToastState = { msg: string; tone: 'ok' | 'error' } | null;
 
@@ -197,16 +195,8 @@ export default function App() {
           <StatusPage />
         ) : null}
 
-        {parsed.name === 'repair-log' ? (
-          <RepairLogPage />
-        ) : null}
-
-        {parsed.name === 'repair-queue' ? (
-          <RepairQueuePage />
-        ) : null}
-
-        {parsed.name === 'suspicious-photos' ? (
-          <SuspiciousPhotosPage cars={data.cars} toast={toast} reload={load} />
+        {parsed.name === 'photo-review' ? (
+          <PhotoReviewPage cars={data.cars} toast={toast} reload={load} />
         ) : null}
       </main>
 
@@ -230,9 +220,7 @@ export default function App() {
             <a href="#/series-review">Проверка E1/E2</a>
             <a href="#/disputed">Спорные фото</a>
             <a href="#/status">Статус распознавания</a>
-            <a href="#/repair-log">Починка реестра</a>
-            <a href="#/repair-queue">Ручная проверка фото</a>
-            <a href="#/suspicious-photos">Подозрительные фото</a>
+            <a href="#/photo-review">Проверка фото</a>
             <a href="#/sync">Обновление</a>
             <a href="#/merge">Слияние</a>
             <a href="#/about">О проекте</a>

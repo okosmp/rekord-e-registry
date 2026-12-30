@@ -1,7 +1,7 @@
 import { mkdirSync, openSync, readFileSync, existsSync, writeFileSync } from 'node:fs';
 import { spawn } from 'node:child_process';
 import { join } from 'node:path';
-import { ROOT, DATA_DIR, all, get, run } from './db.mjs';
+import { ROOT, DATA_DIR, all, get, run, assertWritable } from './db.mjs';
 
 // Очередь «Спорные фото»: фото убирается из реестра (disputed = 1), но остаётся
 // в базе. Пользователь на странице удаляет мусор навсегда или возвращает
@@ -103,6 +103,7 @@ function disputedRow(id) {
 
 /** Пользователь подтвердил: мусор. Записать метку и удалить фото навсегда. */
 export function confirmJunk(ids, note = 'Пользователь подтвердил: мусор') {
+  assertWritable();
   const list = normalizeIds(ids);
   let deleted = 0;
   let skipped = 0;
@@ -113,7 +114,10 @@ export function confirmJunk(ids, note = 'Пользователь подтвер
       continue;
     }
     addLabel(row, 'junk', 'user', note);
-    run('DELETE FROM photos WHERE id = ?', [id]);
+    run(
+      'UPDATE photos SET hidden = 1, hidden_reason = ?, disputed = 0, disputed_reason = NULL, disputed_at = NULL WHERE id = ?',
+      [String(note || 'Пользователь подтвердил: мусор'), id],
+    );
     deleted += 1;
   }
   return { deleted, skipped };
@@ -121,6 +125,7 @@ export function confirmJunk(ids, note = 'Пользователь подтвер
 
 /** Пользователь подтвердил: нужное фото. Записать метку и вернуть в реестр. */
 export function restorePhotos(ids, note = 'Пользователь подтвердил: нужное фото') {
+  assertWritable();
   const list = normalizeIds(ids);
   let restored = 0;
   let skipped = 0;

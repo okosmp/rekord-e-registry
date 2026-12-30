@@ -36,6 +36,15 @@ const app = express();
 app.use(express.json({ limit: '8mb' }));
 app.use(express.text({ type: ['text/csv', 'text/plain'], limit: '8mb' }));
 
+// Защита production-БД: любой изменяющий запрос блокируется, если выбрана production DB.
+app.use((req, res, next) => {
+  if (['POST', 'PATCH', 'PUT', 'DELETE'].includes(req.method)) {
+    try { assertWritable(); }
+    catch (err) { return fail(res, 403, err.message); }
+  }
+  next();
+});
+
 const PORT = Number(process.env.PORT || 8787);
 
 // Сервер не должен молча падать от единичной ошибки в фоновой задаче.

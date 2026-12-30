@@ -40,3 +40,16 @@ data/backups/photo-visibility-fixes-*.db
 
 # локальные бинарные backup скрытия дублей фотографий
 data/backups/photo-duplicate-hide-*.db
+
+# временные результаты сканирования и логи (не версионировать)
+data/*.jsonl
+data/*-report.json
+data/*-candidates.json
+data/*-scores.jsonl
+data/*-job.json
+data/path-diagnostics.json
+data/relabel-*.status.json
+data/relabel-*.log
+data/img-cache/
+data/cache/
+scratchpad/__pycache__/

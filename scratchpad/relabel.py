@@ -44,16 +44,17 @@ def _resolve_db():
 DB = _resolve_db()
 PRODUCTION_DB = os.path.join(ROOT, 'data', 'rekord.db')
 # Защита от случайной записи в production-БД.
-if os.path.abspath(DB) == os.path.abspath(PRODUCTION_DB) and os.environ.get('REKORD_ALLOW_WRITES') != '1':
+if os.path.realpath(DB) == os.path.realpath(PRODUCTION_DB) and os.environ.get('REKORD_ALLOW_WRITES') != '1':
     raise SystemExit('ОТКАЗ: relabel.py не должен писать в production data/rekord.db. '
                     'Установите REKORD_DB_PATH=data/rekord-working.db (или REKORD_ALLOW_WRITES=1).')
-RES = os.environ.get('REKORD_RESNET_CACHE') or '/tmp/rekord-resnet.npz'
-IMGCACHE = os.environ.get('REKORD_IMG_CACHE') or '/tmp/rekord-imgs'
+RES = os.environ.get('REKORD_RESNET_CACHE') or os.path.join(DATA_DIR, 'rekord-resnet.npz')
+IMGCACHE = os.environ.get('REKORD_IMG_CACHE') or os.path.join(DATA_DIR, 'img-cache')
 COLOR_CACHE = os.environ.get('REKORD_COLOR_CACHE') or os.path.join(DATA_DIR, 'color-feats.npz')
 # Совместимость: старый код использует DATA.
 DATA = DATA_DIR
-CACHE_DIR = os.environ.get('REKORD_CACHE_DIR') or '/tmp'
+CACHE_DIR = os.environ.get('REKORD_CACHE_DIR') or os.path.join(DATA_DIR, 'cache')
 os.makedirs(IMGCACHE, exist_ok=True)
+os.makedirs(CACHE_DIR, exist_ok=True)
 HUMAN_SRC = ('manual', 'human')
 TRUSTED_PLATE = ('manual', 'human', 'platesmania')
 

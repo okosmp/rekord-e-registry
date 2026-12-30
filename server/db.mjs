@@ -1,7 +1,11 @@
 import { DatabaseSync } from 'node:sqlite';
-import { mkdirSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { mkdirSync, realpathSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+
+function resolvedPath(p) {
+  try { return realpathSync(p); } catch { return resolve(p); }
+}
 
 const here = dirname(fileURLToPath(import.meta.url));
 export const ROOT = join(here, '..');
@@ -12,7 +16,7 @@ const DB_PATH = process.env.REKORD_DB_PATH
   ? (process.env.REKORD_DB_PATH.startsWith('/') ? process.env.REKORD_DB_PATH : join(ROOT, process.env.REKORD_DB_PATH))
   : join(DATA_DIR, 'rekord-working.db');
 export const PRODUCTION_DB_PATH = join(ROOT, 'data', 'rekord.db');
-export const isProductionDb = DB_PATH === PRODUCTION_DB_PATH;
+export const isProductionDb = resolvedPath(DB_PATH) === resolvedPath(PRODUCTION_DB_PATH);
 export function assertWritable() {
   if (isProductionDb && process.env.REKORD_ALLOW_WRITES !== '1') {
     throw new Error('Запись в production-БД (data/rekord.db) заблокирована. Используйте data/rekord-working.db через REKORD_DB_PATH.');

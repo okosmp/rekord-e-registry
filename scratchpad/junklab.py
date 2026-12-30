@@ -22,8 +22,22 @@ import torch.nn as nn
 import torchvision.models as tvm
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.environ.get('REKORD_DATA_DIR') or os.path.join(ROOT, 'data')
-DB = os.path.join(DATA, 'rekord.db')
+def _resolve_dir(env_name, default_rel):
+    v = os.environ.get(env_name)
+    if v:
+        return v if os.path.isabs(v) else os.path.join(ROOT, v)
+    return os.path.join(ROOT, default_rel)
+DATA = _resolve_dir('REKORD_DATA_DIR', 'data')
+def _resolve_db():
+    v = os.environ.get('REKORD_DB_PATH')
+    if v:
+        return v if os.path.isabs(v) else os.path.join(ROOT, v)
+    return os.path.join(DATA, 'rekord-working.db')
+DB = _resolve_db()
+PRODUCTION_DB = os.path.join(ROOT, 'data', 'rekord.db')
+if os.path.realpath(DB) == os.path.realpath(PRODUCTION_DB) and os.environ.get('REKORD_ALLOW_WRITES') != '1':
+    raise SystemExit('ОТКАЗ: junklab.py не должен использовать production data/rekord.db. '
+                    'Установите REKORD_DB_PATH=data/rekord-working.db (или REKORD_ALLOW_WRITES=1).')
 BAK = os.path.join(ROOT, 'data/rekord.db.bak-clean18dec')
 DET_CACHE = os.path.join(DATA, 'junk-det.npz')
 DET_DIM = 4

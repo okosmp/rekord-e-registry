@@ -135,11 +135,15 @@ function reviewRow(id) {
   const candidateIds = new Set(readModelCandidates().map((x) => Number(x.id)));
   return get(
     `SELECT p.*, c.registry_no FROM photos p LEFT JOIN cars c ON c.id = p.car_id
-     WHERE p.id = ? AND COALESCE(p.hidden, 0) = 0
-       AND (p.disputed = 1 OR (? = 1 AND NOT EXISTS (
-         SELECT 1 FROM photo_labels l
-         WHERE l.photo_id = p.id OR (l.photo_id IS NULL AND l.url = p.url)
-       )))`,
+     WHERE p.id = ?
+       AND ((COALESCE(p.hidden, 0) = 1 AND (COALESCE(p.hidden_reason, '') LIKE '%мусор%'
+             OR COALESCE(p.hidden_reason, '') LIKE '%junk%'
+             OR COALESCE(p.hidden_reason, '') LIKE 'Пользователь%'))
+         OR p.disputed = 1
+         OR (? = 1 AND NOT EXISTS (
+           SELECT 1 FROM photo_labels l
+           WHERE l.photo_id = p.id OR (l.photo_id IS NULL AND l.url = p.url)
+         )))`,
     [id, candidateIds.has(Number(id)) ? 1 : 0],
   );
 }
@@ -167,7 +171,8 @@ export function confirmJunk(ids, note = 'Пользователь подтвер
   return { hidden, skipped, deleted: hidden };
 }
 
-/** Пользователь подтвердил: нужное фото. Записать метку и вернуть в реестр. */
+/** Пользователь подтвердил: нужное фото. Записать метку и вернуть в реестр.
+ *  Возвращает и скрытые фото: снимает hidden=1, чтобы запись снова была видна. */
 export function restorePhotos(ids, note = 'Пользователь подтвердил: нужное фото') {
   assertWritable();
   const list = normalizeIds(ids);
@@ -181,7 +186,7 @@ export function restorePhotos(ids, note = 'Пользователь подтве
     }
     addLabel(row, 'keep', 'user', note);
     run(
-      'UPDATE photos SET disputed = 0, disputed_reason = NULL, disputed_at = NULL WHERE id = ?',
+      'UPDATE photos SET disputed = 0, disputed_reason = NULL, disputed_at = NULL, hidden = 0, hidden_reason = NULL WHERE id = ?',
       [id],
     );
     restored += 1;

@@ -139,14 +139,14 @@ export default function DisputedPhotosPage({
   const removeSelected = async () => {
     if (!selectedIds.length || busy) return;
     const ok = window.confirm(
-      `Подтвердить мусор для ${selectedIds.length} фото? Они будут скрыты из реестра, но запись и файлы сохранятся. ` +
-      'Это будет вашей ручной оценкой для следующего обучения модели.',
+      `Удалить выбранные: ${selectedIds.length} фото? Они будут скрыты из реестра, но запись и файлы сохранятся. ` +
+      'Это будет вашей ручной оценкой для следующего обучения модели.'
     );
     if (!ok) return;
     setBusy(true);
     try {
       const r = await api.deleteDisputed(selectedIds);
-      toast?.(`Скрыто фото: ${r.hidden ?? r.deleted}. Ответ сохранён.`);
+      toast?.(`Удалено выбранных: ${r.hidden ?? r.deleted}. Ответ сохранён.`);
       setSelected(new Set());
       setLightbox(null);
       await load();
@@ -163,7 +163,7 @@ export default function DisputedPhotosPage({
     setBusy(true);
     try {
       const r = await api.restoreDisputed(selectedIds);
-      toast?.(`Нужными отмечено: ${r.restored}. Ответ сохранён.`);
+      toast?.(`Вернуто в реестр: ${r.restored}. Ответ сохранён.`);
       setSelected(new Set());
       setLightbox(null);
       await load();
@@ -344,7 +344,7 @@ export default function DisputedPhotosPage({
               disabled={busy || !selectedIds.length}
               title="Подтвердить, что выбранные фотографии нужны, и сохранить ваши ответы для обучения"
             >
-              Оставить нужными ({selectedIds.length})
+              Вернуть в реестр ({selectedIds.length})
             </button>
             <button
               className="btn btn--sm btn--danger"
@@ -352,7 +352,7 @@ export default function DisputedPhotosPage({
               disabled={busy || !selectedIds.length}
               title="Подтвердить мусор и скрыть выбранные фотографии; решение обратимо через восстановление"
             >
-              Подтвердить мусор ({selectedIds.length})
+              Удалить выбранные ({selectedIds.length})
             </button>
           </div>
 

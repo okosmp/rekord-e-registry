@@ -405,7 +405,7 @@ export default function PhotoReviewPage({
                               await load(); reload?.();
                             } catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
                             setBusy(false);
-                          }}>Это Opel Rekord — оставить</button>
+                          }}>Вернуть в реестр</button>
                           <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
                             if (!window.confirm(`Отметить фото #${p.id} как мусор и удалить из реестра?`)) return;
                             setBusy(true);
@@ -415,7 +415,7 @@ export default function PhotoReviewPage({
                               await load(); reload?.();
                             } catch (e: any) { toast?.(e.message || 'Ошибка', 'error'); }
                             setBusy(false);
-                          }}>Это не Opel Rekord — отметить как мусор</button>
+                          }}>Удалить выбранные</button>
                           <button className="btn btn-ghost" style={{ fontSize: 12 }} disabled={busy} onClick={async () => {
                             setBusy(true);
                             try { await recordDecision(p.id, 'unresolved', 'Не уверен'); toast?.('Оставлено нерешённым'); await load(); }

@@ -716,6 +716,12 @@ BODY_DOORS = {'sedan2': 2, 'sedan4': 4, 'caravan3': 3, 'caravan5': 5}
 def cmd_body(recognize_only=False):
     cmd = 'body'
     log(cmd, 'Старт: кузов')
+    _old_report = None
+    try:
+        with open(os.path.join(DATA, 'body-report.json'), encoding='utf-8') as _f:
+            _old_report = json.load(_f)
+    except Exception:
+        _old_report = None
     con = sqlite3.connect(DB); con.row_factory = sqlite3.Row
     rows = photo_rows(con)
     res = load_clip()
@@ -741,7 +747,10 @@ def cmd_body(recognize_only=False):
     picked = {}
     for cid, ps in by_car.items():
         ps.sort(key=lambda p: (0 if p['angle'] in EXTERIOR_ANGLES else 1, p['position'] or 0, p['id']))
-        picked[cid] = [p for p in ps[:4] if p['url'] in res and np.any(res[p['url']]) and (not resnet or (p['url'] in resnet and np.any(resnet[p['url']]))) ]
+        src = (ps[0].get('body_source') or 'import') if ps else 'import'
+        limit = None if src in HUMAN_SRC else 4
+        selected = ps if limit is None else ps[:limit]
+        picked[cid] = [p for p in selected if p['url'] in res and np.any(res[p['url']]) and (not resnet or (p['url'] in resnet and np.any(resnet[p['url']]))) ]
     X, Zb, Xr, Xaux, y, g, w = [], [], [], [], [], [], []
     for cid, ps in picked.items():
         if not ps:
@@ -750,7 +759,7 @@ def cmd_body(recognize_only=False):
         if p['body'] not in BODY_CLASSES:
             continue
         src = p['body_source'] or 'import'
-        wt = 6.0 if src in HUMAN_SRC else (0.8 if p['source'] == 'platesmania' or src == 'platesmania' else 0.3)
+        wt = 10.0 if src in HUMAN_SRC else (0.8 if p['source'] == 'platesmania' or src == 'platesmania' else 0.3)
         for ph in ps:
             v = np.asarray(res[ph['url']], np.float32)
             X.append(v)
@@ -837,7 +846,7 @@ def cmd_body(recognize_only=False):
                     agree = max(agree, 1)
         except Exception:
             pass
-        can_apply = rule == 'notes' or (conf >= 0.75 and len(ps) >= 2 and agree / len(ps) >= 0.75)
+        can_apply = rule == 'notes' or (conf >= 0.80 and len(ps) >= 3 and agree / len(ps) >= 0.80)
         e['canApply'] = can_apply
         if rule:
             e['rule'] = rule
@@ -871,7 +880,12 @@ def cmd_body(recognize_only=False):
         json.dump(report, f, ensure_ascii=False, indent=1)
     with open(os.path.join(DATA, 'body-predictions.json'), 'w', encoding='utf-8') as f:
         json.dump({'stats': report['stats'], 'entries': entries}, f, ensure_ascii=False)
-    log(cmd, f'Готово: {report["stats"]}, записано {written}')
+    _improve = ''
+    if _old_report is not None:
+        _old_weak = (_old_report.get('stats') or {}).get('weak')
+        if _old_weak is not None:
+            _improve = f', было слабых {_old_weak}, стало {weak_n} (улучшение {_old_weak - weak_n})'
+    log(cmd, f'Готово: {report["stats"]}, записано {written}{_improve}; проверка grouped={eval_res}')
 
 # ============================================================================
 # 4. СЕРИЯ (E1/E2)

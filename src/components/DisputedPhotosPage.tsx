@@ -23,6 +23,7 @@ export default function DisputedPhotosPage({
   const [lightbox, setLightbox] = useState<number | null>(null);
   const [loadError, setLoadError] = useState('');
   const [failed, setFailed] = useState<Set<number>>(new Set());
+  const [sortMode, setSortMode] = useState<'level' | 'date' | 'id'>('level');
   const anchorRef = useRef<number | null>(null);
   const shiftRef = useRef(false);
 
@@ -57,6 +58,31 @@ export default function DisputedPhotosPage({
 
   const items = data?.items || [];
   const running = !!status?.running || !!recognizeStatus?.running;
+
+  const sortedItems = useMemo(() => {
+    const copy = [...items];
+    if (sortMode === 'level') {
+      copy.sort((a, b) => {
+        const pa = typeof a.probability === 'number' ? a.probability : -1;
+        const pb = typeof b.probability === 'number' ? b.probability : -1;
+        if (pb !== pa) return pb - pa;
+        const da = a.disputed_at || '';
+        const db = b.disputed_at || '';
+        if (db !== da) return db.localeCompare(da);
+        return b.id - a.id;
+      });
+    } else if (sortMode === 'date') {
+      copy.sort((a, b) => {
+        const da = a.disputed_at || '';
+        const db = b.disputed_at || '';
+        if (db !== da) return db.localeCompare(da);
+        return b.id - a.id;
+      });
+    } else {
+      copy.sort((a, b) => b.id - a.id);
+    }
+    return copy;
+  }, [items, sortMode]);
   const wasRunningRef = useRef(false);
 
   // Когда обучение и сканирование закончились, обновляем очередь и счётчики.
@@ -86,17 +112,17 @@ export default function DisputedPhotosPage({
   }, [data]);
 
   const selectedIds = useMemo(
-    () => items.filter((p) => selected.has(p.id)).map((p) => p.id),
-    [items, selected],
+    () => sortedItems.filter((p) => selected.has(p.id)).map((p) => p.id),
+    [sortedItems, selected],
   );
 
   const lightboxPhotos = useMemo(
-    () => items.map((p) => ({
+    () => sortedItems.map((p) => ({
       url: photoSrc(p.url),
       caption: `#${p.id} · ${p.registry_no || 'без машины'}${p.plate ? ` · ${p.plate}` : ''}` +
         (p.reason ? ` — почему спорное: ${p.reason}` : ''),
     })),
-    [items],
+    [sortedItems],
   );
 
   const toggle = (id: number) => {
@@ -111,10 +137,10 @@ export default function DisputedPhotosPage({
 
   // Shift+клик выделяет диапазон от прошлого выбранного фото до этого — как в проводнике.
   const selectRangeTo = (id: number) => {
-    const idx = items.findIndex((p) => p.id === id);
+    const idx = sortedItems.findIndex((p) => p.id === id);
     if (idx < 0) return;
     const anchorId = anchorRef.current;
-    const a = anchorId != null ? items.findIndex((p) => p.id === anchorId) : -1;
+    const a = anchorId != null ? sortedItems.findIndex((p) => p.id === anchorId) : -1;
     if (a < 0) {
       anchorRef.current = id;
       setSelected(new Set([id]));
@@ -122,13 +148,13 @@ export default function DisputedPhotosPage({
     }
     const [lo, hi] = a < idx ? [a, idx] : [idx, a];
     const next = new Set<number>();
-    for (let k = lo; k <= hi; k += 1) next.add(items[k].id);
+    for (let k = lo; k <= hi; k += 1) next.add(sortedItems[k].id);
     setSelected(next);
   };
 
   const selectAll = () => {
-    anchorRef.current = items.length ? items[0].id : null;
-    setSelected(new Set(items.map((p) => p.id)));
+    anchorRef.current = sortedItems.length ? sortedItems[0].id : null;
+    setSelected(new Set(sortedItems.map((p) => p.id)));
   };
   const clearSelection = () => {
     anchorRef.current = null;
@@ -186,9 +212,6 @@ export default function DisputedPhotosPage({
     }
   };
 
-  const model = status?.report || data?.model || null;
-  const labels = data?.labels;
-  const job = status?.job || null;
 
   return (
     <div className="wrap">
@@ -221,87 +244,6 @@ export default function DisputedPhotosPage({
           <div className="stat-value">{data?.manual?.hidden ?? 0}</div>
           <div className="stat-label">скрыто пользователем</div>
         </div>
-        <div className="stat">
-          <div className="stat-value">{labels ? labels.junk : '—'}</div>
-          <div className="stat-label">мусор подтверждён</div>
-        </div>
-        <div className="stat">
-          <div className="stat-value">{labels ? labels.keep : '—'}</div>
-          <div className="stat-label">нужные подтверждены</div>
-        </div>
-        <div className="stat">
-          <div className="stat-value">{model ? fmtNum(model.foldAuc) : '—'}</div>
-          <div className="stat-label">AUC модели (по машинам)</div>
-        </div>
-      </div>
-
-      <div className="panel" style={{ marginBottom: 20 }}>
-        <div className="panel-head">
-          <h3>Модель распознавания мусора</h3>
-          <button className="btn btn--sm btn--ghost" onClick={retrain} disabled={busy || running || !labels?.total}>
-            {running ? 'Идёт обучение и сканирование…' : 'Переобучить и просканировать'}
-          </button>
-          <button className="btn btn--sm btn--ghost" onClick={async () => { setBusy(true); try { await api.junkRecognize(); toast?.('Сканирование спорных фото запущено'); } catch (e:any){ toast?.(e.message||'Ошибка','error'); } finally { setBusy(false); } }} disabled={busy || running}>
-            {recognizeStatus?.running ? 'Распознавание идёт…' : 'Перезапустить распознавание'}
-          </button>
-        </div>
-        <div className="panel-body">
-          {model ? (
-            <>
-              <p style={{ margin: '0 0 8px', fontSize: 13 }}>
-                Обучена {fmtDate(model.trainedAt)} на ваших ответах: {labels?.total ?? model.labels} фото
-                (мусор {labels?.junk ?? model.junk}, нужные {labels?.keep ?? model.keep}).
-              </p>
-              <p style={{ margin: 0, fontSize: 13, opacity: 0.8 }}>
-                Проверка по машинам ({model.folds ?? '—'} фолдов): AUC {fmtNum(model.oofAuc ?? model.foldAuc)},
-                точность {fmtPct(model.oofAccuracy)}, порог {model.threshold ?? '—'}. Мусор при этом пороге:
-                точность {fmtPct(model.oofPrecisionJunk)}, полнота {fmtPct(model.oofRecallJunk)}.
-              </p>
-            </>
-          ) : (
-            <p style={{ margin: 0, fontSize: 13, opacity: 0.8 }}>
-              Модель ещё не обучена. Она обучится автоматически после первого ответа.
-            </p>
-          )}
-
-          {job ? (
-            <div className="junk-job">
-              <div className="junk-job-head">
-                <span>{job.label || (running ? 'Работа…' : 'Готово')}</span>
-                {running && typeof job.percent === 'number' ? (
-                  <span className="mono muted" style={{ fontSize: 12 }}>{job.percent}%</span>
-                ) : null}
-              </div>
-              {running && typeof job.percent === 'number' ? (
-                <div className="progress" role="progressbar" aria-valuenow={job.percent} aria-valuemin={0} aria-valuemax={100}>
-                  <div className="progress-bar" style={{ width: `${Math.max(0, Math.min(100, job.percent))}%` }} />
-                </div>
-              ) : null}
-              {job.error ? <p className="junk-job-error">Ошибка: {job.error}</p> : null}
-              {!running && job.scan ? (
-                <p className="junk-job-summary">
-                  Последнее сканирование: оценено {job.scan.scored} фото, новых рекомендаций {job.scan.added},
-                  без эмбеддинга/оценки {job.scan.missing}. Порог высокой рекомендации {fmtNum(job.scan.threshold)},
-                  сомнительные рекомендации — от {fmtNum(job.scan.autoThreshold)}.
-                </p>
-              ) : null}
-              {job.finishedAt ? (
-                <div className="mono muted" style={{ fontSize: 11, marginTop: 4 }}>
-                  обновлено {fmtDate(job.finishedAt)} UTC
-                </div>
-              ) : null}
-            </div>
-          ) : null}
-
-          {running ? (
-            <pre
-              className="mono"
-              style={{ fontSize: 11, whiteSpace: 'pre-wrap', maxHeight: 160, overflow: 'auto', margin: '12px 0 0' }}
-            >
-              {status?.log || recognizeStatus?.log || 'Запуск…'}
-            </pre>
-          ) : null}
-        </div>
       </div>
 
       {loadError && !data ? (
@@ -324,7 +266,7 @@ export default function DisputedPhotosPage({
             <button
               className="btn btn--sm btn--ghost"
               onClick={() => {
-                const ids = items.filter((p) => failed.has(p.id)).map((p) => p.id);
+                const ids = sortedItems.filter((p) => failed.has(p.id)).map((p) => p.id);
                 if (!ids.length) return;
                 setSelected((prev) => {
                   const n = new Set(prev);
@@ -338,6 +280,14 @@ export default function DisputedPhotosPage({
             >
               Выбрать битые ({failed.size})
             </button>
+            <label className="mono muted" style={{ fontSize: 12 }}>
+              сортировка:
+              <select value={sortMode} onChange={(e) => setSortMode(e.target.value as any)} style={{ marginLeft: 6 }}>
+                <option value="level">по уровню спорности</option>
+                <option value="date">по дате</option>
+                <option value="id">по номеру</option>
+              </select>
+            </label>
             <span className="mono muted" style={{ fontSize: 12 }}>
               выбрано: {selectedIds.length}
             </span>
@@ -365,12 +315,12 @@ export default function DisputedPhotosPage({
 
           {items.length === 0 ? (
             <div className="empty-state">
-              <h3>Новых рекомендаций нет</h3>
-              <p>После следующего сканирования модели здесь появятся фотографии для вашей оценки.</p>
+              <h3>Спорных фото нет</h3>
+              <p>Здесь появятся фотографии, отмеченные как спорные.</p>
             </div>
           ) : (
             <div className="disputed-grid">
-              {items.map((p, idx) => {
+              {sortedItems.map((p, idx) => {
                 const isSel = selected.has(p.id);
                 return (
                   <div className={`disputed-card ${isSel ? 'is-selected' : ''}`} key={p.id}>
@@ -447,7 +397,7 @@ export default function DisputedPhotosPage({
                     </div>
                     <div
                       className="disputed-reason"
-                      title={p.reason || 'Причина не указана'}
+                      title={p.reason || 'Причина ранее не зафиксирована'}
                       onClick={(e) => {
                         if (e.shiftKey) {
                           e.preventDefault();
@@ -458,9 +408,9 @@ export default function DisputedPhotosPage({
                       }}
                     >
                       <div className="disputed-reason-label">
-                        {p.reason || 'Спорная фотография'}
+                        {p.reason || 'Причина ранее не зафиксирована'}
                       </div>
-                      {p.reason || 'Причина не указана'}
+                      {p.reason || 'Причина ранее не зафиксирована'}
                     </div>
                   </div>
                 );

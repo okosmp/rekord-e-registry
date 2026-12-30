@@ -38,7 +38,9 @@ function readModelCandidates() {
 export function listDisputed() {
   const manual = all(
     `SELECT p.id, p.car_id, c.registry_no, c.year, c.series, c.plate, c.city, c.country,
-            p.url, p.caption, p.kind, p.phash, p.disputed_reason AS reason, p.disputed_at,
+            p.url, p.caption, p.kind, p.phash,
+            COALESCE(NULLIF(TRIM(p.disputed_reason), ''), 'Причина ранее не зафиксирована') AS reason,
+            p.disputed_at,
             0 AS candidate, NULL AS probability
      FROM photos p LEFT JOIN cars c ON c.id = p.car_id
      WHERE p.disputed = 1 AND COALESCE(p.hidden, 0) = 0
@@ -64,8 +66,9 @@ export function listDisputed() {
   }
   const suggestions = rows.map((row) => {
     const score = byId.get(Number(row.id));
+    const pct = Math.round(Number(score.prob) * 100);
     return { ...row, candidate: 0, probability: Number(score.prob),
-      reason: `Рекомендация модели: вероятность мусора ${Math.round(Number(score.prob) * 100)}%. Требуется ваша оценка.` };
+      reason: `Автоматическая проверка обнаружила подозрительные признаки, но конкретную визуальную причину модель не указала (уверенность ${pct}%). Требуется ваша проверка.` };
   }).sort((a, b) => b.probability - a.probability);
   return [...manual, ...suggestions];
 }
@@ -140,20 +143,40 @@ export function restoreHidden(ids, note = 'Возвращено из скрыт�
 }
 
 /** Убрать фото из реестра и поставить в очередь на проверку. */
+function isGenericReason(text) {
+  const t = String(text || '').trim().toLowerCase();
+  if (!t) return true;
+  return t === 'спорное фото' || t === 'спорная фотография' || t.startsWith('спорное фото:') ||
+    t.includes('проверяет пользователь') || t.includes('рекомендация модели');
+}
+
+function mergeDisputedReason(existing, incoming) {
+  const e = String(existing || '').trim();
+  const i = String(incoming || '').trim();
+  if (!i) return e || 'Причина ранее не зафиксирована';
+  if (!e) return i;
+  if (e === i) return e;
+  if (e.includes(i)) return e;
+  if (isGenericReason(i) && !isGenericReason(e)) return e;
+  if (isGenericReason(e) && !isGenericReason(i)) return i;
+  return `${e}; ${i}`;
+}
+
 export function markDisputed(ids, reason = 'Спорное фото: проверяет пользователь') {
   const list = normalizeIds(ids);
   const ts = new Date().toISOString();
   let updated = 0;
   let skipped = 0;
   for (const id of list) {
-    const row = get('SELECT id FROM photos WHERE id = ?', [id]);
+    const row = get('SELECT id, disputed_reason FROM photos WHERE id = ?', [id]);
     if (!row) {
       skipped += 1;
       continue;
     }
+    const finalReason = mergeDisputedReason(row.disputed_reason, reason);
     const info = run(
-      'UPDATE photos SET disputed = 1, disputed_reason = ?, disputed_at = ? WHERE id = ?',
-      [String(reason || 'Спорное фото'), ts, id],
+      'UPDATE photos SET disputed = 1, disputed_reason = ?, disputed_at = COALESCE(disputed_at, ?) WHERE id = ?',
+      [finalReason, ts, id],
     );
     updated += Number(info.changes || 0);
   }

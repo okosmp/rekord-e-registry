@@ -20,7 +20,7 @@ import { ROOT, all } from './db.mjs';
 import { getCar, updateCar } from './store.mjs';
 import { canonicalPlate, formatPlate } from './plate.mjs';
 import { loadModel } from './plate-model.mjs';
-import { analyzeCar } from './plate-pipeline.mjs';
+import { analyzeCar, stopOcrWorkers } from './plate-pipeline.mjs';
 
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(`--${name}`);
@@ -114,14 +114,16 @@ async function main() {
       .map((r) => getCar(r.id));
     log(`Режим OCR: машин с номером от нейросети: ${cars.length}`);
   } else {
+    // Сканируем и машины без номера, и машины с OCR-номером: модель могла
+    // научиться лучше, поэтому старые OCR-номера тоже проверяем заново.
     cars = all(
-      `SELECT id FROM cars WHERE (plate IS NULL OR trim(plate) = '') ORDER BY source, year`,
+      `SELECT id FROM cars WHERE (plate IS NULL OR trim(plate) = '' OR plate_source = 'ocr') ORDER BY source, year`,
     ).map((r) => getCar(r.id)).filter((c) => !(c.source === 'platesmania' || ['manual','human','platesmania'].includes(c.plate_source)));
     if (sourceFilter) cars = cars.filter((c) => c.source === sourceFilter);
     if (idSet) cars = cars.filter((c) => idSet.has(String(c.source_id)));
     if (carIdSet) cars = cars.filter((c) => carIdSet.has(String(c.id)));
     if (limit > 0) cars = cars.slice(0, limit);
-    log(`Машин без номера: ${cars.length}`);
+    log(`Машин без номера или с OCR-номером: ${cars.length}`);
   }
   if (!ocrMode && limit > 0) cars = cars.slice(0, limit);
   if (ocrMode && limit > 0) cars = cars.slice(0, limit);
@@ -130,6 +132,11 @@ async function main() {
   log('OCR готов');
   const model = loadModel();
   log(model ? 'Модель номеров загружена' : 'Модель не обучена — базовое распознавание');
+  // Прошлый отчёт — для сравнения «было/стало» в итоговом логе.
+  let prevReport = null;
+  if (existsSync(REPORT)) {
+    try { prevReport = JSON.parse(readFileSync(REPORT, 'utf8')); } catch { prevReport = null; }
+  }
 
   const entries = [];
   const written = [];
@@ -264,9 +271,29 @@ async function main() {
   };
   writeFileSync(REPORT, JSON.stringify(report, null, 1));
   log(`Готово: записано ${report.written}, без номера на фото ${report.statuses.noPlate}, не распознано ${report.statuses.notRecognized}, без фото ${report.statuses.noPhotos}`);
+  if (prevReport && !prevReport.partial) {
+    const prevWritten = prevReport.written ?? 0;
+    const prevNot = prevReport.statuses?.notRecognized ?? 0;
+    const prevNoPlate = prevReport.statuses?.noPlate ?? 0;
+    const diff = report.written - prevWritten;
+    log(`Было: всего ${prevReport.total ?? 0}, записано ${prevWritten}, не распознано ${prevNot}, без номера на фото ${prevNoPlate}`);
+    log(`Стало: всего ${report.total}, записано ${report.written}, не распознано ${report.statuses.notRecognized}, без номера на фото ${report.statuses.noPlate}; записанных номеров ${diff >= 0 ? '+' : ''}${diff}`);
+  }
   log(`Ступени: табличка найдена у ${stageStats.detected}, страна у ${stageStats.countryOk}, версия у ${stageStats.typeOk}`);
+  try {
+    const ev = JSON.parse(readFileSync(join(ROOT, 'data', 'plate-eval.json'), 'utf8'));
+    if (ev?.before && ev?.after) {
+      const delta = Number((ev.after.exactPct - ev.before.exactPct).toFixed(1));
+      log(`Итог переобучения номеров: проверка (${ev.dataset || 'датасет'}, ${ev.examples} машин): точных до ${ev.before.exact}/${ev.examples} (${ev.before.exactPct}%), после ${ev.after.exact}/${ev.examples} (${ev.after.exactPct}%), ${delta >= 0 ? '+' : ''}${delta} п.п.; уверенных до ${ev.before.high} (точных ${ev.before.highExact}), после ${ev.after.high} (точных ${ev.after.highExact}).`);
+    }
+  } catch { /* нет отчёта модели */ }
   log(`Отчёт: ${REPORT}`);
-  await worker.terminate();
+  stopOcrWorkers();
+  try {
+    await Promise.race([worker.terminate(), new Promise((resolve) => setTimeout(resolve, 3000))]);
+  } catch { /* worker уже остановлен */ }
+  // Не даём фоновым дочерним процессам OCR держать батч после записи отчёта.
+  process.exit(0);
 }
 
 main().catch((err) => {

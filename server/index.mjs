@@ -1000,25 +1000,38 @@ app.get('/api/plate/model', (_req, res) => {
     } : null,
     trainedAt: model?.trainedAt ?? null,
     goldExamples: model?.goldExamples ?? 0,
+    goldWeighted: model?.goldWeighted ?? 0,
+    goldBySource: model?.goldBySource ?? {},
     trainRows: model?.trainRows ?? 0,
     testRows: model?.testRows ?? 0,
+    trainRowsByDataset: model?.trainRowsByDataset ?? null,
     confusionPairs: model?.confusionPairs ?? 0,
     templates: model?.templateHits ?? {},
+    templatesCount: model?.templates ?? Object.keys(model?.templateHits ?? {}).length,
+    dataset: evalReport?.dataset ?? null,
     before: evalReport?.before ?? null,
     after: evalReport?.after ?? null,
     examples: evalReport?.examples ?? 0,
     byCountry: evalReport?.byCountry ?? {},
+    byTemplate: evalReport?.byTemplate ?? {},
+    byDataset: evalReport?.byDataset ?? null,
   });
 });
 
+function tailPlateLog(fileName) {
+  let lines = [];
+  try { lines = readFileSync(join(ROOT, 'data', fileName), 'utf8').split('\n'); } catch { return ''; }
+  // Убираем технический шум OCR, оставляем шаги обучения, прогресс и итоги.
+  const clean = lines.filter((l) => l.trim() && ! /^(Estimating resolution|Image too small|Line cannot be recognized|Detected \d+ diacritics|Warning)/.test(l.trim()));
+  return clean.slice(-60).join('\n');
+}
+
 app.get('/api/plate/retrain', (_req, res) => {
-  let log = '';
-  try { log = readFileSync(join(ROOT, 'data', 'plate-retrain.log'), 'utf8').split('\n').slice(-20).join('\n'); } catch { /* нет лога */ }
+  const log = tailPlateLog('plate-retrain.log');
   return ok(res, { running: !!plateRetrainJob, startedAt: plateRetrainJob?.startedAt ?? null, pid: plateRetrainJob?.pid ?? null, log });
 });
 app.get('/api/plates/recognize', (_req, res) => {
-  let log = '';
-  try { log = readFileSync(join(ROOT, 'data', 'plate-recognize.log'), 'utf8').split('\n').slice(-20).join('\n'); } catch { /* нет лога */ }
+  const log = tailPlateLog('plate-recognize.log');
   return ok(res, { running: !!plateRecognizeJob, startedAt: plateRecognizeJob?.startedAt ?? null, pid: plateRecognizeJob?.pid ?? null, log });
 });
 

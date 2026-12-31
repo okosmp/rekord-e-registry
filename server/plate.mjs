@@ -114,25 +114,40 @@ export async function recognizePlate(buffer, hints = []) {
 // распознавать белорусские, казахстанские, киргизские, украинские и советские
 // номера. Все шаблоны проверяются по «канонической» строке: только буквы и
 // цифры, латиница уже переведена в кириллицу.
+const PL_LETTER = '[А-ЯЁІЇЄҐ]';
+const RU_LETTER = '[АВЕКМНОРСТУХ]';
 const PLATE_RULES = [
   { country: 'RU', re: /^[АВЕКМНОРСТУХ]\d{3}[АВЕКМНОРСТУХ]{2}\d{2,3}$/ },
   { country: 'RU', re: /^[АВЕКМНОРСТУХ]\d{4}\d{2,3}$/ },
-  { country: 'BY', re: /^\d{4}[АВЕКМНОРСТУХ]{2}\d$/ },
-  { country: 'BY', re: /^\d{4}[АВЕКМНОРСТУХ]{2}$/ },
-  { country: 'KZ', re: /^\d{3}[АВЕКМНОРСТУХ]{3}\d{2}$/ },
-  { country: 'KG', re: /^\d{7}[А-ЯЁІЇЄҐ]{2}$/ },
-  { country: 'KG', re: /^\d{5}[А-ЯЁІЇЄҐ]{2}$/ },
-  { country: 'UA', re: /^[АВЕКМНОРСТУХ]{2}\d{4}[АВЕКМНОРСТУХ]{2}$/ },
-  // Старые белорусские и украинские: X 1234 YZ, а также 1234 AB.
-  { country: 'CIS', re: /^[А-ЯЁІЇЄҐ]\d{4}[А-ЯЁІЇЄҐ]{2}$/ },
-  // Старый российский формат: В 309-45 ВО.
-  { country: 'RU', re: /^[А-ЯЁІЇЄҐ]\d{5}[А-ЯЁІЇЄҐ]{2}$/ },
-  { country: 'SU', re: /^\d{4}[А-ЯЁІЇЄҐ]{2,3}$/ },
-  { country: 'UA', re: /^[АВЕКМНОРСТУХІ]{2}\d{4}[АВЕКМНОРСТУХІ]{2}$/ },
-  { country: 'KG', re: /^\d{2}\d{3,4}[А-ЯЁІЇЄҐ]{2}$/ },
-  { country: 'UZ', re: /^\d{2}[А-ЯЁІЇЄҐA-Z]?\d{3}[А-ЯЁІЇЄҐA-Z]{2}$/ },
-  { country: 'UZ', re: /^\d{2}\d{3}[А-ЯЁІЇЄҐA-Z]{3}$/ },
-  { country: 'AM', re: /^\d{2}[A-ZА-ЯЁІЇЄҐ]{2}\d{3}$/ },
+  // Транзит, такси и мото/прицеп РФ.
+  { country: 'RU', re: new RegExp(`^${PL_LETTER}{2}\\d{6}$`) },
+  { country: 'RU', re: new RegExp(`^${PL_LETTER}{2}\\d{3}${PL_LETTER}\\d{2}$`) },
+  { country: 'RU', re: new RegExp(`^${RU_LETTER}\\d{2}${RU_LETTER}{2}\\d{3}$`) },
+  { country: 'BY', re: /^\d{4}[АВЕКМНОРСТУХІ]{2}\d$/ },
+  { country: 'BY', re: /^\d{4}[А-ЯЁІЇЄҐ]{2}$/ },
+  { country: 'BY', re: new RegExp(`^\\d${PL_LETTER}{3}\\d{4}$`) },
+  { country: 'KZ', re: /^\d{3}[А-ЯЁІЇЄҐ]{3}\d{2}$/ },
+  { country: 'KZ', re: new RegExp(`^${PL_LETTER}\\d{3}${PL_LETTER}{3}$`) },
+  { country: 'KG', re: /^\d{4}[А-ЯЁІЇЄҐ]{2}\d{2}$/ },
+  { country: 'KG', re: new RegExp(`^${PL_LETTER}\\d{4}${PL_LETTER}$`) },
+  { country: 'UA', re: /^[А-ЯЁІЇЄҐ]{2}\d{4}[А-ЯЁІЇЄҐ]{2}$/ },
+  { country: 'UA', re: /^\d{7}[А-ЯЁІЇЄҐ]{2}$/ },
+  { country: 'UA', re: /^\d{5}[А-ЯЁІЇЄҐ]{2}\d$/ },
+  { country: 'UA', re: /^\d{5}[А-ЯЁІЇЄҐ]{2}$/ },
+  // Старые постсоветские: X 1234 YZ (РФ/Украина/Беларусь/Казахстан и др.).
+  { country: 'CIS', re: new RegExp(`^${PL_LETTER}\\d{4}${PL_LETTER}{2}$`) },
+  // Старый российский/украинский с пятью цифрами: В 309-45 ВО.
+  { country: 'RU', re: new RegExp(`^${PL_LETTER}\\d{5}${PL_LETTER}{2}$`) },
+  { country: 'SU', re: new RegExp(`^\\d{4}${PL_LETTER}{3}$`) },
+  { country: 'SU', re: new RegExp(`^${PL_LETTER}{2}\\d{4}$`) },
+  { country: 'UZ', re: new RegExp(`^\\d{2}${PL_LETTER}\\d{3}${PL_LETTER}{2}$`) },
+  { country: 'UZ', re: new RegExp(`^\\d{2}${PL_LETTER}\\d{4}$`) },
+  { country: 'UZ', re: new RegExp(`^\\d{5}${PL_LETTER}{3}$`) },
+  { country: 'AM', re: new RegExp(`^\\d{2}${PL_LETTER}{2}\\d{3}$`) },
+  { country: 'AZ', re: new RegExp(`^\\d{2}${PL_LETTER}{2}\\d{3}$`) },
+  { country: 'MD', re: new RegExp(`^${PL_LETTER}{2}\\d{3}${PL_LETTER}{3}$`) },
+  { country: 'MD', re: new RegExp(`^${PL_LETTER}{3}\\d{3}$`) },
+  { country: 'MD', re: new RegExp(`^${PL_LETTER}\\d{3}${PL_LETTER}{2}$`) },
 ];
 
 export function canonicalPlate(value) {
@@ -168,16 +183,38 @@ export function classifyPlate(canon, countryHint = null) {
 
 /** Показать канонический номер в привычном виде (с пробелами по формату страны). */
 export function formatPlate(canon) {
-  const country = classifyPlate(canon);
-  if (country === 'RU' && canon.length >= 8) {
-    return `${canon[0]} ${canon.slice(1, 4)} ${canon.slice(4, 6)} ${canon.slice(6)}`;
-  }
-  if (country === 'BY') return `${canon.slice(0, 4)} ${canon.slice(4, 6)}-${canon.slice(6)}`;
-  if (country === 'KZ') return `${canon.slice(0, 3)} ${canon.slice(3, 6)} ${canon.slice(6)}`;
-  if (country === 'KG') return `${canon.slice(0, 2)} ${canon.slice(2, 5)} ${canon.slice(5)}`;
-  if (country === 'UA') return `${canon.slice(0, 2)} ${canon.slice(2, 6)} ${canon.slice(6)}`;
-  if (country === 'SU') return `${canon.slice(0, 2)}-${canon.slice(2, 4)} ${canon.slice(4)}`;
-  return canon;
+  const c = canonicalPlate(canon);
+  if (!c) return '';
+  const country = classifyPlate(c);
+  const L = '[А-ЯЁІЇЄҐ]';
+  if (new RegExp(`^${L}{2}\\d{3}${L}\\d{2}$`).test(c)) return `${c.slice(0, 2)} ${c.slice(2, 5)} ${c[5]} ${c.slice(6)}`;
+  if (new RegExp(`^${L}{2}\\d{6}$`).test(c)) return `${c.slice(0, 2)} ${c.slice(2, 6)} ${c.slice(6)}`;
+  if (new RegExp(`^${L}\\d{2}${L}{2}\\d{3}$`).test(c)) return `${c[0]} ${c.slice(1, 3)} ${c.slice(3, 5)} ${c.slice(5)}`;
+  if (/^[АВЕКМНОРСТУХ]\d{3}[АВЕКМНОРСТУХ]{2}\d{2,3}$/.test(c)) return `${c[0]} ${c.slice(1, 4)} ${c.slice(4, 6)} ${c.slice(6)}`;
+  if (/^\d{4}[А-ЯЁІЇЄҐ]{2}\d$/.test(c)) return `${c.slice(0, 4)} ${c.slice(4, 6)}-${c.slice(6)}`;
+  if (/^\d{4}[А-ЯЁІЇЄҐ]{2}$/.test(c)) return `${c.slice(0, 4)} ${c.slice(4)}`;
+  if (new RegExp(`^\\d${L}{3}\\d{4}$`).test(c)) return `${c.slice(0, 4)} ${c.slice(4)}`;
+  if (/^\d{3}[А-ЯЁІЇЄҐ]{3}\d{2}$/.test(c)) return `${c.slice(0, 3)} ${c.slice(3, 6)} ${c.slice(6)}`;
+  if (new RegExp(`^${L}\\d{3}${L}{3}$`).test(c)) return `${c[0]} ${c.slice(1, 4)} ${c.slice(4)}`;
+  if (/^\d{4}[А-ЯЁІЇЄҐ]{2}\d{2}$/.test(c)) return `${c.slice(0, 4)} ${c.slice(4, 6)} ${c.slice(6)}`;
+  if (new RegExp(`^${L}\\d{4}${L}$`).test(c)) return `${c[0]} ${c.slice(1, 5)} ${c[5]}`;
+  if (/^[А-ЯЁІЇЄҐ]{2}\d{4}[А-ЯЁІЇЄҐ]{2}$/.test(c)) return `${c.slice(0, 2)} ${c.slice(2, 6)} ${c.slice(6)}`;
+  if (new RegExp(`^\\d{7}${L}{2}$`).test(c)) return `${c.slice(0, 2)} ${c.slice(2, 5)} ${c.slice(5, 7)} ${c.slice(7)}`;
+  if (new RegExp(`^\\d{5}${L}{2}\\d$`).test(c)) return `${c.slice(0, 2)} ${c.slice(2, 5)} ${c.slice(5)}`;
+  if (new RegExp(`^\\d{5}${L}{2}$`).test(c)) return `${c.slice(0, 2)} ${c.slice(2, 5)} ${c.slice(5)}`;
+  if (new RegExp(`^${L}\\d{4}${L}{2}$`).test(c)) return `${c[0]} ${c.slice(1, 5)} ${c.slice(5)}`;
+  if (new RegExp(`^${L}\\d{5}${L}{2}$`).test(c)) return `${c[0]} ${c.slice(1, 4)}-${c.slice(4, 6)} ${c.slice(6)}`;
+  if (new RegExp(`^\\d{4}${L}{3}$`).test(c)) return `${c.slice(0, 2)}-${c.slice(2, 4)} ${c.slice(4)}`;
+  if (new RegExp(`^${L}{2}\\d{4}$`).test(c)) return `${c.slice(0, 2)} ${c.slice(2, 4)}-${c.slice(4)}`;
+  if (new RegExp(`^\\d{2}${L}\\d{3}${L}{2}$`).test(c)) return `${c.slice(0, 2)} ${c[2]} ${c.slice(3, 6)} ${c.slice(6)}`;
+  if (new RegExp(`^\\d{2}${L}\\d{4}$`).test(c)) return `${c.slice(0, 2)} ${c[2]} ${c.slice(3)}`;
+  if (new RegExp(`^\\d{5}${L}{3}$`).test(c)) return `${c.slice(0, 2)} ${c.slice(2, 5)} ${c.slice(5)}`;
+  if (new RegExp(`^\\d{2}${L}{2}\\d{3}$`).test(c)) return `${c.slice(0, 2)} ${c.slice(2, 4)} ${c.slice(4)}`;
+  if (new RegExp(`^${L}{2}\\d{3}${L}{3}$`).test(c)) return `${c.slice(0, 2)} ${c.slice(2, 5)} ${c.slice(5)}`;
+  if (new RegExp(`^${L}{3}\\d{3}$`).test(c)) return `${c.slice(0, 3)} ${c.slice(3)}`;
+  if (new RegExp(`^${L}\\d{3}${L}{2}$`).test(c)) return `${c[0]} ${c.slice(1, 4)} ${c.slice(4)}`;
+  if (country === 'SU') return `${c.slice(0, 2)}-${c.slice(2, 4)} ${c.slice(4)}`;
+  return c;
 }
 
 /**

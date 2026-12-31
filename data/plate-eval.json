@@ -1,119 +1,244 @@
 {
- "generatedAt": "2026-12-28T15:20:19.826Z",
- "modelTrainedAt": "2026-12-28T15:20:11.891Z",
- "examples": 167,
+ "generatedAt": "2026-12-31T00:25:09.584Z",
+ "modelTrainedAt": "2026-12-31T00:25:07.824Z",
+ "dataset": "plate-dataset4.jsonl (test)",
+ "examples": 39,
  "before": {
-  "answered": 10,
-  "exact": 7,
-  "exactPct": 4.2,
-  "precision": 70,
-  "within1": 7,
-  "within1Pct": 4.2,
-  "farWrong": 160
+  "n": 39,
+  "answered": 36,
+  "exact": 31,
+  "exactPct": 79.5,
+  "precision": 86.1,
+  "within1": 31,
+  "within1Pct": 79.5,
+  "high": 32,
+  "highExact": 30,
+  "highPct": 82.1,
+  "highPrecision": 93.8,
+  "farWrong": 8
  },
  "after": {
-  "answered": 14,
-  "exact": 10,
-  "exactPct": 6,
-  "precision": 71.4,
-  "within1": 12,
-  "within1Pct": 7.2,
-  "farWrong": 155
- },
- "candidateRecall": {
-  "before": 11,
-  "beforePct": 6.6,
-  "after": 12,
-  "afterPct": 7.2
+  "n": 39,
+  "answered": 37,
+  "exact": 32,
+  "exactPct": 82.1,
+  "precision": 86.5,
+  "within1": 32,
+  "within1Pct": 82.1,
+  "high": 30,
+  "highExact": 30,
+  "highPct": 76.9,
+  "highPrecision": 100,
+  "farWrong": 7
  },
  "byCountry": {
-  "Россия": {
-   "n": 166,
-   "before": 4.2,
-   "after": 6,
-   "beforeAnswered": 70,
-   "afterAnswered": 71.4
+  "RU": {
+   "n": 38,
+   "before": 81.6,
+   "after": 84.2,
+   "beforeExactPct": 81.6,
+   "afterExactPct": 84.2,
+   "beforeAnswered": 88.6,
+   "afterAnswered": 88.9,
+   "beforeExact": 31,
+   "afterExact": 32,
+   "beforeHigh": 32,
+   "afterHigh": 30,
+   "beforeHighExact": 30,
+   "afterHighExact": 30
   },
-  "Узбекистан": {
+  "UZ": {
    "n": 1,
    "before": 0,
    "after": 0,
+   "beforeExactPct": 0,
+   "afterExactPct": 0,
    "beforeAnswered": 0,
-   "afterAnswered": 0
+   "afterAnswered": 0,
+   "beforeExact": 0,
+   "afterExact": 0,
+   "beforeHigh": 0,
+   "afterHigh": 0,
+   "beforeHighExact": 0,
+   "afterHighExact": 0
   }
+ },
+ "byTemplate": {
+  "RU_1996": {
+   "n": 28,
+   "before": 78.6,
+   "after": 82.1,
+   "beforeExactPct": 78.6,
+   "afterExactPct": 82.1,
+   "beforeAnswered": 88,
+   "afterAnswered": 88.5,
+   "beforeExact": 22,
+   "afterExact": 23,
+   "beforeHigh": 23,
+   "afterHigh": 21,
+   "beforeHighExact": 21,
+   "afterHighExact": 21
+  },
+  "UZ_OLD": {
+   "n": 1,
+   "before": 0,
+   "after": 0,
+   "beforeExactPct": 0,
+   "afterExactPct": 0,
+   "beforeAnswered": 0,
+   "afterAnswered": 0,
+   "beforeExact": 0,
+   "afterExact": 0,
+   "beforeHigh": 0,
+   "afterHigh": 0,
+   "beforeHighExact": 0,
+   "afterHighExact": 0
+  },
+  "RU_1996_3": {
+   "n": 9,
+   "before": 100,
+   "after": 100,
+   "beforeExactPct": 100,
+   "afterExactPct": 100,
+   "beforeAnswered": 100,
+   "afterAnswered": 100,
+   "beforeExact": 9,
+   "afterExact": 9,
+   "beforeHigh": 9,
+   "afterHigh": 9,
+   "beforeHighExact": 9,
+   "afterHighExact": 9
+  },
+  "UA_OLD_9": {
+   "n": 1,
+   "before": 0,
+   "after": 0,
+   "beforeExactPct": 0,
+   "afterExactPct": 0,
+   "beforeAnswered": 0,
+   "afterAnswered": 0,
+   "beforeExact": 0,
+   "afterExact": 0,
+   "beforeHigh": 0,
+   "afterHigh": 0,
+   "beforeHighExact": 0,
+   "afterHighExact": 0
+  }
+ },
+ "byDataset": {
+  "dataset4": {
+   "examples": 39,
+   "before": {
+    "n": 39,
+    "answered": 36,
+    "exact": 31,
+    "exactPct": 79.5,
+    "precision": 86.1,
+    "within1": 31,
+    "within1Pct": 79.5,
+    "high": 32,
+    "highExact": 30,
+    "highPct": 82.1,
+    "highPrecision": 93.8,
+    "farWrong": 8
+   },
+   "after": {
+    "n": 39,
+    "answered": 37,
+    "exact": 32,
+    "exactPct": 82.1,
+    "precision": 86.5,
+    "within1": 32,
+    "within1Pct": 82.1,
+    "high": 30,
+    "highExact": 30,
+    "highPct": 76.9,
+    "highPrecision": 100,
+    "farWrong": 7
+   }
+  },
+  "dataset3": {
+   "examples": 167,
+   "before": {
+    "n": 167,
+    "answered": 62,
+    "exact": 12,
+    "exactPct": 7.2,
+    "precision": 19.4,
+    "within1": 14,
+    "within1Pct": 8.4,
+    "high": 14,
+    "highExact": 10,
+    "highPct": 8.4,
+    "highPrecision": 71.4,
+    "farWrong": 153
+   },
+   "after": {
+    "n": 167,
+    "answered": 74,
+    "exact": 12,
+    "exactPct": 7.2,
+    "precision": 16.2,
+    "within1": 15,
+    "within1Pct": 9,
+    "high": 11,
+    "highExact": 9,
+    "highPct": 6.6,
+    "highPrecision": 81.8,
+    "farWrong": 152
+   }
+  }
+ },
+ "candidateRecall": {
+  "before": null,
+  "beforePct": null,
+  "after": 31,
+  "afterPct": 79.5
  },
  "cases": [
   {
-   "gold": "Е 033 АВ 71",
-   "country": "Россия",
-   "before": "50-33 АВТ",
-   "after": "—",
-   "beforeDist": 3,
-   "afterDist": 99
-  },
-  {
-   "gold": "К 655 ВВ 180",
-   "country": "Россия",
-   "before": "96 321 0СО",
-   "after": "—",
+   "gold": "11 С 7898",
+   "country": "Узбекистан",
+   "before": "77 Й 253 ТО",
+   "after": "А 0280 АЧ",
    "beforeDist": 8,
-   "afterDist": 99
+   "afterDist": 7,
+   "beforeConfidence": "medium",
+   "afterConfidence": "medium",
+   "afterTemplate": "UZ_1993"
   },
   {
-   "gold": "А 620 ВА 51",
+   "gold": "О 458 ЕН 96",
+   "country": "Россия",
+   "before": "Е 6400 ЫХ",
+   "after": "О 0458 ЕН",
+   "beforeDist": 8,
+   "afterDist": 3,
+   "beforeConfidence": "high",
+   "afterConfidence": "medium",
+   "afterTemplate": "RU_1993"
+  },
+  {
+   "gold": "Е 962 РО 23",
    "country": "Россия",
    "before": "—",
-   "after": "А 620 ВА 54",
+   "after": "О 4049 КР",
    "beforeDist": 99,
-   "afterDist": 1
+   "afterDist": 8,
+   "beforeConfidence": null,
+   "afterConfidence": "medium",
+   "afterTemplate": "RU_1993"
   },
   {
-   "gold": "Н 486 ВУ 39",
+   "gold": "О 490 МК 39",
    "country": "Россия",
-   "before": "—",
-   "after": "Н 486 ВУ 32",
-   "beforeDist": 99,
-   "afterDist": 1
-  },
-  {
-   "gold": "Р 979 КН 35",
-   "country": "Россия",
-   "before": "—",
-   "after": "Р 979 КН 35",
-   "beforeDist": 99,
-   "afterDist": 0
-  },
-  {
-   "gold": "М 699 ВА 61",
-   "country": "Россия",
-   "before": "—",
-   "after": "АВ313403",
-   "beforeDist": 99,
-   "afterDist": 8
-  },
-  {
-   "gold": "М 333 СО 59",
-   "country": "Россия",
-   "before": "—",
-   "after": "М 333 СО 59",
-   "beforeDist": 99,
-   "afterDist": 0
-  },
-  {
-   "gold": "Н 302 ОХ 36",
-   "country": "Россия",
-   "before": "—",
-   "after": "Е 556 КХ 32",
-   "beforeDist": 99,
-   "afterDist": 6
-  },
-  {
-   "gold": "Н 561 РУ 199",
-   "country": "Россия",
-   "before": "61РУ199",
-   "after": "Н 561 РУ 199",
-   "beforeDist": 2,
-   "afterDist": 0
+   "before": "Г 0490 МК",
+   "after": "О 490 МК 39",
+   "beforeDist": 4,
+   "afterDist": 0,
+   "beforeConfidence": "high",
+   "afterConfidence": "high",
+   "afterTemplate": "RU_1996"
   }
  ]
 }

@@ -24,6 +24,18 @@ import {
 import { TEMPLATE_RE, priorScore, rankTemplates, recognizeWithModel } from './plate-model.mjs';
 
 const CROPS_ROOT = '/tmp/plate-stage-crops';
+
+/** Ограничить ожидание OCR: зависший вызов не должен вешать весь батч. */
+function withTimeout(promise, ms, fallback = null) {
+  let timer = null;
+  const timeout = new Promise((resolve) => {
+    timer = setTimeout(() => resolve(fallback), ms);
+  });
+  return Promise.race([
+    Promise.resolve(promise).finally(() => clearTimeout(timer)),
+    timeout,
+  ]).catch(() => fallback);
+}
 const SOURCE_COUNTRY = { kufar: 'BY', autoria: 'UA' };
 const COUNTRY_NAMES = {
   RU: 'Россия', BY: 'Беларусь', UA: 'Украина', KZ: 'Казахстан',
@@ -49,7 +61,12 @@ export function frameStage(image) {
  */
 export async function probeFrame(worker, file) {
   try {
-    const out = await worker.recognize(file, { tessedit_pageseg_mode: '11' }, { blocks: true });
+    const out = await withTimeout(
+      worker.recognize(file, { tessedit_pageseg_mode: '11' }, { blocks: true }),
+      15000,
+      null,
+    );
+    if (!out) return { words: [], text: '' };
     const words = [];
     for (const block of out.data.blocks || []) {
       for (const par of block.paragraphs || []) {
@@ -204,7 +221,7 @@ function easyOcrBatch(paths) {
     const input = join(CROPS_ROOT, `easy-${Date.now()}-${Math.random().toString(36).slice(2)}.json`);
     writeFileSync(input, JSON.stringify(unique));
     const res = spawnSync('python3', [join(ROOT, 'scripts', 'plate-easyocr.py'), input], {
-      encoding: 'utf8', timeout: 300000, maxBuffer: 8 * 1024 * 1024,
+      encoding: 'utf8', timeout: 45000, maxBuffer: 8 * 1024 * 1024,
     });
     if (res.status !== 0) return {};
     return JSON.parse(res.stdout || '{}');
@@ -271,13 +288,21 @@ async function paddleOcrBatch(paths) {
   const proc = startPaddleDaemon();
   if (!proc || !proc.stdin || proc.stdin.destroyed) return paddleOcrBatchFallback(unique);
   return await new Promise((resolve) => {
-    const timer = setTimeout(() => { resolve({}); }, 300000);
-    paddleDaemonQueue.push({ resolve: (v) => { clearTimeout(timer); resolve(v || {}); } });
+    const timer = setTimeout(() => {
+      const idx = paddleDaemonQueue.indexOf(waiter);
+      if (idx >= 0) paddleDaemonQueue.splice(idx, 1);
+      try { proc.kill('SIGKILL'); } catch { /* уже завершён */ }
+      paddleDaemon = null;
+      resolve(paddleOcrBatchFallback(unique));
+    }, 45000);
+    const waiter = { resolve: (v) => { clearTimeout(timer); resolve(v || {}); } };
+    paddleDaemonQueue.push(waiter);
     try {
       proc.stdin.write(JSON.stringify(unique) + '\n');
     } catch {
       clearTimeout(timer);
-      paddleDaemonQueue.pop();
+      const idx = paddleDaemonQueue.indexOf(waiter);
+      if (idx >= 0) paddleDaemonQueue.splice(idx, 1);
       resolve(paddleOcrBatchFallback(unique));
     }
   });
@@ -288,7 +313,7 @@ function paddleOcrBatchFallback(unique) {
     const input = join(CROPS_ROOT, `paddle-${Date.now()}-${Math.random().toString(36).slice(2)}.json`);
     writeFileSync(input, JSON.stringify(unique));
     const res = spawnSync('python3', [join(ROOT, 'scripts', 'plate-paddleocr.py'), input], {
-      encoding: 'utf8', timeout: 300000, maxBuffer: 8 * 1024 * 1024,
+      encoding: 'utf8', timeout: 45000, maxBuffer: 8 * 1024 * 1024,
     });
     if (res.status !== 0) return {};
     return JSON.parse(res.stdout || '{}');
@@ -322,7 +347,8 @@ async function readCrop(worker, crop, cropKey, votes) {
     try {
       const options = { tessedit_pageseg_mode: psm };
       if (whitelist) options.tessedit_char_whitelist = PLATE_CHARS;
-      const out = await worker.recognize(path, options);
+      const out = await withTimeout(worker.recognize(path, options), 6000, null);
+      if (!out) continue;
       const text = out.data?.text || '';
       candidateVotes(text, cropKey, votes);
       // Не останавливаемся на первом удачном ответе: пробуем все варианты кропа/PSM,
@@ -553,6 +579,12 @@ export async function analyzeCar(worker, files, { model, country = null, year = 
     result: modelResult,
     stages,
   };
+}
+
+/** Остановить фоновый процесс PaddleOCR, чтобы батч завершался без зависания. */
+export function stopOcrWorkers() {
+  try { paddleDaemon?.kill('SIGKILL'); } catch { /* уже завершён */ }
+  paddleDaemon = null;
 }
 
 export { formatPlate, priorScore };

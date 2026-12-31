@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Car, PlateReportEntry, PlateUncertainResponse } from '../types';
 import { api } from '../lib/api';
 import { go } from '../lib/router';
@@ -29,11 +29,37 @@ export default function UncertainPlatesPage({
   const [customPlate, setCustomPlate] = useState('');
   const [model, setModel] = useState<any>(null);
 
+  const applyUncertain = (res: PlateUncertainResponse) => {
+    const m = new Map<string, WeakInfo>();
+    for (const it of res.items || []) {
+      m.set(it.registryNo, {
+        plate: it.plate ?? null,
+        crops: it.crops,
+        votes: it.votes,
+        candidates: it.candidates,
+        status: it.status,
+        country: it.country ?? null,
+        template: it.template ?? null,
+        countryConfidence: it.countryConfidence ?? null,
+        typeConfidence: it.typeConfidence ?? null,
+      });
+    }
+    setWeakMap(m);
+    setWeakAt(res.generatedAt ?? null);
+  };
+
+  const reloadWeak = async () => {
+    try {
+      applyUncertain(await api.plateUncertain());
+    } catch { /* ignore */ }
+  };
+
   useEffect(() => {
     api.plateModel().then(setModel).catch(() => { /* ignore */ });
   }, []);
 
   const running = !!retrainStatus?.running;
+  const wasRunningRef = useRef(false);
   useEffect(() => {
     let timer: any = null;
     const poll = async () => {
@@ -47,26 +73,20 @@ export default function UncertainPlatesPage({
     return () => clearInterval(timer);
   }, []);
 
+  // Когда обучение и сканирование завершились — сразу обновляем модель, отчёт и список машин.
+  useEffect(() => {
+    if (wasRunningRef.current && !running) {
+      api.plateModel().then(setModel).catch(() => { /* ignore */ });
+      reloadWeak();
+      reload?.();
+    }
+    wasRunningRef.current = running;
+  }, [running]);
+
   useEffect(() => {
     (async () => {
       try {
-        const res = await api.plateUncertain();
-        const m = new Map<string, WeakInfo>();
-        for (const it of res.items || []) {
-          m.set(it.registryNo, {
-            plate: it.plate ?? null,
-            crops: it.crops,
-            votes: it.votes,
-            candidates: it.candidates,
-            status: it.status,
-            country: it.country ?? null,
-            template: it.template ?? null,
-            countryConfidence: it.countryConfidence ?? null,
-            typeConfidence: it.typeConfidence ?? null,
-          });
-        }
-        setWeakMap(m);
-        setWeakAt(res.generatedAt ?? null);
+        applyUncertain(await api.plateUncertain());
       } catch { /* ignore */ }
       finally { setWeakLoaded(true); }
     })();
@@ -74,13 +94,18 @@ export default function UncertainPlatesPage({
 
   const carById = new Map(cars.map((c) => [c.id, c]));
 
-  const modelVersions = model && model.templates ? Object.keys(model.templates).length : 0;
+  const modelVersions = model && model.templates ? Object.keys(model.templates).length : (model?.templatesCount || 0);
   const modelInfo = model && model.after
-    ? `Обучена на ${model.goldExamples} золотых номерах (platesmania и ручной ввод), ${modelVersions} версий номеров стран. Проверка на ${model.examples} машинах, которых модель не видела.`
+    ? `Обучена на ${model.goldExamples} золотых номерах (platesmania, ручной ввод и оба датасета OCR), ${modelVersions} форматов номеров разных стран. Проверка на ${model.examples} машинах (${model.dataset || 'отложенная выборка'}).`
     : null;
+  const exactDelta = model?.before && model?.after ? Number((model.after.exactPct - model.before.exactPct).toFixed(1)) : null;
   const modelScores = model && model.before && model.after
-    ? `Точных ответов до модели: ${model.before.exactPct}% (${model.before.exact} из ${model.examples}). После: ${model.after.exactPct}% (${model.after.exact}). Ошибка до 1 символа: ${model.before.within1Pct}% было, ${model.after.within1Pct}% стало.`
+    ? `Точных ответов до/после переобучения: ${model.before.exactPct}% (${model.before.exact} из ${model.examples}) → ${model.after.exactPct}% (${model.after.exact} из ${model.examples}), ${exactDelta! >= 0 ? '+' : ''}${exactDelta} п.п. Уверенных ответов: ${model.before.high ?? '—'} → ${model.after.high ?? '—'}, из них точных: ${model.before.highExact ?? '—'} → ${model.after.highExact ?? '—'}. Ошибка до 1 символа: ${model.before.within1Pct}% → ${model.after.within1Pct}%.`
     : null;
+  const bucketLine = (bucket: any) => Object.entries(bucket || {}).map(([k, v]: any) =>
+    `${k}: ${v.beforeExactPct ?? v.before}% → ${v.afterExactPct ?? v.after}% (точных ${v.afterExact ?? '—'} из ${v.n})`).join('; ');
+  const countryScores = bucketLine(model?.byCountry);
+  const formatScores = bucketLine(model?.byTemplate);
   const stageScores = model?.stages
     ? `Ступени на ${model.stages.examples} машинах с фото: табличка найдена у ${model.stages.detectedPct}%, страна у ${model.stages.countryOkPct}%, версия номера у ${model.stages.templateOkPct}%. Точность ответов ${model.stages.beforePrecisionPct}% → ${model.stages.afterPrecisionPct}%, уверенных ответов ${model.stages.highConfidence} (точных ${model.stages.highExact}).`
     : null;
@@ -150,24 +175,6 @@ export default function UncertainPlatesPage({
     }
   };
 
-  const reloadWeak = async () => {
-    try {
-      const res = await api.plateUncertain();
-      const m = new Map<string, WeakInfo>();
-      for (const it of res.items || []) {
-        m.set(it.registryNo, {
-          plate: it.plate ?? null,
-          crops: it.crops,
-          votes: it.votes,
-          candidates: it.candidates,
-          status: it.status,
-        });
-      }
-      setWeakMap(m);
-      setWeakAt(res.generatedAt ?? null);
-    } catch { /* ignore */ }
-  };
-
   return (
     <div className="wrap">
       <div className="page-head">
@@ -205,6 +212,8 @@ export default function UncertainPlatesPage({
             <div className="eyebrow" style={{ marginBottom: 6 }}>Модель номеров</div>
             <p style={{ margin: '0 0 10px', fontSize: 13, opacity: 0.8 }}>{modelInfo}</p>
             <p style={{ margin: '0 0 8px', fontSize: 13 }}>{modelScores}</p>
+            {countryScores ? <p style={{ margin: '0 0 6px', fontSize: 13 }}>По странам: {countryScores}</p> : null}
+            {formatScores ? <p style={{ margin: '0 0 6px', fontSize: 13, opacity: 0.85 }}>По форматам: {formatScores}</p> : null}
             {stageScores ? <p style={{ margin: 0, fontSize: 13, opacity: 0.8 }}>{stageScores}</p> : null}
           </div>
         </div>
@@ -228,9 +237,6 @@ export default function UncertainPlatesPage({
         <button className="btn btn--sm btn--ghost" onClick={retrain} disabled={busy || running}>
           Переобучить модель и просканировать заново
         </button>
-        <button className="btn btn--sm btn--ghost" onClick={reloadWeak} disabled={busy}>
-          Обновить отчёт
-        </button>
       </div>
 
       {mode === 'weak' && weakMap.size === 0 && weakLoaded ? (
@@ -240,12 +246,14 @@ export default function UncertainPlatesPage({
         </div>
       ) : null}
 
-      {retrainStatus?.running ? (
+      {retrainStatus && (retrainStatus.running || retrainStatus.log?.trim()) ? (
         <div className="panel" style={{ marginBottom: 16 }}>
-          <div className="panel-head"><h3>Идёт обучение и распознавание номеров…</h3></div>
+          <div className="panel-head">
+            <h3>{retrainStatus.running ? 'Идёт обучение и распознавание номеров…' : 'Итоговый лог обучения и распознавания номеров'}</h3>
+          </div>
           <div className="panel-body">
-            <pre className="mono" style={{ fontSize: 11, whiteSpace: 'pre-wrap', maxHeight: 200, overflow: 'auto' }}>
-              {retrainStatus.log || 'Запуск…'}
+            <pre className="mono" style={{ fontSize: 11, whiteSpace: 'pre-wrap', maxHeight: 280, overflow: 'auto' }}>
+              {retrainStatus.log?.trim() || 'Запуск…'}
             </pre>
           </div>
         </div>

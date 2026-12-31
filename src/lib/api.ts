@@ -129,11 +129,15 @@ export const api = {
       testRows: number;
       confusionPairs: number;
       templates: Record<string, number>;
-      before: { exact: number; exactPct: number; within1: number; within1Pct: number; farWrong: number } | null;
-      after: { exact: number; exactPct: number; within1: number; within1Pct: number; farWrong: number } | null;
+      templatesCount?: number;
+      dataset?: string | null;
+      goldBySource?: Record<string, number>;
+      byTemplate?: Record<string, { n: number; beforeExactPct?: number; afterExactPct?: number; afterExact?: number; beforeExact?: number }>;
+      before: { exact: number; exactPct: number; within1: number; within1Pct: number; farWrong: number; high?: number; highExact?: number; precision?: number } | null;
+      after: { exact: number; exactPct: number; within1: number; within1Pct: number; farWrong: number; high?: number; highExact?: number; precision?: number } | null;
       examples: number;
       cases?: { gold: string; country: string; before: string; after: string; beforeDist: number; afterDist: number }[];
-      byCountry: Record<string, { n: number; before: number; after: number; beforeWithin1: number; afterWithin1: number }>;
+      byCountry: Record<string, { n: number; before: number; after: number; beforeExactPct?: number; afterExactPct?: number; beforeExact?: number; afterExact?: number; beforeWithin1?: number; afterWithin1?: number }>;
       stages?: {
         examples: number;
         detectedPct: number;

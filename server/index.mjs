@@ -800,8 +800,14 @@ app.get('/api/series/weak', (_req, res) => {
   const weak = entries.map((e) => ({
     registryNo: e.registryNo, series: e.before, pred: e.pred, conf: e.conf ?? null, reason: e.reason || '',
   }));
+  const meta = report?.model && typeof report.model === 'object' ? report.model : null;
   return ok(res, { weak, generatedAt: report?.generatedAt || null, summary: {
-    generatedAt: report?.generatedAt || null, model: report?.model || null,
+    generatedAt: report?.generatedAt || null,
+    model: meta?.model || (typeof report?.model === 'string' ? report?.model : null),
+    evalAcc: meta?.eval_car_level?.acc ?? null,
+    prevEvalAcc: meta?.prev_eval_car_level?.acc ?? null,
+    evalHumanAcc: meta?.eval_car_level?.human_acc ?? null,
+    prevEvalHumanAcc: meta?.prev_eval_car_level?.human_acc ?? null,
     updated: report?.updated ?? null, weak: report?.weak ?? weak.length,
     noPhoto: report?.noPhoto ?? null, total: entries.length,
   } });

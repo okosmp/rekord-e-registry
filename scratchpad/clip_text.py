@@ -41,9 +41,28 @@ PROMPTS = {
         'caravan5': ['a photo of a five-door station wagon car', 'a station wagon car', 'an estate car with five doors'],
         'caravan3': ['a photo of a three-door station wagon car', 'a 3-door station wagon', 'a three-door estate car'],
     },
+    # Конкретные внешние отличия поколений (Opel Rekord E1 1977–1982 и E2 1982–1986):
+    # E1 — хромированные бамперы и решётка, более вертикальный передок, небольшие
+    # задние фонари с цветной/хромированной окантовкой, маленькая пластиковая
+    # вентиляция на стойке C; у E2 — пластиковые бамперы, более гладкий передок,
+    # скошенные внутренние края фар, узкая решётка, крупные подфарники, поднятый
+    # и более квадратный багажник, большие фонари и большая треугольная чёрная
+    # накладка на стойке C.
     'series': {
-        'E1': ['an Opel Rekord E1 from 1977 to 1982', 'old boxy 1970s Opel Rekord sedan with round headlights and chrome bumpers'],
-        'E2': ['an Opel Rekord E2 from 1982 to 1986', '1980s Opel Rekord sedan with modern aerodynamic front and rectangular headlights'],
+        'E1': [
+            'an Opel Rekord E1 from 1977 to 1982, old boxy 1970s sedan with chrome bumpers and chrome grille',
+            '1978 Opel Rekord E1 front view with rectangular headlights in chrome bezels, upright front end and chrome bumper',
+            'Opel Rekord E1 rear view with small rectangular tail lights with coloured chrome borders and chrome rear bumper',
+            'Opel Rekord E1 sedan with a small plastic vent on the C-pillar, chrome window trim and chrome mirrors',
+            'vintage 1970s Opel Rekord E1 two-door or four-door saloon with chrome bumper and classic chrome grille',
+        ],
+        'E2': [
+            'an Opel Rekord E2 from 1982 to 1986, smoother aerodynamic 1980s sedan with black plastic bumpers',
+            '1984 Opel Rekord E2 front view with slanted inner headlight edges, narrow grille with large sections and large indicators',
+            'Opel Rekord E2 with wraparound black plastic bumpers, no chrome and rounded body-coloured mirrors',
+            'Opel Rekord E2 rear view with larger rectangular tail lights, raised squared-off boot lid and large triangular gloss black C-pillar panel',
+            '1983 Opel Rekord E2 four-door saloon with facelift aerodynamic front, smooth bonnet and plastic bumper',
+        ],
     },
     'angle': {
         'front': ['front view of a car', 'a car photographed directly from the front'],

@@ -169,13 +169,25 @@ export default function SeriesReviewPage({
               {summary.noPhoto != null ? ` · без фото: ${summary.noPhoto}` : ''}
               {summary.updated != null ? ` · обновлено: ${summary.updated}` : ''}
             </p>
+            {summary.evalAcc != null || summary.evalHumanAcc != null ? (
+              <p style={{ margin: 0, opacity: 0.8 }}>
+                Точность по машинам:{' '}
+                {summary.prevEvalAcc != null && summary.evalAcc != null
+                  ? `${Math.round(summary.prevEvalAcc * 1000) / 10}% → ${Math.round(summary.evalAcc * 1000) / 10}%`
+                  : summary.evalAcc != null ? `${Math.round(summary.evalAcc * 1000) / 10}%` : '—'}
+                {' · '}на ручных метках:{' '}
+                {summary.prevEvalHumanAcc != null && summary.evalHumanAcc != null
+                  ? `${Math.round(summary.prevEvalHumanAcc * 1000) / 10}% → ${Math.round(summary.evalHumanAcc * 1000) / 10}%`
+                  : summary.evalHumanAcc != null ? `${Math.round(summary.evalHumanAcc * 1000) / 10}%` : '—'}
+              </p>
+            ) : null}
           </div>
         </div>
       ) : null}
 
-      {retrainStatus?.running ? (
+      {retrainStatus?.running || retrainStatus?.log?.trim() ? (
         <div className="panel" style={{ marginBottom: 16 }}>
-          <div className="panel-head"><h3>Идёт переобучение модели…</h3></div>
+          <div className="panel-head"><h3>{retrainStatus?.running ? 'Идёт переобучение модели…' : 'Итоги последнего переобучения'}</h3></div>
           <div className="panel-body">
             <pre className="mono" style={{ fontSize: 11, whiteSpace: 'pre-wrap', maxHeight: 200, overflow: 'auto' }}>
               {retrainStatus.log || 'Запуск…'}

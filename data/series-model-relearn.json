@@ -1,12 +1,32 @@
 {
- "generatedAt": "2026-12-30T13:17:13Z",
- "model": "CLIP ViT-B/32 + текстовые подсказки CLIP + год/кузов машины + softmax; ручные метки вес 6",
- "examples": 6041,
- "cars": 2696,
+ "generatedAt": "2026-12-31T11:53:14+03:00",
+ "model": "CLIP ViT-B/32 + текстовые подсказки CLIP + год/кузов/заметки машины + softmax; ручные метки вес 10, авто 0.5; очистка псевдо-меток",
+ "examples": 7334,
+ "cars": 2748,
+ "human_cars": 377,
  "eval_grouped": {
-  "n": 6041,
-  "acc": 0.883,
-  "human_n": 989,
-  "human_acc": 0.8756
- }
+  "n": 7334,
+  "acc": 0.8397,
+  "human_n": 534,
+  "human_acc": 0.8446
+ },
+ "eval_car_level": {
+  "cars": 2748,
+  "acc": 0.8664,
+  "human_cars": 377,
+  "human_acc": 0.8621
+ },
+ "prev_eval_grouped": {
+  "n": 7334,
+  "acc": 0.8188,
+  "human_n": 534,
+  "human_acc": 0.8333
+ },
+ "prev_eval_car_level": {
+  "cars": 2748,
+  "acc": 0.8344,
+  "human_cars": 377,
+  "human_acc": 0.8515
+ },
+ "trained_at": "2026-12-31T11:53:14+03:00"
 }

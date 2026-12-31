@@ -20,7 +20,7 @@
   python3 scratchpad/relabel.py all
 Каждая команда пишет ход работы в data/relabel-<cmd>.log.
 """
-import os, sys, json, time, sqlite3, hashlib, urllib.request, random, math
+import os, sys, json, time, sqlite3, hashlib, urllib.request, random, math, re
 # Ограничиваем потоки, чтобы тяжёлые прогоны не съедали память облака.
 for _k in ('OMP_NUM_THREADS', 'MKL_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'NUMEXPR_NUM_THREADS'):
     os.environ.setdefault(_k, '2')
@@ -213,15 +213,30 @@ def aux_body(r):
                      1.0 if (r.get('year_confidence') or 'high') == 'low' else 0.0], np.float32)
 
 
+def series_from_notes(notes):
+    """Явное указание серии (E1/E2) в заметках (сегмент 'Авто по профилю')."""
+    n = notes or ''
+    m = re.search(r'Авто по профилю:[^.]{0,120}', n, re.I)
+    seg = m.group(0) if m else ''
+    toks = re.findall(r'[eе]\s*([12])', seg, re.I)
+    return {'E' + x for x in toks}
+
+
 def aux_series(r):
-    """Помощь года и кузова для серии: год, уверенность, тип кузова."""
+    """Помощь года и кузова для серии: год, уверенность, тип кузова, заметки."""
     yr = float(r.get('year') or 1980)
     body = str(r.get('body') or '')
+    ns = series_from_notes(r.get('notes'))
+    note_e2 = 1.0 if ns == {'E2'} else (0.0 if ns == {'E1'} else 0.5)
+    note_known = 1.0 if len(ns) == 1 else 0.0
     return np.array([(yr - 1980.0) / 5.0,
                      1.0 if (r.get('year_confidence') or 'high') == 'low' else 0.0,
                      1.0 if body == 'sedan2' else 0.0,
+                     1.0 if body == 'caravan3' else 0.0,
                      1.0 if body.startswith('caravan') else 0.0,
-                     1.0 if (r.get('body_source') in HUMAN_SRC) else 0.0], np.float32)
+                     1.0 if (r.get('body_source') in HUMAN_SRC) else 0.0,
+                     note_e2,
+                     note_known], np.float32)
 
 
 def knn_proba_labels(Xtr, ytr_labels, Xte, classes, k=7):
@@ -1054,68 +1069,157 @@ def cmd_series(recognize_only=False):
     except Exception:
         _old_report = None
     con = sqlite3.connect(DB); con.row_factory = sqlite3.Row
-    rows = photo_rows(con)
     clip_res = load_clip()
     zt = load_text()
     st = zt.get('series_T')
     scls = [str(x) for x in zt.get('series_classes', [])] if st is not None else None
-    by_car = defaultdict(list)
-    for r in rows:
-        if r['disputed']:
+
+    # снимок исходных меток до очистки — для честного сравнения до/после
+    old_photo_rows = photo_rows(con)
+
+    # --- очистка псевдо-меток: серии, противоречащие году/кузову/заметкам ---
+    cars_before = [dict(r) for r in con.execute(
+        'SELECT id, registry_no, series, series_source, year, year_confidence, body, body_source, notes FROM cars ORDER BY registry_no')]
+    cleaned = 0
+    for c in cars_before:
+        if c['series_source'] in HUMAN_SRC:
             continue
-        by_car[r['car_id']].append(r)
-    picked = {}
-    for cid, ps in by_car.items():
-        ps.sort(key=lambda p: (0 if p['angle'] in ('front', 'front34') else
-                               (1 if p['angle'] in ('rear34', 'rear', 'side') else 2),
-                               p['position'] or 0, p['id']))
-        src = (ps[0].get('series_source') or 'import') if ps else 'import'
-        selected = ps if src in HUMAN_SRC else ps[:4]
-        picked[cid] = [p for p in selected if p['url'] in clip_res and np.any(clip_res[p['url']])]
-    Xc, Zs, Xaux, y, g, w = [], [], [], [], [], []
-    for cid, ps in picked.items():
-        if not ps:
-            continue
-        p = ps[0]
-        if p['series'] not in ('E1', 'E2'):
-            continue
-        src = p['series_source'] or 'import'
-        wt = 10.0 if src in HUMAN_SRC else (0.2 if (p['year_confidence'] or 'high') == 'low' else 0.8)
-        for ph in ps:
-            v = np.asarray(clip_res[ph['url']], np.float32)
-            Xc.append(v)
-            if st is not None:
-                Zs.append(zs_for(clip_unit(v), st, scls, ['E1', 'E2']))
-            Xaux.append(aux_series(ph))
-            y.append(p['series']); g.append(cid); w.append(wt)
-    Xc = np.stack(Xc).astype(np.float32) if Xc else np.zeros((0, 512), np.float32)
-    Zs = np.stack(Zs).astype(np.float32) if Zs else np.zeros((len(y), 0), np.float32)
-    Xaux = np.stack(Xaux).astype(np.float32) if Xaux else np.zeros((len(y), 5), np.float32)
-    y = np.array(y, dtype=object); g = np.array(g); w = np.array(w, np.float32)
+        target = None
+        yr = c.get('year')
+        if yr is not None:
+            if int(yr) >= 1984 and c['series'] == 'E1':
+                target = 'E2'
+            elif int(yr) <= 1980 and c['series'] == 'E2':
+                target = 'E1'
+        if c.get('body') in ('sedan2', 'caravan3') and c['series'] == 'E2':
+            target = 'E1'
+        ns = series_from_notes(c.get('notes'))
+        if len(ns) == 1:
+            nser = next(iter(ns))
+            if nser != c['series']:
+                target = nser
+        if target and target != c['series']:
+            cur = con.execute("UPDATE cars SET series=?, series_source='ai', updated_at=? WHERE id=? "
+                              "AND COALESCE(series_source,'') NOT IN ('manual','human')",
+                              (target, ts(), c['id']))
+            if cur.rowcount:
+                cleaned += 1
+                con.execute("INSERT INTO changes (ts, car_id, registry_no, action, field, old_value, new_value, note) "
+                            "VALUES (?,?,?,?,?,?,?,?)",
+                            (ts(), c['id'], c['registry_no'], 'update', 'series', c['series'], target,
+                             'Серия исправлена очисткой псевдо-метки (год/кузов/заметки)'))
+    con.commit()
+    log(cmd, f'очищено противоречивых псевдо-меток: {cleaned}')
+
+    def build_dataset(rows):
+        by_car = defaultdict(list)
+        for r in rows:
+            if r['disputed']:
+                continue
+            by_car[r['car_id']].append(r)
+        picked = {}
+        for cid, ps in by_car.items():
+            ps.sort(key=lambda p: (0 if p['angle'] in ('front', 'front34') else
+                                   (1 if p['angle'] in ('rear34', 'rear', 'side') else 2),
+                                   p['position'] or 0, p['id']))
+            src = (ps[0].get('series_source') or 'import') if ps else 'import'
+            selected = ps if src in HUMAN_SRC else ps[:4]
+            picked[cid] = [p for p in selected if p['url'] in clip_res and np.any(clip_res[p['url']])]
+        Xc, Zs, Xaux, y, g, w = [], [], [], [], [], []
+        for cid, ps in picked.items():
+            if not ps:
+                continue
+            p = ps[0]
+            if p['series'] not in ('E1', 'E2'):
+                continue
+            src = p['series_source'] or 'import'
+            if src in HUMAN_SRC:
+                wt = 10.0
+            else:
+                wt = 0.1 if (p['year_confidence'] or 'high') == 'low' else 0.5
+            for ph in ps:
+                v = np.asarray(clip_res[ph['url']], np.float32)
+                Xc.append(v)
+                if st is not None:
+                    Zs.append(zs_for(clip_unit(v), st, scls, ['E1', 'E2']))
+                Xaux.append(aux_series(ph))
+                y.append(p['series']); g.append(cid); w.append(wt)
+        Xc = np.stack(Xc).astype(np.float32) if Xc else np.zeros((0, 512), np.float32)
+        Zs = np.stack(Zs).astype(np.float32) if Zs else np.zeros((len(y), 0), np.float32)
+        Xaux = np.stack(Xaux).astype(np.float32) if Xaux else np.zeros((len(y), 8), np.float32)
+        y = np.array(y, dtype=object); g = np.array(g); w = np.array(w, np.float32)
+        # ограничение веса золотой машины: суммарно не более 10 на машину
+        gold_mask = w >= 3.0
+        if gold_mask.any():
+            gold_cnt = Counter(g[gold_mask].tolist())
+            for i in np.where(gold_mask)[0]:
+                w[i] = max(10.0 / gold_cnt.get(g[i], 1), 2.0)
+        return Xc, Zs, Xaux, y, g, w, picked
+
     classes = ['E1', 'E2']
+    # --- старая оценка (до очистки) — на исходных метках ---
+    old_eval_res = None
+    old_eval_car = None
+    try:
+        oXc, oZs, oXaux, oy, og, ow, _ = build_dataset(old_photo_rows)
+        old_blocks = [oXc] + ([oZs] if oZs.shape[1] else []) + [oXaux]
+        old_eval_res = eval_group(old_blocks, oy, og, ow, classes, folds=5, balance=0.3, l2=0.02, epochs=350)
+        old_eval_car = car_level_eval(old_blocks, oy, og, ow, classes, folds=5, balance=0.3, l2=0.02, epochs=350)
+    except Exception as e:
+        log(cmd, f'старая оценка недоступна: {e}')
+
+    # --- новая оценка (после очистки) ---
+    new_rows = photo_rows(con)
+    Xc, Zs, Xaux, y, g, w, picked = build_dataset(new_rows)
     log(cmd, f'датасет: {len(y)} фото, {len(set(g.tolist()))} машин, подсказки={"да" if st is not None else "нет"}')
     blocks = [Xc] + ([Zs] if Zs.shape[1] else []) + [Xaux]
     model_path = os.path.join(DATA, 'relearn-series-model.npz')
     eval_res = None
+    eval_car = None
     if not recognize_only:
         eval_res = eval_group(blocks, y, g, w, classes, folds=5, balance=0.3, l2=0.02, epochs=350)
-        log(cmd, f'проверка по машинам: {eval_res}')
+        eval_car = car_level_eval(blocks, y, g, w, classes, folds=5, balance=0.3, l2=0.02, epochs=350)
+        log(cmd, f'проверка до переобучения (старые веса): фото {old_eval_res}, машины {old_eval_car}')
+        log(cmd, f'проверка после очистки: фото {eval_res}, машины {eval_car}')
         W, b, mu, sd, _ = fit_blocks(blocks, y, classes, w, balance=0.3, l2=0.02, epochs=350)
         np.savez(model_path, W=W, b=b, mu=mu, sd=sd, classes=np.array(classes),
                  text_T=(st.astype(np.float32) if st is not None else np.zeros((0, 512), np.float32)),
                  text_classes=np.array(scls if scls else [], dtype=object),
-                 has_text=np.array([1 if st is not None else 0]))
-        json.dump({'generatedAt': ts(), 'model': 'CLIP ViT-B/32 + текстовые подсказки CLIP + год/кузов машины + softmax; ручные метки вес 6',
-                   'examples': int(len(y)), 'cars': int(len(set(g.tolist()))),
-                   'eval_grouped': eval_res}, open(os.path.join(DATA, 'series-model-relearn.json'), 'w'),
-                  ensure_ascii=False, indent=1)
+                 has_text=np.array([1 if st is not None else 0]),
+                 aux_dim=np.array([8]))
+        meta = {'generatedAt': ts(), 'model': 'CLIP ViT-B/32 + текстовые подсказки CLIP + год/кузов/заметки машины + softmax; ручные метки вес 10, авто 0.5; очистка псевдо-меток',
+                'examples': int(len(y)), 'cars': int(len(set(g.tolist()))),
+                'human_cars': int(len(set(g[w >= 3].tolist()))),
+                'eval_grouped': eval_res, 'eval_car_level': eval_car,
+                'prev_eval_grouped': old_eval_res, 'prev_eval_car_level': old_eval_car,
+                'trained_at': ts()}
+        json.dump(meta, open(os.path.join(DATA, 'series-model-relearn.json'), 'w'), ensure_ascii=False, indent=1)
+    else:
+        if not os.path.exists(model_path):
+            log(cmd, 'Нет обученной модели — сначала запустите без --recognize-only')
+            return
     m = np.load(model_path, allow_pickle=True)
     W, b, mu, sd = m['W'], m['b'], m['mu'], m['sd']
     classes = [str(c) for c in m['classes']]
     use_text = int(m['has_text'][0]) if 'has_text' in m.files else 0
     m_text = m['text_T'] if 'text_T' in m.files else np.zeros((0, 512), np.float32)
     m_tcls = [str(c) for c in m['text_classes']] if 'text_classes' in m.files else []
-    cars = [dict(r) for r in con.execute('SELECT id, registry_no, series, series_source, year, year_confidence, body, body_source FROM cars ORDER BY registry_no')]
+    # метрики для отчёта: берём из сохранённой меты или старого отчёта
+    if eval_res is None:
+        try:
+            _meta = json.load(open(os.path.join(DATA, 'series-model-relearn.json'), encoding='utf-8'))
+            eval_res = _meta.get('eval_grouped')
+            eval_car = _meta.get('eval_car_level')
+            old_eval_res = _meta.get('prev_eval_grouped')
+            old_eval_car = _meta.get('prev_eval_car_level')
+        except Exception:
+            if _old_report and isinstance(_old_report.get('model'), dict):
+                eval_res = _old_report['model'].get('eval_grouped')
+                eval_car = _old_report['model'].get('eval_car_level')
+                old_eval_res = _old_report['model'].get('prev_eval_grouped')
+                old_eval_car = _old_report['model'].get('prev_eval_car_level')
+    cars = [dict(r) for r in con.execute(
+        'SELECT id, registry_no, series, series_source, year, year_confidence, body, body_source, notes FROM cars ORDER BY registry_no')]
     entries = []
     written = weak_n = no_photo = 0
     for c in cars:
@@ -1138,30 +1242,67 @@ def cmd_series(recognize_only=False):
             feat_rows.append(np.concatenate(parts))
         pr = proba(W, b, mu, sd, np.stack(feat_rows))
         mean_pr = pr.mean(0)
-        order = np.argsort(-mean_pr)
-        conf = float(mean_pr[order[0]]); pred = classes[int(order[0])]
-        margin = conf - float(mean_pr[order[1]]) if len(order) > 1 else conf
+        # ограничение поколения по году/кузову
+        yr = c.get('year')
+        allowed_idx = list(range(len(classes)))
+        if yr is not None:
+            if int(yr) >= 1984:
+                allowed_idx = [i for i, cl in enumerate(classes) if cl == 'E2']
+            elif int(yr) <= 1980:
+                allowed_idx = [i for i, cl in enumerate(classes) if cl == 'E1']
+        if c.get('body') in ('sedan2', 'caravan3'):
+            allowed_idx = [i for i, cl in enumerate(classes) if cl == 'E1']
+        if not allowed_idx:
+            allowed_idx = list(range(len(classes)))
+        sub = sorted([(float(mean_pr[i]), i) for i in allowed_idx], reverse=True)
+        conf, k = sub[0]
+        pred = classes[k]
+        margin = conf - (float(mean_pr[sub[1][1]]) if len(sub) > 1 else 0.0)
         agree = int(sum(1 for row in pr if classes[int(row.argmax())] == pred)) / len(ps)
         before = c['series']
-        if len(ps) >= 2 and conf >= 0.80 and margin >= 0.25 and agree >= 0.80:
-            if pred != before:
-                cur = con.execute("UPDATE cars SET series=?, series_source='ai', updated_at=? WHERE id=? "
-                                  "AND COALESCE(series_source,'') NOT IN ('manual','human')",
-                                  (pred, ts(), c['id']))
-                if cur.rowcount:
-                    written += 1
-                    con.execute("INSERT INTO changes (ts, car_id, registry_no, action, field, old_value, new_value, note) "
-                                "VALUES (?,?,?,?,?,?,?,?)",
-                                (ts(), c['id'], c['registry_no'], 'update', 'series', before, pred,
-                                 f'Серия распознана моделью (уверенность {round(conf*100)}%, фото {len(ps)})'))
+        # решающие правила по заметкам/кузову/году
+        rule = None
+        ns = series_from_notes(c.get('notes'))
+        if len(ns) == 1:
+            nser = next(iter(ns))
+            if nser != pred:
+                pred, conf, rule = nser, 0.95, 'notes'
+        elif c.get('body') in ('sedan2', 'caravan3') and pred != 'E1':
+            pred, conf, rule = 'E1', 0.95, 'body'
+        elif yr is not None and int(yr) >= 1984 and pred != 'E2':
+            pred, conf, rule = 'E2', 0.95, 'year'
+        elif yr is not None and int(yr) <= 1980 and pred != 'E1':
+            pred, conf, rule = 'E1', 0.95, 'year'
+        if rule:
+            can_apply = True
+        else:
+            can_apply = (len(ps) >= 2 and conf >= 0.75 and margin >= 0.15 and agree >= 0.75)
+        if can_apply and pred != before:
+            cur = con.execute("UPDATE cars SET series=?, series_source='ai', updated_at=? WHERE id=? "
+                              "AND COALESCE(series_source,'') NOT IN ('manual','human')",
+                              (pred, ts(), c['id']))
+            if cur.rowcount:
+                written += 1
+                con.execute("INSERT INTO changes (ts, car_id, registry_no, action, field, old_value, new_value, note) "
+                            "VALUES (?,?,?,?,?,?,?,?)",
+                            (ts(), c['id'], c['registry_no'], 'update', 'series', before, pred,
+                             f'Серия распознана моделью (уверенность {round(conf*100)}%, фото {len(ps)})'))
+        if pred == before:
+            status = 'same'
+        elif can_apply:
+            status = 'changed'
         else:
             weak_n += 1
+            status = 'weak'
             entries.append({'registryNo': c['registry_no'], 'before': before, 'pred': pred,
                             'conf': round(conf, 3), 'margin': round(margin, 3), 'photos': len(ps),
                             'reason': f'неуверенно: {pred} {round(conf*100)}%', 'status': 'weak'})
     con.commit(); con.close()
-    report = {'generatedAt': ts(), 'model': {'model': 'CLIP ViT-B/32 + текстовые подсказки CLIP + год/кузов машины + softmax; ручные метки вес 6',
-                                              'eval_grouped': eval_res, 'trained_at': ts()},
+    report_model = {'model': 'CLIP ViT-B/32 + текстовые подсказки CLIP + год/кузов/заметки машины + softmax; ручные метки вес 10, авто 0.5; очистка псевдо-меток',
+                    'eval_grouped': eval_res, 'eval_car_level': eval_car,
+                    'prev_eval_grouped': old_eval_res, 'prev_eval_car_level': old_eval_car,
+                    'trained_at': ts()}
+    report = {'generatedAt': ts(), 'model': report_model,
               'updated': written, 'weak': weak_n, 'noPhoto': no_photo, 'entries': entries}
     with open(os.path.join(DATA, 'series-report.json'), 'w', encoding='utf-8') as f:
         json.dump(report, f, ensure_ascii=False, indent=1)
@@ -1170,7 +1311,14 @@ def cmd_series(recognize_only=False):
         _old_weak = _old_report.get('weak')
         if _old_weak is not None:
             _improve = f', было слабых {_old_weak}, стало {weak_n} (улучшение {_old_weak - weak_n})'
-    log(cmd, f'Готово: weak={weak_n}, записано={written}, без фото={no_photo}{_improve}; проверка grouped={eval_res}')
+    _acc_imp = ''
+    if eval_car is not None and old_eval_car is not None:
+        def _d(a, b):
+            return f'{a:.3f} -> {b:.3f} ({b - a:+.3f})'
+        _acc_imp = (f'; проверка (было -> стало): машины {_d(old_eval_car["acc"], eval_car["acc"])}, '
+                    f'ручные машины {_d(old_eval_car["human_acc"], eval_car["human_acc"])}')
+    log(cmd, f'Готово: weak={weak_n}, записано={written}, без фото={no_photo}{_improve}{_acc_imp}; '
+             f'проверка grouped={eval_res}, на уровне машины={eval_car}')
 
 # ============================================================================
 # 5. МУСОРНЫЕ ФОТО

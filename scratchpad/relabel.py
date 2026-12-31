@@ -1225,11 +1225,40 @@ def cmd_series(recognize_only=False):
     for c in cars:
         if c['series_source'] in HUMAN_SRC:
             continue
+        yr = c.get('year')
+        before = c['series']
         ps = picked.get(c['id'], [])
         if not ps:
-            weak_n += 1
-            entries.append({'registryNo': c['registry_no'], 'before': c['series'], 'pred': 'неизвестно',
-                            'conf': None, 'reason': 'нет фото', 'status': 'weak'})
+            # даже без фото можно применить детерминированные правила
+            # по году/кузову/заметкам — они не зависят от снимков
+            target = None
+            ns = series_from_notes(c.get('notes'))
+            if len(ns) == 1:
+                target = next(iter(ns))
+            elif c.get('body') in ('sedan2', 'caravan3'):
+                target = 'E1'
+            elif yr is not None and int(yr) >= 1984:
+                target = 'E2'
+            elif yr is not None and int(yr) <= 1980:
+                target = 'E1'
+            if target and target != before:
+                cur = con.execute("UPDATE cars SET series=?, series_source='ai', updated_at=? WHERE id=? "
+                                  "AND COALESCE(series_source,'') NOT IN ('manual','human')",
+                                  (target, ts(), c['id']))
+                if cur.rowcount:
+                    written += 1
+                    con.execute("INSERT INTO changes (ts, car_id, registry_no, action, field, old_value, new_value, note) "
+                                "VALUES (?,?,?,?,?,?,?,?)",
+                                (ts(), c['id'], c['registry_no'], 'update', 'series', before, target,
+                                 f'Серия определена по году/кузову/заметкам (без фото)'))
+                    status = 'changed'
+            elif target == before:
+                status = 'same'
+            else:
+                weak_n += 1
+                status = 'weak'
+                entries.append({'registryNo': c['registry_no'], 'before': before, 'pred': 'неизвестно',
+                                'conf': None, 'reason': 'нет фото', 'status': 'weak'})
             no_photo += 1
             continue
         feat_rows = []
@@ -1276,7 +1305,10 @@ def cmd_series(recognize_only=False):
         if rule:
             can_apply = True
         else:
-            can_apply = (len(ps) >= 2 and conf >= 0.75 and margin >= 0.15 and agree >= 0.75)
+            can_apply = (
+                (len(ps) >= 2 and conf >= 0.75 and margin >= 0.15 and agree >= 0.75)
+                or (len(ps) == 1 and conf >= 0.85 and margin >= 0.30)
+            )
         if can_apply and pred != before:
             cur = con.execute("UPDATE cars SET series=?, series_source='ai', updated_at=? WHERE id=? "
                               "AND COALESCE(series_source,'') NOT IN ('manual','human')",
